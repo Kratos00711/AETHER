@@ -1,0 +1,15 @@
+run_id: AETHER-P9-E1-ESTIMATOR-2026-11-29-001
+seed_role: confirmatory_test
+seed_root: 3285676530
+reference_seed: 3053509756
+reference_samples: 2000000
+prior: [1.1, 1.0, 1.0]
+posterior_models: [4, 8, 16, 32, 64]
+rollouts_per_model: [8, 32, 128]
+replicates_per_cell: 30
+h1_evpi_error_tolerance_normalized: 0.01
+master_plan_sha256: c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6
+source_files:
+  - scripts/run_phase9_e1_estimators.py
+  - src/aether/estimators/uncertainty.py
+  - src/aether/envs/t1_repeated_game.py

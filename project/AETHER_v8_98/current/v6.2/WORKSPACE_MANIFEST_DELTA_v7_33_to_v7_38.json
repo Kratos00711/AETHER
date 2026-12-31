@@ -1,0 +1,133 @@
+{
+  "schema": "aether.workspace-manifest-delta.v738",
+  "parent_checkpoint": "v7.33",
+  "checkpoint": "v7.38",
+  "baseline_archive": "AETHER_Full_Integrated_Workspace_v7_33_Expanded_Experiment_Contract_Lifecycle_2026-12-04.zip",
+  "previous_file_count": 3881,
+  "current_file_count_excluding_this_manifest": 3896,
+  "final_current_file_count_including_this_manifest": 3897,
+  "missing_previous_paths": [],
+  "added_files": [
+    {
+      "path": ".github/workflows/aether-tests.yml",
+      "sha256": "601580c1358115896c1adbab138e3f15906a8c273cb1c280c73603d67c601b6d"
+    },
+    {
+      "path": "current/v6.2/CI_MATRIX_v7_38.md",
+      "sha256": "6bf71c43eec6f4d1e186be3c285e4854c5316c21b6ccb4324c476f2c9e242222"
+    },
+    {
+      "path": "current/v6.2/CURRENT_STATUS_v7_38.md",
+      "sha256": "d9f4da13a23941239a9a4e491f51083dd19a30de7071875ac8a18175ec4aa248"
+    },
+    {
+      "path": "current/v6.2/STATE_v7_38_CONTINUATION.md",
+      "sha256": "b48b798be3b1d2bae6cc87409b7d709303cff2fc1649cb3105819a37e309a6b1"
+    },
+    {
+      "path": "current/v6.2/diagnostics/WORKSPACE_ENGINEERING_EVIDENCE_MANIFEST_v737.json",
+      "sha256": "a4c32aac60ff4881d3d0447c612ac8952da8625aa9a0ba910558e4588d2581ef"
+    },
+    {
+      "path": "current/v6.2/diagnostics/dynamic_import_manual_review_v736.json",
+      "sha256": "3fdc4b4a3284da12ae66e1a3d2413d24c9bf196b473cdb682f9a96acab18c1e6"
+    },
+    {
+      "path": "current/v6.2/diagnostics/nonpython_launch_surface_audit_v736.json",
+      "sha256": "d47efc31e5cb261b274516ba4d52813ce96812fbca4a21a64db964e6726e01c4"
+    },
+    {
+      "path": "current/v6.2/docs/AETHER_v7_34_to_v7_38_Engineering_Amendment.md",
+      "sha256": "21b3ff9467d250314b26ff3e033c3780a97cedbb396696b738f00af82234041b"
+    },
+    {
+      "path": "current/v6.2/pytest.ini",
+      "sha256": "a4b14745a9070ab9da3898633a80658a94094de90878b35f936bfa3822817e3c"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/artifact_manifest_v737.py",
+      "sha256": "463d48b3223a38a7574da854e490f78518a9183441d93ca039adae558e176cb0"
+    },
+    {
+      "path": "current/v6.2/tests/test_artifact_manifest_v737.py",
+      "sha256": "e0c4a46b1f46e4a95228f97a14c243a432fc0f186c968117593e1f354a471643"
+    },
+    {
+      "path": "current/v6.2/tests/test_direct_contract_boundary_v735.py",
+      "sha256": "9387f292dce2f413b0eb39074fbfd76fda1b90563f41c155bd9cb3b7bfd6f842"
+    },
+    {
+      "path": "current/v6.2/tests/test_phase_event_trace_v734.py",
+      "sha256": "9f1f320a2032ce541c255948f165109c43a73a824368b3fd0504badd368f7f4b"
+    },
+    {
+      "path": "current/v6.2/tools/audit_nonpython_launch_surfaces_v736.py",
+      "sha256": "5477c22950326bfb573f0bf9617139d60c768d7fdb307bb407c3ee6065dec2d5"
+    },
+    {
+      "path": "current/v6.2/tools/build_artifact_manifest_v737.py",
+      "sha256": "385ec02ffe728bbdaff5788d697ee62f6db2606f8fbbccef3d24824ef7ac2e1a"
+    }
+  ],
+  "modified_files": [
+    {
+      "path": "README.md",
+      "previous_sha256": "3373fdd54f372a11763e4441896f68817c1cd3bf2abc1c681c691e60769ccb34",
+      "current_sha256": "b50ca627b48c9b5e3b4aba03a7a406c060ff400cbe4df4d3dc0d990ce4d1b76d"
+    },
+    {
+      "path": "current/v6.2/README.md",
+      "previous_sha256": "448c30c3cc50b728fa844a842ef575791518331be001eafcb60f89a5325a2b53",
+      "current_sha256": "0c9dd3d4bf75affe7ce63dd64d2267bdf8688cea2a64fb73ea58788b85bd6297"
+    },
+    {
+      "path": "current/v6.2/RUN_TESTS_WORKSPACE.sh",
+      "previous_sha256": "1cefec77b9dbb19ab57a2107a66efaceff1161cd9f95c3314f7d1c33afac9077",
+      "current_sha256": "8b8f1d965eb2a72d266e0dda43d5d6836af78ae4581d8c56b5b65f03e968ade6"
+    },
+    {
+      "path": "current/v6.2/run_tests.sh",
+      "previous_sha256": "cd08063fc5fdc115697b765dd6a09da53bba73aacea44bee7e48856ee98ad3b1",
+      "current_sha256": "794c337f6d989664d576e8e8cb7184af24be561ebe804ef2dedd734bc90f7217"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/bmps_resource_accounting_v664.py",
+      "previous_sha256": "5aa2a63132e53f26aa5b7b513a887b44d59ab4f4c5db1235bead3c9b9c9a8109",
+      "current_sha256": "0592e65e5988336c041dfd0aeab5274c832ec3eab84175a874af2eb0903ef649"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/comparator_panel_audit_v727.py",
+      "previous_sha256": "5f8eb77cbaa75bb2407bee72ed45fc0908c039a3944ce60c6db3e80293aca0cd",
+      "current_sha256": "df7182325ac1a91fa310b64b52af8944f4ab19f2c2f23bbf3d1ca5e7cc4399bb"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/direct_pipeline_validation_v725.py",
+      "previous_sha256": "a7a342eb4dd433e4f1414938842b907facfb0b5fd26174b16db55af4b882b3b1",
+      "current_sha256": "233d6afac9b4a7cb1600ca5a98f1f16b73ae9715f15de3bbf208b2e5f9f8ba35"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/isolated_family_runner_v706.py",
+      "previous_sha256": "86eb7657cbf59a988f619d5d5bc9f395f7760dc120a4b9a92f757c7754cf87a3",
+      "current_sha256": "0c2c8c42f57cf53ea0a9d1139b68ddbc993433b069ff2891dbd5bee4fafffa80"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/pipeline_assembly_v678.py",
+      "previous_sha256": "68694d5e796af77953a7a8601b472002c18a087cb87f2ec5082ed36cf826fb82",
+      "current_sha256": "061b1b0ea7e763d85de2bc72367dcc4d3965f5aa0d81b13e75e82b0797bb1af4"
+    },
+    {
+      "path": "current/v6.2/tests/test_bmps_pipeline_v691.py",
+      "previous_sha256": "d9951d7a02c669c44bac414ee204fbca026760e8ad2a792fb8d6dcc55796001e",
+      "current_sha256": "5ca2c6a4ff238ca190619d35411e817622b69b127f6005efd066b01275f2ff9b"
+    },
+    {
+      "path": "current/v6.2/tests/test_comparator_panel_audit_v727.py",
+      "previous_sha256": "2d5b719c16faa112c96818b36a3a5711babcbbcd08373c683605a59efadd2a78",
+      "current_sha256": "0899dac69b367371184bd75d11129181dab50f2ae4382e7565eb86be96bd34e6"
+    }
+  ],
+  "self_manifest_path": "current/v6.2/WORKSPACE_MANIFEST_DELTA_v7_33_to_v7_38.json",
+  "self_manifest_hash_omitted_to_avoid_self_reference": true,
+  "historical_source_unchanged": true,
+  "preservation_passed": true
+}

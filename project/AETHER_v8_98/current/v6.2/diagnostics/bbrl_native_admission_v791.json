@@ -1,0 +1,68 @@
+{
+  "admitted_for_manual_configure_review": false,
+  "blockers": [
+    "A full 40-character lowercase upstream commit SHA is required",
+    "A verified 64-character source-archive SHA-256 is required",
+    "source tree unavailable or unsafe: FileNotFoundError: source root is not a directory: /mnt/data/aether_v788_work/aether_v687_v688_batch/current/v6.2/external/bbrl_source",
+    "v7.88 lexical audit has not run on the actual upstream source",
+    "v7.89 build reconnaissance has no successfully acquired upstream archive",
+    "v7.89 did not obtain and record the pinned commit SHA",
+    "v7.90 preflight contains no source-tree fingerprint",
+    "manual source review not attested: license_reviewed",
+    "manual source review not attested: cmake_commands_reviewed",
+    "manual source review not attested: dependencies_reviewed",
+    "manual source review not attested: targets_reviewed"
+  ],
+  "command_plan": {
+    "build_argv": [
+      "cmake",
+      "--build",
+      "build/bbrl-native",
+      "--parallel",
+      "<N>"
+    ],
+    "commands_executed": false,
+    "configure_argv": [
+      "cmake",
+      "-S",
+      "/mnt/data/aether_v788_work/aether_v687_v688_batch/current/v6.2/external/bbrl_source",
+      "-B",
+      "build/bbrl-native"
+    ],
+    "test_argv": [
+      "ctest",
+      "--test-dir",
+      "build/bbrl-native",
+      "--output-on-failure"
+    ]
+  },
+  "evidence_inputs": {
+    "audit_report": "diagnostics/bbrl_source_lexical_audit_v788.json",
+    "build_report": "diagnostics/bbrl_build_recon_v789.json",
+    "preflight_report": "diagnostics/bbrl_toolchain_preflight_v790/AETHER_BBRL_TOOLCHAIN_PREFLIGHT_v790.json"
+  },
+  "manual_review_attestations": {
+    "cmake_commands_reviewed": false,
+    "dependencies_reviewed": false,
+    "license_reviewed": false,
+    "targets_reviewed": false
+  },
+  "native_algorithm_parity_established": false,
+  "native_build_executed": false,
+  "native_buildability_established": false,
+  "native_configure_executed": false,
+  "native_tests_executed": false,
+  "safety_contract": [
+    "No source-controlled code was executed.",
+    "Admission requires the same source tree across audit and toolchain evidence.",
+    "A plan is not a build; native parity requires method-specific conformance tests."
+  ],
+  "schema": "aether.bbrl.native_build_admission.v791",
+  "source_identity": {
+    "archive_sha256": null,
+    "commit_sha": null,
+    "repository": "https://github.com/mcastron/BBRL",
+    "tree_snapshot": null
+  },
+  "warnings": []
+}

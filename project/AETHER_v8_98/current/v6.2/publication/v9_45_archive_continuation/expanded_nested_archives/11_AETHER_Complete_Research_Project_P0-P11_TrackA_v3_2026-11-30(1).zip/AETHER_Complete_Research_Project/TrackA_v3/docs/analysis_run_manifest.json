@@ -1,0 +1,42 @@
+{
+  "status": "EXPLORATORY_POST_HOC_ONLY",
+  "execution": "completed_successfully",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "source_project_version": "AETHER_Research package 1.8.0 (read-only extracted release)",
+  "source_release_zip_sha256": "b1765c1fdc4fadaf5092f709764f3559c9d1065c715124900d48d660aff63ff8",
+  "p9_seed_policy": "No P9 test seed values were loaded, replayed, regenerated, or consumed by the Track A analysis script.",
+  "input_policy": "Reads only AETHER source modules and P10 H5 held-out CSV; R1 and R6 states are independently generated synthetic posterior states.",
+  "files_sha256": {
+    "analysis/trackA_exploratory_analysis.py": "148035c6329c0d93dabb2f7be40f40721c7df3a40aed4cdee019d4a8739eb7a3",
+    "paper/TrackA_Manuscript_Draft_v2.md": "764765c12cf83ff75302b15fbfb48ee5994a8fe834f26b55f5f4c62dc4401266",
+    "results/trackA_results.json": "086acedb22629e97cb29451b4cbb664fdcb9bc48ba45a895e75c8e9ba918ce60",
+    "results/phase10/H5_HELDOUT_PHASE_DIAGRAM.csv": "a15796d9ec3e3f2221df06c364510e4fe8ebdd08780b33650de3414206c5d1bc",
+    "source/triage/envs/arena_n.py": "853ac0b74487ae49b959fd965b711e366ca52ce3db7e5f11ed36cf1e6c5bb0b9",
+    "source/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "source/triage/planners/triage_policy.py": "198e6ebcf92d8fa770d249ad8ace51c57f22bce800bad4e529c8ebe9b0896fac",
+    "paper/references_trackA.bib": "c73fac248116b9c6262635c10a4fc5bc1124faf9c95621f0aa3777077a55251d",
+    "figures/fig1_budget_buys.png": "157c16bde5c00999e260813293f62971e68d91390a6493352c824b8559b422e1",
+    "figures/fig2_h5_predictors.png": "40d06102ac81c1effa1d5f57408a13240556588e4c2545c002de3c08493725f2",
+    "figures/fig3_evpi_scaling.png": "510fa28731e43fe9f2596c8d34b743842b8e0e44d4540e10f0f313cfb3ca9ed4"
+  },
+  "rng_seeds": {
+    "posteriors": 20261130,
+    "rollouts": 20261131,
+    "h1": 20261132,
+    "h1_states": 20261133,
+    "bootstrap": 20261134,
+    "qmc_oracle_base": 20261135
+  },
+  "r1_scope": {
+    "status": "SEPARATE_EXPLORATORY_SYNTHETIC_DIAGNOSTIC",
+    "original_p9_reanalysis": "NOT_POSSIBLE_FROM_ARCHIVED_RECORDS",
+    "reason": "E2 records contain episode-level aggregate outcomes; E3 records contain run-level aggregates; E5 records contain regime/episode summaries. None stores per-decision posterior parameters or exact-Q vectors required to reconstruct B1 actions.",
+    "gap_vanishing_fraction_for_e2_e3_e5": "NOT_ESTIMABLE_FROM_PRESERVED_OUTPUTS",
+    "seed_policy": "Fresh deterministic synthetic RNG seeds listed in this results file; no P9 test seed family is used."
+  },
+  "r6_reference": "Randomized Sobol quadrature over independent Gamma transforms of the six Dirichlet rows; 4 independent scrambles per posterior, 2^16 points per scramble."
+}

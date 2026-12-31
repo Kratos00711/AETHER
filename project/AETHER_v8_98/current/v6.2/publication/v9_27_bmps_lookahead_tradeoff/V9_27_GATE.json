@@ -1,0 +1,21 @@
+{
+  "version": "v9.27",
+  "stage": "1_BMPS_CANDIDATE",
+  "status": "DEVELOPMENT_GRID_COMPLETE_RECOMMEND_DEPTH_2",
+  "confirmatory_runs_authorized": false,
+  "canonical_comparator_claims_authorized": false,
+  "general_rcomp_claim_authorized": false,
+  "summary": {
+    "depth_1_agreement": "70/75",
+    "depth_2_agreement": "75/75",
+    "depth_3_agreement": "75/75",
+    "depth_2_mean_policy_gap": 5.201633831936873e-05,
+    "depth_2_max_policy_gap": 0.0016666666666667052
+  },
+  "limitations": [
+    "finite exploratory grid",
+    "single-machine timing",
+    "no RSS measurement",
+    "no general EVPI+Rcomp closure"
+  ]
+}

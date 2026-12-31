@@ -1,0 +1,2421 @@
+{
+  "candidate_records": [
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.060316271818896094,
+      "replicate": 0,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0015442530002474086,
+      "state_visit_counts": {
+        "00": 47,
+        "000": 11,
+        "001": 34,
+        "01": 17,
+        "010": 6,
+        "011": 9
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0033431346716885635,
+      "replicate": 0,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0013789949989586603,
+      "state_visit_counts": {
+        "00": 17,
+        "000": 7,
+        "001": 8,
+        "01": 47,
+        "010": 18,
+        "011": 27
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.039890012755876114,
+      "replicate": 0,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0011380329997336958,
+      "state_visit_counts": {
+        "10": 47,
+        "100": 22,
+        "101": 23,
+        "11": 17,
+        "110": 10,
+        "111": 5
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 13,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 0,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0011323130001983372,
+      "state_visit_counts": {
+        "10": 13,
+        "100": 6,
+        "101": 5,
+        "11": 51,
+        "110": 32,
+        "111": 17
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.0683864327020749,
+      "replicate": 1,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0012323440005275188,
+      "state_visit_counts": {
+        "00": 42,
+        "000": 11,
+        "001": 29,
+        "01": 22,
+        "010": 11,
+        "011": 9
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0033431346716885635,
+      "replicate": 1,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0011145270000270102,
+      "state_visit_counts": {
+        "00": 13,
+        "000": 5,
+        "001": 6,
+        "01": 51,
+        "010": 15,
+        "011": 34
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.06634434239435327,
+      "replicate": 1,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007822969982953509,
+      "state_visit_counts": {
+        "10": 48,
+        "100": 23,
+        "101": 23,
+        "11": 16,
+        "110": 10,
+        "111": 4
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.019059473236318736,
+      "replicate": 1,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007282860005943803,
+      "state_visit_counts": {
+        "10": 9,
+        "100": 1,
+        "101": 6,
+        "11": 55,
+        "110": 32,
+        "111": 21
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 13,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.10257097710323837,
+      "replicate": 2,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007318510015466018,
+      "state_visit_counts": {
+        "00": 51,
+        "000": 19,
+        "001": 30,
+        "01": 13,
+        "010": 6,
+        "011": 5
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 2,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007211149986687815,
+      "state_visit_counts": {
+        "00": 13,
+        "000": 4,
+        "001": 7,
+        "01": 51,
+        "010": 20,
+        "011": 29
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.09706843246483254,
+      "replicate": 2,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007399629994324641,
+      "state_visit_counts": {
+        "10": 52,
+        "100": 12,
+        "101": 38,
+        "11": 12,
+        "110": 8,
+        "111": 2
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.028969765541285053,
+      "replicate": 2,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007327820003411034,
+      "state_visit_counts": {
+        "10": 20,
+        "100": 8,
+        "101": 10,
+        "11": 44,
+        "110": 29,
+        "111": 13
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.0683864327020749,
+      "replicate": 3,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007298979999177391,
+      "state_visit_counts": {
+        "00": 51,
+        "000": 15,
+        "001": 34,
+        "01": 13,
+        "010": 7,
+        "011": 4
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.029466896511424867,
+      "replicate": 3,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007289969998964807,
+      "state_visit_counts": {
+        "00": 23,
+        "000": 6,
+        "001": 15,
+        "01": 41,
+        "010": 12,
+        "011": 27
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.00965658851376161,
+      "replicate": 3,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.000723589000699576,
+      "state_visit_counts": {
+        "10": 49,
+        "100": 20,
+        "101": 27,
+        "11": 15,
+        "110": 7,
+        "111": 6
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.11171913307037551,
+      "replicate": 3,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007280549998540664,
+      "state_visit_counts": {
+        "10": 13,
+        "100": 3,
+        "101": 8,
+        "11": 51,
+        "110": 35,
+        "111": 14
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.011394848133721158,
+      "replicate": 4,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007141740006773034,
+      "state_visit_counts": {
+        "00": 50,
+        "000": 23,
+        "001": 25,
+        "01": 14,
+        "010": 4,
+        "011": 8
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.026123761839736304,
+      "replicate": 4,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007229569982882822,
+      "state_visit_counts": {
+        "00": 12,
+        "000": 4,
+        "001": 6,
+        "01": 52,
+        "010": 19,
+        "011": 31
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.00965658851376161,
+      "replicate": 4,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0009581810008967295,
+      "state_visit_counts": {
+        "10": 40,
+        "100": 17,
+        "101": 21,
+        "11": 24,
+        "110": 14,
+        "111": 8
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.019059473236318736,
+      "replicate": 4,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.000953875000050175,
+      "state_visit_counts": {
+        "10": 16,
+        "100": 4,
+        "101": 10,
+        "11": 48,
+        "110": 31,
+        "111": 15
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 5,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007534929991379613,
+      "state_visit_counts": {
+        "00": 49,
+        "000": 16,
+        "001": 31,
+        "01": 15,
+        "010": 5,
+        "011": 8
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.20515929810622469,
+      "replicate": 5,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007228970007417956,
+      "state_visit_counts": {
+        "00": 18,
+        "000": 11,
+        "001": 5,
+        "01": 46,
+        "010": 21,
+        "011": 23
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.00965658851376161,
+      "replicate": 5,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007190119995357236,
+      "state_visit_counts": {
+        "10": 49,
+        "100": 25,
+        "101": 22,
+        "11": 15,
+        "110": 7,
+        "111": 6
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 5,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0006943940006749472,
+      "state_visit_counts": {
+        "10": 17,
+        "100": 11,
+        "101": 4,
+        "11": 47,
+        "110": 30,
+        "111": 15
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.010029404015065468,
+      "replicate": 6,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0008967989997472614,
+      "state_visit_counts": {
+        "00": 47,
+        "000": 12,
+        "001": 33,
+        "01": 17,
+        "010": 5,
+        "011": 10
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 6,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0012151290011388483,
+      "state_visit_counts": {
+        "00": 16,
+        "000": 2,
+        "001": 12,
+        "01": 48,
+        "010": 17,
+        "011": 29
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.00965658851376161,
+      "replicate": 6,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007558069992228411,
+      "state_visit_counts": {
+        "10": 51,
+        "100": 18,
+        "101": 31,
+        "11": 13,
+        "110": 6,
+        "111": 5
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 6,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007031980003375793,
+      "state_visit_counts": {
+        "10": 15,
+        "100": 4,
+        "101": 9,
+        "11": 49,
+        "110": 24,
+        "111": 23
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy_regret": 0.0,
+      "replicate": 7,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0008426580006926088,
+      "state_visit_counts": {
+        "00": 45,
+        "000": 15,
+        "001": 28,
+        "01": 19,
+        "010": 7,
+        "011": 10
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy_regret": 0.03418454440116325,
+      "replicate": 7,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0008243800002674107,
+      "state_visit_counts": {
+        "00": 16,
+        "000": 2,
+        "001": 12,
+        "01": 48,
+        "010": 19,
+        "011": 27
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy_regret": 0.039890012755876114,
+      "replicate": 7,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0009616469997126842,
+      "state_visit_counts": {
+        "10": 50,
+        "100": 20,
+        "101": 28,
+        "11": 14,
+        "110": 8,
+        "111": 4
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_fraction": 0.0,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy_regret": 0.09265965983405677,
+      "replicate": 7,
+      "represented_states": 6,
+      "reward_model": "correlated_gaussian",
+      "rollout_budget": 64,
+      "search_wall_seconds": 0.0007475639995391248,
+      "state_visit_counts": {
+        "10": 19,
+        "100": 7,
+        "101": 10,
+        "11": 45,
+        "110": 28,
+        "111": 15
+      },
+      "terminal_first_transition_bypasses": 0,
+      "tree_nodes_total": 14,
+      "tree_simulations": 64,
+      "visited_state_fraction": 1.0,
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "visited_states": 6,
+      "world_index": 23
+    }
+  ],
+  "completed": true,
+  "config_sha256": "714d5a6c41f9838f01299fc2cf7837d1a69748132ca763bd6ac52db1af32fbf9",
+  "elapsed_seconds": 0.0315302380004141,
+  "experiment": "uct_checkpointed_replication_v6_44",
+  "policy_map_records": [
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "LEFT"
+      },
+      "replicate": 0,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 47,
+        "000": 11,
+        "001": 34,
+        "01": 17,
+        "010": 6,
+        "011": 9
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "RIGHT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 0,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 17,
+        "000": 7,
+        "001": 8,
+        "01": 47,
+        "010": 18,
+        "011": 27
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "RIGHT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 0,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 47,
+        "100": 22,
+        "101": 23,
+        "11": 17,
+        "110": 10,
+        "111": 5
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 0,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 13,
+        "100": 6,
+        "101": 5,
+        "11": 51,
+        "110": 32,
+        "111": 17
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "LEFT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 1,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 42,
+        "000": 11,
+        "001": 29,
+        "01": 22,
+        "010": 11,
+        "011": 9
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "RIGHT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 1,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 13,
+        "000": 5,
+        "001": 6,
+        "01": 51,
+        "010": 15,
+        "011": 34
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "RIGHT",
+        "11": "LEFT",
+        "110": "LEFT",
+        "111": "RIGHT"
+      },
+      "replicate": 1,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 48,
+        "100": 23,
+        "101": 23,
+        "11": 16,
+        "110": 10,
+        "111": 4
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "LEFT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 1,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 9,
+        "100": 1,
+        "101": 6,
+        "11": 55,
+        "110": 32,
+        "111": 21
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "LEFT",
+        "010": "LEFT",
+        "011": "RIGHT"
+      },
+      "replicate": 2,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 51,
+        "000": 19,
+        "001": 30,
+        "01": 13,
+        "010": 6,
+        "011": 5
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 2,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 13,
+        "000": 4,
+        "001": 7,
+        "01": 51,
+        "010": 20,
+        "011": 29
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "LEFT",
+        "101": "RIGHT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 2,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 52,
+        "100": 12,
+        "101": 38,
+        "11": 12,
+        "110": 8,
+        "111": 2
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "LEFT"
+      },
+      "replicate": 2,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 20,
+        "100": 8,
+        "101": 10,
+        "11": 44,
+        "110": 29,
+        "111": 13
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "LEFT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 3,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 51,
+        "000": 15,
+        "001": 34,
+        "01": 13,
+        "010": 7,
+        "011": 4
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "RIGHT",
+        "001": "LEFT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 3,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 23,
+        "000": 6,
+        "001": 15,
+        "01": 41,
+        "010": 12,
+        "011": 27
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "LEFT"
+      },
+      "replicate": 3,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 49,
+        "100": 20,
+        "101": 27,
+        "11": 15,
+        "110": 7,
+        "111": 6
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "LEFT",
+        "101": "RIGHT",
+        "11": "LEFT",
+        "110": "LEFT",
+        "111": "RIGHT"
+      },
+      "replicate": 3,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 13,
+        "100": 3,
+        "101": 8,
+        "11": 51,
+        "110": 35,
+        "111": 14
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "LEFT",
+        "011": "RIGHT"
+      },
+      "replicate": 4,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 50,
+        "000": 23,
+        "001": 25,
+        "01": 14,
+        "010": 4,
+        "011": 8
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "LEFT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 4,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 12,
+        "000": 4,
+        "001": 6,
+        "01": 52,
+        "010": 19,
+        "011": 31
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "LEFT"
+      },
+      "replicate": 4,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 40,
+        "100": 17,
+        "101": 21,
+        "11": 24,
+        "110": 14,
+        "111": 8
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "LEFT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 4,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 16,
+        "100": 4,
+        "101": 10,
+        "11": 48,
+        "110": 31,
+        "111": 15
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 5,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 49,
+        "000": 16,
+        "001": 31,
+        "01": 15,
+        "010": 5,
+        "011": 8
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "LEFT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 5,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 18,
+        "000": 11,
+        "001": 5,
+        "01": 46,
+        "010": 21,
+        "011": 23
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "LEFT"
+      },
+      "replicate": 5,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 49,
+        "100": 25,
+        "101": 22,
+        "11": 15,
+        "110": 7,
+        "111": 6
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 5,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 17,
+        "100": 11,
+        "101": 4,
+        "11": 47,
+        "110": 30,
+        "111": 15
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "RIGHT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 6,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 47,
+        "000": 12,
+        "001": 33,
+        "01": 17,
+        "010": 5,
+        "011": 10
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 6,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 16,
+        "000": 2,
+        "001": 12,
+        "01": 48,
+        "010": 17,
+        "011": 29
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "LEFT"
+      },
+      "replicate": 6,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 51,
+        "100": 18,
+        "101": 31,
+        "11": 13,
+        "110": 6,
+        "111": 5
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "LEFT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 6,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 15,
+        "100": 4,
+        "101": 9,
+        "11": 49,
+        "110": 24,
+        "111": 23
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "RIGHT",
+        "011": "RIGHT"
+      },
+      "replicate": 7,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 45,
+        "000": 15,
+        "001": 28,
+        "01": 19,
+        "010": 7,
+        "011": 10
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "policy": {
+        "00": "RIGHT",
+        "000": "LEFT",
+        "001": "RIGHT",
+        "01": "RIGHT",
+        "010": "LEFT",
+        "011": "RIGHT"
+      },
+      "replicate": 7,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "00": 16,
+        "000": 2,
+        "001": 12,
+        "01": 48,
+        "010": 19,
+        "011": 27
+      },
+      "visited_state_keys": [
+        "00",
+        "000",
+        "001",
+        "01",
+        "010",
+        "011"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "RIGHT",
+        "11": "LEFT",
+        "110": "RIGHT",
+        "111": "RIGHT"
+      },
+      "replicate": 7,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 50,
+        "100": 20,
+        "101": 28,
+        "11": 14,
+        "110": 8,
+        "111": 4
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "fallback_state_keys": [],
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "policy": {
+        "10": "RIGHT",
+        "100": "RIGHT",
+        "101": "RIGHT",
+        "11": "LEFT",
+        "110": "LEFT",
+        "111": "RIGHT"
+      },
+      "replicate": 7,
+      "reward_model": "correlated_gaussian",
+      "state_visit_counts": {
+        "10": 19,
+        "100": 7,
+        "101": 10,
+        "11": 45,
+        "110": 28,
+        "111": 15
+      },
+      "visited_state_keys": [
+        "10",
+        "100",
+        "101",
+        "11",
+        "110",
+        "111"
+      ],
+      "world_index": 23
+    }
+  ],
+  "run_level_records": [
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.025887354811615193,
+      "replicate": 0,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.03928334575110887,
+      "replicate": 1,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.05715229377733899,
+      "replicate": 2,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.05480726269940922,
+      "replicate": 3,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.016558667930884452,
+      "replicate": 4,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.053703971654996574,
+      "replicate": 5,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.00492149813220677,
+      "replicate": 6,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_four_candidate_regret": 0.041683554247774035,
+      "replicate": 7,
+      "reward_model": "correlated_gaussian",
+      "world_index": 23
+    }
+  ],
+  "unit_config": {
+    "coefficient_index": 1,
+    "depth": 4,
+    "exploration": 1.4142135623730951,
+    "reward_model": "correlated_gaussian",
+    "world_index": 23,
+    "world_seed": 144800023
+  },
+  "unit_id": "d4_correlated_gaussian_w023_c1"
+}

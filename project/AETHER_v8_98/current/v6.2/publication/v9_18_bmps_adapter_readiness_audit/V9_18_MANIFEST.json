@@ -1,0 +1,25 @@
+{
+  "version": "v9.18",
+  "base_archive": "AETHER_MASTER_COMPLETE_ALL_HISTORY_v9_11_PLUS_v9_13_PLUS_v9_14_PLUS_v9_15_PLUS_v9_16_PLUS_v9_17_TRACKB_CONFIRMATORY.zip",
+  "active_branch": "current/v6.2",
+  "classification": "BMPS adapter readiness audit; no comparative performance experiment",
+  "artifacts": [
+    {
+      "path": "AETHER_v9_18_BMPS_ADAPTER_READINESS_AUDIT.md",
+      "sha256": "6f45d0fc8541c505155858bf903da4891059ef4eac491773f7ac06b858d1f7d5"
+    },
+    {
+      "path": "BMPS_FOCUSED_TEST_LOG.txt",
+      "sha256": "c115d32dcae9a82c3e9bf5c0bdd75b4c72cde5fa4ce3eddfd12a6568c23609cc"
+    }
+  ],
+  "bmps_focused_tests": {
+    "passed": 107,
+    "failed": 0,
+    "warnings": 1,
+    "runtime_seconds": 7.26
+  },
+  "confirmatory_seeds_generated": false,
+  "performance_experiment_executed": false,
+  "gate": "NO-GO until AETHER Bernoulli-metalevel adapter and semantic validation are complete"
+}

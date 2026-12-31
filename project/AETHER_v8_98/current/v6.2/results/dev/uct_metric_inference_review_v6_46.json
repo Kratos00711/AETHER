@@ -1,0 +1,314 @@
+{
+  "experiment": "uct_metric_inference_internal_review_v6_46",
+  "classification": "internal reproducibility and estimand-sensitivity audit; not external independent review, independent replication, or confirmatory analysis",
+  "source_experiment": "uct_effort_adjusted_replication_v6_44",
+  "checkpoint_units_hash_verified": 1152,
+  "policy_maps_reconstructed": 36864,
+  "run_records_reconstructed": 9216,
+  "max_abs_error_reconstructing_v644_disagreement": 0.0,
+  "alternative_estimand": "for each candidate leaf, restrict every pairwise run comparison to states visited by all eight runs; average pairwise mismatch over this fixed within-world leaf support, then average over four candidate leaves",
+  "condition_results": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "original_metric_adjusted_beta_recomputed": 0.03210756417108876,
+      "strict_common_support_adjusted": {
+        "beta": 0.03210756417108876,
+        "bootstrap_percentile_95_interval": [
+          0.0275449430509535,
+          0.036892401770356645
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.06990237294776729,
+          0.08237156590590995,
+          9.635815710091413e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.6454071253630003,
+      "within_world_pearson_regret_pairwise_overlap": null,
+      "mean_pairwise_jaccard_overlap": 1.0,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "original_metric_adjusted_beta_recomputed": 0.026138400630510775,
+      "strict_common_support_adjusted": {
+        "beta": 0.026138400630510775,
+        "bootstrap_percentile_95_interval": [
+          0.022584236903562593,
+          0.02955992841037727
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.06554326836653422,
+          0.06621449028693291,
+          0.000564679249730947
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.6908817657890356,
+      "within_world_pearson_regret_pairwise_overlap": null,
+      "mean_pairwise_jaccard_overlap": 1.0,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "original_metric_adjusted_beta_recomputed": 0.02473001774900516,
+      "strict_common_support_adjusted": {
+        "beta": 0.02473001774900516,
+        "bootstrap_percentile_95_interval": [
+          0.021401954103237034,
+          0.0281848612245412
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.06849533218352273,
+          0.0600089511552235,
+          9.151738890082769e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.758244056225851,
+      "within_world_pearson_regret_pairwise_overlap": null,
+      "mean_pairwise_jaccard_overlap": 1.0,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "original_metric_adjusted_beta_recomputed": 0.0014690237393391755,
+      "strict_common_support_adjusted": {
+        "beta": 0.0014538576182796129,
+        "bootstrap_percentile_95_interval": [
+          0.0011299990472890071,
+          0.0017772738077573818
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.06213855680505841,
+          0.07287014885225637,
+          7.111257569805088e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.4302360866705187,
+      "within_world_pearson_regret_pairwise_overlap": 0.04884000533489956,
+      "mean_pairwise_jaccard_overlap": 0.9996744791666666,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "original_metric_adjusted_beta_recomputed": 0.0016538762321335132,
+      "strict_common_support_adjusted": {
+        "beta": 0.0016538762321335132,
+        "bootstrap_percentile_95_interval": [
+          0.001349600453294483,
+          0.001976314517111488
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.065278253642365,
+          0.05855033113520082,
+          5.956836156106762e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.5002048071511721,
+      "within_world_pearson_regret_pairwise_overlap": null,
+      "mean_pairwise_jaccard_overlap": 1.0,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "original_metric_adjusted_beta_recomputed": 0.0015058151949886044,
+      "strict_common_support_adjusted": {
+        "beta": 0.0015058151949886044,
+        "bootstrap_percentile_95_interval": [
+          0.0012400069296918917,
+          0.001752760800235186
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.060912011719928404,
+          0.05269819360637516,
+          8.414687676184377e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.4555478514222259,
+      "within_world_pearson_regret_pairwise_overlap": null,
+      "mean_pairwise_jaccard_overlap": 1.0,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "original_metric_adjusted_beta_recomputed": 0.03654720333517362,
+      "strict_common_support_adjusted": {
+        "beta": 0.036270950048758875,
+        "bootstrap_percentile_95_interval": [
+          0.032418004847135,
+          0.040660645929201863
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.04198660780212312,
+          0.2504471911859198,
+          9.97991941023551e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.6277369364912913,
+      "within_world_pearson_regret_pairwise_overlap": -0.07396560526590525,
+      "mean_pairwise_jaccard_overlap": 0.9913814484126983,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "original_metric_adjusted_beta_recomputed": 0.02502695856447233,
+      "strict_common_support_adjusted": {
+        "beta": 0.025201681562017547,
+        "bootstrap_percentile_95_interval": [
+          0.02268653031533165,
+          0.027974348452692237
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.04016116923162571,
+          0.19831032670308255,
+          9.011475899541212e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.6332281399413134,
+      "within_world_pearson_regret_pairwise_overlap": 0.021562422942960412,
+      "mean_pairwise_jaccard_overlap": 0.9962022569444443,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "original_metric_adjusted_beta_recomputed": 0.023482992645040623,
+      "strict_common_support_adjusted": {
+        "beta": 0.023590723673613447,
+        "bootstrap_percentile_95_interval": [
+          0.021117154547420098,
+          0.026236931852625947
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.03746394901566006,
+          0.15712644813374035,
+          8.24786902437045e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.6977069553744684,
+      "within_world_pearson_regret_pairwise_overlap": -0.09626140592129644,
+      "mean_pairwise_jaccard_overlap": 0.9986979166666666,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "original_metric_adjusted_beta_recomputed": 0.001622412173669727,
+      "strict_common_support_adjusted": {
+        "beta": 0.001637330586390875,
+        "bootstrap_percentile_95_interval": [
+          0.001344325883860417,
+          0.001957241692903552
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.03598103046106332,
+          0.16849783435490104,
+          9.953345842616324e-05
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.4482093710111856,
+      "within_world_pearson_regret_pairwise_overlap": -0.05555985908941333,
+      "mean_pairwise_jaccard_overlap": 0.9979383680555555,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "original_metric_adjusted_beta_recomputed": 0.001409669285375832,
+      "strict_common_support_adjusted": {
+        "beta": 0.0014117123385265088,
+        "bootstrap_percentile_95_interval": [
+          0.0011411729414560724,
+          0.0016780018780215352
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.036021588377296104,
+          0.13471372037893295,
+          0.00017809412499064612
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.4015382083127911,
+      "within_world_pearson_regret_pairwise_overlap": -0.012403134820267557,
+      "mean_pairwise_jaccard_overlap": 0.9994574652777777,
+      "worlds": 96,
+      "runs_per_world": 8
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "original_metric_adjusted_beta_recomputed": 0.001692561964795357,
+      "strict_common_support_adjusted": {
+        "beta": 0.0016867717883970517,
+        "bootstrap_percentile_95_interval": [
+          0.0014292790978904593,
+          0.001956836798084983
+        ],
+        "bootstrap_draws": 1000,
+        "full_sample_scales": [
+          0.03614453349849054,
+          0.13002591388354093,
+          0.00022532257533706515
+        ]
+      },
+      "within_world_pearson_regret_strict_disagreement": 0.4480137157842937,
+      "within_world_pearson_regret_pairwise_overlap": 0.11900210702464357,
+      "mean_pairwise_jaccard_overlap": 0.9990234375,
+      "worlds": 96,
+      "runs_per_world": 8
+    }
+  ],
+  "review_findings": [
+    "The v6.44 leave-one-run-out common-visited disagreement metric is exactly reproducible from hashed checkpoint policy maps.",
+    "The strict all-eight-run common-support estimand checks whether pair-specific overlap sets materially drive the association.",
+    "Within-world regression and world-cluster bootstrap are internally reproducible, but do not constitute an external independent mathematical review.",
+    "The run-level disagreement metric is a peer-relative outlier measure; it is not temporal instability within a run and not a causal mechanism.",
+    "Regret and disagreement are both derived from the same extracted policy maps, so their association may partly reflect shared policy geometry.",
+    "The 12-condition maxT procedure is implemented in v6.45; this audit does not independently establish its finite-sample error control under model misspecification."
+  ],
+  "limitations": [
+    "The strict common-support analysis conditions on states visited by all eight runs and may exclude difficult-to-reach states.",
+    "The analysis reuses v6.44 development data; it is not independent replication.",
+    "No causal interpretation, algorithm superiority, or posterior calibration claim is supported.",
+    "External human statistical review remains outstanding."
+  ]
+}

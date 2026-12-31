@@ -1,0 +1,60 @@
+{
+  "schema": "aether.bbrl.documented_workflow_contract.v814",
+  "workflow": "offline_learning -> new_experiment -> run_experiment",
+  "stages": [
+    {
+      "stage": "offline_learning",
+      "mode": "--offline_learning",
+      "documented_options": {
+        "--agent": "[agent specification; exact grammar unresolved]",
+        "--mdp_distribution": "UGC.dat",
+        "--output": "/tmp/aether_gchain_smoke_agent.dat"
+      },
+      "requires": "prior distribution",
+      "produces": "trained-agent artifact"
+    },
+    {
+      "stage": "new_experiment",
+      "mode": "--new_experiment",
+      "documented_options": {
+        "--name": "gchain-doc-smoke",
+        "--mdp_distribution": "GC.dat",
+        "--n_mdps": 5,
+        "--n_simulations_per_mdp": 10,
+        "--discount_factor": 0.95,
+        "--horizon_limit": 100,
+        "--output": "/tmp/aether_gchain_smoke_experiment.dat"
+      },
+      "requires": "test distribution",
+      "produces": "experiment artifact"
+    },
+    {
+      "stage": "run_experiment",
+      "mode": "--run_experiment",
+      "documented_options": {
+        "--experiment": "/tmp/aether_gchain_smoke_experiment.dat",
+        "--agent": "/tmp/aether_gchain_smoke_agent.dat [interpretation requires --help/source verification]",
+        "--n_threads": 1,
+        "--output": "/tmp/aether_gchain_smoke_results.dat",
+        "--refresh_frequency": 1,
+        "--backup_frequency": 0
+      },
+      "requires": "trained-agent and experiment artifacts",
+      "produces": "results artifact"
+    }
+  ],
+  "documented_artifact_behaviour": {
+    "compressed_output_suffix": ".zz when --compress_output is supplied",
+    "trajectory_option": "--save_trajectories",
+    "backup": "--backup_frequency controls periodic backup; documentation says a discovered backup is resumed on startup"
+  },
+  "execution_authorized": false,
+  "argv_emitted": false,
+  "native_execution_performed": false,
+  "unresolved_items": [
+    "exact --agent argument grammar and whether run-stage --agent consumes a serialized agent file",
+    "exact option types, defaults, bounds and parser validation require BBRL-DDS --help or source",
+    "binary .dat serialization and .zz compression implementation require source inspection"
+  ],
+  "source_provenance": "BBRL project wiki Run-experiments page; documentation-level contract only"
+}

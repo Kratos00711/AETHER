@@ -1,0 +1,16 @@
+{
+  "schema": "aether.fdm.protocol_smoke_audit.v780",
+  "result_file": "results/dev/fdm_parallel_smoke_v780.json",
+  "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "runs": 18,
+  "tasks": ["gc", "gdl", "grid"],
+  "prior_cases": ["accurate", "inaccurate"],
+  "agents": ["beb_kn", "sboss", "bfs3"],
+  "mdps_per_run": 2,
+  "horizon": 8,
+  "checks": ["all runs completed", "separate MDP and trajectory seeds", "offline initialization timing present", "posterior reset timing present", "online decision timing present"],
+  "interpretation_warning": "The short horizon is only a smoke test; zero returns on Grid/GDL in some runs are not benchmark performance conclusions.",
+  "confirmatory": false,
+  "tuning": false,
+  "gate_promotion": false
+}

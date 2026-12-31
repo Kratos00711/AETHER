@@ -1,0 +1,59 @@
+{
+  "run_id": "AETHER-P9-RUN-INDEX-AMENDMENT-2-2026-11-29-001",
+  "p8_freeze_tag": "prereg-freeze",
+  "p8_freeze_commit": "e91c005f45640c2be91329a0c28a463a98d2396f",
+  "p9_amendment_tag": "p9-amendment-e3-v2",
+  "p9_amendment_commit": "c7299c6f6c5161652835984280017f322e322f67",
+  "master_plan_sha256": "c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6",
+  "p8_seed_manifest_sha256": "63ef20190bb509fad4ba8c4b4cf5ca28ddbd8e60cccbe14814749578456d1589",
+  "p9_e3_amendment_seed_manifest_sha256": "60e7ce6047a6883474f141caee729769cc0b27f67a73c87628a4e232aa1d114a",
+  "usage_ledger": "results/phase9/P9_TEST_SEED_USAGE.json",
+  "results": {
+    "E1": {
+      "path": "results/phase9/E1_ESTIMATOR_CONFIRMATORY_RESULTS.json",
+      "sha256": "aea753c3e04591011d6ffc595afadac4c16d8b69fb7b6d5a82e1e0b8e11d7459"
+    },
+    "E2": {
+      "path": "results/phase9/E2_THINK_CONFIRMATORY_RESULTS.json",
+      "sha256": "43b72c662f12bd518c1b5972866893a2e32f4acfcc6a6e0bd2d7586aee6ca0f2"
+    },
+    "E3": {
+      "path": "results/phase9/E3_ALLOCATOR_CONFIRMATORY_RESULTS_AMENDMENT_2.json",
+      "sha256": "65076a76c08f35d402a9ac64b3dfb375a99bd318350d52742da5627cdadac1d0"
+    },
+    "E4": {
+      "path": "results/phase9/E4_PROBE_CONFIRMATORY_RESULTS.json",
+      "sha256": "92dbf8cd4b9454e3625b8f162a720070653b13c0e0f0212a75f2871760153800"
+    },
+    "E5": {
+      "path": "results/phase9/E5_PREDICTIVE_INDEX_CONFIRMATORY_RESULTS.json",
+      "sha256": "9b427bde3d60e05cbf567d462275d41f234e749f7813d70d978c9111d1013512"
+    },
+    "E6": {
+      "path": "results/phase9/E6_SHIFT_CONFIRMATORY_RESULTS.json",
+      "sha256": "6dd071639d2e6af3879fa962e76eeb68d11c926d824e07df2be1abba980101b7"
+    },
+    "E7": {
+      "path": "results/phase9/E7_ABLATION_CONFIRMATORY_RESULTS.json",
+      "sha256": "3c54af9607da6fa70433cc520bc98a3b6bdf63cfd775315733bea4fd81bec0f5"
+    }
+  },
+  "abandoned_attempts": [
+    {
+      "experiment": "E3",
+      "status": "abandoned_no_retry",
+      "seed_family": "P8 original",
+      "reason": "Original P9 run exceeded the 300-second execution limit during E3 and produced no output; all original E3 roots were retired."
+    },
+    {
+      "experiment": "E3_AMENDMENT_1",
+      "status": "abandoned_no_retry",
+      "seed_family": "P9 amendment 1",
+      "reason": "Stopped before output after correcting unnecessary N4/N16 sample-size inflation; all amendment-1 roots were retired."
+    }
+  ],
+  "all_experiments_completed": true,
+  "usage_ledger_sha256": "4fc26d09f6a950c29a05b5301f886dca68d27c193247c42978fc9537671de0cb",
+  "p8_freeze_integrity_sha256": "450fc6ab42987e2cefc304412deee19d5d1b0af0e4ac5daa9f4f636d53b9eac5",
+  "e3_amendment2_seed_manifest_sha256": "60e7ce6047a6883474f141caee729769cc0b27f67a73c87628a4e232aa1d114a"
+}

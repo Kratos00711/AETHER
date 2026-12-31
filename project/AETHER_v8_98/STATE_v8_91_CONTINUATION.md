@@ -1,0 +1,3 @@
+# AETHER v8.91 Continuation
+
+Continue from `current/v6.2`, checkpoint v8.91. Read `AETHER_v8_91_BBRL_Source_Intake_and_Native_Build_Audit.md` first. Original uploaded BBRL ZIP is preserved under `external_evidence/BBRL/BBRL-master.zip`; extracted source tree is adjacent. Do not modify preserved source bytes. Build compatibility experiment used a disposable copy and C++11 flag only. The two uploaded PDFs are byte-identical main-article copies; S1-S3 remain missing. Next tasks: retrieve official supplements; resolve archive commit identity; inspect scripts and run configuration; create isolated native test harness; compare source behavior to AETHER adapters. Never claim empirical reproduction until exact protocol and outputs are reproduced.

@@ -1,0 +1,258 @@
+{
+  "schema": "aether.bbrl.paper_protocol_evidence.v886",
+  "article": {
+    "doi": "10.1371/journal.pone.0157088",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+    "published": "2016-06-15"
+  },
+  "algorithm_inventory": {
+    "Random": {
+      "role": "uniform random action baseline",
+      "parameters": {},
+      "tested_values": {}
+    },
+    "EpsilonGreedy": {
+      "role": "approximate current MDP, recompute Q, random action with epsilon otherwise greedy",
+      "parameters": {
+        "epsilon": {
+          "tested_values": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0
+          ]
+        }
+      }
+    },
+    "Softmax": {
+      "role": "approximate current MDP, select actions with probabilities proportional to Q",
+      "parameters": {
+        "tau": {
+          "tested_values": [
+            0.05,
+            0.1,
+            0.2,
+            0.33,
+            0.5,
+            1.0,
+            2.0,
+            3.0,
+            5.0,
+            25.0
+          ]
+        }
+      }
+    },
+    "OPPS_DS": {
+      "role": "UCB1 over discrete exploration/exploitation strategies; each arm evaluation is one trajectory on a sampled MDP",
+      "parameters": {
+        "beta": {
+          "meaning": "total UCB1 draws",
+          "tested_values": [
+            50,
+            500,
+            1250,
+            2500,
+            5000,
+            10000,
+            100000,
+            1000000
+          ]
+        },
+        "strategy_space_complexity_n": {
+          "tested_values_rendered": false,
+          "note": "formula is image-rendered in article HTML; value not text-recoverable"
+        }
+      }
+    },
+    "BAMCP": {
+      "role": "UCT-style planning in belief-augmented MDP with sparse sampling",
+      "parameters": {
+        "K": {
+          "meaning": "nodes created at each time step",
+          "tested_values": [
+            1,
+            500,
+            1250,
+            2500,
+            5000,
+            10000,
+            25000
+          ]
+        },
+        "depth": {
+          "meaning": "tree depth from root",
+          "tested_values": [
+            15,
+            25,
+            50
+          ]
+        }
+      }
+    },
+    "BFS3": {
+      "role": "FSSS-style forward search in belief-augmented MDP; sampled model, lower/upper bounds prune search",
+      "parameters": {
+        "K": {
+          "meaning": "nodes developed at each time step",
+          "tested_values": [
+            1,
+            500,
+            1250,
+            2500,
+            5000,
+            10000
+          ]
+        },
+        "C": {
+          "meaning": "tree branching factor",
+          "tested_values": [
+            2,
+            5,
+            10,
+            15
+          ]
+        },
+        "depth": {
+          "meaning": "maximum tree depth",
+          "tested_values": [
+            15,
+            25,
+            50
+          ]
+        }
+      }
+    },
+    "SBOSS": {
+      "role": "Dirichlet-based uncertainty bounds; adaptive posterior model sampling and resampling; merged MDP",
+      "parameters": {
+        "epsilon": {
+          "meaning": "controls number of sampled models dynamically",
+          "tested_values": [
+            1.0,
+            0.1,
+            0.01,
+            0.001,
+            0.0001,
+            1e-05,
+            1e-06
+          ]
+        },
+        "delta": {
+          "meaning": "resampling frequency control",
+          "source_rendering": "9, 7, 5, 3, 1, 1e-1, 1e-2, 1e-3 n 1e-4, 1e-5, 1e-6",
+          "unambiguous_prefix": [
+            9,
+            7,
+            5,
+            3,
+            1,
+            0.1,
+            0.01
+          ],
+          "ambiguous_rendered_segment": "1e-3 n 1e-4",
+          "unambiguous_suffix": [
+            1e-05,
+            1e-06
+          ],
+          "normalized_full_grid": null
+        }
+      }
+    },
+    "BEB": {
+      "role": "mean posterior MDP with exploration bonus based on transition visit counts",
+      "parameters": {
+        "beta": {
+          "meaning": "exploration bonus",
+          "tested_values": [
+            0.25,
+            0.5,
+            1,
+            1.5,
+            2,
+            2.5,
+            3,
+            4,
+            8,
+            16
+          ]
+        }
+      }
+    }
+  },
+  "benchmarks": {
+    "GC": {
+      "name": "Generalised Chain",
+      "states": 5,
+      "actions": 3,
+      "topology": "start at state 1; traverse states 2–4 to high-reward state 5; actions can advance or reset to state 1"
+    },
+    "GDL": {
+      "name": "Generalised Double-Loop",
+      "states": 9,
+      "actions": 2,
+      "topology": "two five-state loops cross at state 1; one is a low-reward trap; other yields higher reward; transitions may reset to state 1"
+    },
+    "Grid": {
+      "name": "Grid",
+      "states": 25,
+      "actions": 4,
+      "topology": "5x5 corner-to-opposite-corner goal; four directional actions; movement can fail; reaching goal returns to start with reward"
+    }
+  },
+  "paper_protocol": {
+    "mdp_distribution_family": "Flat Dirichlet Multinomial (FDM)",
+    "unknown_mdp_component": "transition matrix only; reward function fixed within a distribution",
+    "experiment_definition": [
+      "prior distribution",
+      "test distribution"
+    ],
+    "accurate_case": "test distribution fully known and matched to prior",
+    "inaccurate_case": "test distribution differs; uniform FDM prior with every transition observed once (theta all ones)",
+    "n_simulations_per_mdp": 1,
+    "trajectory_horizon": "T selected so truncation approximation error is bounded by epsilon=0.01",
+    "time_metrics": [
+      "offline computation time",
+      "empirical average online computation time",
+      "combined offline/online constraints"
+    ],
+    "run_thread_count": 1,
+    "per_decision_timing": "paper says precise single-decision timing is often impossible; records computation time per trajectory",
+    "agent_budget_passed_to_algorithm": false,
+    "selection_under_time_constraints": [
+      "discard agents violating time bounds",
+      "select best average-performance agent per algorithm",
+      "form set not significantly different using paired sampled Z-test at 95% confidence"
+    ],
+    "parameter_search": "all combinations of reasonable tested parameter values were evaluated; no arbitrary optimization algorithm selected for tuning"
+  },
+  "evidence_boundaries": {
+    "article_html_inspected": true,
+    "s1_pdf_bytes_retrieved": false,
+    "s2_pdf_bytes_retrieved": false,
+    "s3_pdf_bytes_retrieved": false,
+    "bbrl_source_archive_retrieved": false,
+    "bbrl_cpp_source_inspected": false,
+    "native_build_performed": false,
+    "native_algorithm_parity_established": false,
+    "confirmatory_experiments_authorized": false,
+    "research_gates_changed": false
+  },
+  "aether_interpretation": {
+    "is_model_inference": true,
+    "recommendations": [
+      "Treat BBRL's full Cartesian parameter grids as historical reproduction targets, not as AETHER matched-budget tuning results.",
+      "Retain algorithm-specific native parameter semantics; equal numeric values do not imply equal computation.",
+      "Report both performance and offline/online resource profiles; BBRL itself records per-trajectory rather than exact per-decision timing.",
+      "For AETHER prospective comparisons, preregister tuning and evaluation separation and independently enforce matched information, computation, and wall-clock budgets.",
+      "Do not infer source-level defaults or implementation parity from the paper's parameter descriptions."
+    ]
+  }
+}

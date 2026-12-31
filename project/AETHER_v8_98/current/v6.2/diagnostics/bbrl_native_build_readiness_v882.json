@@ -1,0 +1,134 @@
+{
+  "active_branch": "current/v6.2",
+  "build_admission": {
+    "binary_executed": false,
+    "blockers": [
+      "commit-pinned source snapshot not verified",
+      "source CMake graph not inspected",
+      "exact upstream license text not verified"
+    ],
+    "build_command_emitted": false,
+    "build_performed": false,
+    "claims": {
+      "algorithm_parity": false,
+      "native_buildability": false,
+      "native_execution": false
+    },
+    "dds_initialization_requirement": "call dds::init() before any dds namespace class or method",
+    "developer_guide_warning": "debug, Valgrind, gprof and release modes are alternatives; do not activate several modes simultaneously",
+    "documented_custom_target": "BBRL-custom is built from src/custom.cpp when compiling BBRL",
+    "documented_profile": {
+      "compile_flags": [
+        "-O0",
+        "-g",
+        "-Wall",
+        "-W",
+        "-Wextra",
+        "-Wno-long-long",
+        "-pedantic-errors"
+      ],
+      "defines": [],
+      "intent": "debugging and integrity checks"
+    },
+    "local_toolchain_presence": {
+      "c++": "/usr/bin/c++",
+      "cmake": "/usr/bin/cmake",
+      "g++": "/usr/bin/g++",
+      "make": "/usr/bin/make",
+      "ninja": "/usr/bin/ninja"
+    },
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "profile": "debug",
+    "schema": "aether.bbrl.build_admission.v816",
+    "source_snapshot_verified": false,
+    "status": "blocked"
+  },
+  "date": "2026-12-05",
+  "decision": {
+    "cmake_configure_authorized": false,
+    "exact_upstream_license_verified": false,
+    "immutable_commit_sha_verified": false,
+    "native_build_authorized": false,
+    "native_execution_authorized": false,
+    "source_archive_available": false,
+    "source_cmake_graph_inspected": false,
+    "status": "BLOCKED_SOURCE_ARTIFACTS"
+  },
+  "interpretation": [
+    "The local environment has CMake and C++ compilers, so the minimum executable preflight is satisfied.",
+    "Tool presence is not dependency or ABI compatibility and does not establish that BBRL can configure or compile.",
+    "Build admission remains blocked because no commit-pinned source snapshot, inspected CMake graph, or exact upstream license bytes are available.",
+    "No CMake configure, compilation, native execution, parity test, experiment, or research-gate promotion was performed."
+  ],
+  "network_retry": {
+    "attempted_once": true,
+    "error": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+    "error_type": "URLError",
+    "no_repeat_retry_recommended": true,
+    "success": false
+  },
+  "parent_checkpoint": "v8.81",
+  "schema": "aether.bbrl.native_build_readiness.v882",
+  "toolchain": {
+    "minimum_tools_ready": true,
+    "missing_or_failed": [],
+    "platform": {
+      "machine": "x86_64",
+      "python": "3.13.5",
+      "release": "6.18.64",
+      "system": "Linux"
+    },
+    "probes": {
+      "clang_tidy": {
+        "available": false,
+        "resolved_path": null,
+        "version": null
+      },
+      "clangxx": {
+        "available": true,
+        "resolved_path": "/usr/local/swift/usr/bin/clang++",
+        "version": "clang version 17.0.0 (https://github.com/swiftlang/llvm-project.git 10999b6d034fe318f3d56c83bddb6572593a8bb0)"
+      },
+      "cmake": {
+        "available": true,
+        "resolved_path": "/usr/bin/cmake",
+        "version": "cmake version 3.31.6"
+      },
+      "cppcheck": {
+        "available": false,
+        "resolved_path": null,
+        "version": null
+      },
+      "cxx": {
+        "available": true,
+        "resolved_path": "/usr/bin/c++",
+        "version": "c++ (Debian 14.2.0-19) 14.2.0"
+      },
+      "git": {
+        "available": true,
+        "resolved_path": "/usr/bin/git",
+        "version": "git version 2.47.3"
+      },
+      "gxx": {
+        "available": true,
+        "resolved_path": "/usr/bin/g++",
+        "version": "g++ (Debian 14.2.0-19) 14.2.0"
+      },
+      "make": {
+        "available": true,
+        "resolved_path": "/usr/bin/make",
+        "version": "GNU Make 4.4.1"
+      },
+      "ninja": {
+        "available": true,
+        "resolved_path": "/usr/bin/ninja",
+        "version": "1.12.1"
+      },
+      "pkg_config": {
+        "available": true,
+        "resolved_path": "/usr/bin/pkg-config",
+        "version": "1.8.1"
+      }
+    }
+  }
+}

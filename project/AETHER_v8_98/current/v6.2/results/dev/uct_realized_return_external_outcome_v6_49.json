@@ -1,0 +1,760 @@
+{
+  "experiment": "uct_realized_return_external_outcome_diagnostic_v6_49",
+  "classification": "development-only outcome-construct audit; reuses v6.44 latent worlds and frozen UCT policies; uses fresh independent evaluation RNG; not an independent world replication or confirmatory experiment",
+  "source_checkpoint_manifest_sha256": "6af8a7830ed5dc47bd336288cd9b2cc2f776429dd81f7b2b2b9ef080dca5ec50",
+  "design": {
+    "worlds_per_depth_reward_stratum": 96,
+    "runs_per_world_coefficient": 8,
+    "candidate_leaves_per_run": 4,
+    "conditions": 12,
+    "evaluation_episodes_per_candidate_policy": 512,
+    "outcome": "mean realized terminal reward from independent evaluation rollouts under each frozen candidate first action and extracted continuation policy",
+    "baseline_predictors": [
+      "tree_nodes_total",
+      "search_wall_seconds",
+      "mean_visited_state_fraction"
+    ],
+    "incremental_predictor": "mean_peer_disagreement",
+    "cross_validation": "deterministic five-fold grouped-by-world; all eight run records from a world remain in one fold",
+    "evaluation_randomness": "domain-separated deterministic evaluation streams; common random numbers shared across UCT policies for the same world/candidate leaf",
+    "search_grid_frozen": [
+      0.5,
+      1.4142135623730951,
+      2.0
+    ],
+    "no_new_uct_searches": true,
+    "no_new_search_seed_manifest": true
+  },
+  "validation": {
+    "checkpoint_units": 1152,
+    "checkpoint_hashes_verified": true,
+    "candidate_records": 36864,
+    "policy_maps": 36864,
+    "run_level_records": 9216,
+    "distinct_evaluation_rng_streams": 1536,
+    "total_policy_evaluation_episodes": 18874368,
+    "search_seed_ledger_sha256": "f20a19b2ec5a412650b86808357e68cfe1125c5718e179c9239ab6a9a944d299",
+    "evaluation_seed_count": 1536,
+    "evaluation_search_seed_overlap": 0,
+    "all_cv_predictions_out_of_world": true
+  },
+  "macro_average_relative_rmse_reduction": {
+    "equal_weighted_across_12_fixed_conditions": 0.01118994861421386,
+    "paired_stratified_world_bootstrap_95_interval": [
+      0.0032384014512054746,
+      0.019493413930739403
+    ],
+    "bootstrap_draws": 2000,
+    "bootstrap_unit": "world cluster within depth\u00d7reward stratum; paired across exploration coefficients",
+    "conditional_on_fitted_cv_models": true,
+    "status": "exploratory descriptive aggregate; not a confirmatory acceptance test"
+  },
+  "condition_results": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "evaluation_mc_se_mean": 0.013196913640313376,
+      "evaluation_mc_se_p95": 0.02030667260751962,
+      "run_outcome_sd": 0.6748740207424158,
+      "mean_eval_se_to_run_sd_ratio": 0.019554632768047153,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.6846856451952028,
+        "heldout_mae": 0.5243362064187697,
+        "heldout_r2": -0.030630239738994813,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5756880291134626,
+          0.7878339376223914
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.6822303061208006,
+        "heldout_mae": 0.5144563219233032,
+        "heldout_r2": -0.023251643905263242,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5606584338552594,
+          0.7952439510037475
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.0024553390744022074,
+      "relative_rmse_reduction": 0.00358608230161185,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.0026649390909018276,
+        "interval_95": [
+          -0.02091844713040324,
+          0.024429369609034163
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "evaluation_mc_se_mean": 0.013101357031211963,
+      "evaluation_mc_se_p95": 0.020280333284384614,
+      "run_outcome_sd": 0.6698288784315167,
+      "mean_eval_se_to_run_sd_ratio": 0.019559259764807893,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.7026179517226214,
+        "heldout_mae": 0.5257324168176366,
+        "heldout_r2": -0.1017336259233339,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5870121636600119,
+          0.8184725818590506
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.7066486380423044,
+        "heldout_mae": 0.5269758560540024,
+        "heldout_r2": -0.11441044460531669,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5853292304981904,
+          0.8234311779373966
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": -0.004030686319682952,
+      "relative_rmse_reduction": -0.005736668569029362,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": -0.004004335340040893,
+        "interval_95": [
+          -0.011639386294728262,
+          0.002724166503190911
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "evaluation_mc_se_mean": 0.013092898620540083,
+      "evaluation_mc_se_p95": 0.019825814579743216,
+      "run_outcome_sd": 0.6655264537128679,
+      "mean_eval_se_to_run_sd_ratio": 0.019672995036481046,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.6843117746047647,
+        "heldout_mae": 0.5228445714517532,
+        "heldout_r2": -0.05862765753582244,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5739124850836477,
+          0.7875440454725078
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.6903961409346858,
+        "heldout_mae": 0.5274526110219704,
+        "heldout_r2": -0.0775363282249375,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5791080777204083,
+          0.7927175230526842
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": -0.006084366329921154,
+      "relative_rmse_reduction": -0.0088912196979736,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": -0.006095156216044889,
+        "interval_95": [
+          -0.01177059078319887,
+          -0.0010386792934109312
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "evaluation_mc_se_mean": 0.0022626162789593923,
+      "evaluation_mc_se_p95": 0.0023291221352540995,
+      "run_outcome_sd": 0.011453839878272545,
+      "mean_eval_se_to_run_sd_ratio": 0.19754216079547965,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.011560723260466114,
+        "heldout_mae": 0.009428904947909723,
+        "heldout_r2": -0.020078634802722428,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.010305733393379181,
+          0.012785479224459703
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.011529369211273182,
+        "heldout_mae": 0.009456936467328796,
+        "heldout_r2": -0.014552990199189653,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.01025399122322444,
+          0.012769292521113574
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 3.135404919293178e-05,
+      "relative_rmse_reduction": 0.0027121183066592686,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 3.3945294473483725e-05,
+        "interval_95": [
+          -0.00012016715746424187,
+          0.00018347461939414064
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "evaluation_mc_se_mean": 0.002262256210202591,
+      "evaluation_mc_se_p95": 0.002324120380456691,
+      "run_outcome_sd": 0.011588643026033404,
+      "mean_eval_se_to_run_sd_ratio": 0.19521321047861484,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.01181882114468385,
+        "heldout_mae": 0.009663431195697193,
+        "heldout_r2": -0.041475377215154596,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.010608745708979418,
+          0.013045217650074738
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.011762747530498111,
+        "heldout_mae": 0.009532906744197265,
+        "heldout_r2": -0.03161639855824605,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.010467159680721719,
+          0.013077978294911665
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 5.607361418573896e-05,
+      "relative_rmse_reduction": 0.004744433772141571,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 5.6811017894907793e-05,
+        "interval_95": [
+          -0.00018092578693034534,
+          0.00025360656154660373
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "evaluation_mc_se_mean": 0.002261903731266888,
+      "evaluation_mc_se_p95": 0.002326628922312106,
+      "run_outcome_sd": 0.011620720435228191,
+      "mean_eval_se_to_run_sd_ratio": 0.19464401917887392,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.011936147627153481,
+        "heldout_mae": 0.009746013506449212,
+        "heldout_r2": -0.05639931902398421,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.010555917051623218,
+          0.013234133556281641
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.011682460806877315,
+        "heldout_mae": 0.00949213642053,
+        "heldout_r2": -0.011971810314276521,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.010279632817070903,
+          0.01304798335278309
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.00025368682027616593,
+      "relative_rmse_reduction": 0.02125365974018745,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.0002603544294266932,
+        "interval_95": [
+          -2.284731050085152e-05,
+          0.0005510662434568675
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "evaluation_mc_se_mean": 0.015126004779566904,
+      "evaluation_mc_se_p95": 0.021056655339047454,
+      "run_outcome_sd": 0.6215017815873042,
+      "mean_eval_se_to_run_sd_ratio": 0.02433783012002856,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.6278656265441678,
+        "heldout_mae": 0.495465407062684,
+        "heldout_r2": -0.02191439179518606,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.539693063375231,
+          0.7157315641610734
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.6144162552032945,
+        "heldout_mae": 0.4821833766569252,
+        "heldout_r2": 0.021397109339340026,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5284226386745795,
+          0.7017826921766516
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.013449371340873317,
+      "relative_rmse_reduction": 0.02142077981701266,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.013707837764901594,
+        "interval_95": [
+          -0.004283700935186837,
+          0.033482216419662064
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "evaluation_mc_se_mean": 0.015054302298890947,
+      "evaluation_mc_se_p95": 0.020968062406693033,
+      "run_outcome_sd": 0.6152075291789785,
+      "mean_eval_se_to_run_sd_ratio": 0.02447028292872419,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.6306612521020286,
+        "heldout_mae": 0.5058262828164238,
+        "heldout_r2": -0.05224015161098916,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5459099251644745,
+          0.7149684356376824
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.6206490405379473,
+        "heldout_mae": 0.4914819880135064,
+        "heldout_r2": -0.019095183382014547,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5405723133379714,
+          0.7000490370459544
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.010012211564081275,
+      "relative_rmse_reduction": 0.01587573603215676,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.00951157568126312,
+        "interval_95": [
+          -0.01844461848166653,
+          0.034135602646999816
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "evaluation_mc_se_mean": 0.015003324192682852,
+      "evaluation_mc_se_p95": 0.020852144627831075,
+      "run_outcome_sd": 0.6060795250906382,
+      "mean_eval_se_to_run_sd_ratio": 0.024754712164940944,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.6136191510654013,
+        "heldout_mae": 0.4840670555857745,
+        "heldout_r2": -0.02637116330240885,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.526384448408775,
+          0.6950417970799628
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.6198520414764785,
+        "heldout_mae": 0.4904113276279414,
+        "heldout_r2": -0.047327971220570975,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.5340748555080425,
+          0.7009623455050157
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": -0.006232890411077219,
+      "relative_rmse_reduction": -0.010157587813638657,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": -0.006220398238017922,
+        "interval_95": [
+          -0.017528489686060106,
+          0.0035933162133933503
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "evaluation_mc_se_mean": 0.0022864916252608634,
+      "evaluation_mc_se_p95": 0.0023587192978998216,
+      "run_outcome_sd": 0.008294290671847023,
+      "mean_eval_se_to_run_sd_ratio": 0.2756705444411069,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.00828298607420579,
+        "heldout_mae": 0.006699428620905368,
+        "heldout_r2": 0.0014237874398916883,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.007393126702458185,
+          0.00916519096953498
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.008108758945967059,
+        "heldout_mae": 0.006568765187597566,
+        "heldout_r2": 0.04299075304067501,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.007214893040990694,
+          0.009014789312798917
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.00017422712823873115,
+      "relative_rmse_reduction": 0.021034337940189864,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.00017511799152139637,
+        "interval_95": [
+          -9.197335993691052e-06,
+          0.0003522308515468332
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "evaluation_mc_se_mean": 0.0022864071074759802,
+      "evaluation_mc_se_p95": 0.0023554644783344227,
+      "run_outcome_sd": 0.008176548798420061,
+      "mean_eval_se_to_run_sd_ratio": 0.2796298491996743,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.008225899324339198,
+        "heldout_mae": 0.006635554286064328,
+        "heldout_r2": -0.013427231592633149,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.007342550105498848,
+          0.009145664760951472
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.007916330520559992,
+        "heldout_mae": 0.006429406946490246,
+        "heldout_r2": 0.061414961637401455,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.007054006015158673,
+          0.00878976043667181
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.00030956880377920604,
+      "relative_rmse_reduction": 0.037633429680234295,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.00030910250555744135,
+        "interval_95": [
+          0.0001068773841226999,
+          0.0005152109675239383
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "evaluation_mc_se_mean": 0.0022867683166346697,
+      "evaluation_mc_se_p95": 0.0023545944615644553,
+      "run_outcome_sd": 0.008309214760860956,
+      "mean_eval_se_to_run_sd_ratio": 0.2752087149565655,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "baseline_model": {
+        "heldout_rmse": 0.00842718189975776,
+        "heldout_mae": 0.006840116448242817,
+        "heldout_r2": -0.02993691557225575,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.0075391805734881,
+          0.00938715840469172
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "extended_model": {
+        "heldout_rmse": 0.008167588613223585,
+        "heldout_mae": 0.006553052828739399,
+        "heldout_r2": 0.03253870748709675,
+        "conditional_world_bootstrap_rmse_95_interval": [
+          0.0072146524905739445,
+          0.009125264913418397
+        ],
+        "folds": 5,
+        "worlds": 96,
+        "runs": 768,
+        "all_predictions_out_of_world": true
+      },
+      "rmse_improvement_baseline_minus_extended": 0.00025959328653417553,
+      "relative_rmse_reduction": 0.030804281861014245,
+      "paired_rmse_improvement_conditional_world_bootstrap": {
+        "mean_bootstrap_rmse_improvement": 0.0002653548767353272,
+        "interval_95": [
+          5.1119970889962145e-05,
+          0.000494229338323656
+        ],
+        "bootstrap_draws": 2000,
+        "bootstrap_unit": "world cluster",
+        "conditional_on_fitted_cv_models": true
+      }
+    }
+  ],
+  "limitations": [
+    "This reuses v6.44 latent worlds and policies; fresh evaluation RNG does not make it an independent world replication.",
+    "The benchmark simulator uses latent arm means to generate realized reward samples, but no oracle-optimal action, oracle mismatch, exact regret, or Bellman gap is used as the predictive outcome.",
+    "Peer disagreement still requires eight search replicas per world/coefficient; its runtime and operational availability are not included in the predictor's current cost accounting.",
+    "The outcome is an independent Monte Carlo estimate of realized reward, not a live deployment study.",
+    "The bootstrap intervals are conditional on the fitted grouped-CV models; they do not include model-refitting/training-sample uncertainty.",
+    "The 12 condition-level intervals are exploratory and not multiplicity-adjusted.",
+    "Predictive association does not establish causality or that disagreement-guided intervention improves decisions.",
+    "No exploration coefficient is selected; the frozen grid is retained."
+  ]
+}

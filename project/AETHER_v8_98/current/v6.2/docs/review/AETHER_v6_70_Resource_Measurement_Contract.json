@@ -1,0 +1,29 @@
+{
+  "base_contract": "docs/review/AETHER_v6_66_BMPS_Execution_and_Resource_Parity_Contract.json",
+  "gates": "unchanged; G0 OPEN, G1 NOT PASSED, G2 OPEN/INCOMPLETE, G3 OPEN/NOT DEMONSTRATED, G4 OPEN/NOT PASSED, G5 OPEN/INCOMPLETE, G6 NOT FROZEN",
+  "native_units": {
+    "BAMCP": "root-sampled search simulations and expanded tree nodes.",
+    "VOC": "selected leaf computations; nested posterior MC draw total left null because draw-level calls are not instrumented.",
+    "finite_horizon_UCT": "search simulations and expanded tree nodes.",
+    "prohibition": "Do not equate VOC computations, BAMCP simulations, UCT simulations, or expanded nodes as a universal scalar cost."
+  },
+  "parity_preflight": "Synthetic tests validate complete resource fields, common seed/world manifests, hardware/software fingerprints and caps. Eligibility is not evidence of scientific resource equivalence.",
+  "resource_schema_additions": {
+    "search_nodes_expanded": "Native count of expanded search nodes; not interchangeable across algorithms.",
+    "search_simulations": "Native count of search simulations; semantics remain algorithm-specific."
+  },
+  "sampling": {
+    "cpu": "POSIX child user+system CPU from RUSAGE_CHILDREN where available.",
+    "fallback_rss": "POSIX RUSAGE_CHILDREN child peak RSS when process-tree sampling unavailable.",
+    "gpu_memory": "Optional NVML sampled allocations for matching process IDs on selected device; unavailable remains null.",
+    "process_tree_rss": "Optional psutil sampled sum of root worker and descendants; sampled peak, not OS-exact high-water mark.",
+    "wall": "Parent-measured end-to-end wall time includes fresh worker startup."
+  },
+  "validation": {
+    "NVML": "not available in validation environment; GPU memory unmeasured",
+    "confirmatory_runs": 0,
+    "full_integrated_suite": "NOT RUN / NOT VERIFIED",
+    "targeted_tests_passed": 66
+  },
+  "version": "v6.70"
+}

@@ -1,0 +1,32 @@
+{
+  "attempted_date": "2026-12-05",
+  "attempts": [
+    {
+      "name": "S2",
+      "url": "https://doi.org/10.1371/journal.pone.0157088.s002",
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "name": "S3",
+      "url": "https://doi.org/10.1371/journal.pone.0157088.s003",
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    },
+    {
+      "name": "github_api",
+      "url": "https://api.github.com/repos/mcastron/BBRL/commits?per_page=1",
+      "status": "BLOCKED",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+    }
+  ],
+  "web_verified_metadata": {
+    "S2_title": "MDP distributions in detail",
+    "S3_title": "Paired sampled Z-test",
+    "article_source": "PLOS ONE article page and ORBi author manuscript"
+  },
+  "retrieval_claim": "Only records marked RETRIEVED contain downloaded bytes; source metadata verification is not file inspection."
+}

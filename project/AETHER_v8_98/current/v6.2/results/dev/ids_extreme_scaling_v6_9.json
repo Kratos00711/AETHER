@@ -1,0 +1,491 @@
+{
+  "method": "adaptive Beta quadrature reference vs repeated independent posterior Monte Carlo",
+  "seed_base": 69000,
+  "sample_sizes": [
+    20000,
+    100000,
+    200000
+  ],
+  "replicates_per_size": 3,
+  "states": {
+    "2arm_moderate": {
+      "arm_count": 2,
+      "quadrature_pstar_sum": 1.0,
+      "sample_sizes": {
+        "20000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 9.671938140148884e-05,
+              "mutual_information": 0.0011078515565493413,
+              "variance_information": 0.0005348816615800278,
+              "pstar": 0.0008651043960254401
+            },
+            {
+              "delta": 0.0027942964689495198,
+              "mutual_information": 0.000562240784380455,
+              "variance_information": 0.00026839386664627776,
+              "pstar": 0.0030848956039746245
+            },
+            {
+              "delta": 0.0010983932886440284,
+              "mutual_information": 0.0007002253378408027,
+              "variance_information": 0.00033569409753298265,
+              "pstar": 0.00021510439602545617
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.001329803046331679,
+            "mutual_information": 0.000790105892923533,
+            "variance_information": 0.0003796565419197627,
+            "pstar": 0.0013883681320085068
+          }
+        },
+        "100000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0008280664950834349,
+              "mutual_information": 0.00019198792272454718,
+              "variance_information": 8.695610698077061e-05,
+              "pstar": 0.0006851043960254544
+            },
+            {
+              "delta": 0.0003352627980275358,
+              "mutual_information": 0.00030654117189688607,
+              "variance_information": 0.00014597369950311578,
+              "pstar": 0.0013551043960254583
+            },
+            {
+              "delta": 0.0020322237486213313,
+              "mutual_information": 0.0006621445386351954,
+              "variance_information": 0.00031978347173991506,
+              "pstar": 0.003554895603974595
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0010651843472441007,
+            "mutual_information": 0.00038689121108554286,
+            "variance_information": 0.00018423775940793383,
+            "pstar": 0.0018650347986751692
+          }
+        },
+        "200000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0002458775692583126,
+              "mutual_information": 0.00019816169167610753,
+              "variance_information": 9.223639312395081e-05,
+              "pstar": 0.0012851043960254716
+            },
+            {
+              "delta": 0.0002649944801669246,
+              "mutual_information": 0.0003712726840797778,
+              "variance_information": 0.0001804103993670557,
+              "pstar": 0.0002648956039745798
+            },
+            {
+              "delta": 0.0007871029736151725,
+              "mutual_information": 0.00016312364828727222,
+              "variance_information": 8.23597200780915e-05,
+              "pstar": 0.0007348956039745502
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0004326583410134699,
+            "mutual_information": 0.00024418600801438584,
+            "variance_information": 0.00011833550418969933,
+            "pstar": 0.0007616318679915338
+          }
+        }
+      }
+    },
+    "3arm_mixed": {
+      "arm_count": 3,
+      "quadrature_pstar_sum": 1.0,
+      "sample_sizes": {
+        "20000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0020128715714152756,
+              "mutual_information": 0.0009172051865227702,
+              "variance_information": 0.00041833427543135765,
+              "pstar": 0.005487523411955797
+            },
+            {
+              "delta": 0.0030727408558050007,
+              "mutual_information": 0.00027675227038032393,
+              "variance_information": 0.00012314622105753792,
+              "pstar": 0.006087523411955842
+            },
+            {
+              "delta": 0.001986140283480875,
+              "mutual_information": 0.0011645538817769314,
+              "variance_information": 0.0005606770992993646,
+              "pstar": 0.0050556436332173105
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0023572509035670506,
+            "mutual_information": 0.0007861704462266752,
+            "variance_information": 0.0003673858652627534,
+            "pstar": 0.00554356348570965
+          }
+        },
+        "100000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0007011138570809372,
+              "mutual_information": 0.00029383142009865165,
+              "variance_information": 0.00013203193827666417,
+              "pstar": 0.0007124765880441863
+            },
+            {
+              "delta": 0.0013865823034686642,
+              "mutual_information": 0.0002758087823239441,
+              "variance_information": 0.0001317707487989532,
+              "pstar": 0.004147523411955789
+            },
+            {
+              "delta": 0.00046015047184966296,
+              "mutual_information": 0.0004118784338419078,
+              "variance_information": 0.00018732457658640796,
+              "pstar": 0.0011043563667826883
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0008492822107997547,
+            "mutual_information": 0.0003271728787548345,
+            "variance_information": 0.00015037575455400845,
+            "pstar": 0.0019881187889275545
+          }
+        },
+        "200000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0006787420530464106,
+              "mutual_information": 0.0002748724648312592,
+              "variance_information": 0.00012110100112448525,
+              "pstar": 0.0009943563667826893
+            },
+            {
+              "delta": 0.0002859837921599384,
+              "mutual_information": 0.00018443558468861018,
+              "variance_information": 8.355306974422438e-05,
+              "pstar": 0.00020064363321731227
+            },
+            {
+              "delta": 0.000690361649823612,
+              "mutual_information": 0.0001416283360476528,
+              "variance_information": 6.667900789389565e-05,
+              "pstar": 0.0012506436332173076
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0005516958316766537,
+            "mutual_information": 0.0002003121285225074,
+            "variance_information": 9.04443595875351e-05,
+            "pstar": 0.0008152145444057698
+          }
+        }
+      }
+    },
+    "4arm_neartie": {
+      "arm_count": 4,
+      "quadrature_pstar_sum": 0.9999999999999999,
+      "sample_sizes": {
+        "20000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0007335270067581612,
+              "mutual_information": 0.0004397516260466368,
+              "variance_information": 0.0002094108546927681,
+              "pstar": 0.003263182140338605
+            },
+            {
+              "delta": 0.002169346265281258,
+              "mutual_information": 0.0004441530972159949,
+              "variance_information": 0.000210614187996617,
+              "pstar": 0.0012820558738599608
+            },
+            {
+              "delta": 0.0018554414206087277,
+              "mutual_information": 0.00027991551577594836,
+              "variance_information": 0.00013138774100628428,
+              "pstar": 0.002375321790514348
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0015861048975493823,
+            "mutual_information": 0.0003879400796795267,
+            "variance_information": 0.0001838042612318898,
+            "pstar": 0.002306853268237638
+          }
+        },
+        "100000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0012515709122392638,
+              "mutual_information": 0.00033768717436201065,
+              "variance_information": 0.00016489867815635151,
+              "pstar": 0.003243182140338585
+            },
+            {
+              "delta": 0.0002750466776103577,
+              "mutual_information": 0.00010210109622332472,
+              "variance_information": 4.997418263007203e-05,
+              "pstar": 0.0010668178596613953
+            },
+            {
+              "delta": 0.0005881532766713327,
+              "mutual_information": 0.00018862552923841654,
+              "variance_information": 9.305146438563696e-05,
+              "pstar": 0.0018553217905143415
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0007049236221736513,
+            "mutual_information": 0.0002094712666079173,
+            "variance_information": 0.00010264144172402016,
+            "pstar": 0.002055107263504774
+          }
+        },
+        "200000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0002726871224731364,
+              "mutual_information": 3.643076230206224e-05,
+              "variance_information": 1.731667541767564e-05,
+              "pstar": 0.0006903217905143422
+            },
+            {
+              "delta": 0.0003543261568138556,
+              "mutual_information": 0.00010653229499255762,
+              "variance_information": 5.008575673999451e-05,
+              "pstar": 0.0006720558738599614
+            },
+            {
+              "delta": 0.0003099352512375142,
+              "mutual_information": 0.00014449924221594107,
+              "variance_information": 7.095502731966925e-05,
+              "pstar": 0.0011314480569930008
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0003123161768415021,
+            "mutual_information": 9.582076650352031e-05,
+            "variance_information": 4.6119153159113135e-05,
+            "pstar": 0.0008312752404557681
+          }
+        }
+      }
+    },
+    "5arm_diffuse": {
+      "arm_count": 5,
+      "quadrature_pstar_sum": 1.0,
+      "sample_sizes": {
+        "20000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0010884048182572825,
+              "mutual_information": 0.0009501220318115372,
+              "variance_information": 0.0004457251619762147,
+              "pstar": 0.007045949258811579
+            },
+            {
+              "delta": 0.001884221036589584,
+              "mutual_information": 0.0021083238284026404,
+              "variance_information": 0.0009969835206566115,
+              "pstar": 0.004574577274468597
+            },
+            {
+              "delta": 0.0020681092258192924,
+              "mutual_information": 0.0014773860814576711,
+              "variance_information": 0.0007111276578921875,
+              "pstar": 0.003875422725531402
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0016802450268887197,
+            "mutual_information": 0.001511943980557283,
+            "variance_information": 0.0007179454468416712,
+            "pstar": 0.005165316419603859
+          }
+        },
+        "100000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.001190019516716545,
+              "mutual_information": 0.0007136674201835003,
+              "variance_information": 0.0003393850326800438,
+              "pstar": 0.002364050741188395
+            },
+            {
+              "delta": 0.00126666516990398,
+              "mutual_information": 0.0004946904325362975,
+              "variance_information": 0.0002339738118850923,
+              "pstar": 0.001499707329609079
+            },
+            {
+              "delta": 0.001184580992787343,
+              "mutual_information": 0.0010101650197659046,
+              "variance_information": 0.0004635565832295553,
+              "pstar": 0.0015702926703909104
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0012137552264692892,
+            "mutual_information": 0.0007395076241619008,
+            "variance_information": 0.0003456384759315638,
+            "pstar": 0.0018113502470627947
+          }
+        },
+        "200000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0005229290411986609,
+              "mutual_information": 0.0005954819323207017,
+              "variance_information": 0.00026608734312676824,
+              "pstar": 0.0005790507411884138
+            },
+            {
+              "delta": 0.0012143170185821006,
+              "mutual_information": 0.0004493177079919891,
+              "variance_information": 0.0002002336349044738,
+              "pstar": 0.0014006839283983996
+            },
+            {
+              "delta": 0.0007891120340557389,
+              "mutual_information": 0.00036873814034304314,
+              "variance_information": 0.0001695529572536235,
+              "pstar": 0.0005352926703909022
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0008421193646121669,
+            "mutual_information": 0.000471179260218578,
+            "variance_information": 0.0002119579784282885,
+            "pstar": 0.0008383424466592385
+          }
+        }
+      }
+    },
+    "8arm_mixed": {
+      "arm_count": 8,
+      "quadrature_pstar_sum": 1.0,
+      "sample_sizes": {
+        "20000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.004994363492130893,
+              "mutual_information": 0.0008606749365653969,
+              "variance_information": 0.0003743564549232156,
+              "pstar": 0.0052393800097859655
+            },
+            {
+              "delta": 0.003019044428476725,
+              "mutual_information": 0.0010438681273296294,
+              "variance_information": 0.0004032117359616689,
+              "pstar": 0.0034106199902140255
+            },
+            {
+              "delta": 0.0034093568936435226,
+              "mutual_information": 0.000538064588942698,
+              "variance_information": 0.00027621414175425275,
+              "pstar": 0.006010619990214072
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.003807588271417047,
+            "mutual_information": 0.0008142025509459081,
+            "variance_information": 0.00035126077754637906,
+            "pstar": 0.004886873330071355
+          }
+        },
+        "100000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0013338796939461606,
+              "mutual_information": 0.0005329707102579018,
+              "variance_information": 0.00023807799989200747,
+              "pstar": 0.0020901120081545654
+            },
+            {
+              "delta": 0.0012176999980657577,
+              "mutual_information": 0.0001965376926965877,
+              "variance_information": 8.686809505754184e-05,
+              "pstar": 0.0016698879918454201
+            },
+            {
+              "delta": 0.0012629243133039925,
+              "mutual_information": 0.00021375991026750807,
+              "variance_information": 9.400728398358156e-05,
+              "pstar": 0.002435937117849618
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0012715013351053035,
+            "mutual_information": 0.00031442277107399916,
+            "variance_information": 0.00013965112631104362,
+            "pstar": 0.0020653123726165346
+          }
+        },
+        "200000": {
+          "replicate_max_abs_errors": [
+            {
+              "delta": 0.0013953954092673637,
+              "mutual_information": 0.000619310791480563,
+              "variance_information": 0.000290667142629509,
+              "pstar": 0.0018656199902140624
+            },
+            {
+              "delta": 0.0007710645234429991,
+              "mutual_information": 0.0002720693047259283,
+              "variance_information": 0.00012370858525791086,
+              "pstar": 0.0010343800097859512
+            },
+            {
+              "delta": 0.0006319377614640853,
+              "mutual_information": 0.0002951111436781742,
+              "variance_information": 0.00013623267249028787,
+              "pstar": 0.0004209371178496013
+            }
+          ],
+          "mean_max_abs_error_by_statistic": {
+            "delta": 0.0009327992313914827,
+            "mutual_information": 0.0003954970799615552,
+            "variance_information": 0.00018353613345923592,
+            "pstar": 0.001106979039283205
+          }
+        }
+      }
+    }
+  },
+  "extreme_reference_checks": {
+    "very_small_shapes_2arm": {
+      "outcome": "rejected_unresolved_quadrature",
+      "captured_integration_warnings": 0,
+      "message": "adaptive quadrature did not certify requested tolerance: The algorithm does not converge.  Roundoff error is detected\n  in the extrapolation table.  It is assumed that the requested tolerance\n  cannot be achieved, and that the returned result (if full_output = 1) is \n  the best which can be obtained."
+    },
+    "very_small_shapes_3arm": {
+      "outcome": "rejected_unresolved_quadrature",
+      "captured_integration_warnings": 0,
+      "message": "adaptive quadrature did not certify requested tolerance: The algorithm does not converge.  Roundoff error is detected\n  in the extrapolation table.  It is assumed that the requested tolerance\n  cannot be achieved, and that the returned result (if full_output = 1) is \n  the best which can be obtained."
+    },
+    "high_concentration_3arm": {
+      "outcome": "reference_returned",
+      "captured_integration_warnings": 0,
+      "message": null
+    },
+    "near_boundary_4arm": {
+      "outcome": "reference_returned",
+      "captured_integration_warnings": 0,
+      "message": null
+    }
+  },
+  "maximum_observed_mc_errors": {
+    "delta": 0.004994363492130893,
+    "mutual_information": 0.0021083238284026404,
+    "variance_information": 0.0009969835206566115,
+    "pstar": 0.007045949258811579
+  },
+  "interpretation": "Finite-grid development diagnostic only. Quadrature warnings now invalidate a reference result. Very small Beta shapes may be rejected rather than treated as calibrated; this is an explicit limitation."
+}

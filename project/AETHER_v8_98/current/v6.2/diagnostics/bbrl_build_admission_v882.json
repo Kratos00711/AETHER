@@ -1,0 +1,43 @@
+{
+  "schema": "aether.bbrl.build_admission.v816",
+  "status": "blocked",
+  "profile": "debug",
+  "documented_profile": {
+    "compile_flags": [
+      "-O0",
+      "-g",
+      "-Wall",
+      "-W",
+      "-Wextra",
+      "-Wno-long-long",
+      "-pedantic-errors"
+    ],
+    "defines": [],
+    "intent": "debugging and integrity checks"
+  },
+  "local_toolchain_presence": {
+    "cmake": "/usr/bin/cmake",
+    "c++": "/usr/bin/c++",
+    "g++": "/usr/bin/g++",
+    "make": "/usr/bin/make",
+    "ninja": "/usr/bin/ninja"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "dds_initialization_requirement": "call dds::init() before any dds namespace class or method",
+  "documented_custom_target": "BBRL-custom is built from src/custom.cpp when compiling BBRL",
+  "source_snapshot_verified": false,
+  "blockers": [
+    "commit-pinned source snapshot not verified",
+    "source CMake graph not inspected",
+    "exact upstream license text not verified"
+  ],
+  "build_command_emitted": false,
+  "build_performed": false,
+  "binary_executed": false,
+  "claims": {
+    "native_buildability": false,
+    "native_execution": false,
+    "algorithm_parity": false
+  },
+  "developer_guide_warning": "debug, Valgrind, gprof and release modes are alternatives; do not activate several modes simultaneously"
+}

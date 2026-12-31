@@ -1,0 +1,11 @@
+# References for AETHER v6 baseline implementations
+
+1. Callaway, F., Gul, S., Krueger, P. M., Griffiths, T. L., & Lieder, F. (2018). **Learning to Select Computations.** arXiv:1711.06892v3. https://arxiv.org/abs/1711.06892. The BMPS feature policy uses VOI1, VPI, VPI-sub and computation cost, with constrained weights optimized by Bayesian optimization. The paper evaluates stopping, allocation between options, planning, and emergency management.
+2. Sezener, E., & Dayan, P. (2020). **Static and Dynamic Values of Computation in MCTS.** Proceedings of UAI 2020, PMLR 124, 31–40. https://proceedings.mlr.press/v124/sezener20a.html. Static \(\phi_n\) and dynamic \(\psi_n\) value functions define one-step VOC-greedy computation selection; Dynamic VOC accounts for future computation effects and downstream action choice.
+3. Russo, D., & Van Roy, B. (2017/2018). **Learning to Optimize via Information-Directed Sampling.** Operations Research 66(1), 230–252. https://doi.org/10.1287/opre.2017.1663. IDS minimizes squared expected instantaneous regret divided by mutual information between the optimal action and the next observation. The variance-based variant replaces mutual information with \(\operatorname{Var}(\mathbb E[R_a\mid A^*])\).
+4. Guez, A., Silver, D., & Dayan, P. (2013). **Scalable and Efficient Bayes-Adaptive Reinforcement Learning Based on Monte-Carlo Tree Search.** Journal of Artificial Intelligence Research 48, 841–883. https://www.jair.org/index.php/jair/article/view/10861. BAMCP samples one MDP from the current posterior per simulation, holds it fixed for the simulated episode, uses MCTS/UCT and aggregates outcomes over posterior model samples.
+5. Frazier, P. I., Powell, W. B., & Dayanik, S. (2009). **The Knowledge-Gradient Policy for Correlated Normal Beliefs.** INFORMS Journal on Computing 21(4), 599–613. https://doi.org/10.1287/ijoc.1080.0314. The v6 Bernoulli implementation uses the corresponding one-step expected improvement in the best posterior-mean terminal decision for its independent conjugate case.
+
+## Scope note
+
+The v6 implementations are deliberately task-specific. They do not claim to reproduce every domain, approximation, or experimental result in these papers. Deviations and validation requirements are listed in `Baseline_Fidelity_Register.md` and `Algorithm_Implementation_Notes.md`.

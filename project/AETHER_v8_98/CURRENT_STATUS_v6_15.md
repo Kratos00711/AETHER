@@ -1,0 +1,3 @@
+# AETHER v6.15 — integrated workspace status
+
+Active development line remains v6.2 package path (historical directory naming); latest update is v6.15. BMPS horizon semantics now match the paper: h total metalevel actions, final STOP, max h-1 computations. Targeted BMPS suite: 16 passed; compileall passed; full suite exceeded 300 seconds and is NOT VERIFIED. G4 remains open; no confirmatory seeds. Read `current/v6.2/CURRENT_STATUS_v6_15.md`, `current/v6.2/docs/BMPS_Horizon_Fidelity_Audit_v6_15.md`, `current/v6.2/STATE.md`, and `governance/GATE_LEDGER.md`. Historical source archives remain immutable.

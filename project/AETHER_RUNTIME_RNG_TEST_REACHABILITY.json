@@ -1,0 +1,255 @@
+{
+  "schema": "aether.runtime-rng-test-reachability.v1",
+  "status": "development_test_execution_only_not_experiment_runtime_audit",
+  "active_branch": "current/v6.2",
+  "test_run": {
+    "command_scope": "all tests/test_bmps*.py except test_bmps_dp_resource_probe_v663.py, full pipeline bootstrap, v9.35 inventory, v9.40-v9.44 RNG, allocator, arena-chain and decomposition focused tests",
+    "result": "206 passed, 1 skipped, 6 warnings",
+    "platform": "Windows / Python 3.13",
+    "confirmatory_seeds_generated": false,
+    "confirmatory_experiments_run": false
+  },
+  "interpretation": "Coverage records lines exercised by the listed development tests. It does not establish real experiment-launcher reachability, runtime bypass absence, deployment behavior, or callsite safety outside the covered modules.",
+  "modules": [
+    {
+      "module": "bmps_protocol.py",
+      "static_rng_call_sites": 9,
+      "executed_call_sites": 9,
+      "call_sites": [
+        {
+          "line": 143,
+          "call": "SeedSequence",
+          "executed_in_tests": true
+        },
+        {
+          "line": 145,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 146,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 147,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 148,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 23,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 189,
+          "call": "uniform",
+          "executed_in_tests": true
+        },
+        {
+          "line": 136,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 181,
+          "call": "uniform",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "full_pipeline_bootstrap_v659.py",
+      "static_rng_call_sites": 4,
+      "executed_call_sites": 4,
+      "call_sites": [
+        {
+          "line": 146,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 166,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 136,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 180,
+          "call": "integers",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "bmps_decision_stability_v924.py",
+      "static_rng_call_sites": 4,
+      "executed_call_sites": 4,
+      "call_sites": [
+        {
+          "line": 44,
+          "call": "SeedSequence",
+          "executed_in_tests": true
+        },
+        {
+          "line": 57,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 79,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 79,
+          "call": "default_rng",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "bmps_rcomp_diagnostic_v923.py",
+      "static_rng_call_sites": 15,
+      "executed_call_sites": 15,
+      "call_sites": [
+        {
+          "line": 32,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 118,
+          "call": "beta",
+          "executed_in_tests": true
+        },
+        {
+          "line": 124,
+          "call": "beta",
+          "executed_in_tests": true
+        },
+        {
+          "line": 106,
+          "call": "SeedSequence",
+          "executed_in_tests": true
+        },
+        {
+          "line": 119,
+          "call": "random",
+          "executed_in_tests": true
+        },
+        {
+          "line": 120,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 121,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 125,
+          "call": "random",
+          "executed_in_tests": true
+        },
+        {
+          "line": 126,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 127,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 38,
+          "call": "integers",
+          "executed_in_tests": true
+        },
+        {
+          "line": 124,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 125,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 126,
+          "call": "default_rng",
+          "executed_in_tests": true
+        },
+        {
+          "line": 127,
+          "call": "default_rng",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "rng_manifest_service_v942.py",
+      "static_rng_call_sites": 2,
+      "executed_call_sites": 2,
+      "call_sites": [
+        {
+          "line": 61,
+          "call": "SeedSequence",
+          "executed_in_tests": true
+        },
+        {
+          "line": 97,
+          "call": "default_rng",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "rng_manifest_integration_v943.py",
+      "static_rng_call_sites": 1,
+      "executed_call_sites": 1,
+      "call_sites": [
+        {
+          "line": 26,
+          "call": "integers",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "rng_manifest_bindings_v944.py",
+      "static_rng_call_sites": 1,
+      "executed_call_sites": 1,
+      "call_sites": [
+        {
+          "line": 34,
+          "call": "integers",
+          "executed_in_tests": true
+        }
+      ]
+    },
+    {
+      "module": "rng_handoff_registry_v944.py",
+      "static_rng_call_sites": 0,
+      "executed_call_sites": 0,
+      "call_sites": []
+    }
+  ],
+  "static_rng_bearing_experiment_sources_in_prior_scanner": 16,
+  "such_experiment_sources_imported_or_executed_in_this_test_run": 0,
+  "experiment_runtime_audit_status": "open",
+  "coverage_json": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_RUNTIME_RNG_COVERAGE.json",
+  "prior_source_audit": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\diagnostics\\completion_rng_source_audit.json"
+}

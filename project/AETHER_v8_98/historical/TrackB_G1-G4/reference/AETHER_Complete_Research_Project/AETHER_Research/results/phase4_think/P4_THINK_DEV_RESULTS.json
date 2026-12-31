@@ -1,0 +1,1786 @@
+{
+  "phase": "P4 THINK router dev validation",
+  "configuration_path": "configs/phase4/think_router.yaml",
+  "seed_role": "development only",
+  "n_seeds_per_policy": 6,
+  "decisions_per_run": 6,
+  "summaries": {
+    "P4_THINK": {
+      "mean_total_reward": 2.6319444444444446,
+      "std_total_reward": 4.830210866096285,
+      "mean_simulations": 71.19444444444444,
+      "runs": 72
+    },
+    "B5_KG": {
+      "mean_total_reward": 2.9097222222222223,
+      "std_total_reward": 4.175149815047451,
+      "mean_simulations": 288.0,
+      "runs": 72
+    },
+    "B6_entropy": {
+      "mean_total_reward": 3.5,
+      "std_total_reward": 5.213741323804749,
+      "mean_simulations": 288.0,
+      "runs": 72
+    }
+  },
+  "paired_comparisons": {
+    "B5_KG": {
+      "mean_paired_reward_difference": -0.2777777777777778,
+      "paired_bootstrap_95ci": [
+        -1.6388888888888888,
+        1.0208333333333333
+      ],
+      "wilcoxon_signed_rank_p": 0.9355752840724776,
+      "positive_fraction": 0.4861111111111111,
+      "tie_fraction": 0.041666666666666664,
+      "mean_p4_simulations": 71.19444444444444,
+      "mean_baseline_simulations": 288.0,
+      "n_pairs": 72
+    },
+    "B6_entropy": {
+      "mean_paired_reward_difference": -0.8680555555555556,
+      "paired_bootstrap_95ci": [
+        -2.2916666666666665,
+        0.5902777777777778
+      ],
+      "wilcoxon_signed_rank_p": 0.21670463744678303,
+      "positive_fraction": 0.375,
+      "tie_fraction": 0.05555555555555555,
+      "mean_p4_simulations": 71.19444444444444,
+      "mean_baseline_simulations": 288.0,
+      "n_pairs": 72
+    }
+  },
+  "records": [
+    {
+      "policy": "aggressive",
+      "seed": 310000,
+      "method": "P4_THINK",
+      "total_reward": 6.0,
+      "simulations": 54,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310000,
+      "method": "B5_KG",
+      "total_reward": 11.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310000,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310001,
+      "method": "P4_THINK",
+      "total_reward": 4.0,
+      "simulations": 86,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310001,
+      "method": "B5_KG",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310001,
+      "method": "B6_entropy",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310002,
+      "method": "P4_THINK",
+      "total_reward": -4.0,
+      "simulations": 80,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310002,
+      "method": "B5_KG",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310002,
+      "method": "B6_entropy",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310003,
+      "method": "P4_THINK",
+      "total_reward": -3.5,
+      "simulations": 84,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310003,
+      "method": "B5_KG",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310003,
+      "method": "B6_entropy",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310004,
+      "method": "P4_THINK",
+      "total_reward": 2.0,
+      "simulations": 92,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310004,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310004,
+      "method": "B6_entropy",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310005,
+      "method": "P4_THINK",
+      "total_reward": -4.0,
+      "simulations": 84,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310005,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "aggressive",
+      "seed": 310005,
+      "method": "B6_entropy",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320000,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 76,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320000,
+      "method": "B5_KG",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320000,
+      "method": "B6_entropy",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320001,
+      "method": "P4_THINK",
+      "total_reward": 8.0,
+      "simulations": 74,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320001,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320001,
+      "method": "B6_entropy",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320002,
+      "method": "P4_THINK",
+      "total_reward": 4.5,
+      "simulations": 82,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320002,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320002,
+      "method": "B6_entropy",
+      "total_reward": 10.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320003,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 42,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320003,
+      "method": "B5_KG",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320003,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320004,
+      "method": "P4_THINK",
+      "total_reward": -2.0,
+      "simulations": 56,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320004,
+      "method": "B5_KG",
+      "total_reward": -2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320004,
+      "method": "B6_entropy",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320005,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 34,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320005,
+      "method": "B5_KG",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "defensive",
+      "seed": 320005,
+      "method": "B6_entropy",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330000,
+      "method": "P4_THINK",
+      "total_reward": 8.5,
+      "simulations": 70,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330000,
+      "method": "B5_KG",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330000,
+      "method": "B6_entropy",
+      "total_reward": 12.5,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330001,
+      "method": "P4_THINK",
+      "total_reward": 13.0,
+      "simulations": 58,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330001,
+      "method": "B5_KG",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330001,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330002,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 62,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330002,
+      "method": "B5_KG",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330002,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330003,
+      "method": "P4_THINK",
+      "total_reward": 7.0,
+      "simulations": 80,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330003,
+      "method": "B5_KG",
+      "total_reward": 10.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330003,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330004,
+      "method": "P4_THINK",
+      "total_reward": 9.0,
+      "simulations": 76,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330004,
+      "method": "B5_KG",
+      "total_reward": 6.5,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330004,
+      "method": "B6_entropy",
+      "total_reward": 2.5,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330005,
+      "method": "P4_THINK",
+      "total_reward": 5.5,
+      "simulations": 122,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330005,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "evasive",
+      "seed": 330005,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340000,
+      "method": "P4_THINK",
+      "total_reward": -3.0,
+      "simulations": 76,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340000,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340000,
+      "method": "B6_entropy",
+      "total_reward": -3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340001,
+      "method": "P4_THINK",
+      "total_reward": 6.0,
+      "simulations": 44,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340001,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340001,
+      "method": "B6_entropy",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340002,
+      "method": "P4_THINK",
+      "total_reward": 12.0,
+      "simulations": 54,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340002,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340002,
+      "method": "B6_entropy",
+      "total_reward": 11.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340003,
+      "method": "P4_THINK",
+      "total_reward": 5.0,
+      "simulations": 44,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340003,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340003,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340004,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 46,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340004,
+      "method": "B5_KG",
+      "total_reward": -3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340004,
+      "method": "B6_entropy",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340005,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 72,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340005,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "mixed_stochastic",
+      "seed": 340005,
+      "method": "B6_entropy",
+      "total_reward": 12.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350000,
+      "method": "P4_THINK",
+      "total_reward": 2.0,
+      "simulations": 54,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350000,
+      "method": "B5_KG",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350000,
+      "method": "B6_entropy",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350001,
+      "method": "P4_THINK",
+      "total_reward": 12.0,
+      "simulations": 36,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350001,
+      "method": "B5_KG",
+      "total_reward": 13.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350001,
+      "method": "B6_entropy",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350002,
+      "method": "P4_THINK",
+      "total_reward": -11.0,
+      "simulations": 60,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350002,
+      "method": "B5_KG",
+      "total_reward": 11.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350002,
+      "method": "B6_entropy",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350003,
+      "method": "P4_THINK",
+      "total_reward": 3.5,
+      "simulations": 90,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350003,
+      "method": "B5_KG",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350003,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350004,
+      "method": "P4_THINK",
+      "total_reward": 5.0,
+      "simulations": 118,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350004,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350004,
+      "method": "B6_entropy",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350005,
+      "method": "P4_THINK",
+      "total_reward": -4.0,
+      "simulations": 64,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350005,
+      "method": "B5_KG",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "random_legal",
+      "seed": 350005,
+      "method": "B6_entropy",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360000,
+      "method": "P4_THINK",
+      "total_reward": 5.0,
+      "simulations": 130,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360000,
+      "method": "B5_KG",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360000,
+      "method": "B6_entropy",
+      "total_reward": -4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360001,
+      "method": "P4_THINK",
+      "total_reward": -3.0,
+      "simulations": 50,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360001,
+      "method": "B5_KG",
+      "total_reward": -9.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360001,
+      "method": "B6_entropy",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360002,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 68,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360002,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360002,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360003,
+      "method": "P4_THINK",
+      "total_reward": -4.0,
+      "simulations": 50,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360003,
+      "method": "B5_KG",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360003,
+      "method": "B6_entropy",
+      "total_reward": -3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360004,
+      "method": "P4_THINK",
+      "total_reward": 1.0,
+      "simulations": 94,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360004,
+      "method": "B5_KG",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360004,
+      "method": "B6_entropy",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360005,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 76,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360005,
+      "method": "B5_KG",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "pattern_non_markov",
+      "seed": 360005,
+      "method": "B6_entropy",
+      "total_reward": -4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370000,
+      "method": "P4_THINK",
+      "total_reward": 2.0,
+      "simulations": 48,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370000,
+      "method": "B5_KG",
+      "total_reward": 9.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370000,
+      "method": "B6_entropy",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370001,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 64,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370001,
+      "method": "B5_KG",
+      "total_reward": -4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370001,
+      "method": "B6_entropy",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370002,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 66,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370002,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370002,
+      "method": "B6_entropy",
+      "total_reward": 10.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370003,
+      "method": "P4_THINK",
+      "total_reward": 8.0,
+      "simulations": 70,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370003,
+      "method": "B5_KG",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370003,
+      "method": "B6_entropy",
+      "total_reward": -4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370004,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 56,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370004,
+      "method": "B5_KG",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370004,
+      "method": "B6_entropy",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370005,
+      "method": "P4_THINK",
+      "total_reward": 9.0,
+      "simulations": 86,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370005,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "cycle_non_markov",
+      "seed": 370005,
+      "method": "B6_entropy",
+      "total_reward": 9.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380000,
+      "method": "P4_THINK",
+      "total_reward": 11.0,
+      "simulations": 52,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380000,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380000,
+      "method": "B6_entropy",
+      "total_reward": 9.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380001,
+      "method": "P4_THINK",
+      "total_reward": 8.0,
+      "simulations": 58,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380001,
+      "method": "B5_KG",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380001,
+      "method": "B6_entropy",
+      "total_reward": 13.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380002,
+      "method": "P4_THINK",
+      "total_reward": -3.5,
+      "simulations": 88,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380002,
+      "method": "B5_KG",
+      "total_reward": 8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380002,
+      "method": "B6_entropy",
+      "total_reward": 9.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380003,
+      "method": "P4_THINK",
+      "total_reward": -1.5,
+      "simulations": 64,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380003,
+      "method": "B5_KG",
+      "total_reward": -3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380003,
+      "method": "B6_entropy",
+      "total_reward": -0.5,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380004,
+      "method": "P4_THINK",
+      "total_reward": -5.0,
+      "simulations": 96,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380004,
+      "method": "B5_KG",
+      "total_reward": -2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380004,
+      "method": "B6_entropy",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380005,
+      "method": "P4_THINK",
+      "total_reward": -2.0,
+      "simulations": 96,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380005,
+      "method": "B5_KG",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_counter",
+      "seed": 380005,
+      "method": "B6_entropy",
+      "total_reward": 10.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390000,
+      "method": "P4_THINK",
+      "total_reward": 6.0,
+      "simulations": 56,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390000,
+      "method": "B5_KG",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390000,
+      "method": "B6_entropy",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390001,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 48,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390001,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390001,
+      "method": "B6_entropy",
+      "total_reward": -3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390002,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 68,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390002,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390002,
+      "method": "B6_entropy",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390003,
+      "method": "P4_THINK",
+      "total_reward": -4.0,
+      "simulations": 94,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390003,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390003,
+      "method": "B6_entropy",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390004,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 48,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390004,
+      "method": "B5_KG",
+      "total_reward": -6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390004,
+      "method": "B6_entropy",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390005,
+      "method": "P4_THINK",
+      "total_reward": 4.0,
+      "simulations": 62,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390005,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "reactive_mirror",
+      "seed": 390005,
+      "method": "B6_entropy",
+      "total_reward": 9.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400000,
+      "method": "P4_THINK",
+      "total_reward": 5.0,
+      "simulations": 90,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400000,
+      "method": "B5_KG",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400000,
+      "method": "B6_entropy",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400001,
+      "method": "P4_THINK",
+      "total_reward": 2.0,
+      "simulations": 78,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400001,
+      "method": "B5_KG",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400001,
+      "method": "B6_entropy",
+      "total_reward": 6.5,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400002,
+      "method": "P4_THINK",
+      "total_reward": 4.0,
+      "simulations": 62,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400002,
+      "method": "B5_KG",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400002,
+      "method": "B6_entropy",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400003,
+      "method": "P4_THINK",
+      "total_reward": 1.0,
+      "simulations": 114,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400003,
+      "method": "B5_KG",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400003,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400004,
+      "method": "P4_THINK",
+      "total_reward": 0.5,
+      "simulations": 52,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400004,
+      "method": "B5_KG",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400004,
+      "method": "B6_entropy",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400005,
+      "method": "P4_THINK",
+      "total_reward": 9.0,
+      "simulations": 66,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400005,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_aggressive_to_evasive",
+      "seed": 400005,
+      "method": "B6_entropy",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410000,
+      "method": "P4_THINK",
+      "total_reward": 1.0,
+      "simulations": 80,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410000,
+      "method": "B5_KG",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410000,
+      "method": "B6_entropy",
+      "total_reward": -2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410001,
+      "method": "P4_THINK",
+      "total_reward": -1.0,
+      "simulations": 134,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410001,
+      "method": "B5_KG",
+      "total_reward": 1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410001,
+      "method": "B6_entropy",
+      "total_reward": 12.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410002,
+      "method": "P4_THINK",
+      "total_reward": 2.5,
+      "simulations": 56,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410002,
+      "method": "B5_KG",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410002,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410003,
+      "method": "P4_THINK",
+      "total_reward": 2.0,
+      "simulations": 62,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410003,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410003,
+      "method": "B6_entropy",
+      "total_reward": 2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410004,
+      "method": "P4_THINK",
+      "total_reward": 5.0,
+      "simulations": 88,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410004,
+      "method": "B5_KG",
+      "total_reward": 7.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410004,
+      "method": "B6_entropy",
+      "total_reward": -3.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410005,
+      "method": "P4_THINK",
+      "total_reward": 6.0,
+      "simulations": 68,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410005,
+      "method": "B5_KG",
+      "total_reward": 4.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "shift_defensive_to_aggressive",
+      "seed": 410005,
+      "method": "B6_entropy",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420000,
+      "method": "P4_THINK",
+      "total_reward": 3.0,
+      "simulations": 62,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420000,
+      "method": "B5_KG",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420000,
+      "method": "B6_entropy",
+      "total_reward": -8.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420001,
+      "method": "P4_THINK",
+      "total_reward": 6.0,
+      "simulations": 54,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420001,
+      "method": "B5_KG",
+      "total_reward": 0.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420001,
+      "method": "B6_entropy",
+      "total_reward": 13.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420002,
+      "method": "P4_THINK",
+      "total_reward": 8.0,
+      "simulations": 116,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420002,
+      "method": "B5_KG",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420002,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420003,
+      "method": "P4_THINK",
+      "total_reward": 12.0,
+      "simulations": 46,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420003,
+      "method": "B5_KG",
+      "total_reward": 5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420003,
+      "method": "B6_entropy",
+      "total_reward": 6.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420004,
+      "method": "P4_THINK",
+      "total_reward": -3.0,
+      "simulations": 56,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420004,
+      "method": "B5_KG",
+      "total_reward": -5.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420004,
+      "method": "B6_entropy",
+      "total_reward": -1.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420005,
+      "method": "P4_THINK",
+      "total_reward": 0.0,
+      "simulations": 84,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420005,
+      "method": "B5_KG",
+      "total_reward": -2.0,
+      "simulations": 288,
+      "decisions": 6
+    },
+    {
+      "policy": "heldout_unseen",
+      "seed": 420005,
+      "method": "B6_entropy",
+      "total_reward": 3.0,
+      "simulations": 288,
+      "decisions": 6
+    }
+  ],
+  "interpretation": "Performance comparisons are pilot diagnostics; do not use as test-set evidence or claim superiority without uncertainty analysis and frozen protocol."
+}

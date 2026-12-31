@@ -1,0 +1,205 @@
+{
+  "version": "v6.58",
+  "date": "2026-12-03",
+  "classification": "internal evidence-navigation and reproducibility package; not independent review; not preregistration; no gate promotion",
+  "red_team_findings": [
+    {
+      "id": "RT-01",
+      "severity": "Critical",
+      "finding": "Bootstrap copies of one source world can leak across folds if copies are independently assigned.",
+      "required_safeguard": "All copies retain the original source_world_id and are assigned to one fold/cluster.",
+      "implementation_evidence": [
+        "src/aether_v6/study_protocol_v652.py",
+        "src/aether_v6/nested_grouped_cv_v654.py",
+        "tests/test_study_protocol_v652.py",
+        "tests/test_nested_grouped_cv_v654.py"
+      ],
+      "current_disposition": "PARTIALLY MITIGATED: grouped source-world bootstrap/fold primitives and nested grouped-CV exist; full end-to-end uncertainty procedure on actual AETHER analysis rows remains unverified.",
+      "remaining_evidence": "Independent review; full-pipeline cluster bootstrap integration and validated episode-pair propagation on retained raw data.",
+      "gate_dependency": "G0,G5,G6"
+    },
+    {
+      "id": "RT-02",
+      "severity": "Critical",
+      "finding": "v6.49 did not retain episode-level paired rewards/covariance.",
+      "required_safeguard": "Persist episode outcomes with immutable episode IDs and common-random-number stream provenance; resample paired episode IDs jointly.",
+      "implementation_evidence": [
+        "src/aether_v6/raw_episode_capture_v656.py",
+        "tests/test_raw_episode_capture_v656.py",
+        "docs/AETHER_v6_56_Raw_Data_Recovery_Audit_and_Collection_Proposal.md",
+        "src/aether_v6/study_protocol_v652.py"
+      ],
+      "current_disposition": "CAPTURE INFRASTRUCTURE IMPLEMENTED; HISTORICAL v6.49 OUTCOMES UNRECOVERED. v6.48 oracle-action outcomes are not substitutes.",
+      "remaining_evidence": "Authorized disjoint development collection with episode-level records; independent verification of stream pairing and hashes.",
+      "gate_dependency": "G0,G5,G6"
+    },
+    {
+      "id": "RT-03",
+      "severity": "High",
+      "finding": "Separate versus pooled context model structure was under-specified.",
+      "required_safeguard": "Predeclare primary model and sensitivity model before collection; no outcome-driven selection.",
+      "implementation_evidence": [
+        "docs/review/AETHER_v6_57_Statistical_Design_Decision_Memo.md",
+        "docs/review/AETHER_v6_57_Reviewer_Decision_Register.json",
+        "src/aether_v6/v649_analysis_schema_v655.py",
+        "tests/test_v649_analysis_schema_v655.py"
+      ],
+      "current_disposition": "REVIEW CANDIDATE ONLY: separate context models proposed as primary; pooled interaction model as sensitivity. No reviewer acceptance.",
+      "remaining_evidence": "Qualified independent reviewer decision and signed rationale; any required design amendment.",
+      "gate_dependency": "G0,G6"
+    },
+    {
+      "id": "RT-04",
+      "severity": "High",
+      "finding": "Eight-search disagreement acquisition cost lacks a concrete equal-resource comparator for operational claims.",
+      "required_safeguard": "Either narrow claim to conditional prediction and disclose full acquisition cost, or predefine matched-budget intervention comparator and objective.",
+      "implementation_evidence": [
+        "docs/review/AETHER_v6_57_Statistical_Design_Decision_Memo.md",
+        "src/aether_v6/study_protocol_v652.py",
+        "tests/test_study_protocol_v652.py"
+      ],
+      "current_disposition": "PRIMARY PREDICTIVE CLAIM NARROWED; OPERATIONAL SUPERIORITY NOT CLAIMED. Operational comparator remains undefined.",
+      "remaining_evidence": "If operational claim retained: concrete comparator, randomized intervention, matched initial information, compute, hardware, concurrency, deadlines and tuning budget; otherwise remove operational claim.",
+      "gate_dependency": "G0,G4,G5,G6"
+    },
+    {
+      "id": "RT-05",
+      "severity": "High",
+      "finding": "Run-level Monte Carlo precision cannot be transferred to leaf-level episode outcomes.",
+      "required_safeguard": "Disjoint development pilot, conservative variance bounds, fixed episode count by stratum, paired-contrast precision check.",
+      "implementation_evidence": [
+        "docs/review/AETHER_v6_57_Statistical_Design_Decision_Memo.md",
+        "docs/AETHER_v6_56_Raw_Data_Recovery_Audit_and_Collection_Proposal.md",
+        "src/aether_v6/raw_episode_capture_v656.py"
+      ],
+      "current_disposition": "RULE PROPOSED ONLY. 5% relative MCSE is provisional; numerical N not set; no pilot authorized or performed.",
+      "remaining_evidence": "Independent reviewer approves/revises target; authorize separate development pilot; estimate conservative U_sigma and S_run,L per stratum; freeze fixed N before analysis collection.",
+      "gate_dependency": "G0,G5,G6"
+    },
+    {
+      "id": "RT-06",
+      "severity": "High",
+      "finding": "Macro estimand and 48 context-cell estimates require inferential hierarchy and multiplicity control.",
+      "required_safeguard": "One primary estimand/procedure; predeclared secondary family or descriptive-only designation; justified target weights and practical-effect threshold.",
+      "implementation_evidence": [
+        "docs/review/AETHER_v6_57_Statistical_Design_Decision_Memo.md",
+        "docs/review/AETHER_v6_57_Reviewer_Decision_Register.json"
+      ],
+      "current_disposition": "BENCHMARK-STANDARDIZED MACRO ESTIMAND PROPOSED; equal weights describe fixed benchmark grid, not deployment prevalence. Threshold and inference choices remain open.",
+      "remaining_evidence": "Reviewer decision on estimand, practical threshold, interval/test, bootstrap hierarchy, and secondary family; freeze before data collection.",
+      "gate_dependency": "G0,G5,G6"
+    },
+    {
+      "id": "RT-07",
+      "severity": "High",
+      "finding": "Fold refitting, duplicate-cluster handling, model selection and deterministic assignment need exact rules.",
+      "required_safeguard": "Grouped source-world outer/inner folds; training-only preprocessing; nested selection; deterministic manifest and provenance audit.",
+      "implementation_evidence": [
+        "src/aether_v6/study_protocol_v652.py",
+        "src/aether_v6/nested_grouped_cv_v654.py",
+        "src/aether_v6/v649_analysis_schema_v655.py",
+        "tests/test_study_protocol_v652.py",
+        "tests/test_nested_grouped_cv_v654.py",
+        "tests/test_v649_analysis_schema_v655.py"
+      ],
+      "current_disposition": "PRIMITIVES AND SYNTHETIC TESTS IMPLEMENTED. Adapter targets exact v6.49 row schema but historical row-level data are absent; full pipeline not exercised on actual study data.",
+      "remaining_evidence": "Actual approved development dataset integration; audit that all preprocessing is inside pipeline; full-pipeline uncertainty resampling; run full integrated test suite.",
+      "gate_dependency": "G0,G5,G6"
+    },
+    {
+      "id": "RT-08",
+      "severity": "Critical",
+      "finding": "Predictive association cannot establish intervention benefit or causal/operational improvement.",
+      "required_safeguard": "Keep claims predictive, or run a separately preregistered randomized matched-resource intervention.",
+      "implementation_evidence": [
+        "docs/review/AETHER_v6_57_Statistical_Design_Decision_Memo.md",
+        "docs/AETHER_v6_51_Review_Readiness_and_Red_Team_Audit.md",
+        "prereg/prereg_v6_draft.md"
+      ],
+      "current_disposition": "CAUSAL/OPERATIONAL CLAIM EXCLUDED FROM PREDICTIVE STUDY. No intervention study specified or run.",
+      "remaining_evidence": "If such claim is pursued, specify treatment, assignment unit, comparator, estimand, interference assumptions, resource matching and analysis before intervention.",
+      "gate_dependency": "G0,G4,G5,G6"
+    }
+  ],
+  "gates": [
+    {
+      "gate": "G0",
+      "status": "OPEN",
+      "meaning": "Independent expert review of regret decomposition/oracle information structure and design.",
+      "evidence": [
+        "docs/Regret_Decomposition_v6.md",
+        "docs/review/AETHER_v6_51_Independent_Review_Packet.md",
+        "docs/review/AETHER_v6_57_Statistical_Design_Decision_Memo.md"
+      ],
+      "closure_requirements": "Qualified independent reviewer identity/expertise/conflicts; signed version/hash-specific decisions; blocking comments resolved and independently checked."
+    },
+    {
+      "gate": "G1",
+      "status": "NOT PASSED",
+      "meaning": "Genuine full simulation planner must beat posterior-mean greedy and separately implemented depth-d expectimax by preregistered practical margin.",
+      "evidence": [
+        "Master_Plan_v6.md",
+        "docs/BAMCP_Fidelity_Audit_v6_1.md"
+      ],
+      "closure_requirements": "Correct canonical baselines, preregistered development criterion, paired root-cluster evidence meeting unchanged practical margin; no margin relaxation."
+    },
+    {
+      "gate": "G2",
+      "status": "OPEN / INCOMPLETE",
+      "meaning": "EVPI and R_comp estimator calibration against exact Bayes-adaptive DP and bounded reference error.",
+      "evidence": [
+        "Master_Plan_v6.md",
+        "docs/Regret_Decomposition_v6.md",
+        "src/aether_v6/estimators.py",
+        "tests/test_estimators.py"
+      ],
+      "closure_requirements": "Exact small-instance calibration grid; error-versus-budget curves; reference error bounds and independent cross-check."
+    },
+    {
+      "gate": "G3",
+      "status": "OPEN / NOT DEMONSTRATED",
+      "meaning": "Oracle shared allocation headroom over equal split.",
+      "evidence": [
+        "Master_Plan_v6.md",
+        "src/aether_v6/allocator.py",
+        "tests/test_allocator.py"
+      ],
+      "closure_requirements": "Valid oracle diagnostic and equal-split comparison on preregistered development task with uncertainty and practical headroom criterion."
+    },
+    {
+      "gate": "G4",
+      "status": "OPEN / NOT PASSED",
+      "meaning": "Canonical baseline fidelity and equal tuning-effort audit.",
+      "evidence": [
+        "Master_Plan_v6.md",
+        "prereg/prereg_v6_draft.md",
+        "docs/BMPS_Paper_Protocol_Audit_v6_16.md",
+        "docs/IDS_VIDS_Fidelity_Audit_v6_7.md",
+        "docs/BAMCP_Fidelity_Audit_v6_1.md"
+      ],
+      "closure_requirements": "Role-specific applicability matrix; source/paper-version fidelity audit; canonical toy validation; equal tuning budget; UCT baseline in required Sezener-Dayan setting; document exclusions."
+    },
+    {
+      "gate": "G5",
+      "status": "OPEN / INCOMPLETE",
+      "meaning": "Power/precision and end-to-end runtime feasibility; parent-enforced deadline on pinned hardware.",
+      "evidence": [
+        "Master_Plan_v6.md",
+        "docs/AETHER_v6_56_Raw_Data_Recovery_Audit_and_Collection_Proposal.md",
+        "docs/Test_Runtime_Audit_v6_13.md",
+        "src/aether_v6/deadline.py"
+      ],
+      "closure_requirements": "Approved fixed-N precision design; full cost accounting; pinned hardware; parent supervisor timeout tests; full integrated tests and feasible runtime/power evidence."
+    },
+    {
+      "gate": "G6",
+      "status": "NOT FROZEN",
+      "meaning": "Hash-bound preregistration, source, configs and disjoint confirmatory seed manifest before any confirmatory run.",
+      "evidence": [
+        "prereg/prereg_v6_draft.md",
+        "Master_Plan_v6.md"
+      ],
+      "closure_requirements": "All dependent gates pass; reviewer-approved protocol; code/config/dependency hashes; disjoint seed manifest; freeze record before any confirmatory execution."
+    }
+  ]
+}

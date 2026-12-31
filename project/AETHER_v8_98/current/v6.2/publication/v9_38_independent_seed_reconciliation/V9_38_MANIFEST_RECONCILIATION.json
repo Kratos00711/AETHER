@@ -1,0 +1,30 @@
+{
+  "classification": "STATIC_MANIFEST_RECONCILIATION_NOT_GLOBAL_STREAM_DISJOINTNESS_PROOF",
+  "independent_current_archive_rescan": {
+    "broad_seed_occurrences": 119307,
+    "broad_seed_unique_values": 51541,
+    "json_parse_errors": 1,
+    "parent_like_json_files": 2093,
+    "v9_17_confirmatory_collisions": 0
+  },
+  "interpretation": "The exact v9.17 parent snapshot and archive_seed_values.json are not present in this workspace. The current archive is a later superset and does not reproduce the exact 2047-file scan. Numeric root-value disjointness among the listed manifests is reproduced from the embedded manifest lists; this does not prove RNG stream disjointness, historical completeness, or execution-level non-reuse.",
+  "manifest_sizes": {
+    "v4_confirmatory_plan_unused": 395,
+    "v4_development": 1412,
+    "v9_17_confirmatory": 206,
+    "v9_17_pilot": 100
+  },
+  "pairwise_numeric_seed_overlaps": {
+    "v4_confirmatory_plan_unused__vs__v4_development": 0,
+    "v4_confirmatory_plan_unused__vs__v9_17_confirmatory": 0,
+    "v4_confirmatory_plan_unused__vs__v9_17_pilot": 0,
+    "v4_development__vs__v9_17_confirmatory": 0,
+    "v4_development__vs__v9_17_pilot": 0,
+    "v9_17_confirmatory__vs__v9_17_pilot": 0
+  },
+  "schema": "aether.v9.38.manifest_reconciliation.v1",
+  "v9_17_claimed_parent_scan": {
+    "json_files": 2047,
+    "seed_integer_values": 51531
+  }
+}

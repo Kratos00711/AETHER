@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+import argparse,json
+from pathlib import Path
+from aether_v6.bayes_rl_bbrl_evidence_ledger_v804 import build_ledger,verify_ledger
+p=argparse.ArgumentParser(); p.add_argument("manifest",type=Path); p.add_argument("records",type=Path); p.add_argument("output",type=Path); p.add_argument("--provenance",choices=["fixture","development","source_audit","native_smoke","confirmatory"],default="fixture"); p.add_argument("--source-commit"); p.add_argument("--binary-sha256"); p.add_argument("--protocol-request",type=Path); p.add_argument("--paired-summary",type=Path); p.add_argument("--attestation",type=Path); a=p.parse_args()
+x=build_ledger(run_manifest=json.loads(a.manifest.read_text()),protocol_request=json.loads(a.protocol_request.read_text()) if a.protocol_request else None,semantic_records=json.loads(a.records.read_text()),paired_summary=json.loads(a.paired_summary.read_text()) if a.paired_summary else None,provenance_class=a.provenance,source_commit=a.source_commit,native_binary_sha256=a.binary_sha256,execution_attestation=json.loads(a.attestation.read_text()) if a.attestation else None); verify_ledger(x); a.output.write_text(json.dumps(x,indent=2,sort_keys=True)+"\n"); print(json.dumps({"ledger_sha256":x["ledger_sha256"],"provenance":x["provenance_class"]}))

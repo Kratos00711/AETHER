@@ -1,0 +1,29 @@
+{
+  "schema": "aether.bbrl.estimator_protocol.v818",
+  "source": "https://doi.org/10.1371/journal.pone.0157088",
+  "source_section": "3.2",
+  "steps": [
+    "train agent offline on prior distribution",
+    "sample N MDPs from test distribution",
+    "sample one trajectory per MDP",
+    "truncate each trajectory after T steps",
+    "compute empirical average across the N MDP-level returns"
+  ],
+  "n_mdps": 10,
+  "trajectories_per_mdp": 1,
+  "horizon": 100,
+  "discount_factor": 0.95,
+  "trajectory_return": "G_T = sum_{t=0}^{T-1} gamma^t r_t",
+  "empirical_mean": "R_hat = (1/N) * sum_i G_T^(i)",
+  "tail_bound_note": "For |r_t| <= R_abs and 0 <= gamma < 1, the omitted infinite tail is bounded by R_abs * gamma^T / (1-gamma); this is a conservative mathematical bound, not a claim that the paper's OCR-rendered equation was recovered.",
+  "conservative_tail_bound": 0.11841058440667984,
+  "epsilon_target": 0.01,
+  "paper_uses_epsilon": 0.01,
+  "confidence_reporting": "paper reports empirical mean and standard deviation and a 95% confidence interval; exact displayed equation should be checked against typeset PDF before implementation of inferential reporting",
+  "selection_test": "paired sampled Z-test at 95% confidence, detailed in supporting information S3",
+  "scope_limits": [
+    "one trajectory per MDP does not estimate within-MDP trajectory variance",
+    "N must be interpreted as number of sampled MDPs",
+    "do not replace paired test with independent unpaired test without justification"
+  ]
+}

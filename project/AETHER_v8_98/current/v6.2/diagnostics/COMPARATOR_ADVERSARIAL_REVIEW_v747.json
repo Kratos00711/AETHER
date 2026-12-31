@@ -1,0 +1,94 @@
+{
+  "confirmatory_data_used": false,
+  "confirmatory_experiments_run": false,
+  "external_reviewer": "not obtained; no claim of external independent review",
+  "findings": [
+    {
+      "method": "KG",
+      "residual": "does not validate correlated-normal KG or multi-step finite-horizon optimality",
+      "scope": "independent Beta-Bernoulli arms; one observation; terminal best posterior mean",
+      "toy_validation": "exact one-step predictive enumeration matches independent formula to floating-point tolerance"
+    },
+    {
+      "method": "IDS",
+      "residual": "MC estimator uncertainty and high-dimensional scaling remain; not a general Bayesian model validation",
+      "scope": "independent Beta-Bernoulli arms; posterior expected-regret and mutual-information statistics",
+      "toy_validation": "deterministic logit-line quadrature agrees with independently seeded Monte Carlo statistics on two-arm toy states; normalization and nonnegative information checks across a small parameter grid"
+    },
+    {
+      "method": "BMPS exact metalevel DP",
+      "residual": "does not validate the learned feature-linear BMPS policy or paper-wide domain generality",
+      "scope": "independent Beta-Bernoulli arms; finite computation horizon; terminal best posterior mean minus per-computation cost",
+      "toy_validation": "production DP value agrees with separate brute-force Bellman recursion on a small two-arm state and parameter grid"
+    },
+    {
+      "method": "Dynamic VOC",
+      "residual": "nested dynamic VOC remains a restricted Gaussian-tree estimator; no general computation graph validation",
+      "scope": "independent Gaussian leaves; one noisy computation; static two-leaf root",
+      "toy_validation": "Gaussian expected-maximum identity and static two-leaf VOC agree with independent quadrature reference"
+    },
+    {
+      "method": "BAMCP",
+      "residual": "structural invariant tests are not an independent exact planner oracle or full BAMCP reproduction",
+      "scope": "finite Beta-Bernoulli Arena; static latent parameter; root-sampled model per simulation",
+      "toy_validation": "root visit count equals requested simulation budget; tree expands; depth respects finite horizon"
+    }
+  ],
+  "g4_implication": "G4 remains OPEN / NOT PASSED; toy validation is necessary but insufficient for canonical baseline eligibility",
+  "overall": "restricted toy validation supports selected mathematical components; does not establish universal canonical fidelity or comparator parity",
+  "review_id": "v7.47",
+  "review_type": "independent mathematical toy references plus adversarial internal source-to-code second pass",
+  "schema": "aether.comparator-adversarial-review.v1",
+  "source_files": [
+    {
+      "bytes": 7522,
+      "path": "src/aether_v6/bandit_baselines.py",
+      "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+    },
+    {
+      "bytes": 5085,
+      "path": "src/aether_v6/ids_quadrature.py",
+      "sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b"
+    },
+    {
+      "bytes": 21049,
+      "path": "src/aether_v6/bmps.py",
+      "sha256": "b121b286cb31cbde2533886cd409eb7ece021254660b8316f7d804331b5fc0ec"
+    },
+    {
+      "bytes": 12252,
+      "path": "src/aether_v6/voc.py",
+      "sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243"
+    },
+    {
+      "bytes": 5985,
+      "path": "src/aether_v6/voc_reference.py",
+      "sha256": "6f33fdf1770c18db7ce806d22a27338f3e57624798673960becf3e859e2a28e2"
+    },
+    {
+      "bytes": 6520,
+      "path": "src/aether_v6/bamcp.py",
+      "sha256": "da7a2447e5beac41e3be8194cd1f284f1d4aebbefa8cb31ca29b7f1120dcd91d"
+    },
+    {
+      "bytes": 12116,
+      "path": "src/aether_v6/arena.py",
+      "sha256": "13e1ff85473288c1aa8d5387b13cb4d476be4080828c606dd6193972fc05d690"
+    },
+    {
+      "bytes": 3534,
+      "path": "src/aether_v6/comparator_toy_validation_v744.py",
+      "sha256": "086d9eca13e5da91c8b8711b6325fbccd1beff143d42d1e4d3429bd04b6c7f9c"
+    },
+    {
+      "bytes": 2536,
+      "path": "tests/test_comparator_toy_validation_v744.py",
+      "sha256": "337033384920ae28acfce5f084e289b69a02944bdbaf95ebf2aff1ee222ff7dc"
+    },
+    {
+      "bytes": 1331,
+      "path": "tests/test_comparator_property_checks_v745.py",
+      "sha256": "0103c9088b930497aabbcda2c99aaad616395b9d855c95555db2c47cec4777bd"
+    }
+  ]
+}

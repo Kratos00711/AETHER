@@ -1,0 +1,37 @@
+
+                              Command-line manual
+
+NAME
+     BBRL-zlib -- A simple compression/decompression program based on zlib (by Castronovo Michael)
+
+
+
+USAGE OVERVIEW
+     --help
+     
+     --compress               (-z)
+          --compression_level (-cl) [possible values: Z_NO_COMPRESSION, Z_BEST_COMPRESSION, Z_BEST_SPEED, Z_DEFAULT_COMPRESSION]
+          "input file"
+     
+     --decompress             (-d)
+          "output file".zz
+
+
+
+USAGE EXAMPLES
+     --- Compress ---
+          
+          ./BBRL-zlib --compress --compression_level "compression level" "file to compress"
+          
+                         or
+          
+          ./BBRL-zlib -z  -cl "compression level" "file to compress"
+
+
+     --- Decompress ---
+          
+          ./BBRL-zlib --decompress "file to decompress"
+     
+                         or
+     
+          ./BBRL-zlib -d "file to decompress"

@@ -1,0 +1,123 @@
+{
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "seed": 20261127,
+  "evpi_reference_samples": 200000,
+  "evpi_repeated_100_runs_n2048": {
+    "plugin": {
+      "mean": 0.0,
+      "bias_vs_numerical_reference": -0.3487250535545682,
+      "rmse_vs_numerical_reference": 0.3487250535545682,
+      "standard_deviation": 0.0
+    },
+    "nested_mc": {
+      "mean": 0.3494276805264669,
+      "bias_vs_numerical_reference": 0.0007026269718987121,
+      "rmse_vs_numerical_reference": 0.005993726706906397,
+      "standard_deviation": 0.00598238788642797
+    },
+    "split_sample": {
+      "mean": 0.3494276805264669,
+      "bias_vs_numerical_reference": 0.0007026269718987121,
+      "rmse_vs_numerical_reference": 0.005993726706906397,
+      "standard_deviation": 0.00598238788642797
+    }
+  },
+  "evpi": {
+    "plugin": 0.0,
+    "nested_mc_reference": 0.3487250535545682,
+    "two_half_replication": 0.3487250535545682,
+    "posterior_mean_q": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "reference_is_analytic": false
+  },
+  "computational_regret_config": {
+    "prior": [
+      1.1,
+      1.0,
+      1.0
+    ],
+    "payoff": [
+      [
+        0.0,
+        -1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        -1.0,
+        1.0,
+        0.0
+      ]
+    ]
+  },
+  "rollout_grid": [
+    {
+      "posterior_models": 256,
+      "rollouts_per_model": 8,
+      "independent_repeats": 30,
+      "mean_computational_regret": 0.011827956989247322,
+      "std_computational_regret": 0.01983702902768963,
+      "selection_error_rate": 0.3,
+      "mean_absolute_posterior_predictive_q_error": 0.02396043346774194,
+      "mean_off_diagonal_action_covariance": -0.10407831101190473
+    },
+    {
+      "posterior_models": 256,
+      "rollouts_per_model": 32,
+      "independent_repeats": 30,
+      "mean_computational_regret": 0.008602150537634416,
+      "std_computational_regret": 0.016800982572973813,
+      "selection_error_rate": 0.23333333333333334,
+      "mean_absolute_posterior_predictive_q_error": 0.021516270791330647,
+      "mean_off_diagonal_action_covariance": -0.10352546938004033
+    },
+    {
+      "posterior_models": 256,
+      "rollouts_per_model": 128,
+      "independent_repeats": 30,
+      "mean_computational_regret": 0.00537634408602151,
+      "std_computational_regret": 0.012227387799659739,
+      "selection_error_rate": 0.16666666666666666,
+      "mean_absolute_posterior_predictive_q_error": 0.019129074260752683,
+      "mean_off_diagonal_action_covariance": -0.10332866144722633
+    },
+    {
+      "posterior_models": 1024,
+      "rollouts_per_model": 8,
+      "independent_repeats": 30,
+      "mean_computational_regret": 0.001075268817204302,
+      "std_computational_regret": 0.005889489865646954,
+      "selection_error_rate": 0.03333333333333333,
+      "mean_absolute_posterior_predictive_q_error": 0.011688910590277777,
+      "mean_off_diagonal_action_covariance": -0.1024109855530754
+    },
+    {
+      "posterior_models": 1024,
+      "rollouts_per_model": 32,
+      "independent_repeats": 30,
+      "mean_computational_regret": 0.002150537634408604,
+      "std_computational_regret": 0.0081841332807246,
+      "selection_error_rate": 0.06666666666666667,
+      "mean_absolute_posterior_predictive_q_error": 0.010963675112707212,
+      "mean_off_diagonal_action_covariance": -0.10373773609010979
+    },
+    {
+      "posterior_models": 1024,
+      "rollouts_per_model": 128,
+      "independent_repeats": 30,
+      "mean_computational_regret": 0.001075268817204302,
+      "std_computational_regret": 0.005889489865646954,
+      "selection_error_rate": 0.03333333333333333,
+      "mean_absolute_posterior_predictive_q_error": 0.010476110314810145,
+      "mean_off_diagonal_action_covariance": -0.10274388137243345
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "interpretive_boundary": "Neither statistical reconstruction is asserted to reproduce the original C++ exporter until native source and S3 are inspected",
+  "paper": "Castronovo et al. (2016), Benchmarking for Bayesian Reinforcement Learning",
+  "schema": "aether.bbrl.protocol_audit.v827",
+  "section_3_1_interval": {
+    "conventional_comparison": "mean +/- z*s/sqrt(N)",
+    "five_observation_fixture": {
+      "normal_half_width": 1.3859038243496775,
+      "paper_half_width": 0.6324555320336759,
+      "ratio": 2.1913063514414532
+    },
+    "paper_formula": "mean +/- 2*sigma/N",
+    "source_interpretation": "ambiguity retained; no silent correction"
+  },
+  "section_3_2_paired_test": {
+    "implementation_modes": [
+      "conventional_sample_sd",
+      "paper_literal_mean_square_as_sigma"
+    ],
+    "one_sided": true,
+    "same_MDP_pairing": true,
+    "smoke_fixture_z": 3.162277660168379,
+    "source_formula_ambiguity": "Appendix C's displayed dispersion expression is a mean squared deviation, while prose labels it standard deviation"
+  },
+  "source_gates_unchanged": true
+}

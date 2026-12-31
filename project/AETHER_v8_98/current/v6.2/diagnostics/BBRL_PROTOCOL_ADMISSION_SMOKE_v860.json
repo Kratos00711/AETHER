@@ -1,0 +1,24 @@
+{
+  "admission": "PROTOCOL_DECLARED_NOT_SOURCE_CONFORMANT",
+  "errors": [],
+  "interpretation": "This audit checks protocol declarations only. It does not establish source acquisition, native build, native parity, or experimental gate passage.",
+  "manifest_sha256": "06145fcf88333fbc5c949874fab881bdb21653c9b67d8d6e36b3024523cf6ec8",
+  "paper_facts": {
+    "computation_budget_given_to_agents": false,
+    "distribution_detail_supplement": "10.1371/journal.pone.0157088.s002",
+    "evaluation_unit": "sampled_mdp",
+    "offline_time_recorded": true,
+    "online_time_recorded_per_trajectory": true,
+    "paired_test_supplement": "10.1371/journal.pone.0157088.s003",
+    "parameterization": "reasonable_parameter_values_and_all_combinations",
+    "selection": "best_average_performance_agent_within_constraints_then_paired_sampled_z_test",
+    "simulations_per_mdp_in_documented_cli": 1,
+    "test_distribution_sample_size": "N MDPs",
+    "time_comparison": "retrospective_frontier_under_offline_and_online_time_bounds"
+  },
+  "schema": "aether.bbrl.paper_protocol_audit.v851_v860",
+  "warnings": [
+    "Native source revision/archive is unresolved; no native conformance claim is admissible.",
+    "Exact S2/S3 supplement bytes are not verified; distribution and paired-test details remain source-incomplete."
+  ]
+}

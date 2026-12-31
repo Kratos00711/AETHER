@@ -1,0 +1,40 @@
+{
+  "version": "v6.72",
+  "base": "v6.71 adversarial resource-contract audit",
+  "record_fields": {
+    "native_work_unit": "Non-empty semantic label paired with native_work_count.",
+    "native_work_count": "Non-negative integer in the method's declared native unit."
+  },
+  "known_adapter_units": {
+    "voc_static": {"unit": "voc_leaf_computations", "count_field": "inference_actions"},
+    "voc_dynamic": {"unit": "voc_leaf_computations", "count_field": "inference_actions"},
+    "bamcp_root_sampled_uct": {"unit": "bamcp_root_simulations", "count_field": "search_simulations"},
+    "finite_horizon_uct": {"unit": "finite_horizon_uct_simulations", "count_field": "search_simulations"}
+  },
+  "budget_modes": {
+    "equal_wallclock": "Requires shared end_to_end_wall_seconds cap; heterogeneous native units allowed and reported separately.",
+    "equal_simulation": "Requires native_work_count cap and identical declared native_work_unit across methods.",
+    "joint_cap": "Requires both wall-clock and native-work caps plus identical declared native_work_unit."
+  },
+  "prohibitions": [
+    "Do not relabel VOC leaf computations as BAMCP or UCT simulations.",
+    "Do not require one native counter field across heterogeneous native units.",
+    "Do not interpret eligibility as scientific equivalence or canonical fidelity."
+  ],
+  "validation": {
+    "targeted_tests_passed": 41,
+    "full_integrated_suite": "NOT RUN / NOT VERIFIED",
+    "benchmark_runs": 0,
+    "confirmatory_runs": 0,
+    "gpu_measurement": "environment-dependent; unavailable remains null"
+  },
+  "gates": {
+    "G0": "OPEN",
+    "G1": "NOT PASSED",
+    "G2": "OPEN / INCOMPLETE",
+    "G3": "OPEN / NOT DEMONSTRATED",
+    "G4": "OPEN / NOT PASSED",
+    "G5": "OPEN / INCOMPLETE",
+    "G6": "NOT FROZEN"
+  }
+}

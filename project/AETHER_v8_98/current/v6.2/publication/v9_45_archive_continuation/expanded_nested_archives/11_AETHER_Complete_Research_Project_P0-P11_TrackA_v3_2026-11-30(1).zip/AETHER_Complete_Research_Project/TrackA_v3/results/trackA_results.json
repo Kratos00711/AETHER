@@ -1,0 +1,228 @@
+{
+ "analysis_status": "EXPLORATORY_POST_HOC_ONLY",
+ "p9_seed_policy": "No P9 test seeds read, replayed, or consumed by this script.",
+ "payoff_range": 7.0,
+ "seeds": {
+  "posteriors": 20261130,
+  "rollouts": 20261131,
+  "h1": 20261132,
+  "h1_states": 20261133,
+  "bootstrap": 20261134,
+  "qmc_oracle_base": 20261135
+ },
+ "analysis1_budget_buys": {
+  "per_arm_rollouts": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256
+  ],
+  "total_simulations": [
+   12,
+   24,
+   48,
+   96,
+   192,
+   384,
+   768,
+   1536
+  ],
+  "mean_rcomp_normalized": [
+   0.06366850574721863,
+   0.04750890020450697,
+   0.03313850292435165,
+   0.02072628262046137,
+   0.01204620837381178,
+   0.006288039918667566,
+   0.00325180538560451,
+   0.0016394484939128312
+  ],
+  "agreement_with_exact": [
+   0.3575916666666667,
+   0.4352583333333333,
+   0.5193333333333334,
+   0.6169083333333333,
+   0.7072083333333334,
+   0.78565,
+   0.8448,
+   0.888575
+  ],
+  "mean_evpi_normalized": 0.0225036050873891,
+  "exact_greedy_rcomp_normalized": 0.0,
+  "exact_greedy_total_regret_normalized": 0.0225036050873891,
+  "n_posteriors": 300,
+  "posterior_level_bootstrap_95ci_rcomp": [
+   [
+    0.061359494976109194,
+    0.06607861553375345
+   ],
+   [
+    0.04581739354180407,
+    0.049179465390311164
+   ],
+   [
+    0.03197294199595456,
+    0.03421918825851266
+   ],
+   [
+    0.019833685825738894,
+    0.02160098677582642
+   ],
+   [
+    0.011350340569470107,
+    0.01268665553081779
+   ],
+   [
+    0.00578703072445671,
+    0.006774406337502124
+   ],
+   [
+    0.002914501375227524,
+    0.003589220935922869
+   ],
+   [
+    0.0014259149673191934,
+    0.00186178235399559
+   ]
+  ],
+  "posterior_level_bootstrap_95ci_agreement": [
+   [
+    0.34171520833333335,
+    0.37355875
+   ],
+   [
+    0.41810833333333336,
+    0.4526504166666667
+   ],
+   [
+    0.49978958333333334,
+    0.5395439583333334
+   ],
+   [
+    0.5955660416666667,
+    0.6389083333333334
+   ],
+   [
+    0.6852541666666666,
+    0.7286760416666668
+   ],
+   [
+    0.763688125,
+    0.8070252083333334
+   ],
+   [
+    0.8252477083333333,
+    0.864925625
+   ],
+   [
+    0.8703491666666667,
+    0.9060764583333335
+   ]
+  ],
+  "interpretation": "Independent synthetic posterior states; not a re-analysis of E2/E3/E5.",
+  "crosscheck_rcomp_per_arm16_mine_vs_repo": {
+   "mine_mean": 0.12834655756699279,
+   "repo_mean": 0.1292395642306765,
+   "max_abs_diff_over_20_posteriors": 0.022914640345674843
+  },
+  "exact_greedy_simulation_count": 0,
+  "exact_greedy_cpu_cost_note": "Zero Monte Carlo rollout simulations; exact posterior-mean Q evaluation still consumes CPU time. No wall-clock equivalence is implied."
+ },
+ "analysis1_r1_scope": {
+  "status": "SEPARATE_EXPLORATORY_SYNTHETIC_DIAGNOSTIC",
+  "original_p9_reanalysis": "NOT_POSSIBLE_FROM_ARCHIVED_RECORDS",
+  "reason": "E2 records contain episode-level aggregate outcomes; E3 records contain run-level aggregates; E5 records contain regime/episode summaries. None stores per-decision posterior parameters or exact-Q vectors required to reconstruct B1 actions.",
+  "gap_vanishing_fraction_for_e2_e3_e5": "NOT_ESTIMABLE_FROM_PRESERVED_OUTPUTS",
+  "seed_policy": "Fresh deterministic synthetic RNG seeds listed in this results file; no P9 test seed family is used."
+ },
+ "analysis2_evpi_scaling": {
+  "M": [
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024
+  ],
+  "rmse_normalized_by_payoff_range": [
+   0.022316247758770467,
+   0.015728299357010877,
+   0.011699763196854198,
+   0.008028921525607111,
+   0.005632001506555894,
+   0.004044995370190564,
+   0.0028607756773707605,
+   0.0020676136999155377,
+   0.00143447802343232
+  ],
+  "loglog_slope": -0.4945504902106644,
+  "reference_method": "Randomized Sobol quadrature over independent Gamma transforms of the six Dirichlet rows; 4 independent scrambles per posterior, 2^16 points per scramble.",
+  "qmc_points_per_posterior": 65536,
+  "max_qmc_reference_se_raw": 0.0005094923280663892,
+  "median_qmc_reference_se_raw": 0.00021109612584612375,
+  "n_posteriors": 20,
+  "replicates_per_M_per_posterior": 80,
+  "extrapolated_M_for_rmse_0.01": 20.300442220702628,
+  "note": "Exploratory Arena-N one-step setting; normalized by Arena payoff range (7.0). Randomized QMC is a high-precision numerical reference, not a symbolic closed-form oracle and not directly comparable with E1 (T1 payoff range)."
+ },
+ "analysis3_h5_reanalysis": {
+  "n_regimes": 120,
+  "spearman_crr_vs_savings": [
+   -0.2495925682628412,
+   [
+    -0.43840887521267047,
+    -0.053805740985111025
+   ]
+  ],
+  "spearman_1minus_crr_vs_savings": [
+   0.2495925682628412,
+   [
+    0.05380574098511106,
+    0.43840887521267047
+   ]
+  ],
+  "kendall_tau_1minus_crr_vs_savings": 0.17268406549871207,
+  "spearman_rcomp_vs_savings": [
+   -0.5110415709739734,
+   [
+    -0.637765385152381,
+    -0.35788789642551655
+   ]
+  ],
+  "spearman_evpi_vs_savings": [
+   -0.4324179301812907,
+   [
+    -0.5798299010438731,
+    -0.2654913799577326
+   ]
+  ],
+  "spearman_evpi_vs_rcomp": 0.6388502307963044,
+  "partial_rank_rcomp_given_evpi": [
+   -0.3384694258973088,
+   [
+    -0.5046499700533407,
+    -0.16482900366065031
+   ]
+  ],
+  "partial_rank_evpi_given_rcomp": [
+   -0.1602020241501819,
+   [
+    -0.3521105463886523,
+    0.05074912752140856
+   ]
+  ],
+  "frac_crr_exactly_0": 0.125,
+  "frac_crr_exactly_1": 0.03333333333333333,
+  "mean_qq_savings_shifted": 0.4996296296296297,
+  "mean_qq_savings_not_shifted": 0.6084953703703703,
+  "spearman_shifted_flag_vs_savings": -0.294701479383007,
+  "note": "Post-hoc, exploratory. Two-sided rank correlations and partial rank correlations; percentile bootstrap resamples the 120 regimes (4000 replicates). No sign or threshold is retroactively treated as confirmatory."
+ }
+}

@@ -1,0 +1,108 @@
+{
+  "schema": "aether.stage2.p9-development-reproducibility-delta.v1",
+  "captured_environment": "2026-12-07",
+  "classification": "development_source_environment_delta_not_stage2_lock_or_preregistration",
+  "active_branch": "current/v6.2",
+  "controlling_gate": "v9.44",
+  "stage2_status": "OPEN_NOT_FROZEN",
+  "stage3_authorized": false,
+  "confirmatory_seed_generation_authorized": false,
+  "confirmatory_seeds_generated": false,
+  "confirmatory_experiments_run": false,
+  "execution_performed_for_snapshot": false,
+  "prior_snapshot": {
+    "path": "AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_SNAPSHOT.json",
+    "sha256": "850e8795ed6c47ca717f510979ce29efa7ca9ae1b5415a9861fda1d98e857527",
+    "preserved_unchanged": true
+  },
+  "current_environment": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "pip_freeze_sha256": "fabe8aeaddd86551cb923f75f7bf8561c6a9ec2299fecd568e57a2136e210228",
+    "pip_freeze_packages": 165,
+    "key_packages": {
+      "numpy": "2.3.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "pytest": "9.2.0",
+      "mpmath": "1.4.1",
+      "cloudpickle": "3.1.3"
+    }
+  },
+  "focused_validation": {
+    "suite": "bootstrap, stability, finite-horizon regret, manifest bindings and SQLite registry",
+    "passed": 32,
+    "failed": 0,
+    "warnings": 3,
+    "classification": "synthetic_development_only"
+  },
+  "sources": [
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "bytes": 14114,
+      "sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+      "bytes": 8377,
+      "sha256": "b690564846bb599552b21de59dbdb9bed486da295641a5f5514e32fdeda857ba"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "bytes": 12560,
+      "sha256": "863a92c7d9cae155a0df94699f91fcd317356f7ebd5208755baa80ba4b6de5a0"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_manifest_bindings_v944.py",
+      "bytes": 4760,
+      "sha256": "e31d7ec39bbd767c966f1182bdc0d46c9a6d8846f658b3860b8c8993f626e05d"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_handoff_registry_v944.py",
+      "bytes": 8317,
+      "sha256": "9fcaf639c97bda7cba1105e80c7a1d3c1723d749b77dc717d05aa70e4b154653"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_full_pipeline_bootstrap_v659.py",
+      "bytes": 8921,
+      "sha256": "64f7e2f70179260569949be7d7fa10b3e4d7e2c5c2258b344a4fe35a4628aa66"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_decision_stability_v924.py",
+      "bytes": 3582,
+      "sha256": "b18ff2ac4803addfcfd95bed782c5bd6f4c908af382c79e5290554861633fb61"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_mc_stability_v933.py",
+      "bytes": 1046,
+      "sha256": "9c28e4371c2bbd730b5230de1922e3ab99f7ee3f3cd31072466d82a9d34ba091"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_exact_rcomp_diagnostic_v923.py",
+      "bytes": 3766,
+      "sha256": "1e0b904dc0175a219ee4a2598a4230c518ce805dd0c59085b72d3cccea1f394f"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+      "bytes": 9246,
+      "sha256": "b0816b239d90bc5a1ceae993fccafbae2be1ab78ece9500fb04dfdfa13ca40a8"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/diagnostics/launcher_seed_audit_v728_after_rng_guards_20261207.json",
+      "bytes": 360321,
+      "sha256": "efd2f0ec165c9e320db7e7e763b2789da84935c84e2a69e801026c6c25d2165e"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/v9_28_stage2_protocol/AETHER_v9_28_STAGE2_COMPARISON_PROTOCOL.md",
+      "bytes": 12069,
+      "sha256": "4cb7d025d06d8d5c4fb9527c42d0957cdd2ab88c949ba80c90ce1aed8d6fb39c"
+    }
+  ],
+  "known_gaps": [
+    "No final Stage 2 protocol has been frozen or authorized.",
+    "The v9.28 protocol and current source configuration are hashed as evidence, not locked as the approved confirmatory analysis.",
+    "No immutable panel-specific inputs or confirmatory seed manifest exist in this delta.",
+    "Historical Track B execution environment is Linux/Python 3.13.5; current Windows environment is not an independent reproduction.",
+    "Independent statistical/domain reproduction remains outstanding; P9 and P10 remain open."
+  ]
+}

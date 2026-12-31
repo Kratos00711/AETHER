@@ -1,0 +1,34 @@
+version: 1
+testbed: Arena-N
+policy_library:
+  - aggressive
+  - defensive
+  - evasive
+  - mixed_stochastic
+  - random_legal
+  - pattern_non_markov
+  - cycle_non_markov
+  - reactive_counter
+  - reactive_mirror
+  - shift_aggressive_to_evasive
+  - shift_defensive_to_aggressive
+  - heldout_unseen
+payoff_matrix:
+  - [2.0, 1.0, -1.5, -1.0, -2.0]
+  - [4.0, 3.0, -3.0, 0.0, -2.0]
+  - [1.0, 2.0, 1.5, -2.0, 0.0]
+  - [-1.0, -2.0, 3.0, 1.0, 2.0]
+  - [-2.0, -1.0, 0.0, 3.0, 1.0]
+  - [0.0, -1.0, 1.0, 0.0, 3.0]
+prediction_relevance:
+  baseline: uniform_model_greedy
+  state:
+    boss_hp: 10
+    player_hp: 10
+    distance: 1
+    cooldown: 0
+    windup: 0
+    phase: 0
+    tick: 0
+    boss_last_action: -1
+    player_last_action: -1

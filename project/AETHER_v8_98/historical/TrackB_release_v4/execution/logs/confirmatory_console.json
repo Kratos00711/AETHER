@@ -1,0 +1,213 @@
+Running G1: 64 primary roots
+Running G2: 100 primary roots
+Running G3: 64 primary roots
+Running G5_H2: 64 primary roots
+Running G5_H3_H4: 64 primary roots
+{
+  "track": "AETHER Track B v4",
+  "run_id": "AETHER_V4_CONFIRMATORY_2026-11-30",
+  "classification": "confirmatory_execution",
+  "protocol": "frozen v4 preregistration; primary roots only",
+  "freeze_integrity_manifest_sha256": "7c86a367321b0fb2e2e9df25245ee0a10c902d1cecded3135c062b964d730f37",
+  "frozen_ledger_initial_sha256": "6c24335f45cb37662cb6e1098a14cae5bf95c8da9f47841e0c595902c5e36175",
+  "manifest_sha256": "005a1f41a39d3381e03ba4fefd454d99d8c9d90de59749097d0e4fa230b48b3b",
+  "environment": {
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "platform": "linux"
+  },
+  "groups": {
+    "G1": {
+      "primary_roots": 64,
+      "reserve_roots": 7,
+      "rows_file": "results/G1_checkpoint.json"
+    },
+    "G2": {
+      "primary_roots": 100,
+      "reserve_roots": 11,
+      "rows_file": "results/G2_checkpoint.json"
+    },
+    "G3": {
+      "primary_roots": 64,
+      "reserve_roots": 7,
+      "rows_file": "results/G3_checkpoint.json"
+    },
+    "G5_H2": {
+      "primary_roots": 64,
+      "reserve_roots": 7,
+      "rows_file": "results/G5_H2_checkpoint.json"
+    },
+    "G5_H3_H4": {
+      "primary_roots": 64,
+      "reserve_roots": 7,
+      "rows_file": "results/G5_H3_H4_checkpoint.json"
+    }
+  },
+  "G1": {
+    "classification": "confirmatory",
+    "n": 64,
+    "margin": 0.02,
+    "comparisons": {
+      "gain_vs_b1": {
+        "mean": 0.22519999999999996,
+        "ci95_lower": 0.16519999999999996,
+        "ci95_upper": 0.28519999999999995,
+        "paired_sd": 0.24142434484888695,
+        "bootstrap_reps": 10000
+      },
+      "gain_vs_depth2": {
+        "mean": 0.22519999999999996,
+        "ci95_lower": 0.16519999999999996,
+        "ci95_upper": 0.28519999999999995,
+        "paired_sd": 0.24142434484888695,
+        "bootstrap_reps": 10000
+      }
+    },
+    "pass": true
+  },
+  "G2": {
+    "classification": "confirmatory_calibration",
+    "replications": 100,
+    "M_per_replication": 2048,
+    "exact_targets": {
+      "V_BA": 0.7402,
+      "EVPI": 0.25980000000000003,
+      "R_comp": 0.24019999999999997,
+      "R_total": 0.5
+    },
+    "metrics": {
+      "V_BA": {
+        "target": 0.7402,
+        "rmse": 0.010155356360925145,
+        "bootstrap_upper95": 0.011201478165766538
+      },
+      "EVPI": {
+        "target": 0.25980000000000003,
+        "rmse": 0.010155356360925145,
+        "bootstrap_upper95": 0.011196352691775694
+      },
+      "R_comp": {
+        "target": 0.24019999999999997,
+        "rmse": 0.014658174336872129,
+        "bootstrap_upper95": 0.01611006226843101
+      },
+      "R_total": {
+        "target": 0.5,
+        "rmse": 0.011436209850818281,
+        "bootstrap_upper95": 0.012579664053259575
+      }
+    },
+    "max_abs_decomposition_closure": 0.0,
+    "rmse_upper95_threshold": 0.025,
+    "pass": true
+  },
+  "G3": {
+    "classification": "confirmatory_diagnostic",
+    "n": 64,
+    "margin": 0.01,
+    "oracle_minus_equal": {
+      "mean": 0.09808921130952379,
+      "ci95_lower": 0.07934017857142855,
+      "ci95_upper": 0.11737380952380949,
+      "paired_sd": 0.07650888783971245,
+      "bootstrap_reps": 10000
+    },
+    "pass": true,
+    "scope": "privileged oracle upper-bound diagnostic only"
+  },
+  "G5": {
+    "classification": "confirmatory_primary_family",
+    "family_alpha": 0.05,
+    "holm_adjusted_p_values": {
+      "H2": 2.999970000299997e-05,
+      "H3": 2.999970000299997e-05,
+      "H4": 2.999970000299997e-05
+    },
+    "H2": {
+      "mean_difference": 0.02896562499999998,
+      "ci95_lower": 0.021490624999999985,
+      "ci95_upper": 0.036440624999999977,
+      "paired_sd": 0.030121648697209357,
+      "noninferiority_margin": -0.02,
+      "mean_adaptive_queries": 2.03125,
+      "fixed_queries": 3,
+      "p_one_sided_vs_minus_0_02": 9.99990000099999e-06,
+      "holm_adjusted_p": 2.999970000299997e-05,
+      "runtime_adaptive": {
+        "n": 5000,
+        "p50_ms": 0.005568,
+        "p95_ms": 0.005879,
+        "p99_ms": 0.008292,
+        "mean_ms": 0.0057674952,
+        "mean_net_utility": 0.666840039999944
+      },
+      "runtime_fixed": {
+        "n": 5000,
+        "p50_ms": 0.005288,
+        "p95_ms": 0.005528,
+        "p99_ms": 0.008592,
+        "mean_ms": 0.0055974882,
+        "mean_net_utility": 0.6492399999999481
+      },
+      "pass": true
+    },
+    "H3": {
+      "mean_difference": 0.11791086309523807,
+      "ci95_lower": 0.09755386904761904,
+      "ci95_upper": 0.13773251488095234,
+      "paired_sd": 0.08373054810053902,
+      "margin": 0.01,
+      "p_one_sided_vs_zero": 9.99990000099999e-06,
+      "holm_adjusted_p": 2.999970000299997e-05,
+      "pass": true
+    },
+    "H4": {
+      "mean_difference": 0.11791086309523807,
+      "ci95_lower": 0.09755386904761904,
+      "ci95_upper": 0.13773251488095234,
+      "paired_sd": 0.08373054810053902,
+      "margin": 0.01,
+      "p_one_sided_vs_zero": 9.99990000099999e-06,
+      "holm_adjusted_p": 2.999970000299997e-05,
+      "wallclock_cap_ms_p95": 10.0,
+      "dynamic_runtime": {
+        "n": 5000,
+        "p50_ms": 0.032478,
+        "p95_ms": 0.045167,
+        "p99_ms": 0.075031,
+        "mean_ms": 0.034365287,
+        "mean_realized_terminal_return": 0.7310571428571445
+      },
+      "equal_split_runtime": {
+        "n": 5000,
+        "p50_ms": 0.029674,
+        "p95_ms": 0.032688,
+        "p99_ms": 0.053269,
+        "mean_ms": 0.0313203512,
+        "mean_realized_terminal_return": 0.6200904761904776
+      },
+      "pass": true
+    },
+    "pass": true
+  },
+  "ledger": {
+    "total_registered": 395,
+    "status_counts": {
+      "consumed": 356,
+      "unused": 39
+    },
+    "consumed_count": 356,
+    "reserve_roots_used": 0
+  },
+  "overall_confirmatory": {
+    "G1_pass": true,
+    "G2_pass": true,
+    "G3_pass": true,
+    "H2_pass": true,
+    "H3_pass": true,
+    "H4_pass": true,
+    "G5_primary_family_pass": true,
+    "all_confirmatory_primary_hypotheses_pass": true
+  }
+}
+
+RAW GROUP CHECKPOINTS written under /mnt/data/AETHER_TrackB_Redesign_v4_execution/results

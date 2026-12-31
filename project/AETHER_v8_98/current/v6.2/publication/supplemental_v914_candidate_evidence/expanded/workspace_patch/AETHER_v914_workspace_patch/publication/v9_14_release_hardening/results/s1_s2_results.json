@@ -1,0 +1,115 @@
+{
+ "S1_exact_defaults": {
+  "dynamic": 0.7288324404761913,
+  "dynamic_minus_equal": 0.10873244047619135,
+  "dynamic_minus_pair_aware_fixed": 0.04010386904761909,
+  "equal_split": 0.6201,
+  "oracle": 0.7337252976190484,
+  "oracle_minus_equal": 0.11362529761904838,
+  "pair_aware_fixed": 0.6887285714285722,
+  "pair_aware_fixed_minus_equal": 0.06862857142857226
+ },
+ "S1_share_of_dynamic_advantage_over_equal_explained_by_pair_awareness": 0.6311692364120122,
+ "S1_simulation_cross_check_F914": {
+  "methods": {
+   "dynamic": {
+    "abs_diff_over_se": 1.6425037260651998,
+    "exact": 0.7288324404761913,
+    "mc_mean": 0.7316577811104911,
+    "pass_4se": true,
+    "se": 0.0017201426027009087
+   },
+   "equal_split": {
+    "abs_diff_over_se": 0.8654089322742803,
+    "exact": 0.6201,
+    "mc_mean": 0.6212495535714285,
+    "pass_4se": true,
+    "se": 0.0013283356902817414
+   },
+   "oracle": {
+    "abs_diff_over_se": 1.4695277788893204,
+    "exact": 0.7337252976190484,
+    "mc_mean": 0.7362644031343005,
+    "pass_4se": true,
+    "se": 0.0017278377120378318
+   },
+   "pair_aware_fixed": {
+    "abs_diff_over_se": 1.8579973913520946,
+    "exact": 0.6887285714285722,
+    "mc_mean": 0.6919205357142857,
+    "pass_4se": true,
+    "se": 0.0017179595087539927
+   }
+  },
+  "n_roots": 4096
+ },
+ "S2_summary": {
+  "fraction_alloc_points_dynamic_minus_pair_aware_material_ge_0.02": 0.22486772486772486,
+  "fraction_alloc_points_pair_aware_minus_equal_material_ge_0.02": 1.0,
+  "fraction_stopping_points_advantage_gt_0.01": 0.10052910052910052,
+  "fraction_stopping_points_advantage_negative": 0.36243386243386244,
+  "fraction_stopping_points_zero": 0.49206349206349204,
+  "max_R_comp_on_grid": 0.2801,
+  "max_dynamic_minus_pair_aware": 0.05145000000000033,
+  "min_R_comp_on_grid": 0.09010000000000007,
+  "n_allocation_grid_points": 378,
+  "n_stopping_grid_points": 378
+ },
+ "adaptive_exact_default": {
+  "adaptive_net": 0.6680999999999999,
+  "advantage_vs_best_fixed": 0.017899999999999916,
+  "advantage_vs_fixed3": 0.01789999999999997,
+  "best_fixed_budget": 3,
+  "best_fixed_net": 0.6502,
+  "expected_queries": 2.0,
+  "fixed_nets": {
+   "0": 0.5,
+   "1": 0.47,
+   "2": 0.44,
+   "3": 0.6502
+  },
+  "p_continue": 0.5
+ },
+ "note_h2_raw_keys": [
+  "group",
+  "rows"
+ ],
+ "predictions": {
+  "P1_pair_aware_beats_equal_at_default": {
+   "fraction_of_grid_points_positive": 1.0,
+   "holds": true,
+   "value": 0.06862857142857226
+  },
+  "P2_dynamic_ge_pair_aware_everywhere": {
+   "holds": true,
+   "min_difference": 0.0
+  },
+  "P3_zero_at_sens_half_and_monotone": {
+   "holds": true,
+   "max_abs_at_sens_0.5": 0.0,
+   "monotone_non_decreasing_in_sens": true
+  },
+  "P4_Rcomp_closed_form_and_increasing": {
+   "closed_form_default": 0.24019999999999997,
+   "holds": true,
+   "increasing_in_q_high": true,
+   "increasing_in_q_low": true
+  },
+  "P5_adaptive_advantage_sign_pattern": {
+   "cost_0": 0.0,
+   "cost_0.03": 0.017899999999999916,
+   "cost_0.15": -0.07190000000000002,
+   "holds": true
+  }
+ },
+ "protocol_sha256": "cc22770b3a9064ad3d445315422a65813cba2e06edabbeb8bc8fdee1ed75b400",
+ "single_project_exact": {
+  "EVPI": 0.25980000000000003,
+  "R_comp": 0.24019999999999997,
+  "R_total": 0.5,
+  "V_B1": 0.5,
+  "V_BA": 0.7402,
+  "V_PI": 1.0,
+  "V_depth2": 0.5
+ }
+}

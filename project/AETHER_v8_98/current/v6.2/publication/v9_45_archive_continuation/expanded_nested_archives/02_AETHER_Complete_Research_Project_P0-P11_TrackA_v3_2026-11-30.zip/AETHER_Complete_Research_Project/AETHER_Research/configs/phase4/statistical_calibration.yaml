@@ -1,0 +1,19 @@
+seed: 20261127
+prior: [1.0, 1.0, 1.0]
+episodes: 12000
+horizon: 6
+reliability_bins: 10
+episode_cluster_bootstraps: 300
+credible_interval_levels: [0.90, 0.95]
+evpi:
+  posterior_states: 12
+  repeated_estimates_per_state: 80
+  samples_per_estimate: 512
+  high_draw_reference_samples_per_state: 120000
+phase3:
+  prior: [1.2, 1.0, 0.9]
+  horizons: [2, 3]
+  posterior_models: 160
+  rollout_replicates_per_model_action: 256
+  training_replicates: 128
+  heldout_replicates: 128

@@ -1,0 +1,125 @@
+{
+  "blockers": [
+    "Full dynamic reachability and runtime RNG lineage not established",
+    "Paired-runner uint32 decision-seed collisions not explicitly checked",
+    "Historical transformed/derived seed lineage not globally reconciled",
+    "Development launchers do not enforce manifest-bound role separation",
+    "Independent review pending"
+  ],
+  "confirmatory_seed_generation_authorized": false,
+  "decision": "STAGE_2_RNG_DOMAIN_AUDIT_INCOMPLETE",
+  "experiments_executed": false,
+  "stage2_frozen": false,
+  "stage3_authorized": false,
+  "static_scope": {
+    "ast_callsite_records": 268,
+    "callsite_counts_by_class": {
+      "BMPS_development_protocol_or_runner": 69,
+      "development_or_audit_launcher": 3,
+      "historical_confirmatory_or_pilot_code": 16,
+      "library_or_experiment_code_not_proven_reachable": 180
+    },
+    "callsite_counts_by_path": {
+      "current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/CONFIRMATORY_RUNNER.py": 16,
+      "current/v6.2/src/aether_v6/advanced_baseline_pipeline_v692_v693.py": 3,
+      "current/v6.2/src/aether_v6/aether_bmps_adapter_v919.py": 9,
+      "current/v6.2/src/aether_v6/bamcp_double_loop_v764.py": 1,
+      "current/v6.2/src/aether_v6/bandit_baselines.py": 2,
+      "current/v6.2/src/aether_v6/bandit_experiment.py": 3,
+      "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py": 4,
+      "current/v6.2/src/aether_v6/bandit_tree.py": 12,
+      "current/v6.2/src/aether_v6/bayes_rl_fdm_posterior_v780.py": 1,
+      "current/v6.2/src/aether_v6/bayes_rl_reference_baselines_v774.py": 4,
+      "current/v6.2/src/aether_v6/bayes_rl_reproduction_package_v808.py": 5,
+      "current/v6.2/src/aether_v6/bbrl_compute_accounting_v906.py": 1,
+      "current/v6.2/src/aether_v6/bbrl_experiment_matrix_v905.py": 2,
+      "current/v6.2/src/aether_v6/bmps.py": 20,
+      "current/v6.2/src/aether_v6/bmps_decision_stability_v924.py": 9,
+      "current/v6.2/src/aether_v6/bmps_dp_horizon25_feasibility_v667.py": 1,
+      "current/v6.2/src/aether_v6/bmps_dqn_v663.py": 7,
+      "current/v6.2/src/aether_v6/bmps_execution_preflight_v666.py": 1,
+      "current/v6.2/src/aether_v6/bmps_horizon_aware_reference_v925.py": 1,
+      "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py": 11,
+      "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py": 14,
+      "current/v6.2/src/aether_v6/bmps_pipeline_v691.py": 7,
+      "current/v6.2/src/aether_v6/bmps_protocol.py": 12,
+      "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py": 16,
+      "current/v6.2/src/aether_v6/bmps_resource_accounting_v664.py": 1,
+      "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py": 10,
+      "current/v6.2/src/aether_v6/budgeted_frozen_policy.py": 1,
+      "current/v6.2/src/aether_v6/dqn_spawn_worker_v709.py": 1,
+      "current/v6.2/src/aether_v6/evaluation.py": 2,
+      "current/v6.2/src/aether_v6/frozen_policy.py": 2,
+      "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py": 4,
+      "current/v6.2/src/aether_v6/gaussian_kg_policy_v760.py": 6,
+      "current/v6.2/src/aether_v6/gaussian_metareasoning.py": 3,
+      "current/v6.2/src/aether_v6/gaussian_posterior.py": 1,
+      "current/v6.2/src/aether_v6/isolated_family_runner_v706.py": 8,
+      "current/v6.2/src/aether_v6/isolated_lifecycle_v700.py": 4,
+      "current/v6.2/src/aether_v6/partial_search_graph.py": 5,
+      "current/v6.2/src/aether_v6/rollout_decomposition.py": 2,
+      "current/v6.2/src/aether_v6/sparse_dirichlet_prior_v771.py": 2,
+      "current/v6.2/src/aether_v6/stochastic_pst.py": 4,
+      "current/v6.2/src/aether_v6/study_protocol_v652.py": 9,
+      "current/v6.2/src/aether_v6/uct_mcts.py": 14,
+      "current/v6.2/src/aether_v6/uct_policy_extraction.py": 2,
+      "current/v6.2/src/aether_v6/uct_rollout_sampler.py": 2,
+      "current/v6.2/src/aether_v6/voc.py": 11,
+      "current/v6.2/src/aether_v6/voc_experiment.py": 7,
+      "current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py": 2,
+      "current/v6.2/tools/build_seed_inventory_v935.py": 3
+    },
+    "findings": [
+      "AST inventory is static and scope-limited to src, scripts, tools, and the retained v9.17 Track B confirmatory directory; it does not cover notebooks, shell-generated code, external packages, or dynamically imported code.",
+      "BMPS protocol derives training, selection, and test uint32 episode seeds from three SeedSequence child streams and explicitly checks duplicates within and across those partitions before running episodes.",
+      "BMPS protocol GP optimizer random_state is root_seed + iteration, a separate 32-bit-ish integer pathway not included in episode-seed collision sets; provenance is not logged as a SeedSequence child.",
+      "Paired v920/v921 runner draws uint32 decision seeds from separate BMPS/AETHER streams but does not explicitly detect numeric collisions between streams or within each stream.",
+      "BMPS rcomp diagnostic and decision-stability utilities also reduce child streams to uint32 seeds; their collision policies differ and must not be assumed equivalent.",
+      "Historical v9.17 confirmatory runner uses a fixed bootstrap RNG seed 917206; this is analysis resampling randomness and must be classified separately from episode roots.",
+      "XOR/arithmetic seed derivations in other library/experiment code can map different roots to related or identical effective integer seeds; numeric root disjointness alone is insufficient.",
+      "No source in this audit creates an approved confirmatory namespace or enforces manifest binding on the active BMPS development runners."
+    ],
+    "parse_errors": 0,
+    "protocol_seed_partition_counts": {
+      "note": "BMPS protocol checks duplicate values within and across its generated training/selection/test partitions; these counts describe configured default-scale budgets, not executed draws.",
+      "selection_per_candidate_interpretation": 5000,
+      "test": 2000,
+      "total_distinct_32bit_episode_seeds_if_generated": 17000,
+      "training": 10000
+    },
+    "python_files_seen": 262,
+    "scan_roots": [
+      "current/v6.2/src",
+      "current/v6.2/scripts",
+      "current/v6.2/tools",
+      "current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory"
+    ],
+    "uint32_collision_model": {
+      "1000": {
+        "birthday_collision_probability": 0.00011629214404940136,
+        "draws": 1000
+      },
+      "10000": {
+        "birthday_collision_probability": 0.01157288105708909,
+        "draws": 10000
+      },
+      "17000": {
+        "birthday_collision_probability": 0.033082448144816534,
+        "draws": 17000
+      },
+      "2000": {
+        "birthday_collision_probability": 0.00046532016164180234,
+        "draws": 2000
+      },
+      "20000": {
+        "birthday_collision_probability": 0.04549633911131801,
+        "draws": 20000
+      },
+      "5000": {
+        "birthday_collision_probability": 0.0029055716014250166,
+        "draws": 5000
+      }
+    }
+  },
+  "version": "v9.40"
+}

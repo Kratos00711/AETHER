@@ -1,0 +1,60 @@
+{
+  "active_branch": "current/v6.2",
+  "changed_files": [
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/src/aether_v6/isolated_family_runner_v706.py",
+      "sha256": "8ffc4de8b581673403760c4daff13d5d92443f5c20930a581b05b0e54d2dac67",
+      "size_bytes": 13024
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/tests/test_spawn_failure_injection_v722.py",
+      "sha256": "1c54fc1d8e6ce49c193e748dd4587b477401c537fe017573b1097df918073ff9",
+      "size_bytes": 3318
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/tools/run_tests_bounded_v722.py",
+      "sha256": "67740e2bd8e13bf49c20b2964f9b3e60d4754c1f3442c25af2863d1dcb0e3511",
+      "size_bytes": 3322
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/test_diagnostics_smoke_v722.json",
+      "sha256": "d82875f8ff76b619c6091d05c3b1878afeab97459423d6c5db90d9cc9313fe97",
+      "size_bytes": 613
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/docs/AETHER_v7_22_Failure_Containment_and_Test_Diagnostics.md",
+      "sha256": "7318581127e8ece9834a16b22a1034225e2cb3d72c558bdaa7b291005222b906",
+      "size_bytes": 3397
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/CURRENT_STATUS_v7_22.md",
+      "sha256": "fa355e0a4c3e0c7dd6e0151ecf51793e540df062159dcd6737397e312c3bd892",
+      "size_bytes": 1202
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/STATE_v7_22_CONTINUATION.md",
+      "sha256": "c94cfbced55abda7c54e39949d387f737fbcfcb224dea53dc7fb85604452bdfd",
+      "size_bytes": 1746
+    },
+    {
+      "path": "aether_v687_v688_batch/current/v6.2/README.md",
+      "sha256": "4e002920827e5c51daaa0135f73337714a5f324939ed11501d0385a76ecf2c77",
+      "size_bytes": 23420
+    }
+  ],
+  "confirmatory_runs": 0,
+  "date": "2026-12-04",
+  "from": "v7.21",
+  "historical_track_b_v4_evidence_modified": false,
+  "scientific_gates_changed": false,
+  "to": "v7.22",
+  "validation": {
+    "all_99_file_diagnostic_sweep": "incomplete; outer execution window expired after first ten file results",
+    "bounded_runner_smoke": "1 file; 15 tests passed",
+    "compileall": "passed",
+    "focused_tests": "31 passed",
+    "full_suite": "NOT VERIFIED",
+    "json_files": 1270,
+    "python_ast_files": 166
+  }
+}

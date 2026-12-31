@@ -1,0 +1,38 @@
+{
+  "schema": "aether.workspace_manifest_delta.v780",
+  "parent_archive": "AETHER_Full_Integrated_Workspace_v7_79_BBRL_FDM_2026-12-05.zip",
+  "new_archive": "AETHER_Full_Integrated_Workspace_v7_80_Parallel_FDM_2026-12-05.zip",
+  "active_branch": "current/v6.2",
+  "checkpoint": "v7.80",
+  "baseline_files": 4031,
+  "current_files_before_manifests": 4042,
+  "new_files": 11,
+  "modified_previous_files": 0,
+  "missing_previous_files": 0,
+  "historical_or_source_archive_modified_files": 0,
+  "new_files_list": [
+    "aether_v687_v688_batch/current/v6.2/CURRENT_STATUS_v7_80.md",
+    "aether_v687_v688_batch/current/v6.2/STATE_v7_80_CONTINUATION.md",
+    "aether_v687_v688_batch/current/v6.2/diagnostics/bbrl_source_audit_v780.json",
+    "aether_v687_v688_batch/current/v6.2/diagnostics/fdm_protocol_smoke_audit_v780.json",
+    "aether_v687_v688_batch/current/v6.2/docs/AETHER_v7_80_Parallel_FDM_Adapter_and_Protocol.md",
+    "aether_v687_v688_batch/current/v6.2/results/dev/fdm_parallel_smoke_v780.json",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_algorithm_registry_v780.py",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_fdm_posterior_v780.py",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+    "aether_v687_v688_batch/current/v6.2/tests/test_bayes_rl_fdm_posterior_v780.py",
+    "aether_v687_v688_batch/current/v6.2/tests/test_bayes_rl_fdm_protocol_v780.py"
+  ],
+  "modified_previous_files_list": [],
+  "missing_previous_files_list": [],
+  "validation": {
+    "targeted_pytest": "26 passed across v7.80 adapter/protocol, v7.79 FDM and v7.74-v7.78 comparator tests",
+    "launch_inventory_pytest": "2 passed",
+    "compileall": "passed",
+    "python_ast": "299 files, 0 errors",
+    "json": "1325 files, 0 errors",
+    "development_smoke": "18 runs completed; 3 tasks x 2 prior cases x 3 agents; not confirmatory",
+    "full_integrated_suite": "not run to completion; no claim"
+  },
+  "gate_states": "unchanged: G0 OPEN; G1 NOT PASSED; G2 OPEN/INCOMPLETE; G3 OPEN/NOT DEMONSTRATED; G4 OPEN/NOT PASSED; G5 OPEN/INCOMPLETE; G6 NOT FROZEN"
+}

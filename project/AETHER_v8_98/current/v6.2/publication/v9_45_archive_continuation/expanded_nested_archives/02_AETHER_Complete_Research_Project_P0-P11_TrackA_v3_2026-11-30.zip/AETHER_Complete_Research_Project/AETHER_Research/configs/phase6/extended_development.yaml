@@ -1,0 +1,16 @@
+version: 1
+experiment: P6_extended_development_sensitivity
+seed_role: development_only
+seed_base: 620000
+n_seeds: 32
+horizon: 6
+prior: [1.0, 1.0, 1.0]
+probe_posterior_models: 128
+probe_h_eff_scales: [0.5, 1.0, 2.0]
+context_frequencies: [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+bamcp_grid:
+  - {simulations: 256, rollout_policy: posterior_mean_greedy, rollout_epsilon: 0.1, root_recommendation: robust_child}
+  - {simulations: 512, rollout_policy: posterior_mean_greedy, rollout_epsilon: 0.1, root_recommendation: robust_child}
+  - {simulations: 512, rollout_policy: epsilon_greedy, rollout_epsilon: 0.1, root_recommendation: robust_child}
+  - {simulations: 512, rollout_policy: posterior_mean_greedy, rollout_epsilon: 0.1, root_recommendation: max_mean}
+bootstrap_replicates: 4000

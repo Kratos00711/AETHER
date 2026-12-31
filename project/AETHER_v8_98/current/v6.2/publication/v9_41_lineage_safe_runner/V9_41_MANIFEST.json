@@ -1,0 +1,11 @@
+{
+  "version": "v9.41",
+  "active_branch": "current/v6.2",
+  "added": [
+    "src/aether_v6/rng_lineage_v941.py",
+    "src/aether_v6/bmps_paired_resource_runner_v941.py",
+    "tests/test_v941_rng_lineage_safe_runner.py"
+  ],
+  "preserved": ["src/aether_v6/bmps_paired_resource_runner_v921.py"],
+  "scope": "development-only lineage recording and within-pair uint32 collision guard"
+}

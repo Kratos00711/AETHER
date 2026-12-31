@@ -1,0 +1,49 @@
+{
+  "schema": "aether.workspace-preservation.v733",
+  "baseline_archive": "AETHER_Full_Integrated_Workspace_v7_30_Expanded_Audit_Contract_Gates_2026-12-04.zip",
+  "metadata_self_excluded": [
+    "WORKSPACE_SHA256SUMS_v7_33.json",
+    "current/v6.2/WORKSPACE_MANIFEST_DELTA_v7_30_to_v7_33.json",
+    "current/v6.2/diagnostics/workspace_preservation_v733.json"
+  ],
+  "baseline_files": 3863,
+  "current_files": 3878,
+  "missing_previous_files": [],
+  "added_files": [
+    "current/v6.2/CURRENT_STATUS_v7_33.md",
+    "current/v6.2/STATE_v7_33_CONTINUATION.md",
+    "current/v6.2/diagnostics/execution_environment_capability_v733.json",
+    "current/v6.2/diagnostics/experiment_launch_path_audit_v731.json",
+    "current/v6.2/diagnostics/integrated_suite_v733_final.exit",
+    "current/v6.2/diagnostics/integrated_suite_v733_final.log",
+    "current/v6.2/diagnostics/integrated_suite_v733_final_status.json",
+    "current/v6.2/diagnostics/lifecycle_source_phase_audit_v732.json",
+    "current/v6.2/docs/AETHER_v7_33_Change_Log.md",
+    "current/v6.2/docs/AETHER_v7_33_Engineering_Amendment.md",
+    "current/v6.2/tests/test_experiment_launch_paths_v731.py",
+    "current/v6.2/tests/test_family_contract_records_v731.py",
+    "current/v6.2/tests/test_runtime_lifecycle_phase_audit_v732.py",
+    "current/v6.2/tools/audit_experiment_launch_paths_v731.py",
+    "current/v6.2/tools/audit_lifecycle_source_phases_v732.py"
+  ],
+  "modified_previous_files": [
+    "NEXT_V6_EXECUTION_LOG.md",
+    "README.md",
+    "current/v6.2/README.md",
+    "current/v6.2/src/aether_v6/comparator_eligibility_v714.py",
+    "current/v6.2/src/aether_v6/comparator_panel_audit_v727.py",
+    "current/v6.2/tests/test_comparator_panel_audit_v727.py",
+    "governance/GATE_LEDGER.md"
+  ],
+  "unexpected_modified_files": [],
+  "historical_or_source_archive_modified_files": [],
+  "all_previous_files_retained": true,
+  "historical_sources_byte_identical": true,
+  "sha256_checks": {
+    "baseline": 3863,
+    "current": 3878,
+    "missing": 0,
+    "modified": 7,
+    "added": 15
+  }
+}

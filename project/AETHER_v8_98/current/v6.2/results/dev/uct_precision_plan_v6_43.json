@@ -1,0 +1,949 @@
+{
+  "experiment": "uct_precision_plan_v6_43",
+  "classification": "pilot-based cluster-resampling precision projection; not a power guarantee; not confirmatory",
+  "source": "uct_within_world_runlevel_audit_v6_41.json",
+  "source_classification": "deterministic reanalysis of v6.40 replay; not new independent replication; not confirmatory",
+  "bootstrap_draws_per_cell_and_target": 3000,
+  "world_grid": [
+    48,
+    64,
+    80,
+    96,
+    120,
+    160
+  ],
+  "precision_target": "projected 95% world-cluster percentile-bootstrap correlation interval half-width <= 0.07 in every one of 12 depth x reward-model x exploration cells",
+  "selected_worlds_per_depth_reward_stratum": 96,
+  "runs_per_world_per_exploration": 8,
+  "exploration_grid_frozen": [
+    0.5,
+    1.4142135623730951,
+    2.0
+  ],
+  "paired_world_design": "Within each depth x reward-model stratum, reuse the same independently generated latent worlds across all three frozen exploration coefficients; use independent search RNG streams per world/coefficient/replicate.",
+  "projected_total_unique_worlds": 384,
+  "projected_total_uct_runs": 9216,
+  "projected_total_candidate_records": 36864,
+  "cells": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.7321374985517229,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6631452195966014,
+            0.7992696125746851
+          ],
+          "projected_half_width": 0.06806219648904183,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6702649214050485,
+            0.7888810856698438
+          ],
+          "projected_half_width": 0.05930808213239769,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6799194998106559,
+            0.7852956421298609
+          ],
+          "projected_half_width": 0.0526880711596025,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6808460561360671,
+            0.7819059716687061
+          ],
+          "projected_half_width": 0.05052995776631952,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6853338418329905,
+            0.7766466872783273
+          ],
+          "projected_half_width": 0.0456564227226684,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6947775490676097,
+            0.7703777280374866
+          ],
+          "projected_half_width": 0.03780008948493846,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.7525820382099101,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.7075795769275562,
+            0.8033473808426449
+          ],
+          "projected_half_width": 0.04788390195754433,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.7123811281081786,
+            0.7960746294153896
+          ],
+          "projected_half_width": 0.04184675065360555,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.7179131778447022,
+            0.7907701491453577
+          ],
+          "projected_half_width": 0.03642848565032775,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.7199754096912184,
+            0.7876285713422044
+          ],
+          "projected_half_width": 0.033826580825493,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.7236070228875446,
+            0.7830943265431437
+          ],
+          "projected_half_width": 0.029743651827799533,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.728257679374745,
+            0.7790188974936844
+          ],
+          "projected_half_width": 0.025380609059469705,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.706054981199487,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6554707535406298,
+            0.7598499265490077
+          ],
+          "projected_half_width": 0.05218958650418898,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6605579347504593,
+            0.7545580863601393
+          ],
+          "projected_half_width": 0.04700007580484,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6662341508188524,
+            0.7491064396652996
+          ],
+          "projected_half_width": 0.041436144423223575,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6687549093985456,
+            0.7431868298093007
+          ],
+          "projected_half_width": 0.03721596020537754,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6724558832571463,
+            0.7390205331100944
+          ],
+          "projected_half_width": 0.03328232492647404,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6761667853482033,
+            0.735139722671727
+          ],
+          "projected_half_width": 0.029486468661761855,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.48751606778451206,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.40319787418181324,
+            0.5687729397786069
+          ],
+          "projected_half_width": 0.08278753279839682,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.41708487427504726,
+            0.5591729784322048
+          ],
+          "projected_half_width": 0.07104405207857878,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.425161375321431,
+            0.5496379041247083
+          ],
+          "projected_half_width": 0.06223826440163863,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.428588168535485,
+            0.541925877245512
+          ],
+          "projected_half_width": 0.05666885435501351,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.43559771332563285,
+            0.5369592539859656
+          ],
+          "projected_half_width": 0.05068077033016635,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.44062471980020873,
+            0.5308778285778432
+          ],
+          "projected_half_width": 0.045126554388817214,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.4856788902528535,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.38881535630043695,
+            0.5721572989232832
+          ],
+          "projected_half_width": 0.0916709713114231,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4008019841618482,
+            0.5627930609004792
+          ],
+          "projected_half_width": 0.0809955383693155,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4108440388137991,
+            0.5536628186688746
+          ],
+          "projected_half_width": 0.07140938992753773,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4155788386811375,
+            0.5499345650346653
+          ],
+          "projected_half_width": 0.06717786317676391,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.42507874392419037,
+            0.5430787847545709
+          ],
+          "projected_half_width": 0.059000020415190285,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4361420340896212,
+            0.536090494049742
+          ],
+          "projected_half_width": 0.049974229980060375,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.4979572412011383,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4018506278284701,
+            0.5854710453266617
+          ],
+          "projected_half_width": 0.09181020874909582,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4192384863274316,
+            0.5765104617851775
+          ],
+          "projected_half_width": 0.07863598772887295,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4289779547835814,
+            0.566789223869036
+          ],
+          "projected_half_width": 0.06890563454272727,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.432069555431911,
+            0.559566562311332
+          ],
+          "projected_half_width": 0.06374850343971047,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.44026712506991506,
+            0.5525665145893872
+          ],
+          "projected_half_width": 0.05614969475973608,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.44636102191136495,
+            0.5463132170669995
+          ],
+          "projected_half_width": 0.04997609757781729,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.5524014504004493,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4724147231502318,
+            0.6229812640080011
+          ],
+          "projected_half_width": 0.07528327042888466,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4832261173982541,
+            0.6148479423564818
+          ],
+          "projected_half_width": 0.06581091247911383,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.49190153487066063,
+            0.6073048373047337
+          ],
+          "projected_half_width": 0.05770165121703655,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4952929762291313,
+            0.6055856584359917
+          ],
+          "projected_half_width": 0.05514634110343017,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.5044978414749535,
+            0.599270182663369
+          ],
+          "projected_half_width": 0.047386170594207744,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.5112875197684599,
+            0.591775511281306
+          ],
+          "projected_half_width": 0.04024399575642307,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.5569635048048459,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.48464207367689405,
+            0.6396861516852409
+          ],
+          "projected_half_width": 0.07752203900417343,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.49193083872019117,
+            0.6308302232057897
+          ],
+          "projected_half_width": 0.06944969224279929,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4957446908106195,
+            0.6204442285212093
+          ],
+          "projected_half_width": 0.06234976885529489,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.5037104833771449,
+            0.6169662629413256
+          ],
+          "projected_half_width": 0.05662788978209038,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.5079972152000078,
+            0.6106458083599824
+          ],
+          "projected_half_width": 0.05132429657998727,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.5165236768635385,
+            0.6022430196371208
+          ],
+          "projected_half_width": 0.04285967138679114,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.6933151992519536,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6296476276752675,
+            0.7524314053816422
+          ],
+          "projected_half_width": 0.06139188885318736,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.637969730440328,
+            0.7476328473226829
+          ],
+          "projected_half_width": 0.05483155844117743,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6447947825811253,
+            0.7389703124457155
+          ],
+          "projected_half_width": 0.047087764932295106,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6477048144675056,
+            0.7362356903264552
+          ],
+          "projected_half_width": 0.044265437929474793,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6516412265877828,
+            0.73271869532115
+          ],
+          "projected_half_width": 0.04053873436668359,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.6597490232729093,
+            0.7282843779303495
+          ],
+          "projected_half_width": 0.0342676773287201,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.3647486119615023,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.26607547607604437,
+            0.4628922524190078
+          ],
+          "projected_half_width": 0.0984083881714817,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.28049719318373806,
+            0.4487492194053566
+          ],
+          "projected_half_width": 0.08412601311080928,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.288976943634022,
+            0.4385292137202268
+          ],
+          "projected_half_width": 0.0747761350431024,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.2971702577130049,
+            0.43337057671804774
+          ],
+          "projected_half_width": 0.0681001595025214,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3016621360378484,
+            0.4254120062979143
+          ],
+          "projected_half_width": 0.06187493513003295,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.30792383819613284,
+            0.4174111420305696
+          ],
+          "projected_half_width": 0.05474365191721839,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.4404301511741664,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3426693478859125,
+            0.5307225403102604
+          ],
+          "projected_half_width": 0.09402659621217396,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3550133928336285,
+            0.5214650829082403
+          ],
+          "projected_half_width": 0.08322584503730593,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3633328520343059,
+            0.5104834787486586
+          ],
+          "projected_half_width": 0.07357531335717638,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3709066305617738,
+            0.5060369184653922
+          ],
+          "projected_half_width": 0.06756514395180921,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3744096159737276,
+            0.49915466023908645
+          ],
+          "projected_half_width": 0.06237252213267941,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.38627119341777033,
+            0.4926039753609678
+          ],
+          "projected_half_width": 0.053166390971598726,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "pilot_worlds": 48,
+      "pilot_runs_per_world": 8,
+      "pilot_fixed_effect_r": 0.4434910599932583,
+      "projections": [
+        {
+          "target_worlds": 48,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.36588967697677105,
+            0.5145727511295659
+          ],
+          "projected_half_width": 0.07434153707639743,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 64,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3754435491252169,
+            0.503878546992309
+          ],
+          "projected_half_width": 0.06421749893354609,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 80,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.38325524064235056,
+            0.5002875452178924
+          ],
+          "projected_half_width": 0.058516152287770934,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 96,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.38773112120755965,
+            0.4956606982335553
+          ],
+          "projected_half_width": 0.053964788512997824,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 120,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.3947190919602675,
+            0.4905773447609907
+          ],
+          "projected_half_width": 0.047929126400361594,
+          "fraction_lower_bound_positive": 1.0
+        },
+        {
+          "target_worlds": 160,
+          "bootstrap_valid_draws": 3000,
+          "bootstrap_requested_draws": 3000,
+          "projected_ci_95": [
+            0.4001901488491537,
+            0.48386004707849445
+          ],
+          "projected_half_width": 0.04183494911467037,
+          "fraction_lower_bound_positive": 1.0
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Projections resample only 48 observed v6.41 world clusters; they assume the pilot cluster distribution is representative.",
+    "The source is a deterministic reanalysis of v6.40, not an independent replication.",
+    "Eight runs per world are retained to preserve the peer-disagreement definition; dependence among the eight run scores is retained by cluster resampling.",
+    "The criterion is precision for association estimates, not power for a causal effect or algorithm superiority.",
+    "The projected interval width may be optimistic under heavier tails, distribution shift, or new sources of heterogeneity.",
+    "No exploration coefficient is selected; all three remain frozen."
+  ]
+}

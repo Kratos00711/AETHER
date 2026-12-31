@@ -1,0 +1,41 @@
+AETHER PHASE 1 TEST AND VALIDATION RESULTS
+Date: 2026-11-27
+Runtime: CPython 3.13.5
+
+Automated tests:
+  python -m pytest -q
+  Result: 52 passed
+
+Phase 0 integrity gate:
+  python scripts/check_phase0.py
+  Result: PASSED
+
+Pinned runtime lock:
+  python scripts/check_runtime_lock.py
+  Result: PASSED; 28 exact-pinned distributions verified
+
+Compilation:
+  python -m compileall -q src tests scripts
+  Result: PASSED
+
+Exact T1 solver cross-check:
+  Horizons: 4, 6, 8
+  Top-down memoized DP agrees with independent bottom-up count-state enumeration
+  Maximum absolute value difference: 0 (within floating-point tolerance 1e-12)
+  State counts: H=4 -> 715; H=6 -> 5,005; H=8 -> 24,310
+
+Independent exhaustive policy validation:
+  Horizons: 0, 1, 2
+  All deterministic contingent action trees enumerated and evaluated directly
+  Matches the exact DP on asymmetric prior and payoff test cases
+
+Environment caveat:
+  `pip check` on the shared/global container reports a pre-existing conflict:
+  moviepy 2.2.1 requires pillow <12.0, but the global environment has pillow 12.3.0.
+  This is outside the AETHER lock. A fresh isolated dependency installation could not
+  be completed because package-index DNS/network access was unavailable in the build
+  container. The repository's exact-pinned runtime-lock check passed.
+
+Scope caveat:
+  These results validate the T1 implementation and oracle, not the later AETHER
+  estimators, THINK/PROBE/ACT policies, multi-agent allocator, or research novelty.

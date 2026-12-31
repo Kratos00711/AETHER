@@ -1,0 +1,49 @@
+{
+  "increment": "v6.68",
+  "purpose": "development-only baseline execution instrumentation",
+  "adapters": {
+    "bandit_decision": [
+      "greedy",
+      "thompson",
+      "kg",
+      "ids",
+      "vids"
+    ],
+    "bmps_multi_decision": true,
+    "bmps_multi_episode": true,
+    "exact_meta_dp": true,
+    "dqn_train_variant": true,
+    "dqn_evaluation_variant": true
+  },
+  "counter_semantics": {
+    "posterior_mc_draws": "scalar arm-level Beta variates; IDS/V-IDS n_samples*arms; Thompson arms; BMPS mc_samples*arms per decision",
+    "inference_actions": "executed policy decision/action count; exact DP solver has zero environment actions",
+    "dp_states_expanded": "actual memoized state count returned by exact_meta_dp",
+    "training_env_steps": "per-call DQN training step delta",
+    "training_episodes": "episodes completed during this training call"
+  },
+  "timing": "perf_counter wall time and process_time CPU time around adapter call",
+  "memory": {
+    "peak_rss_bytes": null,
+    "peak_gpu_memory_bytes": null,
+    "reason": "not measured in isolated process; process-lifetime high-water would mislead per-method comparison"
+  },
+  "provenance_required": [
+    "condition_id",
+    "test_seed_block",
+    "test_seed_manifest_sha256",
+    "evaluation_world_manifest_sha256",
+    "hardware_fingerprint",
+    "software_fingerprint",
+    "algorithm_seed"
+  ],
+  "limitations": [
+    "not canonical fidelity certification",
+    "not proof of matched-resource parity",
+    "BO tuning workload not yet instrumented",
+    "bandit decision adapter is a single-decision measurement, not a complete episode",
+    "DQN remains an explicit implementation variant"
+  ],
+  "experiments_launched": false,
+  "gate_promotion": false
+}

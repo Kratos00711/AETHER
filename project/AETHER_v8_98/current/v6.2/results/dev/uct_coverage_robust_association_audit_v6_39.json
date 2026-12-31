@@ -1,0 +1,2003 @@
+{
+  "association_results": [
+    {
+      "depth": 3,
+      "exploration": 0.5,
+      "mean_actual_search_state_coverage": 1.0,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.3171502976190476,
+      "mean_fallback_fraction": 0.0,
+      "mean_full_universe_disagreement": 0.3171502976190476,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 1.0,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.3244253161510037,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.30029979511782523,
+            0.6140275240609081
+          ],
+          "estimate": 0.4503499943575685,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.20151953545486795,
+            0.6759255351955737
+          ],
+          "estimate": 0.4714538097331777,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.30955641458464,
+            0.609931406073972
+          ],
+          "estimate": 0.4503499943575685,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.21727119170546141,
+            0.6760129549527754
+          ],
+          "estimate": 0.4714538097331777,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 1.4142135623730951,
+      "mean_actual_search_state_coverage": 1.0,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.2650669642857143,
+      "mean_fallback_fraction": 0.0,
+      "mean_full_universe_disagreement": 0.2650669642857143,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 1.0,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.21450995387173516,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.0518396091129922,
+            0.5043944219053196
+          ],
+          "estimate": 0.31635558138245634,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.01412998062390296,
+            0.5265316128622501
+          ],
+          "estimate": 0.29312920382839946,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.04778693347241821,
+            0.5005731001704037
+          ],
+          "estimate": 0.31635558138245634,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.019908493213582786,
+            0.5337707847018804
+          ],
+          "estimate": 0.29312920382839946,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 2.0,
+      "mean_actual_search_state_coverage": 1.0,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.24423363095238093,
+      "mean_fallback_fraction": 0.0,
+      "mean_full_universe_disagreement": 0.24423363095238093,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 1.0,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.14203178496763316,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.050352543030377894,
+            0.4276573909796512
+          ],
+          "estimate": 0.19810526612561186,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.08729243280093976,
+            0.4231784553309691
+          ],
+          "estimate": 0.17431917386688198,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.03949002368166141,
+            0.4280519415361067
+          ],
+          "estimate": 0.19810526612561186,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.08885931365507325,
+            0.41751592069987326
+          ],
+          "estimate": 0.17431917386688198,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 0.5,
+      "mean_actual_search_state_coverage": 1.0,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.47014508928571425,
+      "mean_fallback_fraction": 0.0,
+      "mean_full_universe_disagreement": 0.47014508928571425,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 1.0,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": -0.0636525845839103,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.2937022427999987,
+            0.23503265914518318
+          ],
+          "estimate": -0.018788271273434187,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.3608006222869703,
+            0.20669114921488202
+          ],
+          "estimate": -0.08029339094262947,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.29098314922050966,
+            0.2323080529888567
+          ],
+          "estimate": -0.018788271273434187,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.3577328560099578,
+            0.19228723189237018
+          ],
+          "estimate": -0.08029339094262947,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 1.4142135623730951,
+      "mean_actual_search_state_coverage": 1.0,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.4840959821428572,
+      "mean_fallback_fraction": 0.0,
+      "mean_full_universe_disagreement": 0.4840959821428572,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 1.0,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.09933324394070991,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.2097676268068182,
+            0.34502393268907405
+          ],
+          "estimate": 0.06750762933711349,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.17741575921104955,
+            0.43164494381240015
+          ],
+          "estimate": 0.12737300075762104,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.21217446931960815,
+            0.34660106464048074
+          ],
+          "estimate": 0.06750762933711349,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.18470103872342253,
+            0.43530168076406134
+          ],
+          "estimate": 0.12737300075762104,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 2.0,
+      "mean_actual_search_state_coverage": 1.0,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.4699590773809524,
+      "mean_fallback_fraction": 0.0,
+      "mean_full_universe_disagreement": 0.4699590773809524,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 1.0,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.02321487793811362,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.16100993505922176,
+            0.4154555462655725
+          ],
+          "estimate": 0.14540438758387153,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.28104798652678337,
+            0.3163635228760029
+          ],
+          "estimate": 0.025361831043876255,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.16369688928994564,
+            0.4177662606116015
+          ],
+          "estimate": 0.14540438758387153,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.27947227994193513,
+            0.3167617859425794
+          ],
+          "estimate": 0.025361831043876255,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_actual_search_state_coverage": 0.9966362847222223,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.33717757936507936,
+      "mean_fallback_fraction": 0.0033637152777777775,
+      "mean_full_universe_disagreement": 0.33717757936507936,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 0.8333333333333334,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.19587243923299702,
+            0.30757775568234624
+          ],
+          "estimate": 0.060410883315719706,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.1908877501365741,
+            0.34412484369056645
+          ],
+          "estimate": 0.07815738795071558,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.05501333132829113,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.20448230756908983,
+            0.43074672949774834
+          ],
+          "estimate": 0.14462546799105402,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.24885471813456458,
+            0.3791795463075287
+          ],
+          "estimate": 0.08196276405712796,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.3094962201336122,
+            0.1996216817627865
+          ],
+          "estimate": -0.0604108833157202,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.34892101174720536,
+            0.1889433566823409
+          ],
+          "estimate": -0.07815738795071558,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.20275578412831938,
+            0.42246736237696547
+          ],
+          "estimate": 0.14462546799105402,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.2352801281887792,
+            0.40021576168651846
+          ],
+          "estimate": 0.08196276405712796,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_actual_search_state_coverage": 0.9977213541666666,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.288969494047619,
+      "mean_fallback_fraction": 0.0022786458333333335,
+      "mean_full_universe_disagreement": 0.288969494047619,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 0.8333333333333334,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.69447843959152,
+            0.2711542986719958
+          ],
+          "estimate": -0.31033292492667675,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.33858114431667036,
+            0.2484099591165164
+          ],
+          "estimate": -0.04518779902348995,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.13404361639164575,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.08044255255084438,
+            0.3415770869170484
+          ],
+          "estimate": 0.1262645190090506,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.07873710919446866,
+            0.4461795762024987
+          ],
+          "estimate": 0.19481612223622008,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.2614407246744377,
+            0.7018975014702725
+          ],
+          "estimate": 0.3103329249266733,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.24751234771402136,
+            0.32202209564303774
+          ],
+          "estimate": 0.04518779902348995,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.08078589701986105,
+            0.3395677372056103
+          ],
+          "estimate": 0.1262645190090506,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.06964010029934414,
+            0.44266611269599615
+          ],
+          "estimate": 0.19481612223622008,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_actual_search_state_coverage": 0.9984809027777777,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.26785714285714285,
+      "mean_fallback_fraction": 0.001519097222222222,
+      "mean_full_universe_disagreement": 0.26785714285714285,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 0.8333333333333334,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.2330904608872492,
+            0.3379395539582326
+          ],
+          "estimate": 0.03763150002821921,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4999
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.120599069338671,
+            0.4312330264962627
+          ],
+          "estimate": 0.16768967177405544,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4999
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.16873916493300292,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.010380771529570345,
+            0.43595587926133544
+          ],
+          "estimate": 0.21895828334597056,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.050364913877202766,
+            0.5000917472820794
+          ],
+          "estimate": 0.24041906557926931,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.33755807757754197,
+            0.23035823904656025
+          ],
+          "estimate": -0.0376315000282198,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4998
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.4289827732187772,
+            0.12936966321883392
+          ],
+          "estimate": -0.16768967177405544,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4999
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.017313054250006992,
+            0.45000776454450503
+          ],
+          "estimate": 0.21895828334597056,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.04683393191798234,
+            0.5002997128378444
+          ],
+          "estimate": 0.24041906557926931,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_actual_search_state_coverage": 0.999240451388889,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.4731832837301588,
+      "mean_fallback_fraction": 0.000759548611111111,
+      "mean_full_universe_disagreement": 0.4731832837301588,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 0.8333333333333334,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.15571887567506576,
+            0.4172764410614792
+          ],
+          "estimate": 0.15725275051598275,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4996
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.1756956851977607,
+            0.44953670832409226
+          ],
+          "estimate": 0.1683060785665858,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4995
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.12622267101473925,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.04542154939211294,
+            0.4172570656965252
+          ],
+          "estimate": 0.1953956991834171,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.08809369050331178,
+            0.4418249760493678
+          ],
+          "estimate": 0.17648815497321313,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.41663130333584925,
+            0.1554205461291387
+          ],
+          "estimate": -0.15725275051598275,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4999
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.4504704999011707,
+            0.16434697586027952
+          ],
+          "estimate": -0.1683060785665858,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4999
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.04131829107508218,
+            0.42119482028987515
+          ],
+          "estimate": 0.1953956991834171,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.09114445865036096,
+            0.44455191778585657
+          ],
+          "estimate": 0.17648815497321313,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_actual_search_state_coverage": 0.9998914930555557,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.4694940476190476,
+      "mean_fallback_fraction": 0.00010850694444444444,
+      "mean_full_universe_disagreement": 0.4694940476190476,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 0.8333333333333334,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.61714020887719,
+            -0.2899090281034613
+          ],
+          "estimate": -0.3516023475084377,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 3205
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.44390124950698895,
+            -0.19971931434218548
+          ],
+          "estimate": -0.23690664541215647,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 3191
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.2887741825080362,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.16281680836726553,
+            0.6299388039944358
+          ],
+          "estimate": 0.4024917438089076,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.14495812936195465,
+            0.6372645929468483
+          ],
+          "estimate": 0.4092748392853434,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.289456841038064,
+            0.6336174249241726
+          ],
+          "estimate": 0.3516023475084379,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 3231
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.20130356327585458,
+            0.44955461820552933
+          ],
+          "estimate": 0.23690664541215647,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 3174
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.1633077919680228,
+            0.6266498942848532
+          ],
+          "estimate": 0.4024917438089076,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.15553827034613277,
+            0.6454234860992413
+          ],
+          "estimate": 0.4092748392853434,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_actual_search_state_coverage": 0.9997829861111112,
+      "mean_common_state_coverage": 1.0,
+      "mean_conditional_disagreement": 0.4791356646825397,
+      "mean_fallback_fraction": 0.00021701388888888888,
+      "mean_full_universe_disagreement": 0.4791356646825397,
+      "mean_pairwise_jaccard": 1.0,
+      "minimum_candidate_search_coverage_across_worlds": 0.8333333333333334,
+      "regret_vs_actual_search_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.24226172677331118,
+            -0.057480386644402956
+          ],
+          "estimate": -0.12544188388086563,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4373
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.29793860343031636,
+            -0.08779834514414452
+          ],
+          "estimate": -0.16556648211861222,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4346
+        }
+      },
+      "regret_vs_common_state_coverage": {
+        "pearson": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "spearman": {
+          "bootstrap_95_interval": null,
+          "estimate": null,
+          "interval_note": "Undefined because one variable is constant.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        }
+      },
+      "regret_vs_conditional_disagreement": {
+        "kendall": {
+          "bootstrap_95_interval": null,
+          "estimate": 0.04012550675491236,
+          "interval_note": "Kendall tau-b point estimate only; Spearman has bootstrap interval.",
+          "requested_bootstrap_draws": 0,
+          "valid_bootstrap_draws": 0
+        },
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.18388709491090366,
+            0.28007249461897776
+          ],
+          "estimate": 0.05257938664578198,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.20877508284591506,
+            0.2870464320622053
+          ],
+          "estimate": 0.04495846553770533,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "regret_vs_fallback_fraction": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.06042068480399479,
+            0.24403648002810135
+          ],
+          "estimate": 0.1254418838808656,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4331
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.08793167094705426,
+            0.30382953651208416
+          ],
+          "estimate": 0.16556648211861222,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 4361
+        }
+      },
+      "regret_vs_full_universe_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.18135418478646298,
+            0.27577268433616403
+          ],
+          "estimate": 0.05257938664578198,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.20913918235022258,
+            0.2868371208493514
+          ],
+          "estimate": 0.04495846553770533,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    }
+  ],
+  "classification": "development reanalysis of v6.38 deterministic replay; not independent replication or confirmatory evidence",
+  "coverage_results": [
+    {
+      "depth": 3,
+      "exploration": 0.5,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 1.4142135623730951,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 2.0,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 0.5,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 1.4142135623730951,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 2.0,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "correlated_gaussian",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_map_coverage_fraction": 1.0,
+      "mean_pairwise_common_state_coverage": 1.0,
+      "mean_pairwise_jaccard": 1.0,
+      "min_pairwise_common_state_coverage": 1.0,
+      "reward_model": "uncorrelated_uniform",
+      "worlds": 48
+    }
+  ],
+  "design": {
+    "bootstrap_draws": 5000,
+    "bootstrap_seed": 6392026,
+    "bootstrap_unit": "independent worlds",
+    "caveats": "Percentile bootstrap intervals are descriptive and unadjusted; rank correlations are non-causal; replay reuses v6.38/v6.37 seeds. Policy maps include explicit fallback actions and do not preserve per-state visited masks; actual visit coverage is therefore analyzed from aggregate candidate diagnostics, not used to filter state-level disagreement.",
+    "coverage_denominator": "complete binary decision-state universe in each candidate subtree: 2 states at depth 3, 6 at depth 4",
+    "disagreement_metrics": [
+      "conditional common-state disagreement",
+      "full-universe disagreement: mismatches divided by all possible states",
+      "pairwise common-state coverage",
+      "pairwise Jaccard coverage"
+    ],
+    "exploration_grid_frozen": [
+      0.5,
+      1.4142135623730951,
+      2.0
+    ],
+    "rank_metrics": [
+      "Spearman rho",
+      "Kendall tau-b"
+    ],
+    "search_replicates_per_world": 8,
+    "worlds_per_cell": 48
+  },
+  "experiment": "AETHER v6.39 coverage-aware and robust association audit",
+  "source": "results/dev/uct_policy_observability_audit_v6_38.json",
+  "state_depth_results": [
+    {
+      "depth": 3,
+      "exploration": 0.5,
+      "mean_state_level_disagreement": 0.3171502976190476,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.3047473658369282,
+            0.6173092592004383
+          ],
+          "estimate": 0.4503499943575685,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.20767919587367706,
+            0.6665350493978346
+          ],
+          "estimate": 0.4714538097331777,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 1.4142135623730951,
+      "mean_state_level_disagreement": 0.2650669642857143,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.04920573361526908,
+            0.5025298017163441
+          ],
+          "estimate": 0.31635558138245634,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.018952398942863047,
+            0.5407923254516265
+          ],
+          "estimate": 0.29312920382839946,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 2.0,
+      "mean_state_level_disagreement": 0.24423363095238093,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.04372340811936622,
+            0.4206750103944474
+          ],
+          "estimate": 0.19810526612561186,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.09032603605519976,
+            0.414802842451143
+          ],
+          "estimate": 0.17431917386688198,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 0.5,
+      "mean_state_level_disagreement": 0.47014508928571425,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.2924540499250058,
+            0.23350183364457952
+          ],
+          "estimate": -0.018788271273434187,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.3592411463873285,
+            0.20332036563051098
+          ],
+          "estimate": -0.08029339094262947,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 1.4142135623730951,
+      "mean_state_level_disagreement": 0.4840959821428572,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.20462510919187887,
+            0.3365993395540375
+          ],
+          "estimate": 0.06750762933711349,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.17456563829698346,
+            0.4378807693972809
+          ],
+          "estimate": 0.12737300075762104,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 3,
+      "exploration": 2.0,
+      "mean_state_level_disagreement": 0.4699590773809524,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.1754915549902496,
+            0.41610297309475225
+          ],
+          "estimate": 0.14540438758387153,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.28113164483114134,
+            0.31561091156459486
+          ],
+          "estimate": 0.025361831043876255,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_state_level_disagreement": 0.3547247023809524,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.029195107433077246,
+            0.48245733323184187
+          ],
+          "estimate": 0.24961994499206902,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.14962166365821034,
+            0.4596787451791527
+          ],
+          "estimate": 0.16978879436763836,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_state_level_disagreement": 0.32840401785714285,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.32424348265054354,
+            0.2726447873492638
+          ],
+          "estimate": -0.020159670631040474,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.3338745664088267,
+            0.2738007077091028
+          ],
+          "estimate": -0.027579468235301486,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 3,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_state_level_disagreement": 0.2956659226190476,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.20896129939546304,
+            0.5593724071693913
+          ],
+          "estimate": 0.4047590430563666,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.18926753739346544,
+            0.6779228520692588
+          ],
+          "estimate": 0.45705290730155373,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_state_level_disagreement": 0.28562127976190477,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.32878459238082997,
+            0.09653280520155566
+          ],
+          "estimate": -0.1434411007527116,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.409114707502209,
+            0.17242385630496054
+          ],
+          "estimate": -0.12535968755496954,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 3,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_state_level_disagreement": 0.27334449404761907,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.028543731263473614,
+            0.515295860657272
+          ],
+          "estimate": 0.26950952116645716,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.09059732210412602,
+            0.49073303915287564
+          ],
+          "estimate": 0.22405650245811368,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_state_level_disagreement": 0.2651134672619047,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.16788276855484957,
+            0.2791130511261682
+          ],
+          "estimate": 0.05875960504870326,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.14382896730623362,
+            0.3837447987783249
+          ],
+          "estimate": 0.12231270646697597,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "correlated_gaussian",
+      "state_key_length": 3,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_state_level_disagreement": 0.48065476190476186,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.1919740704106648,
+            0.227599254701685
+          ],
+          "estimate": 0.020971318456195105,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.2474879927502303,
+            0.2612827662639199
+          ],
+          "estimate": 0.014884029059613212,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 0.5,
+      "mean_state_level_disagreement": 0.4694475446428572,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.01533493279195774,
+            0.4569215273860188
+          ],
+          "estimate": 0.2411632611976984,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.002947998001675098,
+            0.5079911262357506
+          ],
+          "estimate": 0.2527219188050933,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 3,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_state_level_disagreement": 0.4730282738095238,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.06843744496215558,
+            0.48210397756048334
+          ],
+          "estimate": 0.27338408870084435,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            0.14422682816407076,
+            0.561945972138338
+          ],
+          "estimate": 0.3662874852748034,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 1.4142135623730951,
+      "mean_state_level_disagreement": 0.46772693452380953,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            0.02097141848245721,
+            0.5219402574576187
+          ],
+          "estimate": 0.2802686531423356,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.055183474404620424,
+            0.49219278653091925
+          ],
+          "estimate": 0.2306439475192445,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 3,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_state_level_disagreement": 0.47321428571428575,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.36990957664521784,
+            0.2824689768245504
+          ],
+          "estimate": -0.04813932421843884,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.418538580978388,
+            0.17057754228541772
+          ],
+          "estimate": -0.12459606923363421,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 2,
+      "worlds": 48
+    },
+    {
+      "depth": 4,
+      "exploration": 2.0,
+      "mean_state_level_disagreement": 0.4820963541666667,
+      "regret_vs_state_level_disagreement": {
+        "pearson": {
+          "bootstrap_95_interval": [
+            -0.1395868923341968,
+            0.3281033245488411
+          ],
+          "estimate": 0.09596061530912922,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        },
+        "spearman": {
+          "bootstrap_95_interval": [
+            -0.12623520869762228,
+            0.3547901994626559
+          ],
+          "estimate": 0.11145210726565712,
+          "requested_bootstrap_draws": 5000,
+          "valid_bootstrap_draws": 5000
+        }
+      },
+      "reward_model": "uncorrelated_uniform",
+      "state_key_length": 3,
+      "worlds": 48
+    }
+  ]
+}

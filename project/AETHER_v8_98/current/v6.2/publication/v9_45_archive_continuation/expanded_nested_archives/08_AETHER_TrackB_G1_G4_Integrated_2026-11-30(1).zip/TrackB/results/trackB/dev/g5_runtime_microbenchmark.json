@@ -1,0 +1,14 @@
+{
+  "classification": "development_microbenchmark_only",
+  "machine": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "planner": "root-sampled posterior MCTS",
+  "simulations_per_decision": 32,
+  "warmup_calls": 1,
+  "measured_calls": 40,
+  "planner_seconds_median": 0.0009998514997278107,
+  "planner_seconds_p95": 0.002069357999062049,
+  "environment_step_plus_jsonlog_seconds_median": 2.9619499400723726e-05,
+  "end_to_end_seconds_median": 0.0010294709991285345,
+  "limitations": "single-agent H=6 microbenchmark; excludes full multi-agent allocator, full trajectory evaluation, checkpoint I/O, statistical analysis, external benchmark; not a valid full-study runtime projection"
+}

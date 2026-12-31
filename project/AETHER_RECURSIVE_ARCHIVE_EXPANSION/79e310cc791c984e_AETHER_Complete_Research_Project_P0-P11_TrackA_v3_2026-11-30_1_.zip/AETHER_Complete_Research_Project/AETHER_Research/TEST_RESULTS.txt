@@ -1,0 +1,53 @@
+AETHER P0–P11 INTEGRATED RESEARCH RELEASE — VALIDATION
+Date: 29 November 2026
+Runtime: CPython 3.13.5
+Package version: aether-research 1.8.0 (P8-frozen software version)
+
+Automated test suite:
+- python -m pytest -q: 206 passed
+- No failures or skips in the final full-suite run.
+
+Phase 0 and environment checks:
+- scripts/check_phase0.py: PASS
+- scripts/check_runtime_lock.py: PASS
+- Exact-pinned distributions verified: 28
+- python -m compileall -q src scripts tests: PASS
+- Package wheel build/install to an isolated target: PASS
+- Master-plan byte identity: PASS
+  SHA-256: c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6
+- P5 historical source-snapshot verification: PASS
+  52 immutable chunks; historical source/config hashes preserved separately
+  from later approved source changes.
+
+P8 freeze:
+- Git tag: prereg-freeze
+- Commit: e91c005f45640c2be91329a0c28a463a98d2396f
+- 11 frozen config hashes and 36 source/runtime hashes verified.
+- Exact confirmatory seed manifest and pre-registration hashes verified.
+- Frozen master plan remains byte-identical.
+
+P9 confirmatory execution:
+- Final amendment tag: p9-amendment-e3-v2
+- Commit: c7299c6f6c5161652835984280017f322e322f67
+- E1–E7 final outputs all present, hash-bound in P9_RUN_INDEX.json, and marked confirmatory_test.
+- E3 original and amendment-1 seed families are marked abandoned_no_retry; neither was replayed.
+- E3 amendment 2 uses fresh seeds and historical P5 precision-qualified counts N4=30, N16=30, N64=117, N256=40.
+- E4–E7 use their untouched P8-frozen streams.
+- P9 result index, usage ledger, P8 freeze-integrity hash, and E3 amendment-2 seed manifest hash cross-check.
+
+P10 cross-phase analysis:
+- P10 claim ledger, Pareto CSVs, held-out H5 phase diagram, E6 seed-cluster recovery CIs,
+  E7 sensitivity table, and figures generated.
+- H1–H5 all fail their registered primary gates.
+- E6 forgetting benefit and BOCPD detection failure are reported with scope limits.
+
+P11 related-work and novelty audit:
+- Literature search log and BibTeX references generated.
+- Direct TRIAGE name collision and AETHER name collisions documented.
+- No firstness or state-of-the-art claim made.
+- Independent expert review, external benchmark validation, and venue/IP checks remain open.
+
+Integrity manifests:
+- SHA256SUMS.txt and AETHER_SHA256SUMS.txt are synchronized.
+- Both manifests cover the same project-file set (417 entries at release preparation).
+- .git metadata is excluded from file manifests but included in the release archive so freeze/amendment tags remain inspectable.

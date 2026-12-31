@@ -1,0 +1,572 @@
+{
+  "pilot_id": "AETHER-v8.96-BEB-common-test-mdp-paired-prior-pilot",
+  "classification": "NATIVE_AGENT_EXECUTION_AND_PAIRED_PRIOR_PIPELINE_VALIDATION_NOT_PAPER_REPRODUCTION",
+  "agent": "BEBAgent",
+  "beta": 1.0,
+  "mdps_per_benchmark": 30,
+  "benchmarks": [
+    "GC",
+    "GDL",
+    "Grid"
+  ],
+  "prior_conditions": [
+    "accurate",
+    "inaccurate"
+  ],
+  "paired_test_experiment": "The exact v8.95 experiment serialization is reused for both prior conditions within each benchmark.",
+  "all_runs": [
+    {
+      "label": "v896-GC-BEB-beta1-accurate_offline",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "896000",
+        "--agent",
+        "BEBAgent",
+        "--beta",
+        "1.0",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/GC-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v896-GC-BEB-beta1-accurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0026669459998629463,
+      "stdout_sha256": "cefdaa3a8f98ed5ce45fa2f6bec8330ae69635a4725815baa0506cdc5c380e60",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GC-BEB-beta1-accurate_decompress_agent",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v896-GC-BEB-beta1-accurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0018329919998905098,
+      "stdout_sha256": "caf334620df062d44c631c7d831a8c9bbafc68af8d2f714f388554cb5c224bb1",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GC-BEB-beta1-accurate_run",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "896102",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-GC-30mdp-safe.dat.zz",
+        "--agent",
+        "BEBAgent",
+        "--agent_file",
+        "data/agents/v896-GC-BEB-beta1-accurate.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--safe_simulations",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900",
+        "--output",
+        "data/results/v896-GC-BEB-beta1-accurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.1293796330000987,
+      "stdout_sha256": "c309c02e9b8f17ff8f955f59385fa428688c0101234e5780a3d0d994f1a933a6",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GC-BEB-beta1-accurate_decompress_result",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v896-GC-BEB-beta1-accurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0022953579996283224,
+      "stdout_sha256": "72331b73b0b02cf66d975f4a705e566c72c1a8d71086e761ddfc6d91c6bf4450",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parsed_checks": {
+        "mdp_count_30": true,
+        "rlist_count_30": true,
+        "next_mdp_30": true,
+        "reward_lengths_250": true,
+        "gamma_095": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "no_trailing_bytes": true
+      }
+    },
+    {
+      "label": "v896-GC-BEB-beta1-inaccurate_offline",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "896004",
+        "--agent",
+        "BEBAgent",
+        "--beta",
+        "1.0",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/UGC-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v896-GC-BEB-beta1-inaccurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0020456420002119557,
+      "stdout_sha256": "50ec7115ef7f10b65f3653086380437090f92146b3642ee76cfba45e32098235",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GC-BEB-beta1-inaccurate_decompress_agent",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v896-GC-BEB-beta1-inaccurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0014244089998101117,
+      "stdout_sha256": "fd2fd183d6665f63fa0b31b99818d0d0e964f902064c38aad186452c11ce0c51",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GC-BEB-beta1-inaccurate_run",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "896106",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-GC-30mdp-safe.dat.zz",
+        "--agent",
+        "BEBAgent",
+        "--agent_file",
+        "data/agents/v896-GC-BEB-beta1-inaccurate.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--safe_simulations",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900",
+        "--output",
+        "data/results/v896-GC-BEB-beta1-inaccurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.13086384300004283,
+      "stdout_sha256": "127e4f686018cda3f9f7572c46f0860f95df8c049b2c23f01a354df4cac176cf",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GC-BEB-beta1-inaccurate_decompress_result",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v896-GC-BEB-beta1-inaccurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.002423359000204073,
+      "stdout_sha256": "ae70d3c947d09483f4368781aef24c8d174f38c89df968b4653a03c465546a71",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parsed_checks": {
+        "mdp_count_30": true,
+        "rlist_count_30": true,
+        "next_mdp_30": true,
+        "reward_lengths_250": true,
+        "gamma_095": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "no_trailing_bytes": true
+      }
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-accurate_offline",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "896008",
+        "--agent",
+        "BEBAgent",
+        "--beta",
+        "1.0",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/GDL-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v896-GDL-BEB-beta1-accurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.002112572999976692,
+      "stdout_sha256": "48eec38b38031af1f84bb8653c9e8eb347b03dd43e18a9ce383de7e0ecd76360",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-accurate_decompress_agent",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v896-GDL-BEB-beta1-accurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0015443090001099335,
+      "stdout_sha256": "d0a4ee056371845979976ce53049d997661095dfb30e54f1fbfaecf60abf49ad",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-accurate_run",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "896110",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-GDL-30mdp-safe.dat.zz",
+        "--agent",
+        "BEBAgent",
+        "--agent_file",
+        "data/agents/v896-GDL-BEB-beta1-accurate.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--safe_simulations",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900",
+        "--output",
+        "data/results/v896-GDL-BEB-beta1-accurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.18727434499987794,
+      "stdout_sha256": "4c414e4265c3f7137b82bd1133679daed0ba5f7680838eb189f2cece9bb0f279",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-accurate_decompress_result",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v896-GDL-BEB-beta1-accurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0023021479996714334,
+      "stdout_sha256": "26eee079761def4dfeef375b745ece48a2f9b772bc6980e9d5fd1cb77fa1c1d7",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parsed_checks": {
+        "mdp_count_30": true,
+        "rlist_count_30": true,
+        "next_mdp_30": true,
+        "reward_lengths_250": true,
+        "gamma_095": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "no_trailing_bytes": true
+      }
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-inaccurate_offline",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "896012",
+        "--agent",
+        "BEBAgent",
+        "--beta",
+        "1.0",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/UGDL-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v896-GDL-BEB-beta1-inaccurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0019101689999843074,
+      "stdout_sha256": "e5d7fed3c25dcdb25fc56253ba7ad683bd3bd8d968e3068aea8cd8c01fa78113",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-inaccurate_decompress_agent",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v896-GDL-BEB-beta1-inaccurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0014432379998652323,
+      "stdout_sha256": "93c5d4209e465a8d12a7e142008578b85507df948e0f06a4c0ff04f6012dc7da",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-inaccurate_run",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "896114",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-GDL-30mdp-safe.dat.zz",
+        "--agent",
+        "BEBAgent",
+        "--agent_file",
+        "data/agents/v896-GDL-BEB-beta1-inaccurate.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--safe_simulations",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900",
+        "--output",
+        "data/results/v896-GDL-BEB-beta1-inaccurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.17819103300007555,
+      "stdout_sha256": "a45293702fbcad07bb244b91feaf70cf3d4bd8d70a27ac297c37c75af900cade",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-GDL-BEB-beta1-inaccurate_decompress_result",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v896-GDL-BEB-beta1-inaccurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0024346459999833314,
+      "stdout_sha256": "43a3c60024334f30d52bc4288b1129e25619a97b51015eaffa3b5fc6c7ff76cc",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parsed_checks": {
+        "mdp_count_30": true,
+        "rlist_count_30": true,
+        "next_mdp_30": true,
+        "reward_lengths_250": true,
+        "gamma_095": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "no_trailing_bytes": true
+      }
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-accurate_offline",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "896016",
+        "--agent",
+        "BEBAgent",
+        "--beta",
+        "1.0",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/Grid-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v896-Grid-BEB-beta1-accurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.003548890000274696,
+      "stdout_sha256": "e00ab4c548b81011e57e82fddf2ede25740e0938daa9db8f9ed37ab3a0be9c53",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-accurate_decompress_agent",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v896-Grid-BEB-beta1-accurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.001931109999986802,
+      "stdout_sha256": "0a1bafc615b900f1d68860d760936296681435ea72071c2ac8e7b85bfe0bb651",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-accurate_run",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "896118",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-Grid-30mdp-safe.dat.zz",
+        "--agent",
+        "BEBAgent",
+        "--agent_file",
+        "data/agents/v896-Grid-BEB-beta1-accurate.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--safe_simulations",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900",
+        "--output",
+        "data/results/v896-Grid-BEB-beta1-accurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 2.72855945099991,
+      "stdout_sha256": "49e2c5e5723c492e0f7367726988c3b9c0433ac18136026ae7341249385d4e1b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-accurate_decompress_result",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v896-Grid-BEB-beta1-accurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0041247350000048755,
+      "stdout_sha256": "06eed6fdf938267fdc8a7f25877b8055a3677b747bb6c9b326aa018b7cb51a55",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parsed_checks": {
+        "mdp_count_30": true,
+        "rlist_count_30": true,
+        "next_mdp_30": true,
+        "reward_lengths_250": true,
+        "gamma_095": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "no_trailing_bytes": true
+      }
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-inaccurate_offline",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "896020",
+        "--agent",
+        "BEBAgent",
+        "--beta",
+        "1.0",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/UGrid-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v896-Grid-BEB-beta1-inaccurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0033949080002457777,
+      "stdout_sha256": "a4d596cc3b690342da4e29331988ca648c681d8fab50fd4d653116970bd94a1a",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-inaccurate_decompress_agent",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v896-Grid-BEB-beta1-inaccurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.0019841389998873638,
+      "stdout_sha256": "fb8ee0ae695c517e11905171eee16a06e70302aa992dfbb928f70e7b44bbe26f",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-inaccurate_run",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "896122",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-Grid-30mdp-safe.dat.zz",
+        "--agent",
+        "BEBAgent",
+        "--agent_file",
+        "data/agents/v896-Grid-BEB-beta1-inaccurate.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--safe_simulations",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900",
+        "--output",
+        "data/results/v896-Grid-BEB-beta1-inaccurate.dat"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 2.23679810800013,
+      "stdout_sha256": "bde92fb995346fcb15337b766c56d0a9c33defd2abb1db9083f21750311cc518",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "label": "v896-Grid-BEB-beta1-inaccurate_decompress_result",
+      "command": [
+        "/mnt/data/aether_v892_work/AETHER_v8_89/external_evidence/BBRL/native_pilot_v896/bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v896-Grid-BEB-beta1-inaccurate.dat.zz"
+      ],
+      "exit_code": 0,
+      "timeout": false,
+      "wall_seconds": 0.003679052999814303,
+      "stdout_sha256": "3222960acd0d336824188207058dd290fe23d87781d4695aa27447c675b7adee",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "parsed_checks": {
+        "mdp_count_30": true,
+        "rlist_count_30": true,
+        "next_mdp_30": true,
+        "reward_lengths_250": true,
+        "gamma_095": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "no_trailing_bytes": true
+      }
+    }
+  ],
+  "all_parser_checks_pass": true
+}

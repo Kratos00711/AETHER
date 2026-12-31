@@ -1,0 +1,92 @@
+{
+  "components": {
+    "configuration": {
+      "configuration_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "errors": [],
+      "panel_split_sha256": "32eed57264a0787b2bbd3fe825fffe1cbde0dc3304dfee089d0bca6df016b2a5",
+      "valid": true
+    },
+    "panel": {
+      "errors": [],
+      "n_confirmatory_mdps": 2,
+      "n_tuning_mdps": 2,
+      "overlap_count": 0,
+      "panel_split_sha256": "32eed57264a0787b2bbd3fe825fffe1cbde0dc3304dfee089d0bca6df016b2a5",
+      "valid": true
+    },
+    "resources": {
+      "common_budget_units": null,
+      "errors": [],
+      "interpretation": "resource record validation only; no measurement accuracy is inferred",
+      "mode": "historical_bbrl",
+      "valid": true
+    },
+    "runs": {
+      "errors": [],
+      "interpretation": "record-integrity check only; not evidence of algorithm correctness or experiment authorization",
+      "mdp_counts": {
+        "BAMCP": 2,
+        "BEB-BBRL": 2,
+        "BFS3/FSSS": 2,
+        "SBOSS": 2
+      },
+      "methods": [
+        "BAMCP",
+        "BEB-BBRL",
+        "BFS3/FSSS",
+        "SBOSS"
+      ],
+      "mode": "historical_bbrl",
+      "paired_mdp_count": 2,
+      "valid": true
+    },
+    "source": {
+      "artifact": "native_source",
+      "errors": [
+        "commit_sha must be a full lowercase 40-character immutable commit SHA",
+        "archive_sha256 must be a lowercase SHA-256 digest",
+        "license_file_sha256 must be a lowercase SHA-256 digest"
+      ],
+      "schema": "aether.bbrl.source_panel_execution_admission.v861_v870",
+      "source_identity_verified": false,
+      "tree_manifest": null,
+      "valid": false,
+      "warnings": [
+        "source archive bytes were not supplied; archive hash is metadata-only",
+        "source tree bytes were not supplied; metadata-only validation cannot establish source acquisition"
+      ]
+    },
+    "supplements": {
+      "all_supplements_verified": false,
+      "errors": [
+        "S2: exactly one record is required",
+        "S3: exactly one record is required"
+      ],
+      "valid": false,
+      "verified": {}
+    }
+  },
+  "execution_admission": {
+    "admission": "BLOCKED",
+    "claims": {
+      "confirmatory_evidence": false,
+      "gate_promotion": false,
+      "native_parity": false,
+      "source_conformance": false
+    },
+    "execution_authorized": false,
+    "experiment_executed": false,
+    "failed_components": [
+      "source",
+      "supplements",
+      "source_identity_verified",
+      "supplement_bytes_verified",
+      "native_build"
+    ],
+    "interpretation": "Admission checks are prerequisites only; manual review and explicit authorization remain mandatory.",
+    "native_build_verified": false,
+    "schema": "aether.bbrl.source_panel_execution_admission.v861_v870"
+  },
+  "fixture_only": true,
+  "schema": "aether.bbrl.admission_cli_result.v870"
+}

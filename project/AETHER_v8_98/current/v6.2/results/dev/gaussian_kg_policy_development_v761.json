@@ -1,0 +1,194 @@
+{
+  "classification": "DEVELOPMENT_ONLY_NOT_PAPER_REPLICATION_NOT_CONFIRMATORY",
+  "conditions": {
+    "arm_counts": [
+      2,
+      5
+    ],
+    "horizon": 20,
+    "observation_noise_variance": 1.0,
+    "prior_mean": 0.0,
+    "prior_variance": 1.0
+  },
+  "confirmatory_authorization": false,
+  "deviations_from_full_paper_experiment": [
+    "256 development worlds per arm-count condition, not 100 problems x 100000 replications",
+    "only KG, posterior-mean greedy, Thompson sampling and equal allocation included",
+    "single declared prior/noise configuration; not the paper's full parameter study",
+    "not a reproduction of the correlated-normal 2009 KG paper"
+  ],
+  "gate_promotion": false,
+  "results": [
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        0.014381401697074185,
+        0.04289955003876696
+      ],
+      "mean_cumulative_sampling_regret_secondary": 11.452843220679984,
+      "mean_terminal_opportunity_cost": 0.02754074375969056,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "kg"
+    },
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        0.03746823258151751,
+        0.09698294981024269
+      ],
+      "mean_cumulative_sampling_regret_secondary": 2.7306086941830987,
+      "mean_terminal_opportunity_cost": 0.06477612222980192,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "posterior_mean"
+    },
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        0.010145963544568891,
+        0.027737009960736365
+      ],
+      "mean_cumulative_sampling_regret_secondary": 3.6482221010617595,
+      "mean_terminal_opportunity_cost": 0.018339731868198313,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "thompson"
+    },
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        0.014381401697074185,
+        0.04289955003876696
+      ],
+      "mean_cumulative_sampling_regret_secondary": 11.452843220679984,
+      "mean_terminal_opportunity_cost": 0.02754074375969056,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "uniform"
+    },
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        -0.06966407288328054,
+        -0.008364247277335313
+      ],
+      "mean_paired_difference_terminal_cost": -0.03723537847011137,
+      "n_paired_development_worlds": 256,
+      "paired_comparison": "KG_minus_posterior_mean"
+    },
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        -0.0049558683154141605,
+        0.02453392051186686
+      ],
+      "mean_paired_difference_terminal_cost": 0.009201011891492247,
+      "n_paired_development_worlds": 256,
+      "paired_comparison": "KG_minus_thompson"
+    },
+    {
+      "arms": 2,
+      "bootstrap_95_percentile_ci": [
+        0.0,
+        0.0
+      ],
+      "mean_paired_difference_terminal_cost": 0.0,
+      "n_paired_development_worlds": 256,
+      "paired_comparison": "KG_minus_uniform"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        0.05461597832771445,
+        0.09958535970230512
+      ],
+      "mean_cumulative_sampling_regret_secondary": 16.52952526681925,
+      "mean_terminal_opportunity_cost": 0.0763930445000687,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "kg"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        0.16449372650156902,
+        0.27132881304631684
+      ],
+      "mean_cumulative_sampling_regret_secondary": 8.205365781756907,
+      "mean_terminal_opportunity_cost": 0.21573262971069063,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "posterior_mean"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        0.07007159571608285,
+        0.12798278406763341
+      ],
+      "mean_cumulative_sampling_regret_secondary": 10.288676656903483,
+      "mean_terminal_opportunity_cost": 0.0982296160040416,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "thompson"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        0.07229987934009102,
+        0.13357379330088173
+      ],
+      "mean_cumulative_sampling_regret_secondary": 23.21587368795163,
+      "mean_terminal_opportunity_cost": 0.10157665664463003,
+      "median_terminal_opportunity_cost": 0.0,
+      "n_development_worlds": 256,
+      "policy": "uniform"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        -0.19897599162917887,
+        -0.08478438425997807
+      ],
+      "mean_paired_difference_terminal_cost": -0.1393395852106219,
+      "n_paired_development_worlds": 256,
+      "paired_comparison": "KG_minus_posterior_mean"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        -0.05805614766523157,
+        0.01184327972712056
+      ],
+      "mean_paired_difference_terminal_cost": -0.021836571503972904,
+      "n_paired_development_worlds": 256,
+      "paired_comparison": "KG_minus_thompson"
+    },
+    {
+      "arms": 5,
+      "bootstrap_95_percentile_ci": [
+        -0.0594706532243537,
+        0.007528654360799401
+      ],
+      "mean_paired_difference_terminal_cost": -0.025183612144561336,
+      "n_paired_development_worlds": 256,
+      "paired_comparison": "KG_minus_uniform"
+    }
+  ],
+  "schema": "aether.gaussian-kg-policy-development.v1",
+  "seeds": {
+    "count": 256,
+    "end_inclusive": 761255,
+    "namespace": "v7.61 development-only; disjoint from confirmatory namespaces",
+    "start": 761000
+  },
+  "source": "Frazier, Powell & Dayanik (2008), SIAM JCO 47(5), 2410-2439",
+  "source_aligned_model": {
+    "common_known_normal_observation_noise_variance": true,
+    "fixed_measurement_budget": 20,
+    "independent_normal_arm_means": true,
+    "terminal_utility": "select arm with highest posterior mean"
+  },
+  "source_url": "https://doi.org/10.1137/070693424"
+}

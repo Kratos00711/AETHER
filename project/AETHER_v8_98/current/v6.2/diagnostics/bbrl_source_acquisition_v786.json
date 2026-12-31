@@ -1,0 +1,71 @@
+{
+  "exact_head_commit_sha": null,
+  "local_git_checkout": false,
+  "network_attempts": [
+    {
+      "method": "GitHub repository HTML",
+      "result": "repository metadata and release history visible; src folder navigation unavailable"
+    },
+    {
+      "method": "GitHub codeload ZIP",
+      "result": "container DNS resolution failed"
+    },
+    {
+      "method": "git clone",
+      "result": "container DNS resolution failed"
+    },
+    {
+      "method": "GitHub API tree",
+      "result": "web retrieval unavailable"
+    }
+  ],
+  "next_required_action": "Provide or retrieve a BBRL source archive plus independently verified full commit SHA; run local ingestion and native code audit",
+  "parity_claim": false,
+  "release_history_observations": {
+    "license": "GPL-2.0",
+    "v1_3_added": [
+      "BFS3Agent",
+      "SBOSSAgent",
+      "BEBAgent"
+    ],
+    "v1_4_bug_fix": "SBOSSAgent parsing --delta using --C flag",
+    "v2_0_release_notes_present": true
+  },
+  "reported_branch": "master",
+  "reported_commit_count": 104,
+  "repository": "https://github.com/mcastron/BBRL",
+  "repository_page_observed": true,
+  "repository_page_ref": "turn879939view0",
+  "schema": "aether.bbrl.source_acquisition.v786",
+  "source_files_inspected": false,
+  "source_tree_downloaded": false,
+  "status": "UPSTREAM_IDENTIFIED_RELEASE_HISTORY_OBSERVED_SOURCE_NOT_ACQUIRED",
+  "v786_local_ingestion_helper": {
+    "accepts": [
+      "ZIP",
+      "TAR",
+      "TAR.GZ"
+    ],
+    "computes_archive_and_file_sha256": true,
+    "implemented": true,
+    "inventories_cpp_sources": true,
+    "native_semantic_parity_established": false,
+    "rejects_path_traversal_and_links": true,
+    "requires_full_commit_sha": true,
+    "scans_symbols": [
+      "BFS3Agent",
+      "SBOSSAgent",
+      "BEBAgent"
+    ]
+  },
+  "validation": {
+    "focused_bayesian_rl_tests": "64 passed",
+    "full_repository_suite": "not run",
+    "json_files": 1338,
+    "json_parse_errors": 0,
+    "native_source_build": "not run; source unavailable",
+    "python_ast_errors": 0,
+    "python_ast_files": 325,
+    "python_compileall": "passed"
+  }
+}

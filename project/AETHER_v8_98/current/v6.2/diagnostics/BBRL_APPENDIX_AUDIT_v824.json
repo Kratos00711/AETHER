@@ -1,0 +1,56 @@
+{
+  "appendix_b": "Appendix B of author manuscript, pp. 32-34; paper \u00a75.2",
+  "appendix_c": "Author manuscript Appendix C, pp. 34-35",
+  "benchmark_families": {
+    "GC": [
+      5,
+      3,
+      5
+    ],
+    "GDL": [
+      9,
+      2,
+      9
+    ],
+    "Grid": [
+      25,
+      4,
+      25
+    ]
+  },
+  "important_discrepancies": [
+    {
+      "paper_appendix_b": "GC state-5 row [1,1,0,0,1]",
+      "prior_fixture_v815": "FAQ transcription row 5 [1,0,0,0,1]",
+      "resolution": "preserve both as distinct source-specific fixtures; do not overwrite FAQ transcription"
+    },
+    "Appendix C dispersion equation is dimensionally ambiguous: printed mean squared deviation is called a standard deviation; preserve both interpretations for audit"
+  ],
+  "not_established": [
+    "S2 supplementary PDF content beyond Appendix B's formal descriptions",
+    "native source parser/serialization order",
+    "native algorithm class parity"
+  ],
+  "paired_test": {
+    "critical_z_at_95_percent": 1.6448536269514722,
+    "fixture_is_test_only": true,
+    "one_sided": true,
+    "smoke_fixture_z": 0.7745966692414834
+  },
+  "paper": "Castronovo et al. (2016), Benchmarking for Bayesian Reinforcement Learning",
+  "research_gates_unchanged": true,
+  "schema": "aether.bbrl.appendix_audit.v823",
+  "source_access": {
+    "bbrl_commit_sha": null,
+    "native_build": false,
+    "native_execution": false,
+    "native_source_downloaded": false
+  },
+  "supplement_access": {
+    "landing_page_confirms_titles": true,
+    "pdf_bytes_downloaded": false,
+    "reason": "runtime DNS resolution failure for journals.plos.org; exact supplement files were not available to inspect",
+    "s2_doi": "https://doi.org/10.1371/journal.pone.0157088.s002",
+    "s3_doi": "https://doi.org/10.1371/journal.pone.0157088.s003"
+  }
+}

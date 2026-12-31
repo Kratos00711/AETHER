@@ -1,0 +1,1196 @@
+{
+  "schema": "aether.bmps-depth2-resource-only-development-pilot.v950",
+  "classification": "development_only_resource_measurement_not_outcome_comparison",
+  "confirmatory_authorization": false,
+  "protocol_parameters": {
+    "arms": 3,
+    "horizon": 25,
+    "cost": 0.01,
+    "mc_samples": 512,
+    "replicates": 4
+  },
+  "order_balance": "alternating method order across four fixed synthetic worlds",
+  "outcomes_saved_or_compared": false,
+  "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+  "exact_literal_overlap_count": 0,
+  "rows": [
+    {
+      "replicate": 0,
+      "world_sha256": "c40f19d55a0c03ba04048d23d63f9b35489268f85ea88e4ea99a01f043555f54",
+      "world_lineage": [
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep0-env",
+          "role": "environment",
+          "purpose": "shared-beta-world",
+          "entropy": 9610000000,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep0-pot",
+          "role": "potential_outcomes",
+          "purpose": "shared-potential-outcomes",
+          "entropy": 9610000001,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        }
+      ],
+      "order": [
+        "bmps",
+        "depth2"
+      ],
+      "panel": {
+        "schema": "aether.resource-parity-panel.v945",
+        "classification": "development_resource_parity_panel_only",
+        "execution_stage": "development",
+        "execution_order": [
+          "bmps",
+          "depth2"
+        ],
+        "order_randomized": false,
+        "order_effect_control": "not controlled; repeat with balanced/randomized order before claims",
+        "method_status": {
+          "bmps": {
+            "status": "completed"
+          },
+          "depth2": {
+            "status": "completed"
+          }
+        },
+        "method_records": {
+          "bmps": {
+            "method_id": "bmps",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-0",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "8bb0bfbe47f77ae9ed525249ae2755f9635e02ee4bc9f5046571b7dd1ed2c76b",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": 13824,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": 9,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bmps_posterior_arm_draws",
+            "native_work_count": 13824,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.16476029995828867,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 2.120900599984452,
+            "cpu_seconds": 1.953125,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 159047680,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 100,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          },
+          "depth2": {
+            "method_id": "depth2",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-0",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "8bb0bfbe47f77ae9ed525249ae2755f9635e02ee4bc9f5046571b7dd1ed2c76b",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": 81,
+            "inference_actions": 2,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bounded_depth2_dp_states",
+            "native_work_count": 81,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.00038870004937052727,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 1.9635592999402434,
+            "cpu_seconds": 1.875,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 158203904,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 0,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          }
+        },
+        "method_outputs": {
+          "bmps": {
+            "inference_actions": 9,
+            "native_work_count": 13824
+          },
+          "depth2": {
+            "inference_actions": 2,
+            "native_work_count": 81
+          }
+        },
+        "eligible": true,
+        "comparison_audit": {
+          "status": "ELIGIBLE_FOR_REVIEW",
+          "eligible": true,
+          "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+          "budget_mode": "equal_wallclock",
+          "test_seed_block": "v950-dev-world-0",
+          "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "evaluation_world_manifest_sha256": "8bb0bfbe47f77ae9ed525249ae2755f9635e02ee4bc9f5046571b7dd1ed2c76b",
+          "test_episodes_per_method": 1,
+          "methods": [
+            "bmps",
+            "depth2"
+          ],
+          "expected_methods": [
+            "bmps",
+            "depth2"
+          ],
+          "roster_complete": true,
+          "native_work_units": {
+            "bmps": "bmps_posterior_arm_draws",
+            "depth2": "bounded_depth2_dp_states"
+          },
+          "native_work_counts": {
+            "bmps": 13824,
+            "depth2": 81
+          },
+          "converted_work_unit": null,
+          "converted_work_counts": null,
+          "required_fields": [
+            "test_episodes",
+            "end_to_end_wall_seconds",
+            "cpu_seconds",
+            "peak_rss_bytes"
+          ],
+          "missing_measurements": {
+            "bmps": [],
+            "depth2": []
+          },
+          "cap_violations": {},
+          "shared_caps": {
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": null,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_count": null,
+            "end_to_end_wall_seconds": 120.0,
+            "cpu_seconds": 120.0,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 2000000000,
+            "peak_gpu_memory_bytes": null
+          },
+          "resource_vectors": {
+            "bmps": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": 13824,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": null,
+              "inference_actions": 9,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 13824,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.16476029995828867,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 2.120900599984452,
+              "cpu_seconds": 1.953125,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 159047680,
+              "peak_gpu_memory_bytes": null
+            },
+            "depth2": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": null,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": 81,
+              "inference_actions": 2,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 81,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.00038870004937052727,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 1.9635592999402434,
+              "cpu_seconds": 1.875,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 158203904,
+              "peak_gpu_memory_bytes": null
+            }
+          },
+          "measurement_provenance": {
+            "bmps": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            },
+            "depth2": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            }
+          },
+          "interpretation": "Eligibility means the records satisfy this declared comparison contract. It does not prove that unlike resource units are scientifically equivalent, that the algorithms are canonical, or that the comparison is confirmatory."
+        },
+        "outcome_comparison_performed": false
+      }
+    },
+    {
+      "replicate": 1,
+      "world_sha256": "c8c66303b6e3a18fb537dc565140ce19d1ae86b708dde044a273db53f9f65b04",
+      "world_lineage": [
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep1-env",
+          "role": "environment",
+          "purpose": "shared-beta-world",
+          "entropy": 9610000003,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep1-pot",
+          "role": "potential_outcomes",
+          "purpose": "shared-potential-outcomes",
+          "entropy": 9610000004,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        }
+      ],
+      "order": [
+        "depth2",
+        "bmps"
+      ],
+      "panel": {
+        "schema": "aether.resource-parity-panel.v945",
+        "classification": "development_resource_parity_panel_only",
+        "execution_stage": "development",
+        "execution_order": [
+          "depth2",
+          "bmps"
+        ],
+        "order_randomized": false,
+        "order_effect_control": "not controlled; repeat with balanced/randomized order before claims",
+        "method_status": {
+          "depth2": {
+            "status": "completed"
+          },
+          "bmps": {
+            "status": "completed"
+          }
+        },
+        "method_records": {
+          "depth2": {
+            "method_id": "depth2",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-1",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "56dd1f57b4fc69f869b70e28bef12eb0a51a91cdfdd788c603d6f2c82753019e",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": 189,
+            "inference_actions": 6,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bounded_depth2_dp_states",
+            "native_work_count": 189,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.000834000064060092,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 1.91152109997347,
+            "cpu_seconds": 1.8125,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 157851648,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 1,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          },
+          "bmps": {
+            "method_id": "bmps",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-1",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "56dd1f57b4fc69f869b70e28bef12eb0a51a91cdfdd788c603d6f2c82753019e",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": 36864,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": 24,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bmps_posterior_arm_draws",
+            "native_work_count": 36864,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.418727699900046,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 2.3437729999423027,
+            "cpu_seconds": 1.890625,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 159080448,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 101,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          }
+        },
+        "method_outputs": {
+          "depth2": {
+            "inference_actions": 6,
+            "native_work_count": 189
+          },
+          "bmps": {
+            "inference_actions": 24,
+            "native_work_count": 36864
+          }
+        },
+        "eligible": true,
+        "comparison_audit": {
+          "status": "ELIGIBLE_FOR_REVIEW",
+          "eligible": true,
+          "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+          "budget_mode": "equal_wallclock",
+          "test_seed_block": "v950-dev-world-1",
+          "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "evaluation_world_manifest_sha256": "56dd1f57b4fc69f869b70e28bef12eb0a51a91cdfdd788c603d6f2c82753019e",
+          "test_episodes_per_method": 1,
+          "methods": [
+            "depth2",
+            "bmps"
+          ],
+          "expected_methods": [
+            "depth2",
+            "bmps"
+          ],
+          "roster_complete": true,
+          "native_work_units": {
+            "depth2": "bounded_depth2_dp_states",
+            "bmps": "bmps_posterior_arm_draws"
+          },
+          "native_work_counts": {
+            "depth2": 189,
+            "bmps": 36864
+          },
+          "converted_work_unit": null,
+          "converted_work_counts": null,
+          "required_fields": [
+            "test_episodes",
+            "end_to_end_wall_seconds",
+            "cpu_seconds",
+            "peak_rss_bytes"
+          ],
+          "missing_measurements": {
+            "depth2": [],
+            "bmps": []
+          },
+          "cap_violations": {},
+          "shared_caps": {
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": null,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_count": null,
+            "end_to_end_wall_seconds": 120.0,
+            "cpu_seconds": 120.0,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 2000000000,
+            "peak_gpu_memory_bytes": null
+          },
+          "resource_vectors": {
+            "depth2": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": null,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": 189,
+              "inference_actions": 6,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 189,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.000834000064060092,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 1.91152109997347,
+              "cpu_seconds": 1.8125,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 157851648,
+              "peak_gpu_memory_bytes": null
+            },
+            "bmps": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": 36864,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": null,
+              "inference_actions": 24,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 36864,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.418727699900046,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 2.3437729999423027,
+              "cpu_seconds": 1.890625,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 159080448,
+              "peak_gpu_memory_bytes": null
+            }
+          },
+          "measurement_provenance": {
+            "depth2": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            },
+            "bmps": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            }
+          },
+          "interpretation": "Eligibility means the records satisfy this declared comparison contract. It does not prove that unlike resource units are scientifically equivalent, that the algorithms are canonical, or that the comparison is confirmatory."
+        },
+        "outcome_comparison_performed": false
+      }
+    },
+    {
+      "replicate": 2,
+      "world_sha256": "cc0a31af2a15e0048cf2c3f5a263f21d4744544f1d35d16efdb0d8a3fe8eb9a1",
+      "world_lineage": [
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep2-env",
+          "role": "environment",
+          "purpose": "shared-beta-world",
+          "entropy": 9610000006,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep2-pot",
+          "role": "potential_outcomes",
+          "purpose": "shared-potential-outcomes",
+          "entropy": 9610000007,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        }
+      ],
+      "order": [
+        "bmps",
+        "depth2"
+      ],
+      "panel": {
+        "schema": "aether.resource-parity-panel.v945",
+        "classification": "development_resource_parity_panel_only",
+        "execution_stage": "development",
+        "execution_order": [
+          "bmps",
+          "depth2"
+        ],
+        "order_randomized": false,
+        "order_effect_control": "not controlled; repeat with balanced/randomized order before claims",
+        "method_status": {
+          "bmps": {
+            "status": "completed"
+          },
+          "depth2": {
+            "status": "completed"
+          }
+        },
+        "method_records": {
+          "bmps": {
+            "method_id": "bmps",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-2",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "eb6734b31dd38d906b7c2b58764b56295aa974a1b4861d37af5ac619e8748b56",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": 6144,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": 4,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bmps_posterior_arm_draws",
+            "native_work_count": 6144,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.09008460002951324,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 2.0447585999500006,
+            "cpu_seconds": 1.84375,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 159117312,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 102,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          },
+          "depth2": {
+            "method_id": "depth2",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-2",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "eb6734b31dd38d906b7c2b58764b56295aa974a1b4861d37af5ac619e8748b56",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": 108,
+            "inference_actions": 3,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bounded_depth2_dp_states",
+            "native_work_count": 108,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.0004784001503139734,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 1.9453103998675942,
+            "cpu_seconds": 1.859375,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 158191616,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 2,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          }
+        },
+        "method_outputs": {
+          "bmps": {
+            "inference_actions": 4,
+            "native_work_count": 6144
+          },
+          "depth2": {
+            "inference_actions": 3,
+            "native_work_count": 108
+          }
+        },
+        "eligible": true,
+        "comparison_audit": {
+          "status": "ELIGIBLE_FOR_REVIEW",
+          "eligible": true,
+          "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+          "budget_mode": "equal_wallclock",
+          "test_seed_block": "v950-dev-world-2",
+          "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "evaluation_world_manifest_sha256": "eb6734b31dd38d906b7c2b58764b56295aa974a1b4861d37af5ac619e8748b56",
+          "test_episodes_per_method": 1,
+          "methods": [
+            "bmps",
+            "depth2"
+          ],
+          "expected_methods": [
+            "bmps",
+            "depth2"
+          ],
+          "roster_complete": true,
+          "native_work_units": {
+            "bmps": "bmps_posterior_arm_draws",
+            "depth2": "bounded_depth2_dp_states"
+          },
+          "native_work_counts": {
+            "bmps": 6144,
+            "depth2": 108
+          },
+          "converted_work_unit": null,
+          "converted_work_counts": null,
+          "required_fields": [
+            "test_episodes",
+            "end_to_end_wall_seconds",
+            "cpu_seconds",
+            "peak_rss_bytes"
+          ],
+          "missing_measurements": {
+            "bmps": [],
+            "depth2": []
+          },
+          "cap_violations": {},
+          "shared_caps": {
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": null,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_count": null,
+            "end_to_end_wall_seconds": 120.0,
+            "cpu_seconds": 120.0,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 2000000000,
+            "peak_gpu_memory_bytes": null
+          },
+          "resource_vectors": {
+            "bmps": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": 6144,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": null,
+              "inference_actions": 4,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 6144,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.09008460002951324,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 2.0447585999500006,
+              "cpu_seconds": 1.84375,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 159117312,
+              "peak_gpu_memory_bytes": null
+            },
+            "depth2": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": null,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": 108,
+              "inference_actions": 3,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 108,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.0004784001503139734,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 1.9453103998675942,
+              "cpu_seconds": 1.859375,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 158191616,
+              "peak_gpu_memory_bytes": null
+            }
+          },
+          "measurement_provenance": {
+            "bmps": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            },
+            "depth2": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            }
+          },
+          "interpretation": "Eligibility means the records satisfy this declared comparison contract. It does not prove that unlike resource units are scientifically equivalent, that the algorithms are canonical, or that the comparison is confirmatory."
+        },
+        "outcome_comparison_performed": false
+      }
+    },
+    {
+      "replicate": 3,
+      "world_sha256": "ae6f25d5b707ad849d5ecf699cfdf8f329db4497841ab49d20eb4aa081869eae",
+      "world_lineage": [
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep3-env",
+          "role": "environment",
+          "purpose": "shared-beta-world",
+          "entropy": 9610000009,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v950-bmps-depth2-resource-only-revised",
+          "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+          "root_id": "v950-rep3-pot",
+          "role": "potential_outcomes",
+          "purpose": "shared-potential-outcomes",
+          "entropy": 9610000010,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        }
+      ],
+      "order": [
+        "depth2",
+        "bmps"
+      ],
+      "panel": {
+        "schema": "aether.resource-parity-panel.v945",
+        "classification": "development_resource_parity_panel_only",
+        "execution_stage": "development",
+        "execution_order": [
+          "depth2",
+          "bmps"
+        ],
+        "order_randomized": false,
+        "order_effect_control": "not controlled; repeat with balanced/randomized order before claims",
+        "method_status": {
+          "depth2": {
+            "status": "completed"
+          },
+          "bmps": {
+            "status": "completed"
+          }
+        },
+        "method_records": {
+          "depth2": {
+            "method_id": "depth2",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-3",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "a0f2cd3c8498bc6bc8a9c8b1367b6af3bdae928fc75317cc09921db33249b907",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": 162,
+            "inference_actions": 5,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bounded_depth2_dp_states",
+            "native_work_count": 162,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.0006315999198704958,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 1.9289454999379814,
+            "cpu_seconds": 1.78125,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 158449664,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 3,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          },
+          "bmps": {
+            "method_id": "bmps",
+            "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+            "budget_mode": "equal_wallclock",
+            "test_seed_block": "v950-dev-world-3",
+            "hardware_fingerprint": "33f003219a865197c5efeb075a9d8777404260fb027bf20ee6853c96bf1798ff",
+            "software_fingerprint": "ba0b1ee08ac05fae122a30fd6de1414e3b17e426bf188def9309eca62a473092",
+            "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+            "evaluation_world_manifest_sha256": "a0f2cd3c8498bc6bc8a9c8b1367b6af3bdae928fc75317cc09921db33249b907",
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "test_episodes": 1,
+            "posterior_mc_draws": 10752,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": 7,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_unit": "bmps_posterior_arm_draws",
+            "native_work_count": 10752,
+            "setup_seconds": null,
+            "training_seconds": null,
+            "tuning_seconds": null,
+            "inference_seconds": 0.14787620003335178,
+            "environment_seconds": null,
+            "scoring_seconds": null,
+            "validation_seconds": null,
+            "test_seconds": null,
+            "logging_seconds": null,
+            "end_to_end_wall_seconds": 2.0654417001642287,
+            "cpu_seconds": 1.796875,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 159064064,
+            "peak_gpu_memory_bytes": null,
+            "cpu_measurement_method": "psutil_sampled_process_tree_cpu",
+            "rss_measurement_method": "psutil_sampled_process_tree_sum",
+            "gpu_measurement_method": "not_requested",
+            "wallclock_measurement_method": "spawn_worker_outer_perf_counter",
+            "phase_event_trace_json": null,
+            "phase_event_trace_sha256": null,
+            "algorithm_seed": 103,
+            "notes": "Development resource-only run on shared fixed synthetic world; no reward returned. | isolated whole-adapter process; phase timings preserved from adapter; outer wall includes worker startup; CPU/RSS/GPU are sampled process-tree measurements"
+          }
+        },
+        "method_outputs": {
+          "depth2": {
+            "inference_actions": 5,
+            "native_work_count": 162
+          },
+          "bmps": {
+            "inference_actions": 7,
+            "native_work_count": 10752
+          }
+        },
+        "eligible": true,
+        "comparison_audit": {
+          "status": "ELIGIBLE_FOR_REVIEW",
+          "eligible": true,
+          "condition_id": "bmps-vs-depth2-k3-h25-cost0.01-resource-only",
+          "budget_mode": "equal_wallclock",
+          "test_seed_block": "v950-dev-world-3",
+          "test_seed_manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+          "evaluation_world_manifest_sha256": "a0f2cd3c8498bc6bc8a9c8b1367b6af3bdae928fc75317cc09921db33249b907",
+          "test_episodes_per_method": 1,
+          "methods": [
+            "depth2",
+            "bmps"
+          ],
+          "expected_methods": [
+            "depth2",
+            "bmps"
+          ],
+          "roster_complete": true,
+          "native_work_units": {
+            "depth2": "bounded_depth2_dp_states",
+            "bmps": "bmps_posterior_arm_draws"
+          },
+          "native_work_counts": {
+            "depth2": 162,
+            "bmps": 10752
+          },
+          "converted_work_unit": null,
+          "converted_work_counts": null,
+          "required_fields": [
+            "test_episodes",
+            "end_to_end_wall_seconds",
+            "cpu_seconds",
+            "peak_rss_bytes"
+          ],
+          "missing_measurements": {
+            "depth2": [],
+            "bmps": []
+          },
+          "cap_violations": {},
+          "shared_caps": {
+            "training_env_steps": null,
+            "training_episodes": null,
+            "candidate_validation_episodes": null,
+            "posterior_mc_draws": null,
+            "gp_objective_evaluations": null,
+            "dp_states_expanded": null,
+            "inference_actions": null,
+            "search_simulations": null,
+            "search_nodes_expanded": null,
+            "native_work_count": null,
+            "end_to_end_wall_seconds": 120.0,
+            "cpu_seconds": 120.0,
+            "gpu_seconds": null,
+            "peak_rss_bytes": 2000000000,
+            "peak_gpu_memory_bytes": null
+          },
+          "resource_vectors": {
+            "depth2": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": null,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": 162,
+              "inference_actions": 5,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 162,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.0006315999198704958,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 1.9289454999379814,
+              "cpu_seconds": 1.78125,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 158449664,
+              "peak_gpu_memory_bytes": null
+            },
+            "bmps": {
+              "training_env_steps": null,
+              "training_episodes": null,
+              "candidate_validation_episodes": null,
+              "test_episodes": 1,
+              "posterior_mc_draws": 10752,
+              "gp_objective_evaluations": null,
+              "dp_states_expanded": null,
+              "inference_actions": 7,
+              "search_simulations": null,
+              "search_nodes_expanded": null,
+              "native_work_count": 10752,
+              "setup_seconds": null,
+              "training_seconds": null,
+              "tuning_seconds": null,
+              "inference_seconds": 0.14787620003335178,
+              "environment_seconds": null,
+              "scoring_seconds": null,
+              "validation_seconds": null,
+              "test_seconds": null,
+              "logging_seconds": null,
+              "end_to_end_wall_seconds": 2.0654417001642287,
+              "cpu_seconds": 1.796875,
+              "gpu_seconds": null,
+              "peak_rss_bytes": 159064064,
+              "peak_gpu_memory_bytes": null
+            }
+          },
+          "measurement_provenance": {
+            "depth2": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            },
+            "bmps": {
+              "cpu": "psutil_sampled_process_tree_cpu",
+              "rss": "psutil_sampled_process_tree_sum",
+              "gpu": "not_requested"
+            }
+          },
+          "interpretation": "Eligibility means the records satisfy this declared comparison contract. It does not prove that unlike resource units are scientifically equivalent, that the algorithms are canonical, or that the comparison is confirmatory."
+        },
+        "outcome_comparison_performed": false
+      }
+    }
+  ],
+  "rng_registry_audit": {
+    "backend": "sqlite",
+    "database_path": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\development_pilots\\v950_bmps_depth2_resource_only\\uint32_handoffs.sqlite",
+    "scope": "shared_database_file_and_manifest_hash",
+    "manifest_sha256": "40bfaf53aab174a7e7c7c92743f6b9d7d3cbe254c8f76b68f6e3983e245e91df",
+    "registered_handoffs": 47
+  },
+  "eligible_for_canonical_resource_parity": false,
+  "limitations": [
+    "single local platform",
+    "four synthetic worlds only",
+    "resource smoke/pilot; no canonical protocol approval",
+    "caps are pilot ceilings, not approved study caps"
+  ]
+}

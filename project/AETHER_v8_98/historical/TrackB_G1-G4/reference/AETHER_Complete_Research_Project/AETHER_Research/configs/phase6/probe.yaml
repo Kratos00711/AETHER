@@ -1,0 +1,14 @@
+version: 1
+experiment: P6_T1_probe_development
+seed_role: development_only
+seed_base: 610000
+n_seeds: 64
+horizon: 6
+prior: [1.0, 1.0, 1.0]
+n_posterior_models: 512
+h_eff_scales: [0.0, 0.5, 1.0, 2.0, 4.0]
+context_frequencies: [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+bamcp_simulations: 256
+bamcp_exploration: 1.4142135623730951
+probe_seed_stream: 610001
+bamcp_seed_stream: 610002

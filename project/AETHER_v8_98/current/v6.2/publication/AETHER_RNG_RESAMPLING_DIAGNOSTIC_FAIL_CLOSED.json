@@ -1,0 +1,113 @@
+{
+  "schema": "aether.rng.resampling-diagnostic-fail-closed.v1",
+  "active_branch": "current/v6.2",
+  "classification": "synthetic_development_only",
+  "stage2_status": "OPEN_NOT_FROZEN",
+  "stage3_authorized": false,
+  "confirmatory_seed_generation_authorized": false,
+  "confirmatory_seeds_generated": false,
+  "confirmatory_experiments_run": false,
+  "changes": [
+    {
+      "component": "full_pipeline_bootstrap_v659",
+      "legacy_default": "blocked",
+      "historical_opt_in": "legacy_rng_mode=historical_compatibility",
+      "manifest_handoffs": "bootstrap cluster stream plus registered evaluation fold-seed batch"
+    },
+    {
+      "component": "bmps_decision_stability_v924",
+      "legacy_default": "blocked",
+      "historical_opt_in": "legacy_rng_mode=historical_compatibility",
+      "manifest_handoffs": "all decision uint32 seeds issued as one registry-backed batch"
+    },
+    {
+      "component": "bmps_rcomp_diagnostic_v923",
+      "legacy_default": "blocked",
+      "historical_opt_in": "legacy_rng_mode=historical_compatibility",
+      "manifest_handoffs": "exact and candidate policy uint32 seed batches registered separately; duplicates and cross-policy collision rejected"
+    }
+  ],
+  "validation": {
+    "tests_passed": 32,
+    "tests_failed": 0,
+    "warnings": 3,
+    "scope": "bootstrap, stability and finite-horizon regret utilities; v9.44 real SQLite handoff registry integration; no experiments"
+  },
+  "limitations": [
+    "opt-in historical mode remains callable by other code",
+    "this only guards these three APIs, not all launchers or all RNG APIs",
+    "global and cross-host disjointness is unproven",
+    "independent RNG review remains outstanding; P7 open"
+  ],
+  "sources": [
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "bytes": 14114,
+      "sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+      "bytes": 8377,
+      "sha256": "b690564846bb599552b21de59dbdb9bed486da295641a5f5514e32fdeda857ba"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "bytes": 12560,
+      "sha256": "863a92c7d9cae155a0df94699f91fcd317356f7ebd5208755baa80ba4b6de5a0"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_manifest_bindings_v944.py",
+      "bytes": 4760,
+      "sha256": "e31d7ec39bbd767c966f1182bdc0d46c9a6d8846f658b3860b8c8993f626e05d"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_handoff_registry_v944.py",
+      "bytes": 8317,
+      "sha256": "9fcaf639c97bda7cba1105e80c7a1d3c1723d749b77dc717d05aa70e4b154653"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_full_pipeline_bootstrap_v659.py",
+      "bytes": 8921,
+      "sha256": "64f7e2f70179260569949be7d7fa10b3e4d7e2c5c2258b344a4fe35a4628aa66"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_decision_stability_v924.py",
+      "bytes": 3582,
+      "sha256": "b18ff2ac4803addfcfd95bed782c5bd6f4c908af382c79e5290554861633fb61"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_mc_stability_v933.py",
+      "bytes": 1046,
+      "sha256": "9c28e4371c2bbd730b5230de1922e3ab99f7ee3f3cd31072466d82a9d34ba091"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_exact_rcomp_diagnostic_v923.py",
+      "bytes": 3766,
+      "sha256": "1e0b904dc0175a219ee4a2598a4230c518ce805dd0c59085b72d3cccea1f394f"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+      "bytes": 9246,
+      "sha256": "b0816b239d90bc5a1ceae993fccafbae2be1ab78ece9500fb04dfdfa13ca40a8"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/diagnostics/launcher_seed_audit_v728_after_rng_guards_20261207.json",
+      "bytes": 360321,
+      "sha256": "efd2f0ec165c9e320db7e7e763b2789da84935c84e2a69e801026c6c25d2165e"
+    }
+  ],
+  "launcher_inventory": {
+    "path": "AETHER_v8_98/current/v6.2/diagnostics/launcher_seed_audit_v728_after_rng_guards_20261207.json",
+    "bytes": 360321,
+    "sha256": "efd2f0ec165c9e320db7e7e763b2789da84935c84e2a69e801026c6c25d2165e",
+    "python_files_scanned": 306,
+    "experiment_files_scanned": 38,
+    "direct_rng_seed_bearing_sources": 17,
+    "direct_rng_callsites": 51,
+    "seed_keyword_handoff_sources": 24,
+    "seed_keyword_handoff_callsites": 36,
+    "static_direct_launch_calls_found": 0,
+    "parse_errors": 0,
+    "interpretation": "static review inventory only; zero allowlisted direct-launch calls is not evidence that entrypoints or runtime bypasses do not exist"
+  }
+}

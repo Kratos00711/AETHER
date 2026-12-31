@@ -1,0 +1,97 @@
+{
+  "testbed": "Arena-N stage-game rules validation",
+  "configuration_path": "configs/phase3/arena_n.yaml",
+  "policy_count": 12,
+  "dominance_pairs": [],
+  "uniform_model_action": 3,
+  "minimum_prediction_value_margin": 0.19999999999999996,
+  "mean_prediction_value_margin": 1.6560359231411865,
+  "all_policy_margins_positive": true,
+  "per_policy": {
+    "aggressive": {
+      "oracle_action": 1,
+      "uniform_model_action": 3,
+      "oracle_value": 2.85,
+      "uniform_model_value": -0.8499999999999999,
+      "prediction_value_margin": 3.7
+    },
+    "defensive": {
+      "oracle_action": 4,
+      "uniform_model_action": 3,
+      "oracle_value": 1.8000000000000003,
+      "uniform_model_value": 0.95,
+      "prediction_value_margin": 0.8500000000000003
+    },
+    "evasive": {
+      "oracle_action": 5,
+      "uniform_model_action": 3,
+      "oracle_value": 1.95,
+      "uniform_model_value": 1.75,
+      "prediction_value_margin": 0.19999999999999996
+    },
+    "mixed_stochastic": {
+      "oracle_action": 1,
+      "uniform_model_action": 3,
+      "oracle_value": 0.7,
+      "uniform_model_value": 0.45,
+      "prediction_value_margin": 0.24999999999999994
+    },
+    "random_legal": {
+      "oracle_action": 5,
+      "uniform_model_action": 3,
+      "oracle_value": 0.95,
+      "uniform_model_value": 0.5999999999999999,
+      "prediction_value_margin": 0.3500000000000001
+    },
+    "pattern_non_markov": {
+      "oracle_action": 1,
+      "uniform_model_action": 3,
+      "oracle_value": 2.5999999999999996,
+      "uniform_model_value": -0.3499999999999999,
+      "prediction_value_margin": 2.9499999999999997
+    },
+    "cycle_non_markov": {
+      "oracle_action": 1,
+      "uniform_model_action": 3,
+      "oracle_value": 2.65,
+      "uniform_model_value": -0.4,
+      "prediction_value_margin": 3.05
+    },
+    "reactive_counter": {
+      "oracle_action": 5,
+      "uniform_model_action": 3,
+      "oracle_value": 2.1052631578947367,
+      "uniform_model_value": 1.631578947368421,
+      "prediction_value_margin": 0.4736842105263157
+    },
+    "reactive_mirror": {
+      "oracle_action": 1,
+      "uniform_model_action": 3,
+      "oracle_value": 1.8421052631578947,
+      "uniform_model_value": -0.894736842105263,
+      "prediction_value_margin": 2.7368421052631575
+    },
+    "shift_aggressive_to_evasive": {
+      "oracle_action": 1,
+      "uniform_model_action": 3,
+      "oracle_value": 2.85,
+      "uniform_model_value": -0.8499999999999999,
+      "prediction_value_margin": 3.7
+    },
+    "shift_defensive_to_aggressive": {
+      "oracle_action": 4,
+      "uniform_model_action": 3,
+      "oracle_value": 1.8000000000000003,
+      "uniform_model_value": 0.95,
+      "prediction_value_margin": 0.8500000000000003
+    },
+    "heldout_unseen": {
+      "oracle_action": 5,
+      "uniform_model_action": 3,
+      "oracle_value": 0.9047619047619047,
+      "uniform_model_value": 0.1428571428571429,
+      "prediction_value_margin": 0.7619047619047618
+    }
+  },
+  "scope_note": "Exact one-step oracle under the specified policy library and initial state; not a full match-regret result."
+}

@@ -1,0 +1,40 @@
+{
+  "parent_checkpoint": "v8.04",
+  "checkpoint": "v8.08",
+  "new_files": [
+    "current/v6.2/CURRENT_STATUS_v8_08.md",
+    "current/v6.2/STATE_v8_08_CONTINUATION.md",
+    "current/v6.2/WORKSPACE_SHA256_MANIFEST_v8_08.txt",
+    "current/v6.2/diagnostics/bbrl_deep_integration_v805_v808.json",
+    "current/v6.2/docs/AETHER_v8_05_v8_08_Deep_Integration_Batch.md",
+    "current/v6.2/docs/BBRL_Upstream_Source_Access_Status_v808.md",
+    "current/v6.2/src/aether_v6/bayes_rl_paired_panel_v807.py",
+    "current/v6.2/src/aether_v6/bayes_rl_reference_adapter_v805.py",
+    "current/v6.2/src/aether_v6/bayes_rl_reproduction_package_v808.py",
+    "current/v6.2/src/aether_v6/bayes_rl_resource_accounting_v806.py",
+    "current/v6.2/tests/test_bayes_rl_paired_panel_v807.py",
+    "current/v6.2/tests/test_bayes_rl_reference_adapter_v805.py",
+    "current/v6.2/tests/test_bayes_rl_reproduction_package_v808.py",
+    "current/v6.2/tests/test_bayes_rl_resource_accounting_v806.py",
+    "current/v6.2/tests/test_bayes_rl_v805_v808_integration.py",
+    "current/v6.2/tools/analyze_bbrl_paired_panel_v807.py",
+    "current/v6.2/tools/assess_bbrl_resource_budget_v806.py",
+    "current/v6.2/tools/build_bbrl_reproduction_manifest_v808.py",
+    "current/v6.2/tools/run_bbrl_reference_request_v805.py"
+  ],
+  "new_file_count_including_delta_manifest": 20,
+  "parent_files_missing": [],
+  "parent_files_modified": [],
+  "validation": {
+    "parent_archive_entries": 4229,
+    "new_python_ast_files": 13,
+    "new_json_files": 2,
+    "new_batch_tests": "44 passed",
+    "focused_bayesian_rl_tests": "204 passed in 5.95s",
+    "full_repository_suite": "timed out at approximately 62 percent; not passed",
+    "end_to_end_cli_smoke": "passed",
+    "native_source_acquired": false,
+    "native_binary_executed": false,
+    "algorithm_parity_established": false
+  }
+}

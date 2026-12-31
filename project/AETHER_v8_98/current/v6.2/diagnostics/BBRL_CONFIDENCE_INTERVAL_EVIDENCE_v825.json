@@ -1,0 +1,12 @@
+{
+  "schema": "aether.bbrl.ci_evidence.v825",
+  "source": "Castronovo et al. (2016), Section 3.2; author manuscript pp. 5-6; PLOS ONE article",
+  "paper_printed_formula": "Jbar +/- 2*sigma/N",
+  "paper_defines_sigma": "empirical mean and standard deviation of observed results",
+  "N_definition": "number of MDPs sampled from test distribution; one trajectory sampled per MDP",
+  "conventional_mean_interval": "Jbar +/- z_(1-alpha/2)*s_sample/sqrt(N)",
+  "interpretation": "printed formula retained; conventional alternative separately recorded; native exporter behavior unknown",
+  "primary_evidence_url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+  "plos_article_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+  "source_lines": "author manuscript parsed lines 127-164; PLOS article lines 229-247 in indexed rendering"
+}

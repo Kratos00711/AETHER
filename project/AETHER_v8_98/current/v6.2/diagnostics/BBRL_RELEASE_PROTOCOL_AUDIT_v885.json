@@ -1,0 +1,45 @@
+{
+  "schema": "aether.bbrl.release_protocol_audit.v885",
+  "checkpoint": "v8.85",
+  "active_branch": "current/v6.2",
+  "candidate_release": {
+    "tag": "2.0",
+    "observed_abbreviated_commit": "5bc9913",
+    "full_commit_sha": null,
+    "source_archive_retrieved": false,
+    "source_tree_inspected": false
+  },
+  "retrieval_attempts": {
+    "github_api_tag_resolution": "failed: temporary DNS name-resolution failure",
+    "github_tag_archive": "failed: temporary DNS name-resolution failure",
+    "plos_s2": "failed: temporary DNS name-resolution failure",
+    "plos_s3": "failed: temporary DNS name-resolution failure",
+    "web_index_metadata": "available; identifies S2 and S3 titles, not PDF bytes"
+  },
+  "historical_protocol_boundary": {
+    "sampled_mdps": "N from test distribution",
+    "trajectories_per_sampled_mdp": 1,
+    "offline_online_timing_distinguished": true,
+    "explicit_agent_computation_budget": false,
+    "aether_equivalence_claimed": false
+  },
+  "sboss_parser_verification": {
+    "historical_v1_4_bug_report": "--delta parsed using --C flag",
+    "v2_0_source_inspected": false,
+    "native_sentinel_cases_specified": 3,
+    "native_sentinel_cases_executed": false
+  },
+  "source_admission_inventory": [
+    "release_tag_resolution", "full_commit_sha", "commit_pinned_source_archive",
+    "archive_sha256", "extracted_tree_manifest", "sboss_parser_source_path",
+    "cmake_configuration", "license_file_bytes", "native_build_log",
+    "native_parser_sentinel_log", "S2 PDF bytes and SHA-256", "S3 PDF bytes and SHA-256"
+  ],
+  "validation": {
+    "focused_tests": "pending",
+    "full_repository_suite": "not_run",
+    "native_build": "not_run",
+    "confirmatory_experiments": "not_authorized",
+    "research_gates_changed": false
+  }
+}

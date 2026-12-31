@@ -1,0 +1,28 @@
+{
+  "schema": "aether.bbrl.local_conformance_readiness.v881",
+  "date": "2026-12-05",
+  "source_archive_available": false,
+  "immutable_commit_sha_available": false,
+  "s2_pdf_available": false,
+  "s3_pdf_available": false,
+  "network_retry": {
+    "github_api": "failed_dns_resolution",
+    "plos_supplements": "failed_dns_resolution",
+    "error": "Temporary failure in name resolution"
+  },
+  "local_auditor": {
+    "implemented": true,
+    "tested_with_synthetic_adversarial_fixtures": true,
+    "run_against_canonical_upstream_bytes": false,
+    "native_build_performed": false,
+    "native_execution_performed": false,
+    "parity_established": false
+  },
+  "validation": {
+    "bbrl_focused_tests_passed": 232,
+    "bbrl_focused_tests_deselected": 927,
+    "local_and_intake_tests_passed": 14,
+    "full_repository_suite_run": false
+  },
+  "scientific_gates_changed": false
+}

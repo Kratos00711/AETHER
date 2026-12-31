@@ -1,0 +1,104 @@
+{
+  "active_branch": "current/v6.2",
+  "artifacts": [
+    {
+      "path": "src/aether_v6/canonical_reproduction_registry_v759.py",
+      "sha256": "659f4a5076d520733b9e9c4f8d5ec551764e98805f9a310714dd9d4133cb661d",
+      "size_bytes": 11902
+    },
+    {
+      "path": "src/aether_v6/gaussian_kg_policy_v760.py",
+      "sha256": "c6adf7679e1e5572f3a4c5d614f69c0999492de3e18eddda4cd020092abe191b",
+      "size_bytes": 7374
+    },
+    {
+      "path": "experiments/gaussian_kg_policy_development_v761.py",
+      "sha256": "e7b5801bda79fb91ec47c577bcca3287bc359a2105a4f9a0e40b2ad105b0aec5",
+      "size_bytes": 4471
+    },
+    {
+      "path": "results/dev/gaussian_kg_policy_development_v761.json",
+      "sha256": "7a8fb946cbef6910b9432850973f89afd9896610b55d037bc32206e5a27fd2fe",
+      "size_bytes": 6026
+    },
+    {
+      "path": "tests/test_canonical_reproduction_registry_v759.py",
+      "sha256": "607a2e287444397063ca26655bbf9550c5fd6bb35332e13c0319bdfce171212f",
+      "size_bytes": 1496
+    },
+    {
+      "path": "tests/test_gaussian_kg_policy_v760.py",
+      "sha256": "a79515da67cd2f66884b345961d09f882757ef2a7351eda118a5a6933e6209a7",
+      "size_bytes": 2683
+    },
+    {
+      "path": "docs/AETHER_v7_59_to_v7_63_Canonical_Reproduction_Amendment.md",
+      "sha256": "24a0bb650960d47b737c5107f3835aa1927e70cb29d851f941b23648795268ed",
+      "size_bytes": 6502
+    },
+    {
+      "path": "docs/AETHER_G0_G6_Exit_Criteria_and_Execution_Order_v763.md",
+      "sha256": "76ab727cfb8c5bf7e89e0fbf83bff643155530a607027db97a8dbabc64c44f5a",
+      "size_bytes": 9492
+    }
+  ],
+  "checkpoint": "v7.63",
+  "classification": "development_only_no_confirmatory_data",
+  "confirmatory": {
+    "experiments_run": false,
+    "gate_promotion": false,
+    "seeds_generated": false
+  },
+  "external_review": {
+    "contacted": false,
+    "obtained": false,
+    "status": "PENDING_NOT_OBTAINED"
+  },
+  "gate_status": {
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN_INCOMPLETE",
+    "G3": "OPEN_NOT_DEMONSTRATED",
+    "G4": "OPEN_NOT_PASSED",
+    "G5": "OPEN_INCOMPLETE",
+    "G6": "NOT_FROZEN"
+  },
+  "kg_policy_development_diagnostic": {
+    "arm_conditions": [
+      2,
+      5
+    ],
+    "classification": "DEVELOPMENT_ONLY_NOT_PAPER_REPLICATION_NOT_CONFIRMATORY",
+    "horizon": 20,
+    "policies": [
+      "kg",
+      "posterior_mean",
+      "thompson",
+      "uniform"
+    ],
+    "result_path": "results/dev/gaussian_kg_policy_development_v761.json",
+    "result_sha256": "7a8fb946cbef6910b9432850973f89afd9896610b55d037bc32206e5a27fd2fe",
+    "worlds_per_arm_condition": 256
+  },
+  "preservation_policy": "P0-P11, Track A, Track B v1-v4 and Track B v4 frozen evidence remain read-only; this increment only changes current/v6.2 active files.",
+  "schema": "aether.canonical-reproduction-audit.v1",
+  "source_registry_validation": "passed",
+  "source_urls": {
+    "BAMCP": "https://www.jair.org/index.php/jair/article/view/10861",
+    "BMPS": "https://auai.org/uai2018/proceedings/papers/269.pdf",
+    "IDS": "https://doi.org/10.1287/opre.2017.1663",
+    "KG": "https://doi.org/10.1137/070693424",
+    "VOC": "https://proceedings.mlr.press/v124/sezener20a.html"
+  },
+  "validation": {
+    "broader_comparator_regression_tests_passed": 129,
+    "compileall": "passed",
+    "focused_tests_passed": 44,
+    "full_suite_completed": false,
+    "full_test_collection": 802,
+    "json_errors": 0,
+    "json_files_validated": 1312,
+    "python_ast_errors": 0,
+    "python_files_ast_checked": 269
+  }
+}

@@ -1,0 +1,49 @@
+# CANDIDATE ONLY — not approved, frozen, or implemented.
+# Suggested simplification to resolve the two incompatible opponent-model options.
+project: triage_working_name
+experiment: T1_repeated_game_candidate
+python: "3.13.5"
+status: proposal_pending_owner_approval
+
+stage_game:
+  agent_actions: [A0, A1, A2]
+  opponent_actions: [B0, B1, B2]
+  # Cyclic, no dominant pure action. Confirm reward signs and perspective before P1.
+  payoff_matrix_agent: [[0, -1, 1], [1, 0, -1], [-1, 1, 0]]
+  payoff_matrix_is_candidate_only: true
+
+horizon:
+  development_candidates: [4, 6]
+  possible_extension: [8]
+  exact_dp_tractability_must_be_measured: true
+
+opponent_model:
+  representation: three_independent_contextual_dirichlet_rows
+  context: agent_action_chosen_this_round
+  row_parameterization: theta_x ~ Dirichlet(alpha_x)
+  candidate_prior: [1.0, 1.0, 1.0]
+  prior_is_candidate_only: true
+  response: categorical(theta_for_selected_context)
+  posterior_update: increment_selected_context_and_observed_response
+  latent_opponent_type_library: deferred_extension_not_primary_T1
+
+observations:
+  opponent_response_observed_after_each_own_action: true
+  likelihood: P(opponent_response | state, own_action_context, theta)
+  probe_is_informative_only_when_action_changes_observation_distribution: true
+
+oracle:
+  exact_bayes_dynamic_programming: required
+  brute_force_cross_check_tiny_horizon: required
+  measure_reachable_state_count_and_runtime: true
+
+randomness:
+  seed_sequence_spawn_keys: [experiment, regime, agent, posterior_sample, rollout]
+  development_test_seeds_disjoint: true
+
+approval_required_for:
+  - payoff matrix and reward interpretation
+  - prior and context semantics
+  - horizon and state representation
+  - observation model
+  - exact-oracle objective and continuation policy

@@ -1,0 +1,16 @@
+{
+  "benchmark_id": "TB-B1-T1-EXACT-DP-HORIZON-SMOKE-001",
+  "source": "read-only AETHER P0-P11 source: src/aether/oracles/t1_dp.py and src/aether/envs/t1_repeated_game.py",
+  "runtime": "CPython 3.13.5",
+  "command": "python /tmp/bench_t1.py H",
+  "timeout_seconds_per_horizon": 20,
+  "results": [
+    {"horizon": 4, "status": "completed", "value": 0.39583333333333326, "reachable_states": 715, "elapsed_seconds": 0.0012075229997208226},
+    {"horizon": 8, "status": "completed", "value": 1.2521671075837741, "reachable_states": 24310, "elapsed_seconds": 0.11158218600030523},
+    {"horizon": 16, "status": "completed", "value": 3.2992199861897142, "reachable_states": 2042975, "elapsed_seconds": 8.172110260000409},
+    {"horizon": 32, "status": "timeout", "timeout_seconds": 20, "reachable_state_count_combinatorial": 350343565}
+  ],
+  "interpretation": "H=16 exact DP completed on this runtime and machine; H=32 did not complete within the 20-second smoke-test cap. This is a bounded empirical observation, not a general complexity or hardware-independent claim.",
+  "seed_use": "No experiment seeds generated or consumed; deterministic solver benchmark only.",
+  "confirmatory": false
+}

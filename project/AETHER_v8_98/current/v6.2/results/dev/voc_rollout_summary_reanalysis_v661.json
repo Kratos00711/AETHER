@@ -1,0 +1,23 @@
+{
+  "audit": "v6.61_reanalysis_of_v6.26_persistent_uct_rollout_summary",
+  "classification": "descriptive_reanalysis_of_retained_development_summary_only",
+  "source": "results/dev/uct_rollout_calibration_v6_26.json",
+  "replicate_count": 8,
+  "samples_per_replicate": 2000,
+  "exact_q_star": 0.4651710271164643,
+  "mean_of_replicate_means": 0.45897019139753403,
+  "mean_deviation_from_q_star": -0.006200835718930292,
+  "between_seed_sd_of_replicate_means": 0.0032394984283185464,
+  "between_seed_se_of_replicate_means": 0.0011453356531536034,
+  "mean_absolute_replicate_deviation": 0.00629971091095087,
+  "max_absolute_replicate_deviation": 0.010166388531255233,
+  "replicates_below_q_star": 7,
+  "replicates_above_q_star": 1,
+  "mean_within_replicate_sample_variance": 0.057364842642080784,
+  "terminal_arm_observation_noise_variance": 0.0025,
+  "ordered_raw_samples_retained": false,
+  "autocorrelation_estimable": false,
+  "hac_estimable": false,
+  "batch_means_estimable": false,
+  "interpretation": "Deviation from Q* conflates finite-search continuation-policy approximation and Monte Carlo error. Between-seed uncertainty is descriptive for this one environment and sample count; it is not a universal rollout-bias confidence interval."
+}

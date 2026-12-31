@@ -1,0 +1,2380 @@
+{
+  "classification": "development_only_G1_stateful_v2_corrected_expected_value_evaluation",
+  "design": "Each development root defines a latent theta world drawn once from the declared prior. For each method, repeated independent environment outcome streams estimate conditional expected policy return in that world. Root-level paired differences are bootstrapped; no single realized episode is mislabeled as expected regret.",
+  "testbed": "Beta-Bernoulli contexts; probe cost+observation; invest cost+persistent investment state; harvest observation+state-dependent reward.",
+  "agents": [
+    {
+      "agent_id": "stateful-low",
+      "horizon": 4,
+      "priors": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "stake": 0.75,
+      "probe_cost": 0.02,
+      "invest_cost": 0.1,
+      "uninvested_success_reward": 0.2,
+      "invested_success_reward": 1.0,
+      "learning_rate": 1.0
+    },
+    {
+      "agent_id": "stateful-mid",
+      "horizon": 6,
+      "priors": [
+        [
+          0.7,
+          0.9
+        ],
+        [
+          1.2,
+          0.8
+        ]
+      ],
+      "stake": 1.0,
+      "probe_cost": 0.025,
+      "invest_cost": 0.12,
+      "uninvested_success_reward": 0.2,
+      "invested_success_reward": 1.1,
+      "learning_rate": 0.8
+    },
+    {
+      "agent_id": "stateful-high",
+      "horizon": 8,
+      "priors": [
+        [
+          1.5,
+          1.0
+        ],
+        [
+          0.8,
+          1.4
+        ]
+      ],
+      "stake": 1.3,
+      "probe_cost": 0.03,
+      "invest_cost": 0.14,
+      "uninvested_success_reward": 0.18,
+      "invested_success_reward": 1.15,
+      "learning_rate": 0.6
+    }
+  ],
+  "seed_partition": {
+    "tuning_roots": [
+      14364491686297522498,
+      13660453441268421287,
+      17762998355564562918,
+      4450072919360232501,
+      5119819572075627224,
+      16365487502901210856,
+      9715773133554168547,
+      9676603262605295350,
+      10101358254690665460,
+      6197515383914207417,
+      4606145559458064457,
+      10711758989269817258,
+      152257354106538366,
+      16030638762199472617,
+      8073939212646493144,
+      13474012548971112942,
+      15811674960446188977,
+      12243959415149678012,
+      4117537436408848219,
+      3860315900969563336,
+      373850036545279348,
+      7119141791130714177,
+      8978090531634822775,
+      14482272116499044666,
+      5301192834504336926,
+      15607294804322132531,
+      7092464644737466303,
+      11529011196329164689,
+      6782562671321566230,
+      11804372304264519651,
+      17959637384857342720,
+      7823796359670285520
+    ],
+    "heldout_development_roots": [
+      6996473452848660378,
+      791538648199685348,
+      3954055755758582892,
+      11448470396166550997,
+      6567203049052490188,
+      5337578283057620701,
+      17061164220189775784,
+      14566913173655360958,
+      13979320863037822544,
+      11940518338662827197,
+      567162162927150752,
+      576983474150080537,
+      579827641111076555,
+      4860960930552424596,
+      10303697882863183559,
+      18198039945647087685,
+      13268588200993097386,
+      2383075210213021284,
+      17163881775083884266,
+      13137317757140705142,
+      12927328712574167274,
+      9610126206900385669,
+      2246716402158567756,
+      471380112386672824,
+      5815839626138939194,
+      18195660399569681357,
+      14417695062743460956,
+      15219843744613220944,
+      1423257614746470667,
+      3278976925941384101,
+      9746106164483244878,
+      3939008562582276288
+    ]
+  },
+  "tuning": {
+    "candidate_configs": {
+      "expectimax_depths": [
+        1,
+        2
+      ],
+      "posterior_trajectories_per_action": [
+        16,
+        32
+      ],
+      "tuning_roots": 32,
+      "heldout_roots": 32,
+      "replications_per_root_agent_method_config": 4
+    },
+    "mean_normalized_return": {
+      "expectimax_d1": 2.990869791666667,
+      "expectimax_d2": 2.990869791666667,
+      "posterior_M16": 0.316678301463212,
+      "posterior_M32": 0.3568633122530586
+    },
+    "selected_expectimax_depth": 1,
+    "selected_posterior_trajectories_per_action": 32,
+    "replications_per_root_agent_config": 4
+  },
+  "evaluation": {
+    "replications_per_root_agent_method": 8,
+    "paired_seed_cluster_bootstrap_replicates": 10000,
+    "ci": "two-sided percentile 95%",
+    "one_sided_test": "paired cluster sign-flip randomization test, alpha=.05"
+  },
+  "gate_margin_delta_nec": 0.02,
+  "gate_summaries": {
+    "B1": {
+      "mean_improvement": 0.3203567557003508,
+      "paired_seed_cluster_bootstrap_95_ci": [
+        0.2861974228891806,
+        0.35379532945014386
+      ],
+      "one_sided_signflip_p": 9.999000099990002e-05,
+      "positive_root_clusters": 32,
+      "n_root_clusters": 32,
+      "paired_cluster_improvements": [
+        0.3054391850260131,
+        0.32945628126480203,
+        0.2735300127658591,
+        0.24082760747004933,
+        0.08632918250364875,
+        0.4547300588808404,
+        0.3354536958413722,
+        0.47424937999899874,
+        0.3198380223315888,
+        0.3203053697478021,
+        0.22760306553911205,
+        0.36488063777307966,
+        0.4406287666986295,
+        0.43040747495927634,
+        0.4176935433249768,
+        0.345759166676294,
+        0.22881851781251325,
+        0.4716590827258479,
+        0.30465828702580516,
+        0.31292342265583784,
+        0.44057316878275704,
+        0.21715649393284733,
+        0.2448025576004036,
+        0.2354848523357864,
+        0.2532419481702269,
+        0.24178005271933978,
+        0.4703250335994332,
+        0.3990346661429391,
+        0.11262579329320654,
+        0.33501011593248536,
+        0.33302742445422584,
+        0.28316331442522824
+      ]
+    },
+    "expectimax": {
+      "mean_improvement": -0.014319011198888433,
+      "paired_seed_cluster_bootstrap_95_ci": [
+        -0.033114026932978276,
+        0.005535986473099269
+      ],
+      "one_sided_signflip_p": 0.9163083691630837,
+      "positive_root_clusters": 10,
+      "n_root_clusters": 32,
+      "paired_cluster_improvements": [
+        0.0,
+        -0.04561496108627257,
+        0.0845442126179831,
+        -0.009417949991720494,
+        -0.039405684754521976,
+        -0.006537027249236586,
+        -0.03515900281888651,
+        -0.033433902983321606,
+        -0.013992382844841852,
+        -0.03588135452889551,
+        -0.09416915052160954,
+        0.15668678059666433,
+        -0.025476421188630475,
+        -0.007707892882311514,
+        0.010603858350951364,
+        0.07618797823834995,
+        -0.03765747929158148,
+        -0.021888971684053682,
+        0.013731060606060608,
+        0.05375337679116745,
+        -0.13300008279516473,
+        -0.15029031258062903,
+        -0.024712972750763455,
+        0.008786636860407338,
+        0.0049763744960084995,
+        -0.05596297275076346,
+        -0.009446952367749164,
+        -0.026672979797979824,
+        4.368407675690855e-05,
+        -0.052637206510395614,
+        -0.035353535353535366,
+        0.026896875734085047
+      ]
+    }
+  },
+  "G1_pass": false,
+  "wall_time_seconds": 1201.4529497623444,
+  "records": [
+    {
+      "agent": "stateful-low",
+      "root_index": 0,
+      "root_seed": 6996473452848660378,
+      "agent_root_seed": 9600980647043515887,
+      "theta": [
+        0.2138632132659478,
+        0.15980396056554644
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.07500000000000001,
+        "expectimax": 0.20625000000000002,
+        "posterior_sampled": 0.20625000000000002
+      },
+      "normalized_regret_mc": {
+        "B1": 0.29545454545454547,
+        "expectimax": 0.2556818181818182,
+        "posterior_sampled": 0.2556818181818182
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 1,
+      "root_seed": 791538648199685348,
+      "agent_root_seed": 17211036741494644369,
+      "theta": [
+        0.2702051724146656,
+        0.34756466284885307
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.28125000000000006,
+        "expectimax": 1.05,
+        "posterior_sampled": 0.853125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.23295454545454547,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.05965909090909092
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 2,
+      "root_seed": 3954055755758582892,
+      "agent_root_seed": 15202567173710497305,
+      "theta": [
+        0.9872835379260029,
+        0.3136744784260443
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.30000000000000004,
+        "expectimax": 0.58125,
+        "posterior_sampled": 1.4249999999999998
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2272727272727273,
+        "expectimax": 0.14204545454545456,
+        "posterior_sampled": -0.11363636363636358
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 3,
+      "root_seed": 11448470396166550997,
+      "agent_root_seed": 8846439271587270560,
+      "theta": [
+        0.7846589622735379,
+        0.7323119227090127
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.46875000000000006,
+        "expectimax": 1.70625,
+        "posterior_sampled": 1.74375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.17613636363636365,
+        "expectimax": -0.19886363636363638,
+        "posterior_sampled": -0.2102272727272727
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 4,
+      "root_seed": 6567203049052490188,
+      "agent_root_seed": 13764859660206191545,
+      "theta": [
+        0.3057702033269685,
+        0.1130595233002424
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.037500000000000006,
+        "expectimax": -0.07500000000000001,
+        "posterior_sampled": -0.07500000000000001
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3068181818181818,
+        "expectimax": 0.34090909090909094,
+        "posterior_sampled": 0.34090909090909094
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 5,
+      "root_seed": 5337578283057620701,
+      "agent_root_seed": 12553535083600829608,
+      "theta": [
+        0.9672610090035373,
+        0.6580828293805193
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.46875000000000006,
+        "expectimax": 1.51875,
+        "posterior_sampled": 1.603125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.17613636363636365,
+        "expectimax": -0.14204545454545456,
+        "posterior_sampled": -0.16761363636363633
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 6,
+      "root_seed": 17061164220189775784,
+      "agent_root_seed": 639670543122394589,
+      "theta": [
+        0.9298431662824145,
+        0.703355697853494
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.45000000000000007,
+        "expectimax": 1.7062499999999998,
+        "posterior_sampled": 1.978125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.18181818181818182,
+        "expectimax": -0.1988636363636363,
+        "posterior_sampled": -0.28125
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 7,
+      "root_seed": 14566913173655360958,
+      "agent_root_seed": 3318568899254742987,
+      "theta": [
+        0.5531380221355171,
+        0.7184602517218909
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.37500000000000006,
+        "expectimax": 1.70625,
+        "posterior_sampled": 1.51875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.20454545454545456,
+        "expectimax": -0.19886363636363638,
+        "posterior_sampled": -0.14204545454545456
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 8,
+      "root_seed": 13979320863037822544,
+      "agent_root_seed": 2748735969267084325,
+      "theta": [
+        0.6329630390393779,
+        0.8176934559470205
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.45000000000000007,
+        "expectimax": 1.8937499999999998,
+        "posterior_sampled": 1.6312499999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.18181818181818182,
+        "expectimax": -0.2556818181818181,
+        "posterior_sampled": -0.1761363636363636
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 9,
+      "root_seed": 11940518338662827197,
+      "agent_root_seed": 4724487823159885512,
+      "theta": [
+        0.029747457723086547,
+        0.40779823191885667
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.16875,
+        "expectimax": 0.58125,
+        "posterior_sampled": 0.48750000000000004
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2670454545454546,
+        "expectimax": 0.14204545454545456,
+        "posterior_sampled": 0.17045454545454547
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 10,
+      "root_seed": 567162162927150752,
+      "agent_root_seed": 16427733368197864661,
+      "theta": [
+        0.19563569455460075,
+        0.9845018840222397
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.28125000000000006,
+        "expectimax": 2.175,
+        "posterior_sampled": 1.2562499999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.23295454545454547,
+        "expectimax": -0.3409090909090909,
+        "posterior_sampled": -0.06249999999999995
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 11,
+      "root_seed": 576983474150080537,
+      "agent_root_seed": 17015766967236164204,
+      "theta": [
+        0.9415710206312403,
+        0.11562310584399774
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.037500000000000006,
+        "expectimax": -0.07500000000000001,
+        "posterior_sampled": 1.6124999999999998
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3068181818181818,
+        "expectimax": 0.34090909090909094,
+        "posterior_sampled": -0.1704545454545454
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 12,
+      "root_seed": 579827641111076555,
+      "agent_root_seed": 17018549544301077694,
+      "theta": [
+        0.9663025758634597,
+        0.7853881775202295
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.5062500000000001,
+        "expectimax": 1.70625,
+        "posterior_sampled": 1.70625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.16477272727272727,
+        "expectimax": -0.19886363636363638,
+        "posterior_sampled": -0.19886363636363638
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 13,
+      "root_seed": 4860960930552424596,
+      "agent_root_seed": 12056246946788168417,
+      "theta": [
+        0.4382975141321545,
+        0.31129043409187607
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.15000000000000002,
+        "expectimax": 0.675,
+        "posterior_sampled": 0.8625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.27272727272727276,
+        "expectimax": 0.11363636363636365,
+        "posterior_sampled": 0.05681818181818182
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 14,
+      "root_seed": 10303697882863183559,
+      "agent_root_seed": 7700003265778441394,
+      "theta": [
+        0.7280970925345289,
+        0.3336295186836513
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.37500000000000006,
+        "expectimax": 1.14375,
+        "posterior_sampled": 1.425
+      },
+      "normalized_regret_mc": {
+        "B1": 0.20454545454545456,
+        "expectimax": -0.02840909090909091,
+        "posterior_sampled": -0.11363636363636365
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 15,
+      "root_seed": 18198039945647087685,
+      "agent_root_seed": 1777112500659722800,
+      "theta": [
+        0.6426095667311634,
+        0.40518279736986884
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.30000000000000004,
+        "expectimax": 0.675,
+        "posterior_sampled": 1.51875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2272727272727273,
+        "expectimax": 0.11363636363636365,
+        "posterior_sampled": -0.14204545454545456
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 16,
+      "root_seed": 13268588200993097386,
+      "agent_root_seed": 6631128400439377119,
+      "theta": [
+        0.6484876458251337,
+        0.49673644828661867
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.24375000000000002,
+        "expectimax": 0.76875,
+        "posterior_sampled": 0.8625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.24431818181818185,
+        "expectimax": 0.08522727272727273,
+        "posterior_sampled": 0.05681818181818182
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 17,
+      "root_seed": 2383075210213021284,
+      "agent_root_seed": 14210999538555694097,
+      "theta": [
+        0.9324252452835751,
+        0.6654635060097966
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.5250000000000001,
+        "expectimax": 1.51875,
+        "posterior_sampled": 1.790625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.15909090909090906,
+        "expectimax": -0.14204545454545456,
+        "posterior_sampled": -0.22443181818181815
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 18,
+      "root_seed": 17163881775083884266,
+      "agent_root_seed": 727231318047224991,
+      "theta": [
+        0.5204523968560588,
+        0.47956001855267133
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.4312500000000001,
+        "expectimax": 1.33125,
+        "posterior_sampled": 1.51875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.18749999999999997,
+        "expectimax": -0.08522727272727273,
+        "posterior_sampled": -0.14204545454545456
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 19,
+      "root_seed": 13137317757140705142,
+      "agent_root_seed": 5941618363055662339,
+      "theta": [
+        0.8833183515579756,
+        0.2651816416961061
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.20625000000000004,
+        "expectimax": 0.39375000000000004,
+        "posterior_sampled": 1.040625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2556818181818182,
+        "expectimax": 0.19886363636363638,
+        "posterior_sampled": 0.0028409090909091313
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 20,
+      "root_seed": 12927328712574167274,
+      "agent_root_seed": 6287841425461842591,
+      "theta": [
+        0.2144676572677131,
+        0.9683975895892425
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.22500000000000003,
+        "expectimax": 2.08125,
+        "posterior_sampled": 1.4249999999999998
+      },
+      "normalized_regret_mc": {
+        "B1": 0.25,
+        "expectimax": -0.31249999999999994,
+        "posterior_sampled": -0.11363636363636358
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 21,
+      "root_seed": 9610126206900385669,
+      "agent_root_seed": 7024481069783797232,
+      "theta": [
+        0.22249289836354724,
+        0.7853084120723897
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.26250000000000007,
+        "expectimax": 1.7999999999999998,
+        "posterior_sampled": 0.48750000000000004
+      },
+      "normalized_regret_mc": {
+        "B1": 0.23863636363636365,
+        "expectimax": -0.2272727272727272,
+        "posterior_sampled": 0.17045454545454547
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 22,
+      "root_seed": 2246716402158567756,
+      "agent_root_seed": 18088723453575691065,
+      "theta": [
+        0.25128493406915947,
+        0.4077053589489501
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.16875,
+        "expectimax": 0.58125,
+        "posterior_sampled": 0.39375000000000004
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2670454545454546,
+        "expectimax": 0.14204545454545456,
+        "posterior_sampled": 0.19886363636363638
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 23,
+      "root_seed": 471380112386672824,
+      "agent_root_seed": 16334365875357266637,
+      "theta": [
+        0.19104412667402917,
+        0.026462453375958976
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.037500000000000006,
+        "expectimax": 0.018749999999999996,
+        "posterior_sampled": 0.1125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3068181818181818,
+        "expectimax": 0.3125,
+        "posterior_sampled": 0.2840909090909091
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 24,
+      "root_seed": 5815839626138939194,
+      "agent_root_seed": 13012022874531534159,
+      "theta": [
+        0.1281668593190397,
+        0.05237903997216824
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.037500000000000006,
+        "expectimax": 0.018749999999999996,
+        "posterior_sampled": 0.20625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3068181818181818,
+        "expectimax": 0.3125,
+        "posterior_sampled": 0.2556818181818182
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 25,
+      "root_seed": 18195660399569681357,
+      "agent_root_seed": 1776113923971170744,
+      "theta": [
+        0.555183506966162,
+        0.7732181897386218
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.35625000000000007,
+        "expectimax": 1.6125,
+        "posterior_sampled": 1.321875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.21022727272727273,
+        "expectimax": -0.17045454545454547,
+        "posterior_sampled": -0.0823863636363636
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 26,
+      "root_seed": 14417695062743460956,
+      "agent_root_seed": 3184062304889689641,
+      "theta": [
+        0.8564727934924061,
+        0.606471346279251
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.26250000000000007,
+        "expectimax": 0.8625,
+        "posterior_sampled": 1.2375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.23863636363636365,
+        "expectimax": 0.05681818181818182,
+        "posterior_sampled": -0.05681818181818182
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 27,
+      "root_seed": 15219843744613220944,
+      "agent_root_seed": 3968306453513254949,
+      "theta": [
+        0.7936992129509907,
+        0.7456153497035999
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.48750000000000004,
+        "expectimax": 1.7062499999999998,
+        "posterior_sampled": 1.6312499999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.17045454545454547,
+        "expectimax": -0.1988636363636363,
+        "posterior_sampled": -0.1761363636363636
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 28,
+      "root_seed": 1423257614746470667,
+      "agent_root_seed": 17862846001715753854,
+      "theta": [
+        0.10258131451763126,
+        0.21962582631390956
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.07500000000000001,
+        "expectimax": 0.3,
+        "posterior_sampled": 0.3
+      },
+      "normalized_regret_mc": {
+        "B1": 0.29545454545454547,
+        "expectimax": 0.2272727272727273,
+        "posterior_sampled": 0.2272727272727273
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 29,
+      "root_seed": 3278976925941384101,
+      "agent_root_seed": 14529943539902790096,
+      "theta": [
+        0.29529952569403706,
+        0.2848521232575465
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.22500000000000003,
+        "expectimax": 0.76875,
+        "posterior_sampled": 0.69375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.25,
+        "expectimax": 0.08522727272727273,
+        "posterior_sampled": 0.10795454545454548
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 30,
+      "root_seed": 9746106164483244878,
+      "agent_root_seed": 7162097135399713083,
+      "theta": [
+        0.18934352008349,
+        0.6687816844688982
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.3375,
+        "expectimax": 1.51875,
+        "posterior_sampled": 1.2375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.21590909090909094,
+        "expectimax": -0.14204545454545456,
+        "posterior_sampled": -0.05681818181818182
+      }
+    },
+    {
+      "agent": "stateful-low",
+      "root_index": 31,
+      "root_seed": 3939008562582276288,
+      "agent_root_seed": 15172580846690579125,
+      "theta": [
+        0.5662552802021504,
+        0.31976582275182264
+      ],
+      "exact_bayes_adaptive_value": 1.05,
+      "scale_payoff_range_times_horizon": 3.3,
+      "policy_expected_reward_mc": {
+        "B1": 0.22500000000000003,
+        "expectimax": 0.58125,
+        "posterior_sampled": 0.853125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.25,
+        "expectimax": 0.14204545454545456,
+        "posterior_sampled": 0.05965909090909092
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 0,
+      "root_seed": 6996473452848660378,
+      "agent_root_seed": 17008495656060261977,
+      "theta": [
+        0.2385540674887118,
+        0.9492956363901602
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.5,
+        "expectimax": 4.9675,
+        "posterior_sampled": 4.9675
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3198823034888608,
+        "expectimax": -0.29043190416141235,
+        "posterior_sampled": -0.29043190416141235
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 1,
+      "root_seed": 791538648199685348,
+      "agent_root_seed": 9794831190584118567,
+      "theta": [
+        0.05970421956050546,
+        0.9508711687381147
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.30000000000000004,
+        "expectimax": 5.242500000000001,
+        "posterior_sampled": 4.6775
+      },
+      "normalized_regret_mc": {
+        "B1": 0.34720470786044555,
+        "expectimax": -0.3280002101723413,
+        "posterior_sampled": -0.25081441782261454
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 2,
+      "root_seed": 3954055755758582892,
+      "agent_root_seed": 13532621872169325999,
+      "theta": [
+        0.7111599041929245,
+        0.6398817643598259
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.7250000000000001,
+        "expectimax": 3.5925000000000002,
+        "posterior_sampled": 3.5775000000000006
+      },
+      "normalized_regret_mc": {
+        "B1": 0.289144598570828,
+        "expectimax": -0.10259037410676757,
+        "posterior_sampled": -0.10054119377889875
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 3,
+      "root_seed": 11448470396166550997,
+      "agent_root_seed": 1437497161206242326,
+      "theta": [
+        0.3856201882986148,
+        0.5726480657223679
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.525,
+        "expectimax": 2.4925,
+        "posterior_sampled": 2.2025
+      },
+      "normalized_regret_mc": {
+        "B1": 0.31646700294241276,
+        "expectimax": 0.047682849936948275,
+        "posterior_sampled": 0.08730033627574608
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 4,
+      "root_seed": 6567203049052490188,
+      "agent_root_seed": 15434191368332992527,
+      "theta": [
+        0.6876446629641189,
+        0.016202989851689404
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.0,
+        "expectimax": -0.12,
+        "posterior_sampled": -0.12
+      },
+      "normalized_regret_mc": {
+        "B1": 0.38818831441782253,
+        "expectimax": 0.40458175704077337,
+        "posterior_sampled": 0.40458175704077337
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 5,
+      "root_seed": 5337578283057620701,
+      "agent_root_seed": 14339676774873206558,
+      "theta": [
+        0.005540492786226602,
+        0.707444669445084
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.375,
+        "expectimax": 3.3175000000000003,
+        "posterior_sampled": 3.3175000000000003
+      },
+      "normalized_regret_mc": {
+        "B1": 0.33695880622110125,
+        "expectimax": -0.06502206809583862,
+        "posterior_sampled": -0.06502206809583862
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 6,
+      "root_seed": 17061164220189775784,
+      "agent_root_seed": 7050184352390823531,
+      "theta": [
+        0.11253131565547993,
+        0.29217744082998187
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.25,
+        "expectimax": 1.1175000000000002,
+        "posterior_sampled": 1.1175000000000002
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3540353089533417,
+        "expectimax": 0.23552437999159306,
+        "posterior_sampled": 0.23552437999159306
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 7,
+      "root_seed": 14566913173655360958,
+      "agent_root_seed": 5132473533106895997,
+      "theta": [
+        0.004645675493874541,
+        0.7470823828779983
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.30000000000000004,
+        "expectimax": 4.005,
+        "posterior_sampled": 4.005
+      },
+      "normalized_regret_mc": {
+        "B1": 0.34720470786044555,
+        "expectimax": -0.15894283312316096,
+        "posterior_sampled": -0.15894283312316096
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 8,
+      "root_seed": 13979320863037822544,
+      "agent_root_seed": 5697793929862332307,
+      "theta": [
+        0.5337666100498248,
+        0.05673535628482579
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.07500000000000001,
+        "expectimax": 0.29250000000000004,
+        "posterior_sampled": 0.5675
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3779424127784783,
+        "expectimax": 0.34822929802437996,
+        "posterior_sampled": 0.310660992013451
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 9,
+      "root_seed": 11940518338662827197,
+      "agent_root_seed": 2929337622499732862,
+      "theta": [
+        0.3882775210897436,
+        0.9730641564181587
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.47500000000000003,
+        "expectimax": 5.105,
+        "posterior_sampled": 4.525
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3232976040353089,
+        "expectimax": -0.30921605716687683,
+        "posterior_sampled": -0.22998108448928123
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 10,
+      "root_seed": 567162162927150752,
+      "agent_root_seed": 10001599619753119587,
+      "theta": [
+        0.9712017754774629,
+        0.1719026987801788
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.325,
+        "expectimax": 1.1175000000000002,
+        "posterior_sampled": 1.0875000000000001
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3437894073139974,
+        "expectimax": 0.23552437999159306,
+        "posterior_sampled": 0.23962274064733075
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 11,
+      "root_seed": 576983474150080537,
+      "agent_root_seed": 9589285451386923482,
+      "theta": [
+        0.15609606316415736,
+        0.13222490974221404
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.125,
+        "expectimax": 0.43000000000000005,
+        "posterior_sampled": 0.43000000000000005
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3711118116855821,
+        "expectimax": 0.3294451450189154,
+        "posterior_sampled": 0.3294451450189154
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 12,
+      "root_seed": 579827641111076555,
+      "agent_root_seed": 9590926733501101832,
+      "theta": [
+        0.8954211420077643,
+        0.7002690340252957
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.875,
+        "expectimax": 4.1425,
+        "posterior_sampled": 3.6850000000000005
+      },
+      "normalized_regret_mc": {
+        "B1": 0.26865279529213953,
+        "expectimax": -0.17772698612862545,
+        "posterior_sampled": -0.11522698612862552
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 13,
+      "root_seed": 4860960930552424596,
+      "agent_root_seed": 14873064172020597079,
+      "theta": [
+        0.41293224733678435,
+        0.967932374217505
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.75,
+        "expectimax": 4.9675,
+        "posterior_sampled": 4.815
+      },
+      "normalized_regret_mc": {
+        "B1": 0.28572929802437996,
+        "expectimax": -0.29043190416141235,
+        "posterior_sampled": -0.26959857082807903
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 14,
+      "root_seed": 10303697882863183559,
+      "agent_root_seed": 282655321489444612,
+      "theta": [
+        0.9353328552278484,
+        0.8615114305842768
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.975,
+        "expectimax": 4.1425,
+        "posterior_sampled": 3.8375000000000004
+      },
+      "normalized_regret_mc": {
+        "B1": 0.25499159310634717,
+        "expectimax": -0.17772698612862545,
+        "posterior_sampled": -0.13606031946195882
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 15,
+      "root_seed": 18198039945647087685,
+      "agent_root_seed": 8187064528038021510,
+      "theta": [
+        0.943928206393036,
+        0.610096185169737
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.75,
+        "expectimax": 2.9050000000000002,
+        "posterior_sampled": 2.7925
+      },
+      "normalized_regret_mc": {
+        "B1": 0.28572929802437996,
+        "expectimax": -0.008669609079445173,
+        "posterior_sampled": 0.0066992433795712535
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 16,
+      "root_seed": 13268588200993097386,
+      "agent_root_seed": 3832943221292642153,
+      "theta": [
+        0.5559539591144473,
+        0.913077313477058
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.75,
+        "expectimax": 4.692500000000001,
+        "posterior_sampled": 3.6700000000000004
+      },
+      "normalized_regret_mc": {
+        "B1": 0.28572929802437996,
+        "expectimax": -0.2528635981504835,
+        "posterior_sampled": -0.11317780580075665
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 17,
+      "root_seed": 2383075210213021284,
+      "agent_root_seed": 12393982459241889703,
+      "theta": [
+        0.15769033977360203,
+        0.9549999100277994
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.625,
+        "expectimax": 5.380000000000001,
+        "posterior_sampled": 4.525
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3028058007566204,
+        "expectimax": -0.34678436317780587,
+        "posterior_sampled": -0.22998108448928123
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 18,
+      "root_seed": 17163881775083884266,
+      "agent_root_seed": 7142846100891543337,
+      "theta": [
+        0.14585708826995375,
+        0.5303603498201283
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.55,
+        "expectimax": 2.7675,
+        "posterior_sampled": 2.7675
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3130517023959647,
+        "expectimax": 0.010114543926019329,
+        "posterior_sampled": 0.010114543926019329
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 19,
+      "root_seed": 13137317757140705142,
+      "agent_root_seed": 4270265406809978549,
+      "theta": [
+        0.8345835388817624,
+        0.5698280736030096
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.7000000000000001,
+        "expectimax": 3.0425000000000004,
+        "posterior_sampled": 2.89
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2925598991172761,
+        "expectimax": -0.027453762084909676,
+        "posterior_sampled": -0.006620428751576304
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 20,
+      "root_seed": 12927328712574167274,
+      "agent_root_seed": 4500573628126019881,
+      "theta": [
+        0.09590248922259098,
+        0.8692185367213658
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.42500000000000004,
+        "expectimax": 4.83,
+        "posterior_sampled": 3.8225000000000007
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3301282051282051,
+        "expectimax": -0.27164775115594786,
+        "posterior_sampled": -0.13401113913409002
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 21,
+      "root_seed": 9610126206900385669,
+      "agent_root_seed": 597890200151629382,
+      "theta": [
+        0.5364256724929108,
+        0.17674007451666834
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.225,
+        "expectimax": 0.7050000000000001,
+        "posterior_sampled": 0.9650000000000001
+      },
+      "normalized_regret_mc": {
+        "B1": 0.35745060949978974,
+        "expectimax": 0.2918768390079865,
+        "posterior_sampled": 0.2563577133249264
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 22,
+      "root_seed": 2246716402158567756,
+      "agent_root_seed": 10538378651512416399,
+      "theta": [
+        8.13710040948382e-05,
+        0.6768908560037864
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.42500000000000004,
+        "expectimax": 3.3175000000000003,
+        "posterior_sampled": 3.3175000000000003
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3301282051282051,
+        "expectimax": -0.06502206809583862,
+        "posterior_sampled": -0.06502206809583862
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 23,
+      "root_seed": 471380112386672824,
+      "agent_root_seed": 10058942121005310331,
+      "theta": [
+        0.9643680793777978,
+        0.5436337643140281
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.85,
+        "expectimax": 2.9050000000000002,
+        "posterior_sampled": 2.89
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2720680958385876,
+        "expectimax": -0.008669609079445173,
+        "posterior_sampled": -0.006620428751576304
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 24,
+      "root_seed": 5815839626138939194,
+      "agent_root_seed": 15970930267534083833,
+      "theta": [
+        0.6946673394671772,
+        0.3292202171416409
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.5,
+        "expectimax": 1.9425000000000001,
+        "posterior_sampled": 2.065
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3198823034888608,
+        "expectimax": 0.12281946195880619,
+        "posterior_sampled": 0.10608448928121059
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 25,
+      "root_seed": 18195660399569681357,
+      "agent_root_seed": 8183567863106212366,
+      "theta": [
+        0.19897846944310038,
+        0.3829502159378504
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.45000000000000007,
+        "expectimax": 2.355,
+        "posterior_sampled": 1.8975000000000002
+      },
+      "normalized_regret_mc": {
+        "B1": 0.32671290458175695,
+        "expectimax": 0.06646700294241277,
+        "posterior_sampled": 0.12896700294241273
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 26,
+      "root_seed": 14417695062743460956,
+      "agent_root_seed": 4974180034361918879,
+      "theta": [
+        0.39786694281466056,
+        0.9020313282156169
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.7250000000000001,
+        "expectimax": 4.830000000000001,
+        "posterior_sampled": 4.402500000000001
+      },
+      "normalized_regret_mc": {
+        "B1": 0.289144598570828,
+        "expectimax": -0.27164775115594797,
+        "posterior_sampled": -0.21324611181168565
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 27,
+      "root_seed": 15219843744613220944,
+      "agent_root_seed": 6783995647463713683,
+      "theta": [
+        0.4519635187424237,
+        0.8350349603088906
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.85,
+        "expectimax": 4.692500000000001,
+        "posterior_sampled": 4.3875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2720680958385876,
+        "expectimax": -0.2528635981504835,
+        "posterior_sampled": -0.2111969314838167
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 28,
+      "root_seed": 1423257614746470667,
+      "agent_root_seed": 11444291400696651976,
+      "theta": [
+        0.5454050501722636,
+        0.3045932256926936
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.5750000000000001,
+        "expectimax": 2.2175000000000002,
+        "posterior_sampled": 2.2025
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3096364018495165,
+        "expectimax": 0.08525115594787722,
+        "posterior_sampled": 0.08730033627574608
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 29,
+      "root_seed": 3278976925941384101,
+      "agent_root_seed": 11570700729147583078,
+      "theta": [
+        0.5733187937812106,
+        0.9108718552302427
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.875,
+        "expectimax": 5.105,
+        "posterior_sampled": 4.6625000000000005
+      },
+      "normalized_regret_mc": {
+        "B1": 0.26865279529213953,
+        "expectimax": -0.30921605716687683,
+        "posterior_sampled": -0.24876523749474572
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 30,
+      "root_seed": 9746106164483244878,
+      "agent_root_seed": 744000817086163597,
+      "theta": [
+        0.35078533463053996,
+        0.6053875972604206
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.625,
+        "expectimax": 3.3175000000000003,
+        "posterior_sampled": 3.165
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3028058007566204,
+        "expectimax": -0.06502206809583862,
+        "posterior_sampled": -0.04418873476250525
+      }
+    },
+    {
+      "agent": "stateful-mid",
+      "root_index": 31,
+      "root_seed": 3939008562582276288,
+      "agent_root_seed": 13526575003540250883,
+      "theta": [
+        0.4252349700423257,
+        0.6037260868307294
+      ],
+      "exact_bayes_adaptive_value": 2.8415384615384616,
+      "scale_payoff_range_times_horizon": 7.320000000000001,
+      "policy_expected_reward_mc": {
+        "B1": 0.775,
+        "expectimax": 3.8675,
+        "posterior_sampled": 3.8675
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2823139974779319,
+        "expectimax": -0.1401586801176965,
+        "posterior_sampled": -0.1401586801176965
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 0,
+      "root_seed": 6996473452848660378,
+      "agent_root_seed": 12092767843187917628,
+      "theta": [
+        0.37775159832754035,
+        0.019226402273053077
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.73125,
+        "expectimax": 4.303,
+        "posterior_sampled": 4.303
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3539164760452408,
+        "expectimax": 0.087685855890202,
+        "posterior_sampled": 0.087685855890202
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 1,
+      "root_seed": 791538648199685348,
+      "agent_root_seed": 14715036749502502978,
+      "theta": [
+        0.28080764704642114,
+        0.2707874298913552
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.6435,
+        "expectimax": 3.5555,
+        "posterior_sampled": 3.5555
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3604571737196594,
+        "expectimax": 0.1434029101537679,
+        "posterior_sampled": 0.1434029101537679
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 2,
+      "root_seed": 3954055755758582892,
+      "agent_root_seed": 17300000739989455050,
+      "theta": [
+        0.13263815150198155,
+        0.4352367530939653
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.2925,
+        "expectimax": 1.4998749999999998,
+        "posterior_sampled": 1.4998749999999998
+      },
+      "normalized_regret_mc": {
+        "B1": 0.38661996441733376,
+        "expectimax": 0.2966248093785741,
+        "posterior_sampled": 0.2966248093785741
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 3,
+      "root_seed": 11448470396166550997,
+      "agent_root_seed": 6353295850064578931,
+      "theta": [
+        0.19067461800883354,
+        0.021938645299321675
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.43875,
+        "expectimax": 1.8736249999999999,
+        "posterior_sampled": 1.8736249999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3757188016266361,
+        "expectimax": 0.26876628224679117,
+        "posterior_sampled": 0.26876628224679117
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 4,
+      "root_seed": 6567203049052490188,
+      "agent_root_seed": 11378687101440095594,
+      "theta": [
+        0.588620095649674,
+        0.0417470984408757
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.9944999999999999,
+        "expectimax": 6.732375,
+        "posterior_sampled": 5.146375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.33429438302198494,
+        "expectimax": -0.09339457046638719,
+        "posterior_sampled": 0.024822483797178736
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 5,
+      "root_seed": 5337578283057620701,
+      "agent_root_seed": 10149056279809104507,
+      "theta": [
+        0.952482758422898,
+        0.18016118744471246
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.819,
+        "expectimax": 9.722375,
+        "posterior_sampled": 9.116249999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3473757783708222,
+        "expectimax": -0.31626278752065073,
+        "posterior_sampled": -0.2710835239547592
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 6,
+      "root_seed": 17061164220189775784,
+      "agent_root_seed": 3030708934559214350,
+      "theta": [
+        0.8554705090767091,
+        0.3152081489521355
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.31625,
+        "expectimax": 9.535499999999999,
+        "posterior_sampled": 7.015124999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.31031182488245007,
+        "expectimax": -0.3023335239547592,
+        "posterior_sampled": -0.11447015186173597
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 7,
+      "root_seed": 14566913173655360958,
+      "agent_root_seed": 928376608990603544,
+      "theta": [
+        0.9104843233115697,
+        0.520650031941266
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.49175,
+        "expectimax": 9.722375,
+        "posterior_sampled": 9.139
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2972304295336129,
+        "expectimax": -0.31626278752065073,
+        "posterior_sampled": -0.27277926038886774
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 8,
+      "root_seed": 13979320863037822544,
+      "agent_root_seed": 345323081332861686,
+      "theta": [
+        0.8540377413372184,
+        0.596889172398671
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.43325,
+        "expectimax": 8.601125,
+        "posterior_sampled": 8.601125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3015908946498919,
+        "expectimax": -0.2326872061253019,
+        "posterior_sampled": -0.2326872061253019
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 9,
+      "root_seed": 11940518338662827197,
+      "agent_root_seed": 7169569989812041755,
+      "theta": [
+        0.4363789113769991,
+        0.7673574613279541
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.8775,
+        "expectimax": 5.0504999999999995,
+        "posterior_sampled": 5.0504999999999995
+      },
+      "normalized_regret_mc": {
+        "B1": 0.34301531325454315,
+        "expectimax": 0.03196880162663613,
+        "posterior_sampled": 0.03196880162663613
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 10,
+      "root_seed": 567162162927150752,
+      "agent_root_seed": 13912926818896550406,
+      "theta": [
+        0.5818228380953434,
+        0.3563847378417631
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.8775,
+        "expectimax": 4.67675,
+        "posterior_sampled": 4.67675
+      },
+      "normalized_regret_mc": {
+        "B1": 0.34301531325454315,
+        "expectimax": 0.05982732875841903,
+        "posterior_sampled": 0.05982732875841903
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 11,
+      "root_seed": 576983474150080537,
+      "agent_root_seed": 14901154049385151679,
+      "theta": [
+        0.8939292444166135,
+        0.41200027817196117
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.25775,
+        "expectimax": 9.535499999999999,
+        "posterior_sampled": 8.981375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.31467228999872915,
+        "expectimax": -0.3023335239547592,
+        "posterior_sampled": -0.26103022938111586
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 12,
+      "root_seed": 579827641111076555,
+      "agent_root_seed": 14898371474449883757,
+      "theta": [
+        0.8525860321264234,
+        0.2883246094477286
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.08225,
+        "expectimax": 8.974875,
+        "posterior_sampled": 8.788
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3277536853475663,
+        "expectimax": -0.2605457332570849,
+        "posterior_sampled": -0.2466164696911934
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 13,
+      "root_seed": 4860960930552424596,
+      "agent_root_seed": 9637643790653330482,
+      "theta": [
+        0.8979223366837131,
+        0.5701963942260484
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.5795,
+        "expectimax": 9.348625,
+        "posterior_sampled": 8.555625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2906897318591943,
+        "expectimax": -0.28840426038886785,
+        "posterior_sampled": -0.2292957332570848
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 14,
+      "root_seed": 10303697882863183559,
+      "agent_root_seed": 5202859762030746209,
+      "theta": [
+        0.9054035233991039,
+        0.5352854423328277
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.521,
+        "expectimax": 8.974875,
+        "posterior_sampled": 8.81725
+      },
+      "normalized_regret_mc": {
+        "B1": 0.29505019697547336,
+        "expectimax": -0.2605457332570849,
+        "posterior_sampled": -0.2487967022493329
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 15,
+      "root_seed": 18198039945647087685,
+      "agent_root_seed": 4199113147387010275,
+      "theta": [
+        0.5049355783880264,
+        0.5787552967240234
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.17,
+        "expectimax": 6.5455000000000005,
+        "posterior_sampled": 6.387875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.32121298767314777,
+        "expectimax": -0.07946530690049573,
+        "posterior_sampled": -0.06771627589274377
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 16,
+      "root_seed": 13268588200993097386,
+      "agent_root_seed": 9144890452148173324,
+      "theta": [
+        0.210515671037779,
+        0.3973413412700225
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.32175,
+        "expectimax": 1.68675,
+        "posterior_sampled": 1.664
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3844397318591943,
+        "expectimax": 0.28269554581268264,
+        "posterior_sampled": 0.28439128224679117
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 17,
+      "root_seed": 2383075210213021284,
+      "agent_root_seed": 16706157270279154370,
+      "theta": [
+        0.7493741146309548,
+        0.713177008711726
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.49175,
+        "expectimax": 8.601125,
+        "posterior_sampled": 8.181875
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2972304295336129,
+        "expectimax": -0.2326872061253019,
+        "posterior_sampled": -0.2014372061253019
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 18,
+      "root_seed": 17163881775083884266,
+      "agent_root_seed": 2952118662743994956,
+      "theta": [
+        0.5267532377956317,
+        0.8262483323477599
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.8775,
+        "expectimax": 4.863625,
+        "posterior_sampled": 4.654
+      },
+      "normalized_regret_mc": {
+        "B1": 0.34301531325454315,
+        "expectimax": 0.04589806519252758,
+        "posterior_sampled": 0.06152306519252758
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 19,
+      "root_seed": 13137317757140705142,
+      "agent_root_seed": 8114205753952740304,
+      "theta": [
+        0.6213593400497601,
+        0.2325394458659206
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.17,
+        "expectimax": 6.5455000000000005,
+        "posterior_sampled": 6.358625
+      },
+      "normalized_regret_mc": {
+        "B1": 0.32121298767314777,
+        "expectimax": -0.07946530690049573,
+        "posterior_sampled": -0.06553604333460422
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 20,
+      "root_seed": 12927328712574167274,
+      "agent_root_seed": 8479516385732842572,
+      "theta": [
+        0.8956844804936196,
+        0.9089129265356505
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.6965,
+        "expectimax": 9.16175,
+        "posterior_sampled": 8.32325
+      },
+      "normalized_regret_mc": {
+        "B1": 0.2819688016266361,
+        "expectimax": -0.2744749968229763,
+        "posterior_sampled": -0.21197499682297632
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 21,
+      "root_seed": 9610126206900385669,
+      "agent_root_seed": 4869610690639104803,
+      "theta": [
+        0.8058629837477274,
+        0.35912195412605136
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.31625,
+        "expectimax": 8.974875,
+        "posterior_sampled": 7.785375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.31031182488245007,
+        "expectimax": -0.2605457332570849,
+        "posterior_sampled": -0.17188294255941045
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 22,
+      "root_seed": 2246716402158567756,
+      "agent_root_seed": 15701698306557197802,
+      "theta": [
+        0.6181463659098076,
+        0.5757788578075994
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.9944999999999999,
+        "expectimax": 4.863625,
+        "posterior_sampled": 4.63125
+      },
+      "normalized_regret_mc": {
+        "B1": 0.33429438302198494,
+        "expectimax": 0.04589806519252758,
+        "posterior_sampled": 0.06321880162663612
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 23,
+      "root_seed": 471380112386672824,
+      "agent_root_seed": 13853352244368962590,
+      "theta": [
+        0.5696767980032242,
+        0.3458290016524967
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.1115,
+        "expectimax": 6.5455000000000005,
+        "posterior_sampled": 6.5455000000000005
+      },
+      "normalized_regret_mc": {
+        "B1": 0.32557345278942684,
+        "expectimax": -0.07946530690049573,
+        "posterior_sampled": -0.07946530690049573
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 24,
+      "root_seed": 5815839626138939194,
+      "agent_root_seed": 10843630593542181788,
+      "theta": [
+        0.8351876939574143,
+        0.6943481942769612
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.55025,
+        "expectimax": 8.974875,
+        "posterior_sampled": 8.188375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.29286996441733376,
+        "expectimax": -0.2605457332570849,
+        "posterior_sampled": -0.20192170224933298
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 25,
+      "root_seed": 18195660399569681357,
+      "agent_root_seed": 4200076674969831275,
+      "theta": [
+        0.3680680858953175,
+        0.179284158525756
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.73125,
+        "expectimax": 4.116125,
+        "posterior_sampled": 3.88375
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3539164760452408,
+        "expectimax": 0.10161511945609344,
+        "posterior_sampled": 0.11893585589020199
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 26,
+      "root_seed": 14417695062743460956,
+      "agent_root_seed": 1071753925763207418,
+      "theta": [
+        0.9628706365668543,
+        0.07521038121192765
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.9359999999999999,
+        "expectimax": 10.283,
+        "posterior_sampled": 9.16175
+      },
+      "normalized_regret_mc": {
+        "B1": 0.338654848138264,
+        "expectimax": -0.35805057821832514,
+        "posterior_sampled": -0.2744749968229763
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 27,
+      "root_seed": 15219843744613220944,
+      "agent_root_seed": 1584683221576744694,
+      "theta": [
+        0.6276821227629834,
+        0.017727126575390117
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.84825,
+        "expectimax": 5.984875,
+        "posterior_sampled": 5.77525
+      },
+      "normalized_regret_mc": {
+        "B1": 0.34519554581268264,
+        "expectimax": -0.037677516202821254,
+        "posterior_sampled": -0.022052516202821257
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 28,
+      "root_seed": 1423257614746470667,
+      "agent_root_seed": 15351151015157069229,
+      "theta": [
+        0.1080981846226268,
+        0.6347954371041943
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.14625,
+        "expectimax": 0.7523749999999999,
+        "posterior_sampled": 0.7816249999999999
+      },
+      "normalized_regret_mc": {
+        "B1": 0.39752112720803146,
+        "expectimax": 0.35234186364214004,
+        "posterior_sampled": 0.35016163108400045
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 29,
+      "root_seed": 3278976925941384101,
+      "agent_root_seed": 16954671494891667203,
+      "theta": [
+        0.6240172602917725,
+        0.004766339963657995
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.90675,
+        "expectimax": 6.5455,
+        "posterior_sampled": 5.5428749999999996
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3408350806964036,
+        "expectimax": -0.07946530690049568,
+        "posterior_sampled": -0.004731779768712713
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 30,
+      "root_seed": 9746106164483244878,
+      "agent_root_seed": 4722952378779828200,
+      "theta": [
+        0.7185883859017707,
+        0.1812229913025884
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 1.08225,
+        "expectimax": 6.17175,
+        "posterior_sampled": 6.17175
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3277536853475663,
+        "expectimax": -0.05160677976871277,
+        "posterior_sampled": -0.05160677976871277
+      }
+    },
+    {
+      "agent": "stateful-high",
+      "root_index": 31,
+      "root_seed": 3939008562582276288,
+      "agent_root_seed": 17320976846240969830,
+      "theta": [
+        0.3840815390542936,
+        0.07084121603528146
+      ],
+      "exact_bayes_adaptive_value": 5.47939344262295,
+      "scale_payoff_range_times_horizon": 13.415999999999999,
+      "policy_expected_reward_mc": {
+        "B1": 0.73125,
+        "expectimax": 3.9292499999999997,
+        "posterior_sampled": 3.9065
+      },
+      "normalized_regret_mc": {
+        "B1": 0.3539164760452408,
+        "expectimax": 0.11554438302198497,
+        "posterior_sampled": 0.11724011945609347
+      }
+    }
+  ],
+  "limitations": [
+    "Finite synthetic two-context Beta-Bernoulli family; not Arena-N asynchronous allocation.",
+    "Posterior-sampled planner uses a posterior-root-sampled latent world and fresh private posterior draws at every simulated replan; each private draw is solved by exact known-theta finite-horizon DP.",
+    "Monte Carlo policy values use eight independent observation replications per root; uncertainty from this inner evaluation is not separately nested in the root bootstrap.",
+    "Learning rate is explicit and applied as fractional conjugate pseudo-count update; it is fixed per agent and not tuned."
+  ]
+}

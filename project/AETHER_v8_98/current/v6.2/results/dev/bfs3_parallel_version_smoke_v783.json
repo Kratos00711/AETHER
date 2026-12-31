@@ -1,0 +1,3641 @@
+{
+  "agents": [
+    "bfs3_v782",
+    "bfs3_v783"
+  ],
+  "pairing_verified": true,
+  "prior_cases": [
+    "accurate",
+    "inaccurate"
+  ],
+  "protocol": {
+    "gamma": 0.95,
+    "horizon": 6,
+    "mdp_seed_base": 78300,
+    "n_mdps": 2,
+    "trajectory_seed_base": 98300
+  },
+  "schema": "aether.bfs3.parallel_version_smoke.v783",
+  "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "suite_count": 6,
+  "suites": [
+    {
+      "prior_case": "accurate",
+      "suite": {
+        "comparison_scope": "implementation diagnostics only; no statistical performance claim",
+        "paired_test_mdp_sha256": [
+          "7d72f90562a01cddefa6164b8dbd2b290a312f9f85ff304384745c942058dcd2",
+          "0b600238e66b8032fd42e72bb6139cf39d384fbb51ccf2b31e4c8fdaa06c0373"
+        ],
+        "prior": "GENERALIZED_CHAIN",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 6,
+          "mdp_seed_base": 78300,
+          "n_mdps": 2,
+          "trajectory_seed_base": 98300
+        },
+        "runs": {
+          "bfs3_v782": {
+            "agent": "bfs3_v782",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 3.3437624999999995,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.00024377799991270876,
+                  0.00020520899988696328,
+                  0.00018984700000146404,
+                  0.0001878839998425974,
+                  0.00018917599982160027,
+                  0.00019381199990675668
+                ],
+                "online_decision_seconds_total": 0.0012097059993720904,
+                "pair_id": "GENERALIZED_CHAIN:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.9,
+                      2.9,
+                      2.9
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.425,
+                      1.9,
+                      2.95
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.425,
+                      2.425,
+                      2.425
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      11.225,
+                      11.225,
+                      11.225
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.9,
+                      1.9,
+                      1.9
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      3.9,
+                      2.9,
+                      1.9
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 4.73019999844837e-05,
+                "test_mdp_sha256": "7d72f90562a01cddefa6164b8dbd2b290a312f9f85ff304384745c942058dcd2",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 4.0
+              },
+              {
+                "discounted_return": 1.805,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00019779800004471326,
+                  0.00018019199978880351,
+                  0.0001822350000111328,
+                  0.0001845390002017666,
+                  0.00035322299981999095,
+                  0.00017369199986205786
+                ],
+                "online_decision_seconds_total": 0.001271678999728465,
+                "pair_id": "GENERALIZED_CHAIN:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.9,
+                      2.9,
+                      1.9
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.9,
+                      2.9,
+                      1.9
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      6.7,
+                      6.7,
+                      9.5
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.425,
+                      2.425,
+                      2.425
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      1.9,
+                      3.9,
+                      2.9
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.5,
+                      6.7,
+                      3.9
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 5.075599983683787e-05,
+                "test_mdp_sha256": "0b600238e66b8032fd42e72bb6139cf39d384fbb51ccf2b31e4c8fdaa06c0373",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 2.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 2.5743812499999996,
+            "offline_initialization_seconds": 5.670600012308569e-05,
+            "prior_distribution": "GENERALIZED_CHAIN",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "bfs3_v783": {
+            "agent": "bfs3_v783",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 4.891324374999999,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.00041179100026056403,
+                  0.0005234790000940848,
+                  0.00045288299997992,
+                  0.0005565490000662976,
+                  0.00028345800001261523,
+                  0.00036809499988521566
+                ],
+                "online_decision_seconds_total": 0.0025962550002986973,
+                "pair_id": "GENERALIZED_CHAIN:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.25375,
+                      5.004375,
+                      4.8025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.58375,
+                      6.139374999999999,
+                      4.705
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      3.8025,
+                      5.25375,
+                      5.23
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      12.00875,
+                      24.345,
+                      12.00875
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      3.8025,
+                      2.77875,
+                      3.0043749999999996
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.705,
+                      4.004375,
+                      5.705
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 4.815200009034015e-05,
+                "test_mdp_sha256": "7d72f90562a01cddefa6164b8dbd2b290a312f9f85ff304384745c942058dcd2",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 6.0
+              },
+              {
+                "discounted_return": 9.637809374999998,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00048372899982496165,
+                  0.0006019480001668853,
+                  0.000294323999696644,
+                  0.00030270699971879367,
+                  0.0003063720000682224,
+                  0.0003136830000585178
+                ],
+                "online_decision_seconds_total": 0.002302762999534025,
+                "pair_id": "GENERALIZED_CHAIN:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.705,
+                      5.25375,
+                      4.705
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.10875,
+                      6.438750000000001,
+                      6.438750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      3.77875,
+                      3.77875,
+                      5.705
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.56,
+                      5.705,
+                      7.695
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.705,
+                      5.705,
+                      5.705
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      13.184375,
+                      8.303749999999999,
+                      14.85875
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 4.097100008948473e-05,
+                "test_mdp_sha256": "0b600238e66b8032fd42e72bb6139cf39d384fbb51ccf2b31e4c8fdaa06c0373",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 12.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 7.264566874999998,
+            "offline_initialization_seconds": 4.6550000206480036e-05,
+            "prior_distribution": "GENERALIZED_CHAIN",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          }
+        },
+        "schema": "aether.fdm.bfs3_version_pair.v783",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_CHAIN"
+      },
+      "task": "gc"
+    },
+    {
+      "prior_case": "inaccurate",
+      "suite": {
+        "comparison_scope": "implementation diagnostics only; no statistical performance claim",
+        "paired_test_mdp_sha256": [
+          "7d72f90562a01cddefa6164b8dbd2b290a312f9f85ff304384745c942058dcd2",
+          "0b600238e66b8032fd42e72bb6139cf39d384fbb51ccf2b31e4c8fdaa06c0373"
+        ],
+        "prior": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 6,
+          "mdp_seed_base": 78300,
+          "n_mdps": 2,
+          "trajectory_seed_base": 98300
+        },
+        "runs": {
+          "bfs3_v782": {
+            "agent": "bfs3_v782",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 3.3437624999999995,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.00045098099963070126,
+                  0.0001990499999919848,
+                  0.00018374699993728427,
+                  0.00017873899969345075,
+                  0.00017643600040173624,
+                  0.00020161400016149855
+                ],
+                "online_decision_seconds_total": 0.0013905669998166559,
+                "pair_id": "GENERALIZED_CHAIN:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.95,
+                      0.95,
+                      10.225
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.225,
+                      5.699999999999999,
+                      6.225
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      6.225,
+                      9.5,
+                      0.95
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      8.375,
+                      5.0,
+                      5.475
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      8.125,
+                      14.5,
+                      5.225
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 5,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.225,
+                      8.375,
+                      2.85
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 5.980000014460529e-05,
+                "test_mdp_sha256": "7d72f90562a01cddefa6164b8dbd2b290a312f9f85ff304384745c942058dcd2",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 4.0
+              },
+              {
+                "discounted_return": 16.7188125,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00018647200022314792,
+                  0.00021136899977136636,
+                  0.00020686200014097267,
+                  0.0001855599998634716,
+                  0.00022020200003680657,
+                  0.00017983099996854435
+                ],
+                "online_decision_seconds_total": 0.0011902960000043095,
+                "pair_id": "GENERALIZED_CHAIN:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.425,
+                      2.425,
+                      15.7
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      5.7,
+                      4.75,
+                      9.75
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 5,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      12.125,
+                      3.8499999999999996,
+                      6.225
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.425,
+                      11.225,
+                      10.7
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 5,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      3.325,
+                      9.325,
+                      1.4249999999999998
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.5,
+                      10.225,
+                      12.125
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 3.533300014169072e-05,
+                "test_mdp_sha256": "0b600238e66b8032fd42e72bb6139cf39d384fbb51ccf2b31e4c8fdaa06c0373",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 20.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 10.0312875,
+            "offline_initialization_seconds": 3.336099962325534e-05,
+            "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "bfs3_v783": {
+            "agent": "bfs3_v783",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 3.3437624999999995,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.0003681359999063716,
+                  0.0005515220000233967,
+                  0.0002829670002029161,
+                  0.00030685299998367555,
+                  0.0002944739999293233,
+                  0.000348524999935762
+                ],
+                "online_decision_seconds_total": 0.0021524769999814453,
+                "pair_id": "GENERALIZED_CHAIN:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.2625,
+                      13.219375,
+                      10.841874999999998
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      11.696874999999999,
+                      21.316875,
+                      13.039375
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 19,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 16,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      14.024999999999999,
+                      13.51875,
+                      10.663749999999999
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 21,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      14.893749999999999,
+                      10.271875,
+                      10.319374999999999
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 23,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      14.015624999999998,
+                      9.618749999999999,
+                      8.371875
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      16.271874999999998,
+                      11.212499999999999,
+                      10.09375
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 3.3230000099138124e-05,
+                "test_mdp_sha256": "7d72f90562a01cddefa6164b8dbd2b290a312f9f85ff304384745c942058dcd2",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 4.0
+              },
+              {
+                "discounted_return": 24.456621874999996,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.0005956790000709589,
+                  0.000273852999725932,
+                  0.00034551099997770507,
+                  0.00029665700003533857,
+                  0.00028389899989633705,
+                  0.00036315800025477074
+                ],
+                "online_decision_seconds_total": 0.0021587569999610423,
+                "pair_id": "GENERALIZED_CHAIN:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 20,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 16,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      11.07,
+                      19.0125,
+                      10.939374999999998
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 18,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 15,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      15.390625,
+                      11.209999999999999,
+                      12.765625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      14.844375,
+                      10.9725,
+                      9.844375
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 23,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 18,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      8.33875,
+                      8.466875,
+                      10.271875
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 21,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      15.119374999999998,
+                      17.9225,
+                      9.5
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 6,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 17,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.93,
+                      17.1125,
+                      14.3475
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 3.5293000109959394e-05,
+                "test_mdp_sha256": "0b600238e66b8032fd42e72bb6139cf39d384fbb51ccf2b31e4c8fdaa06c0373",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 30.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 13.900192187499998,
+            "offline_initialization_seconds": 3.339000022606342e-05,
+            "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          }
+        },
+        "schema": "aether.fdm.bfs3_version_pair.v783",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_CHAIN"
+      },
+      "task": "gc"
+    },
+    {
+      "prior_case": "accurate",
+      "suite": {
+        "comparison_scope": "implementation diagnostics only; no statistical performance claim",
+        "paired_test_mdp_sha256": [
+          "caeeeee571a02969ce5dc61b1837db1b4a30e8ffe823fb0148b446f68e376dd1",
+          "1a9c761965457ce1aef4fd3120686664d9cb27ecf078cdf56d442fb45a0ef8cc"
+        ],
+        "prior": "GENERALIZED_DOUBLE_LOOP",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 6,
+          "mdp_seed_base": 78300,
+          "n_mdps": 2,
+          "trajectory_seed_base": 98300
+        },
+        "runs": {
+          "bfs3_v782": {
+            "agent": "bfs3_v782",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.0014996130003055441,
+                  0.0001983389997803897,
+                  0.00023617599981662352,
+                  0.00015053700008138549,
+                  0.00014469799998551025,
+                  0.0001576580002620176
+                ],
+                "online_decision_seconds_total": 0.0023870210002314707,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.95,
+                      1.9
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 1,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 6.116300028224941e-05,
+                "test_mdp_sha256": "caeeeee571a02969ce5dc61b1837db1b4a30e8ffe823fb0148b446f68e376dd1",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00030073399966568104,
+                  0.00015801900008227676,
+                  0.00014224500000636908,
+                  0.00014062199988984503,
+                  0.00017557499995746184,
+                  0.000224508999963291
+                ],
+                "online_decision_seconds_total": 0.0011417039995649247,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 1,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 5.34310001967242e-05,
+                "test_mdp_sha256": "1a9c761965457ce1aef4fd3120686664d9cb27ecf078cdf56d442fb45a0ef8cc",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 4.845300009037601e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "bfs3_v783": {
+            "agent": "bfs3_v783",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.0003099169998677098,
+                  0.041599622999910935,
+                  0.00023592599973198958,
+                  0.00021668699992005713,
+                  0.00022513999965667608,
+                  0.0002220249998572399
+                ],
+                "online_decision_seconds_total": 0.04280931799894461,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 12,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 11,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 11,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 11,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 8,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 8,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 10,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 9,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.95,
+                      1.9
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 8,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 8,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 8,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 8,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 6.227399990166305e-05,
+                "test_mdp_sha256": "caeeeee571a02969ce5dc61b1837db1b4a30e8ffe823fb0148b446f68e376dd1",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00034679400005188654,
+                  0.00022324700012177345,
+                  0.0002619550000417803,
+                  0.0002078940001410956,
+                  0.0002362760001233255,
+                  0.0002225550001639931
+                ],
+                "online_decision_seconds_total": 0.0014987210006438545,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 9,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 9,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 11,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 11,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 10,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 10,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.9025,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 9,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 9,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 13,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 11,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 10,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 6.243400002858834e-05,
+                "test_mdp_sha256": "1a9c761965457ce1aef4fd3120686664d9cb27ecf078cdf56d442fb45a0ef8cc",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 9.71569998000632e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          }
+        },
+        "schema": "aether.fdm.bfs3_version_pair.v783",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_DOUBLE_LOOP"
+      },
+      "task": "gdl"
+    },
+    {
+      "prior_case": "inaccurate",
+      "suite": {
+        "comparison_scope": "implementation diagnostics only; no statistical performance claim",
+        "paired_test_mdp_sha256": [
+          "caeeeee571a02969ce5dc61b1837db1b4a30e8ffe823fb0148b446f68e376dd1",
+          "1a9c761965457ce1aef4fd3120686664d9cb27ecf078cdf56d442fb45a0ef8cc"
+        ],
+        "prior": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 6,
+          "mdp_seed_base": 78300,
+          "n_mdps": 2,
+          "trajectory_seed_base": 98300
+        },
+        "runs": {
+          "bfs3_v782": {
+            "agent": "bfs3_v782",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.00018512899987399578,
+                  0.00017672700005277875,
+                  0.000343668999903457,
+                  0.0002065110002149595,
+                  0.00017443299975639093,
+                  0.00017598499971427373
+                ],
+                "online_decision_seconds_total": 0.0012624539995158557,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 5.0535999889689265e-05,
+                "test_mdp_sha256": "caeeeee571a02969ce5dc61b1837db1b4a30e8ffe823fb0148b446f68e376dd1",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00016974600021057995,
+                  0.00022186500018506194,
+                  0.0002230269997198775,
+                  0.00018555000042397296,
+                  0.000356947999989643,
+                  0.00019033700027648592
+                ],
+                "online_decision_seconds_total": 0.0013474730008056213,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 4,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 4.9405000027036294e-05,
+                "test_mdp_sha256": "1a9c761965457ce1aef4fd3120686664d9cb27ecf078cdf56d442fb45a0ef8cc",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 7.332099994528107e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "bfs3_v783": {
+            "agent": "bfs3_v783",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.00033575700035726186,
+                  0.0004875960003118962,
+                  0.0002538530002311745,
+                  0.0002791010001601535,
+                  0.0002654810000422003,
+                  0.0003470540000307665
+                ],
+                "online_decision_seconds_total": 0.001968842001133453,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 12,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.5640625,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 13,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      1.35375,
+                      1.0153125
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 14,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.45125,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 13,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      1.0153125,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 14,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.9025,
+                      0.6768749999999999
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 14,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      1.128125,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 6.450700038840296e-05,
+                "test_mdp_sha256": "caeeeee571a02969ce5dc61b1837db1b4a30e8ffe823fb0148b446f68e376dd1",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.00030097400031081634,
+                  0.000324208999700204,
+                  0.0003465029999460967,
+                  0.0005274149998513167,
+                  0.00027685800023391494,
+                  0.0002547039998717082
+                ],
+                "online_decision_seconds_total": 0.002030662999914057,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 14,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      1.14,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 13,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.9025,
+                      1.14
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 12,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.9025,
+                      0.9025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 14,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      1.1281249999999998,
+                      0.92625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 13,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.9025,
+                      1.4665625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 12,
+                    "fsss_calls": 4,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 12,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.9025,
+                      1.0153125
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 5.1527999858080875e-05,
+                "test_mdp_sha256": "1a9c761965457ce1aef4fd3120686664d9cb27ecf078cdf56d442fb45a0ef8cc",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 9.030599994730437e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          }
+        },
+        "schema": "aether.fdm.bfs3_version_pair.v783",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_DOUBLE_LOOP"
+      },
+      "task": "gdl"
+    },
+    {
+      "prior_case": "accurate",
+      "suite": {
+        "comparison_scope": "implementation diagnostics only; no statistical performance claim",
+        "paired_test_mdp_sha256": [
+          "a402c739c07b6ac4d2a901b2f36e330cab7c6ebf88f53f98cec5eb98da91aa3b",
+          "bc6018353538f069489c61f241eaa5b202ff47ee931e554157ba3bb41120c08a"
+        ],
+        "prior": "GRID_5X5",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 6,
+          "mdp_seed_base": 78300,
+          "n_mdps": 2,
+          "trajectory_seed_base": 98300
+        },
+        "runs": {
+          "bfs3_v782": {
+            "agent": "bfs3_v782",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.0016379010003220174,
+                  0.0013300859995979408,
+                  0.0013636670000778395,
+                  0.0010400390001450432,
+                  0.0012865409998994437,
+                  0.001337949000117078
+                ],
+                "online_decision_seconds_total": 0.007996183000159363,
+                "pair_id": "GRID_5X5:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 0.0006453730002249358,
+                "test_mdp_sha256": "a402c739c07b6ac4d2a901b2f36e330cab7c6ebf88f53f98cec5eb98da91aa3b",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.0014206129999365658,
+                  0.0013560859997596708,
+                  0.0013336919996618235,
+                  0.0013542229999075062,
+                  0.0017779720001271926,
+                  0.0010538899996390683
+                ],
+                "online_decision_seconds_total": 0.008296475999031827,
+                "pair_id": "GRID_5X5:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 2,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 3,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 0.0005500190000020666,
+                "test_mdp_sha256": "bc6018353538f069489c61f241eaa5b202ff47ee931e554157ba3bb41120c08a",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 0.0005015169999751379,
+            "prior_distribution": "GRID_5X5",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "bfs3_v783": {
+            "agent": "bfs3_v783",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.002125016000263713,
+                  0.00237197800015565,
+                  0.0021215110000412096,
+                  0.002131325999926048,
+                  0.0026190610001322057,
+                  0.002110784000251442
+                ],
+                "online_decision_seconds_total": 0.013479676000770269,
+                "pair_id": "GRID_5X5:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 23,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.5125,
+                      4.5125,
+                      4.5125,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 22,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.5125,
+                      2.25625,
+                      4.5125,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 23,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.25625,
+                      6.768750000000001,
+                      2.25625,
+                      2.25625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 21,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.5125,
+                      9.025,
+                      4.5125,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 21,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 23,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      4.5125,
+                      4.5125,
+                      2.25625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 23,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      2.25625,
+                      4.5125,
+                      4.5125,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 0.00046833699980197707,
+                "test_mdp_sha256": "a402c739c07b6ac4d2a901b2f36e330cab7c6ebf88f53f98cec5eb98da91aa3b",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.0020998380000492034,
+                  0.0024162450004041602,
+                  0.0021524269996007206,
+                  0.0020865279998361075,
+                  0.002821104999839008,
+                  0.002146789000107674
+                ],
+                "online_decision_seconds_total": 0.013722931999836874,
+                "pair_id": "GRID_5X5:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 24,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 21,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      4.5125
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 20,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      6.768750000000001,
+                      6.768750000000001,
+                      6.768750000000001,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 19,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      6.768750000000001,
+                      9.025,
+                      6.768750000000001,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 23,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 21,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      2.25625,
+                      2.25625,
+                      0.0
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 25,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      4.5125,
+                      0.0,
+                      4.5125,
+                      2.25625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 25,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      2.25625,
+                      4.5125,
+                      2.25625
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 0.0004512209998210892,
+                "test_mdp_sha256": "bc6018353538f069489c61f241eaa5b202ff47ee931e554157ba3bb41120c08a",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 0.00043972299999950337,
+            "prior_distribution": "GRID_5X5",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          }
+        },
+        "schema": "aether.fdm.bfs3_version_pair.v783",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GRID_5X5"
+      },
+      "task": "grid"
+    },
+    {
+      "prior_case": "inaccurate",
+      "suite": {
+        "comparison_scope": "implementation diagnostics only; no statistical performance claim",
+        "paired_test_mdp_sha256": [
+          "a402c739c07b6ac4d2a901b2f36e330cab7c6ebf88f53f98cec5eb98da91aa3b",
+          "bc6018353538f069489c61f241eaa5b202ff47ee931e554157ba3bb41120c08a"
+        ],
+        "prior": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 6,
+          "mdp_seed_base": 78300,
+          "n_mdps": 2,
+          "trajectory_seed_base": 98300
+        },
+        "runs": {
+          "bfs3_v782": {
+            "agent": "bfs3_v782",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.0016633489999549056,
+                  0.0020796170001631253,
+                  0.0018225990002065373,
+                  0.0015257220002240501,
+                  0.0014535430000250926,
+                  0.0015381299999717157
+                ],
+                "online_decision_seconds_total": 0.010082960000545427,
+                "pair_id": "GRID_5X5:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 7,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 8,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 6,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 8,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 6,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 8,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      2.375,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 0.000446313000338705,
+                "test_mdp_sha256": "a402c739c07b6ac4d2a901b2f36e330cab7c6ebf88f53f98cec5eb98da91aa3b",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.0015525720000368892,
+                  0.001602606999767886,
+                  0.0023087129998202727,
+                  0.0015042389995869598,
+                  0.0014395110001714784,
+                  0.00144778399999268
+                ],
+                "online_decision_seconds_total": 0.009855425999376166,
+                "pair_id": "GRID_5X5:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 7,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 5,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 7,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 7,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 6,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+                    "depth": 2,
+                    "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+                    "fsss_nodes": 7,
+                    "node_cap_hit": false,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      0.0,
+                      0.0,
+                      0.0,
+                      0.0
+                    ]
+                  }
+                ],
+                "posterior_reset_seconds": 0.0005080270002508769,
+                "test_mdp_sha256": "bc6018353538f069489c61f241eaa5b202ff47ee931e554157ba3bb41120c08a",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 0.00044697500015900005,
+            "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "bfs3_v783": {
+            "agent": "bfs3_v783",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 78300,
+                "online_decision_seconds": [
+                  0.0033048760001292976,
+                  0.003033224999853701,
+                  0.0027086560003226623,
+                  0.002693714000088221,
+                  0.0028866039997410553,
+                  0.0025824449999163335
+                ],
+                "online_decision_seconds_total": 0.01720952000005127,
+                "pair_id": "GRID_5X5:0:78300",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 18,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      6.768750000000001,
+                      6.768750000000001,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 17,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      6.768750000000001
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 17,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      6.768750000000001,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 17,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      6.768750000000001,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 0.0004500179998103704,
+                "test_mdp_sha256": "a402c739c07b6ac4d2a901b2f36e330cab7c6ebf88f53f98cec5eb98da91aa3b",
+                "trajectory_length": 6,
+                "trajectory_seed": 98300,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 78301,
+                "online_decision_seconds": [
+                  0.0026030359999822394,
+                  0.0029515229998651193,
+                  0.0027437990001999424,
+                  0.0025893160000123316,
+                  0.0029534049999710987,
+                  0.0026995020002686942
+                ],
+                "online_decision_seconds_total": 0.016540581000299426,
+                "pair_id": "GRID_5X5:1:78301",
+                "planning_diagnostics": [
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 17,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      6.768750000000001,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  },
+                  {
+                    "C": 2,
+                    "K": 2,
+                    "algorithm_id": "BFS3_FSSS_SHARED_DEPTH_STATE_BOUNDS_V783",
+                    "author_cpp_parity": false,
+                    "bound_scope": "shared by (depth, state) within each FSSS invocation",
+                    "depth": 2,
+                    "fsss_bound_updates_total": 16,
+                    "fsss_calls": 8,
+                    "fsss_invocation_scope": "independent tree per root successor sample",
+                    "fsss_max_expanded_level": 1,
+                    "fsss_node_cap_hit_any": false,
+                    "fsss_node_count_total": 24,
+                    "posterior_model_sampled_once_per_plan": true,
+                    "root_q": [
+                      9.025,
+                      9.025,
+                      9.025,
+                      9.025
+                    ],
+                    "root_successors_sampled_from_posterior_mean": true
+                  }
+                ],
+                "posterior_reset_seconds": 0.0004323520001889847,
+                "test_mdp_sha256": "bc6018353538f069489c61f241eaa5b202ff47ee931e554157ba3bb41120c08a",
+                "trajectory_length": 6,
+                "trajectory_seed": 98301,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "small-N development-only",
+              "offline timing is initialization proxy",
+              "independent Python pseudocode ports; no author C++ parity"
+            ],
+            "mean_discounted_return": 0.0,
+            "offline_initialization_seconds": 0.0004486470002120768,
+            "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 6,
+              "mdp_seed_base": 78300,
+              "n_mdps": 2,
+              "trajectory_seed_base": 98300
+            },
+            "schema": "aether.fdm.bfs3_version_run.v783",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          }
+        },
+        "schema": "aether.fdm.bfs3_version_pair.v783",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GRID_5X5"
+      },
+      "task": "grid"
+    }
+  ],
+  "tasks": [
+    "gc",
+    "gdl",
+    "grid"
+  ],
+  "trajectory_count": 24
+}

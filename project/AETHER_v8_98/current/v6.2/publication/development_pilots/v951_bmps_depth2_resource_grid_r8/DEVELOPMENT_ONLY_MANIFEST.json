@@ -1,0 +1,3372 @@
+{
+  "schema": "aether.synthetic-development-rng-manifest.v1",
+  "classification": "development_synthetic_only",
+  "execution_stage": "development",
+  "manifest_id": "aether-v951-bmps-depth2-resource-grid-r8",
+  "protocol_sha256": "45d4f999e00399c7e6c9b4d7e8c310302e1f71f71acf9e7f81c163ac64911846",
+  "confirmatory_authorization": false,
+  "seed_source": "caller_supplied_fixed_synthetic_values",
+  "roots": [
+    {
+      "root_id": "k2-c0-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000000
+    },
+    {
+      "root_id": "k2-c0-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000001
+    },
+    {
+      "root_id": "k2-c0-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000002
+    },
+    {
+      "root_id": "k2-c0-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000003
+    },
+    {
+      "root_id": "k2-c0-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000004
+    },
+    {
+      "root_id": "k2-c0-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000005
+    },
+    {
+      "root_id": "k2-c0-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000006
+    },
+    {
+      "root_id": "k2-c0-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000007
+    },
+    {
+      "root_id": "k2-c0-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000008
+    },
+    {
+      "root_id": "k2-c0-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000009
+    },
+    {
+      "root_id": "k2-c0-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000010
+    },
+    {
+      "root_id": "k2-c0-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000011
+    },
+    {
+      "root_id": "k2-c0-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000012
+    },
+    {
+      "root_id": "k2-c0-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000013
+    },
+    {
+      "root_id": "k2-c0-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000014
+    },
+    {
+      "root_id": "k2-c0-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000015
+    },
+    {
+      "root_id": "k2-c0-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000016
+    },
+    {
+      "root_id": "k2-c0-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000017
+    },
+    {
+      "root_id": "k2-c0-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000018
+    },
+    {
+      "root_id": "k2-c0-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000019
+    },
+    {
+      "root_id": "k2-c0-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000020
+    },
+    {
+      "root_id": "k2-c0-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000021
+    },
+    {
+      "root_id": "k2-c0-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000022
+    },
+    {
+      "root_id": "k2-c0-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000023
+    },
+    {
+      "root_id": "k2-c1-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000024
+    },
+    {
+      "root_id": "k2-c1-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000025
+    },
+    {
+      "root_id": "k2-c1-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000026
+    },
+    {
+      "root_id": "k2-c1-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000027
+    },
+    {
+      "root_id": "k2-c1-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000028
+    },
+    {
+      "root_id": "k2-c1-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000029
+    },
+    {
+      "root_id": "k2-c1-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000030
+    },
+    {
+      "root_id": "k2-c1-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000031
+    },
+    {
+      "root_id": "k2-c1-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000032
+    },
+    {
+      "root_id": "k2-c1-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000033
+    },
+    {
+      "root_id": "k2-c1-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000034
+    },
+    {
+      "root_id": "k2-c1-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000035
+    },
+    {
+      "root_id": "k2-c1-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000036
+    },
+    {
+      "root_id": "k2-c1-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000037
+    },
+    {
+      "root_id": "k2-c1-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000038
+    },
+    {
+      "root_id": "k2-c1-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000039
+    },
+    {
+      "root_id": "k2-c1-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000040
+    },
+    {
+      "root_id": "k2-c1-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000041
+    },
+    {
+      "root_id": "k2-c1-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000042
+    },
+    {
+      "root_id": "k2-c1-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000043
+    },
+    {
+      "root_id": "k2-c1-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000044
+    },
+    {
+      "root_id": "k2-c1-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000045
+    },
+    {
+      "root_id": "k2-c1-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000046
+    },
+    {
+      "root_id": "k2-c1-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000047
+    },
+    {
+      "root_id": "k2-c2-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000048
+    },
+    {
+      "root_id": "k2-c2-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000049
+    },
+    {
+      "root_id": "k2-c2-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000050
+    },
+    {
+      "root_id": "k2-c2-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000051
+    },
+    {
+      "root_id": "k2-c2-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000052
+    },
+    {
+      "root_id": "k2-c2-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000053
+    },
+    {
+      "root_id": "k2-c2-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000054
+    },
+    {
+      "root_id": "k2-c2-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000055
+    },
+    {
+      "root_id": "k2-c2-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000056
+    },
+    {
+      "root_id": "k2-c2-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000057
+    },
+    {
+      "root_id": "k2-c2-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000058
+    },
+    {
+      "root_id": "k2-c2-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000059
+    },
+    {
+      "root_id": "k2-c2-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000060
+    },
+    {
+      "root_id": "k2-c2-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000061
+    },
+    {
+      "root_id": "k2-c2-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000062
+    },
+    {
+      "root_id": "k2-c2-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000063
+    },
+    {
+      "root_id": "k2-c2-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000064
+    },
+    {
+      "root_id": "k2-c2-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000065
+    },
+    {
+      "root_id": "k2-c2-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000066
+    },
+    {
+      "root_id": "k2-c2-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000067
+    },
+    {
+      "root_id": "k2-c2-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000068
+    },
+    {
+      "root_id": "k2-c2-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000069
+    },
+    {
+      "root_id": "k2-c2-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000070
+    },
+    {
+      "root_id": "k2-c2-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000071
+    },
+    {
+      "root_id": "k2-c3-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000072
+    },
+    {
+      "root_id": "k2-c3-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000073
+    },
+    {
+      "root_id": "k2-c3-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000074
+    },
+    {
+      "root_id": "k2-c3-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000075
+    },
+    {
+      "root_id": "k2-c3-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000076
+    },
+    {
+      "root_id": "k2-c3-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000077
+    },
+    {
+      "root_id": "k2-c3-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000078
+    },
+    {
+      "root_id": "k2-c3-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000079
+    },
+    {
+      "root_id": "k2-c3-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000080
+    },
+    {
+      "root_id": "k2-c3-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000081
+    },
+    {
+      "root_id": "k2-c3-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000082
+    },
+    {
+      "root_id": "k2-c3-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000083
+    },
+    {
+      "root_id": "k2-c3-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000084
+    },
+    {
+      "root_id": "k2-c3-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000085
+    },
+    {
+      "root_id": "k2-c3-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000086
+    },
+    {
+      "root_id": "k2-c3-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000087
+    },
+    {
+      "root_id": "k2-c3-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000088
+    },
+    {
+      "root_id": "k2-c3-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000089
+    },
+    {
+      "root_id": "k2-c3-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000090
+    },
+    {
+      "root_id": "k2-c3-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000091
+    },
+    {
+      "root_id": "k2-c3-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000092
+    },
+    {
+      "root_id": "k2-c3-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000093
+    },
+    {
+      "root_id": "k2-c3-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000094
+    },
+    {
+      "root_id": "k2-c3-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000095
+    },
+    {
+      "root_id": "k2-c4-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000096
+    },
+    {
+      "root_id": "k2-c4-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000097
+    },
+    {
+      "root_id": "k2-c4-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000098
+    },
+    {
+      "root_id": "k2-c4-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000099
+    },
+    {
+      "root_id": "k2-c4-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000100
+    },
+    {
+      "root_id": "k2-c4-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000101
+    },
+    {
+      "root_id": "k2-c4-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000102
+    },
+    {
+      "root_id": "k2-c4-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000103
+    },
+    {
+      "root_id": "k2-c4-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000104
+    },
+    {
+      "root_id": "k2-c4-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000105
+    },
+    {
+      "root_id": "k2-c4-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000106
+    },
+    {
+      "root_id": "k2-c4-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000107
+    },
+    {
+      "root_id": "k2-c4-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000108
+    },
+    {
+      "root_id": "k2-c4-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000109
+    },
+    {
+      "root_id": "k2-c4-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000110
+    },
+    {
+      "root_id": "k2-c4-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000111
+    },
+    {
+      "root_id": "k2-c4-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000112
+    },
+    {
+      "root_id": "k2-c4-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000113
+    },
+    {
+      "root_id": "k2-c4-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000114
+    },
+    {
+      "root_id": "k2-c4-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000115
+    },
+    {
+      "root_id": "k2-c4-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000116
+    },
+    {
+      "root_id": "k2-c4-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000117
+    },
+    {
+      "root_id": "k2-c4-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000118
+    },
+    {
+      "root_id": "k2-c4-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000119
+    },
+    {
+      "root_id": "k2-c5-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000120
+    },
+    {
+      "root_id": "k2-c5-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000121
+    },
+    {
+      "root_id": "k2-c5-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000122
+    },
+    {
+      "root_id": "k2-c5-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000123
+    },
+    {
+      "root_id": "k2-c5-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000124
+    },
+    {
+      "root_id": "k2-c5-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000125
+    },
+    {
+      "root_id": "k2-c5-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000126
+    },
+    {
+      "root_id": "k2-c5-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000127
+    },
+    {
+      "root_id": "k2-c5-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000128
+    },
+    {
+      "root_id": "k2-c5-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000129
+    },
+    {
+      "root_id": "k2-c5-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000130
+    },
+    {
+      "root_id": "k2-c5-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000131
+    },
+    {
+      "root_id": "k2-c5-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000132
+    },
+    {
+      "root_id": "k2-c5-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000133
+    },
+    {
+      "root_id": "k2-c5-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000134
+    },
+    {
+      "root_id": "k2-c5-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000135
+    },
+    {
+      "root_id": "k2-c5-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000136
+    },
+    {
+      "root_id": "k2-c5-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000137
+    },
+    {
+      "root_id": "k2-c5-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000138
+    },
+    {
+      "root_id": "k2-c5-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000139
+    },
+    {
+      "root_id": "k2-c5-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000140
+    },
+    {
+      "root_id": "k2-c5-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000141
+    },
+    {
+      "root_id": "k2-c5-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000142
+    },
+    {
+      "root_id": "k2-c5-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000143
+    },
+    {
+      "root_id": "k2-c6-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000144
+    },
+    {
+      "root_id": "k2-c6-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000145
+    },
+    {
+      "root_id": "k2-c6-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000146
+    },
+    {
+      "root_id": "k2-c6-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000147
+    },
+    {
+      "root_id": "k2-c6-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000148
+    },
+    {
+      "root_id": "k2-c6-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000149
+    },
+    {
+      "root_id": "k2-c6-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000150
+    },
+    {
+      "root_id": "k2-c6-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000151
+    },
+    {
+      "root_id": "k2-c6-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000152
+    },
+    {
+      "root_id": "k2-c6-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000153
+    },
+    {
+      "root_id": "k2-c6-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000154
+    },
+    {
+      "root_id": "k2-c6-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000155
+    },
+    {
+      "root_id": "k2-c6-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000156
+    },
+    {
+      "root_id": "k2-c6-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000157
+    },
+    {
+      "root_id": "k2-c6-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000158
+    },
+    {
+      "root_id": "k2-c6-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000159
+    },
+    {
+      "root_id": "k2-c6-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000160
+    },
+    {
+      "root_id": "k2-c6-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000161
+    },
+    {
+      "root_id": "k2-c6-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000162
+    },
+    {
+      "root_id": "k2-c6-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000163
+    },
+    {
+      "root_id": "k2-c6-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000164
+    },
+    {
+      "root_id": "k2-c6-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000165
+    },
+    {
+      "root_id": "k2-c6-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000166
+    },
+    {
+      "root_id": "k2-c6-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000167
+    },
+    {
+      "root_id": "k3-c0-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000168
+    },
+    {
+      "root_id": "k3-c0-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000169
+    },
+    {
+      "root_id": "k3-c0-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000170
+    },
+    {
+      "root_id": "k3-c0-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000171
+    },
+    {
+      "root_id": "k3-c0-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000172
+    },
+    {
+      "root_id": "k3-c0-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000173
+    },
+    {
+      "root_id": "k3-c0-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000174
+    },
+    {
+      "root_id": "k3-c0-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000175
+    },
+    {
+      "root_id": "k3-c0-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000176
+    },
+    {
+      "root_id": "k3-c0-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000177
+    },
+    {
+      "root_id": "k3-c0-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000178
+    },
+    {
+      "root_id": "k3-c0-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000179
+    },
+    {
+      "root_id": "k3-c0-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000180
+    },
+    {
+      "root_id": "k3-c0-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000181
+    },
+    {
+      "root_id": "k3-c0-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000182
+    },
+    {
+      "root_id": "k3-c0-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000183
+    },
+    {
+      "root_id": "k3-c0-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000184
+    },
+    {
+      "root_id": "k3-c0-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000185
+    },
+    {
+      "root_id": "k3-c0-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000186
+    },
+    {
+      "root_id": "k3-c0-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000187
+    },
+    {
+      "root_id": "k3-c0-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000188
+    },
+    {
+      "root_id": "k3-c0-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000189
+    },
+    {
+      "root_id": "k3-c0-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000190
+    },
+    {
+      "root_id": "k3-c0-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000191
+    },
+    {
+      "root_id": "k3-c1-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000192
+    },
+    {
+      "root_id": "k3-c1-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000193
+    },
+    {
+      "root_id": "k3-c1-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000194
+    },
+    {
+      "root_id": "k3-c1-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000195
+    },
+    {
+      "root_id": "k3-c1-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000196
+    },
+    {
+      "root_id": "k3-c1-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000197
+    },
+    {
+      "root_id": "k3-c1-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000198
+    },
+    {
+      "root_id": "k3-c1-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000199
+    },
+    {
+      "root_id": "k3-c1-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000200
+    },
+    {
+      "root_id": "k3-c1-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000201
+    },
+    {
+      "root_id": "k3-c1-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000202
+    },
+    {
+      "root_id": "k3-c1-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000203
+    },
+    {
+      "root_id": "k3-c1-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000204
+    },
+    {
+      "root_id": "k3-c1-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000205
+    },
+    {
+      "root_id": "k3-c1-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000206
+    },
+    {
+      "root_id": "k3-c1-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000207
+    },
+    {
+      "root_id": "k3-c1-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000208
+    },
+    {
+      "root_id": "k3-c1-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000209
+    },
+    {
+      "root_id": "k3-c1-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000210
+    },
+    {
+      "root_id": "k3-c1-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000211
+    },
+    {
+      "root_id": "k3-c1-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000212
+    },
+    {
+      "root_id": "k3-c1-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000213
+    },
+    {
+      "root_id": "k3-c1-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000214
+    },
+    {
+      "root_id": "k3-c1-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000215
+    },
+    {
+      "root_id": "k3-c2-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000216
+    },
+    {
+      "root_id": "k3-c2-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000217
+    },
+    {
+      "root_id": "k3-c2-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000218
+    },
+    {
+      "root_id": "k3-c2-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000219
+    },
+    {
+      "root_id": "k3-c2-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000220
+    },
+    {
+      "root_id": "k3-c2-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000221
+    },
+    {
+      "root_id": "k3-c2-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000222
+    },
+    {
+      "root_id": "k3-c2-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000223
+    },
+    {
+      "root_id": "k3-c2-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000224
+    },
+    {
+      "root_id": "k3-c2-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000225
+    },
+    {
+      "root_id": "k3-c2-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000226
+    },
+    {
+      "root_id": "k3-c2-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000227
+    },
+    {
+      "root_id": "k3-c2-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000228
+    },
+    {
+      "root_id": "k3-c2-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000229
+    },
+    {
+      "root_id": "k3-c2-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000230
+    },
+    {
+      "root_id": "k3-c2-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000231
+    },
+    {
+      "root_id": "k3-c2-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000232
+    },
+    {
+      "root_id": "k3-c2-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000233
+    },
+    {
+      "root_id": "k3-c2-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000234
+    },
+    {
+      "root_id": "k3-c2-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000235
+    },
+    {
+      "root_id": "k3-c2-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000236
+    },
+    {
+      "root_id": "k3-c2-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000237
+    },
+    {
+      "root_id": "k3-c2-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000238
+    },
+    {
+      "root_id": "k3-c2-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000239
+    },
+    {
+      "root_id": "k3-c3-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000240
+    },
+    {
+      "root_id": "k3-c3-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000241
+    },
+    {
+      "root_id": "k3-c3-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000242
+    },
+    {
+      "root_id": "k3-c3-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000243
+    },
+    {
+      "root_id": "k3-c3-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000244
+    },
+    {
+      "root_id": "k3-c3-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000245
+    },
+    {
+      "root_id": "k3-c3-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000246
+    },
+    {
+      "root_id": "k3-c3-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000247
+    },
+    {
+      "root_id": "k3-c3-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000248
+    },
+    {
+      "root_id": "k3-c3-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000249
+    },
+    {
+      "root_id": "k3-c3-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000250
+    },
+    {
+      "root_id": "k3-c3-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000251
+    },
+    {
+      "root_id": "k3-c3-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000252
+    },
+    {
+      "root_id": "k3-c3-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000253
+    },
+    {
+      "root_id": "k3-c3-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000254
+    },
+    {
+      "root_id": "k3-c3-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000255
+    },
+    {
+      "root_id": "k3-c3-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000256
+    },
+    {
+      "root_id": "k3-c3-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000257
+    },
+    {
+      "root_id": "k3-c3-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000258
+    },
+    {
+      "root_id": "k3-c3-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000259
+    },
+    {
+      "root_id": "k3-c3-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000260
+    },
+    {
+      "root_id": "k3-c3-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000261
+    },
+    {
+      "root_id": "k3-c3-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000262
+    },
+    {
+      "root_id": "k3-c3-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000263
+    },
+    {
+      "root_id": "k3-c4-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000264
+    },
+    {
+      "root_id": "k3-c4-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000265
+    },
+    {
+      "root_id": "k3-c4-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000266
+    },
+    {
+      "root_id": "k3-c4-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000267
+    },
+    {
+      "root_id": "k3-c4-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000268
+    },
+    {
+      "root_id": "k3-c4-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000269
+    },
+    {
+      "root_id": "k3-c4-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000270
+    },
+    {
+      "root_id": "k3-c4-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000271
+    },
+    {
+      "root_id": "k3-c4-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000272
+    },
+    {
+      "root_id": "k3-c4-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000273
+    },
+    {
+      "root_id": "k3-c4-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000274
+    },
+    {
+      "root_id": "k3-c4-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000275
+    },
+    {
+      "root_id": "k3-c4-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000276
+    },
+    {
+      "root_id": "k3-c4-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000277
+    },
+    {
+      "root_id": "k3-c4-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000278
+    },
+    {
+      "root_id": "k3-c4-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000279
+    },
+    {
+      "root_id": "k3-c4-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000280
+    },
+    {
+      "root_id": "k3-c4-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000281
+    },
+    {
+      "root_id": "k3-c4-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000282
+    },
+    {
+      "root_id": "k3-c4-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000283
+    },
+    {
+      "root_id": "k3-c4-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000284
+    },
+    {
+      "root_id": "k3-c4-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000285
+    },
+    {
+      "root_id": "k3-c4-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000286
+    },
+    {
+      "root_id": "k3-c4-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000287
+    },
+    {
+      "root_id": "k3-c5-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000288
+    },
+    {
+      "root_id": "k3-c5-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000289
+    },
+    {
+      "root_id": "k3-c5-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000290
+    },
+    {
+      "root_id": "k3-c5-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000291
+    },
+    {
+      "root_id": "k3-c5-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000292
+    },
+    {
+      "root_id": "k3-c5-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000293
+    },
+    {
+      "root_id": "k3-c5-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000294
+    },
+    {
+      "root_id": "k3-c5-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000295
+    },
+    {
+      "root_id": "k3-c5-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000296
+    },
+    {
+      "root_id": "k3-c5-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000297
+    },
+    {
+      "root_id": "k3-c5-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000298
+    },
+    {
+      "root_id": "k3-c5-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000299
+    },
+    {
+      "root_id": "k3-c5-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000300
+    },
+    {
+      "root_id": "k3-c5-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000301
+    },
+    {
+      "root_id": "k3-c5-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000302
+    },
+    {
+      "root_id": "k3-c5-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000303
+    },
+    {
+      "root_id": "k3-c5-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000304
+    },
+    {
+      "root_id": "k3-c5-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000305
+    },
+    {
+      "root_id": "k3-c5-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000306
+    },
+    {
+      "root_id": "k3-c5-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000307
+    },
+    {
+      "root_id": "k3-c5-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000308
+    },
+    {
+      "root_id": "k3-c5-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000309
+    },
+    {
+      "root_id": "k3-c5-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000310
+    },
+    {
+      "root_id": "k3-c5-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000311
+    },
+    {
+      "root_id": "k3-c6-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000312
+    },
+    {
+      "root_id": "k3-c6-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000313
+    },
+    {
+      "root_id": "k3-c6-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000314
+    },
+    {
+      "root_id": "k3-c6-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000315
+    },
+    {
+      "root_id": "k3-c6-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000316
+    },
+    {
+      "root_id": "k3-c6-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000317
+    },
+    {
+      "root_id": "k3-c6-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000318
+    },
+    {
+      "root_id": "k3-c6-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000319
+    },
+    {
+      "root_id": "k3-c6-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000320
+    },
+    {
+      "root_id": "k3-c6-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000321
+    },
+    {
+      "root_id": "k3-c6-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000322
+    },
+    {
+      "root_id": "k3-c6-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000323
+    },
+    {
+      "root_id": "k3-c6-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000324
+    },
+    {
+      "root_id": "k3-c6-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000325
+    },
+    {
+      "root_id": "k3-c6-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000326
+    },
+    {
+      "root_id": "k3-c6-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000327
+    },
+    {
+      "root_id": "k3-c6-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000328
+    },
+    {
+      "root_id": "k3-c6-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000329
+    },
+    {
+      "root_id": "k3-c6-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000330
+    },
+    {
+      "root_id": "k3-c6-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000331
+    },
+    {
+      "root_id": "k3-c6-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000332
+    },
+    {
+      "root_id": "k3-c6-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000333
+    },
+    {
+      "root_id": "k3-c6-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000334
+    },
+    {
+      "root_id": "k3-c6-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000335
+    },
+    {
+      "root_id": "k4-c0-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000336
+    },
+    {
+      "root_id": "k4-c0-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000337
+    },
+    {
+      "root_id": "k4-c0-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000338
+    },
+    {
+      "root_id": "k4-c0-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000339
+    },
+    {
+      "root_id": "k4-c0-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000340
+    },
+    {
+      "root_id": "k4-c0-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000341
+    },
+    {
+      "root_id": "k4-c0-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000342
+    },
+    {
+      "root_id": "k4-c0-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000343
+    },
+    {
+      "root_id": "k4-c0-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000344
+    },
+    {
+      "root_id": "k4-c0-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000345
+    },
+    {
+      "root_id": "k4-c0-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000346
+    },
+    {
+      "root_id": "k4-c0-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000347
+    },
+    {
+      "root_id": "k4-c0-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000348
+    },
+    {
+      "root_id": "k4-c0-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000349
+    },
+    {
+      "root_id": "k4-c0-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000350
+    },
+    {
+      "root_id": "k4-c0-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000351
+    },
+    {
+      "root_id": "k4-c0-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000352
+    },
+    {
+      "root_id": "k4-c0-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000353
+    },
+    {
+      "root_id": "k4-c0-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000354
+    },
+    {
+      "root_id": "k4-c0-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000355
+    },
+    {
+      "root_id": "k4-c0-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000356
+    },
+    {
+      "root_id": "k4-c0-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000357
+    },
+    {
+      "root_id": "k4-c0-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000358
+    },
+    {
+      "root_id": "k4-c0-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000359
+    },
+    {
+      "root_id": "k4-c1-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000360
+    },
+    {
+      "root_id": "k4-c1-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000361
+    },
+    {
+      "root_id": "k4-c1-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000362
+    },
+    {
+      "root_id": "k4-c1-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000363
+    },
+    {
+      "root_id": "k4-c1-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000364
+    },
+    {
+      "root_id": "k4-c1-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000365
+    },
+    {
+      "root_id": "k4-c1-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000366
+    },
+    {
+      "root_id": "k4-c1-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000367
+    },
+    {
+      "root_id": "k4-c1-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000368
+    },
+    {
+      "root_id": "k4-c1-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000369
+    },
+    {
+      "root_id": "k4-c1-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000370
+    },
+    {
+      "root_id": "k4-c1-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000371
+    },
+    {
+      "root_id": "k4-c1-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000372
+    },
+    {
+      "root_id": "k4-c1-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000373
+    },
+    {
+      "root_id": "k4-c1-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000374
+    },
+    {
+      "root_id": "k4-c1-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000375
+    },
+    {
+      "root_id": "k4-c1-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000376
+    },
+    {
+      "root_id": "k4-c1-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000377
+    },
+    {
+      "root_id": "k4-c1-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000378
+    },
+    {
+      "root_id": "k4-c1-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000379
+    },
+    {
+      "root_id": "k4-c1-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000380
+    },
+    {
+      "root_id": "k4-c1-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000381
+    },
+    {
+      "root_id": "k4-c1-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000382
+    },
+    {
+      "root_id": "k4-c1-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000383
+    },
+    {
+      "root_id": "k4-c2-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000384
+    },
+    {
+      "root_id": "k4-c2-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000385
+    },
+    {
+      "root_id": "k4-c2-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000386
+    },
+    {
+      "root_id": "k4-c2-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000387
+    },
+    {
+      "root_id": "k4-c2-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000388
+    },
+    {
+      "root_id": "k4-c2-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000389
+    },
+    {
+      "root_id": "k4-c2-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000390
+    },
+    {
+      "root_id": "k4-c2-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000391
+    },
+    {
+      "root_id": "k4-c2-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000392
+    },
+    {
+      "root_id": "k4-c2-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000393
+    },
+    {
+      "root_id": "k4-c2-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000394
+    },
+    {
+      "root_id": "k4-c2-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000395
+    },
+    {
+      "root_id": "k4-c2-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000396
+    },
+    {
+      "root_id": "k4-c2-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000397
+    },
+    {
+      "root_id": "k4-c2-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000398
+    },
+    {
+      "root_id": "k4-c2-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000399
+    },
+    {
+      "root_id": "k4-c2-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000400
+    },
+    {
+      "root_id": "k4-c2-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000401
+    },
+    {
+      "root_id": "k4-c2-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000402
+    },
+    {
+      "root_id": "k4-c2-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000403
+    },
+    {
+      "root_id": "k4-c2-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000404
+    },
+    {
+      "root_id": "k4-c2-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000405
+    },
+    {
+      "root_id": "k4-c2-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000406
+    },
+    {
+      "root_id": "k4-c2-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000407
+    },
+    {
+      "root_id": "k4-c3-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000408
+    },
+    {
+      "root_id": "k4-c3-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000409
+    },
+    {
+      "root_id": "k4-c3-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000410
+    },
+    {
+      "root_id": "k4-c3-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000411
+    },
+    {
+      "root_id": "k4-c3-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000412
+    },
+    {
+      "root_id": "k4-c3-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000413
+    },
+    {
+      "root_id": "k4-c3-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000414
+    },
+    {
+      "root_id": "k4-c3-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000415
+    },
+    {
+      "root_id": "k4-c3-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000416
+    },
+    {
+      "root_id": "k4-c3-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000417
+    },
+    {
+      "root_id": "k4-c3-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000418
+    },
+    {
+      "root_id": "k4-c3-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000419
+    },
+    {
+      "root_id": "k4-c3-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000420
+    },
+    {
+      "root_id": "k4-c3-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000421
+    },
+    {
+      "root_id": "k4-c3-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000422
+    },
+    {
+      "root_id": "k4-c3-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000423
+    },
+    {
+      "root_id": "k4-c3-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000424
+    },
+    {
+      "root_id": "k4-c3-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000425
+    },
+    {
+      "root_id": "k4-c3-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000426
+    },
+    {
+      "root_id": "k4-c3-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000427
+    },
+    {
+      "root_id": "k4-c3-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000428
+    },
+    {
+      "root_id": "k4-c3-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000429
+    },
+    {
+      "root_id": "k4-c3-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000430
+    },
+    {
+      "root_id": "k4-c3-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000431
+    },
+    {
+      "root_id": "k4-c4-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000432
+    },
+    {
+      "root_id": "k4-c4-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000433
+    },
+    {
+      "root_id": "k4-c4-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000434
+    },
+    {
+      "root_id": "k4-c4-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000435
+    },
+    {
+      "root_id": "k4-c4-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000436
+    },
+    {
+      "root_id": "k4-c4-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000437
+    },
+    {
+      "root_id": "k4-c4-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000438
+    },
+    {
+      "root_id": "k4-c4-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000439
+    },
+    {
+      "root_id": "k4-c4-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000440
+    },
+    {
+      "root_id": "k4-c4-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000441
+    },
+    {
+      "root_id": "k4-c4-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000442
+    },
+    {
+      "root_id": "k4-c4-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000443
+    },
+    {
+      "root_id": "k4-c4-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000444
+    },
+    {
+      "root_id": "k4-c4-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000445
+    },
+    {
+      "root_id": "k4-c4-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000446
+    },
+    {
+      "root_id": "k4-c4-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000447
+    },
+    {
+      "root_id": "k4-c4-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000448
+    },
+    {
+      "root_id": "k4-c4-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000449
+    },
+    {
+      "root_id": "k4-c4-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000450
+    },
+    {
+      "root_id": "k4-c4-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000451
+    },
+    {
+      "root_id": "k4-c4-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000452
+    },
+    {
+      "root_id": "k4-c4-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000453
+    },
+    {
+      "root_id": "k4-c4-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000454
+    },
+    {
+      "root_id": "k4-c4-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000455
+    },
+    {
+      "root_id": "k4-c5-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000456
+    },
+    {
+      "root_id": "k4-c5-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000457
+    },
+    {
+      "root_id": "k4-c5-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000458
+    },
+    {
+      "root_id": "k4-c5-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000459
+    },
+    {
+      "root_id": "k4-c5-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000460
+    },
+    {
+      "root_id": "k4-c5-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000461
+    },
+    {
+      "root_id": "k4-c5-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000462
+    },
+    {
+      "root_id": "k4-c5-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000463
+    },
+    {
+      "root_id": "k4-c5-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000464
+    },
+    {
+      "root_id": "k4-c5-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000465
+    },
+    {
+      "root_id": "k4-c5-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000466
+    },
+    {
+      "root_id": "k4-c5-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000467
+    },
+    {
+      "root_id": "k4-c5-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000468
+    },
+    {
+      "root_id": "k4-c5-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000469
+    },
+    {
+      "root_id": "k4-c5-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000470
+    },
+    {
+      "root_id": "k4-c5-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000471
+    },
+    {
+      "root_id": "k4-c5-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000472
+    },
+    {
+      "root_id": "k4-c5-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000473
+    },
+    {
+      "root_id": "k4-c5-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000474
+    },
+    {
+      "root_id": "k4-c5-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000475
+    },
+    {
+      "root_id": "k4-c5-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000476
+    },
+    {
+      "root_id": "k4-c5-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000477
+    },
+    {
+      "root_id": "k4-c5-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000478
+    },
+    {
+      "root_id": "k4-c5-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000479
+    },
+    {
+      "root_id": "k4-c6-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000480
+    },
+    {
+      "root_id": "k4-c6-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000481
+    },
+    {
+      "root_id": "k4-c6-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000482
+    },
+    {
+      "root_id": "k4-c6-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000483
+    },
+    {
+      "root_id": "k4-c6-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000484
+    },
+    {
+      "root_id": "k4-c6-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000485
+    },
+    {
+      "root_id": "k4-c6-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000486
+    },
+    {
+      "root_id": "k4-c6-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000487
+    },
+    {
+      "root_id": "k4-c6-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000488
+    },
+    {
+      "root_id": "k4-c6-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000489
+    },
+    {
+      "root_id": "k4-c6-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000490
+    },
+    {
+      "root_id": "k4-c6-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000491
+    },
+    {
+      "root_id": "k4-c6-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000492
+    },
+    {
+      "root_id": "k4-c6-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000493
+    },
+    {
+      "root_id": "k4-c6-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000494
+    },
+    {
+      "root_id": "k4-c6-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000495
+    },
+    {
+      "root_id": "k4-c6-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000496
+    },
+    {
+      "root_id": "k4-c6-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000497
+    },
+    {
+      "root_id": "k4-c6-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000498
+    },
+    {
+      "root_id": "k4-c6-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000499
+    },
+    {
+      "root_id": "k4-c6-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000500
+    },
+    {
+      "root_id": "k4-c6-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000501
+    },
+    {
+      "root_id": "k4-c6-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000502
+    },
+    {
+      "root_id": "k4-c6-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000503
+    },
+    {
+      "root_id": "k5-c0-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000504
+    },
+    {
+      "root_id": "k5-c0-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000505
+    },
+    {
+      "root_id": "k5-c0-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000506
+    },
+    {
+      "root_id": "k5-c0-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000507
+    },
+    {
+      "root_id": "k5-c0-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000508
+    },
+    {
+      "root_id": "k5-c0-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000509
+    },
+    {
+      "root_id": "k5-c0-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000510
+    },
+    {
+      "root_id": "k5-c0-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000511
+    },
+    {
+      "root_id": "k5-c0-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000512
+    },
+    {
+      "root_id": "k5-c0-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000513
+    },
+    {
+      "root_id": "k5-c0-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000514
+    },
+    {
+      "root_id": "k5-c0-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000515
+    },
+    {
+      "root_id": "k5-c0-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000516
+    },
+    {
+      "root_id": "k5-c0-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000517
+    },
+    {
+      "root_id": "k5-c0-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000518
+    },
+    {
+      "root_id": "k5-c0-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000519
+    },
+    {
+      "root_id": "k5-c0-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000520
+    },
+    {
+      "root_id": "k5-c0-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000521
+    },
+    {
+      "root_id": "k5-c0-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000522
+    },
+    {
+      "root_id": "k5-c0-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000523
+    },
+    {
+      "root_id": "k5-c0-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000524
+    },
+    {
+      "root_id": "k5-c0-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000525
+    },
+    {
+      "root_id": "k5-c0-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000526
+    },
+    {
+      "root_id": "k5-c0-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000527
+    },
+    {
+      "root_id": "k5-c1-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000528
+    },
+    {
+      "root_id": "k5-c1-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000529
+    },
+    {
+      "root_id": "k5-c1-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000530
+    },
+    {
+      "root_id": "k5-c1-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000531
+    },
+    {
+      "root_id": "k5-c1-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000532
+    },
+    {
+      "root_id": "k5-c1-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000533
+    },
+    {
+      "root_id": "k5-c1-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000534
+    },
+    {
+      "root_id": "k5-c1-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000535
+    },
+    {
+      "root_id": "k5-c1-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000536
+    },
+    {
+      "root_id": "k5-c1-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000537
+    },
+    {
+      "root_id": "k5-c1-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000538
+    },
+    {
+      "root_id": "k5-c1-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000539
+    },
+    {
+      "root_id": "k5-c1-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000540
+    },
+    {
+      "root_id": "k5-c1-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000541
+    },
+    {
+      "root_id": "k5-c1-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000542
+    },
+    {
+      "root_id": "k5-c1-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000543
+    },
+    {
+      "root_id": "k5-c1-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000544
+    },
+    {
+      "root_id": "k5-c1-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000545
+    },
+    {
+      "root_id": "k5-c1-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000546
+    },
+    {
+      "root_id": "k5-c1-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000547
+    },
+    {
+      "root_id": "k5-c1-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000548
+    },
+    {
+      "root_id": "k5-c1-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000549
+    },
+    {
+      "root_id": "k5-c1-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000550
+    },
+    {
+      "root_id": "k5-c1-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000551
+    },
+    {
+      "root_id": "k5-c2-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000552
+    },
+    {
+      "root_id": "k5-c2-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000553
+    },
+    {
+      "root_id": "k5-c2-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000554
+    },
+    {
+      "root_id": "k5-c2-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000555
+    },
+    {
+      "root_id": "k5-c2-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000556
+    },
+    {
+      "root_id": "k5-c2-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000557
+    },
+    {
+      "root_id": "k5-c2-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000558
+    },
+    {
+      "root_id": "k5-c2-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000559
+    },
+    {
+      "root_id": "k5-c2-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000560
+    },
+    {
+      "root_id": "k5-c2-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000561
+    },
+    {
+      "root_id": "k5-c2-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000562
+    },
+    {
+      "root_id": "k5-c2-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000563
+    },
+    {
+      "root_id": "k5-c2-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000564
+    },
+    {
+      "root_id": "k5-c2-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000565
+    },
+    {
+      "root_id": "k5-c2-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000566
+    },
+    {
+      "root_id": "k5-c2-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000567
+    },
+    {
+      "root_id": "k5-c2-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000568
+    },
+    {
+      "root_id": "k5-c2-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000569
+    },
+    {
+      "root_id": "k5-c2-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000570
+    },
+    {
+      "root_id": "k5-c2-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000571
+    },
+    {
+      "root_id": "k5-c2-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000572
+    },
+    {
+      "root_id": "k5-c2-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000573
+    },
+    {
+      "root_id": "k5-c2-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000574
+    },
+    {
+      "root_id": "k5-c2-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000575
+    },
+    {
+      "root_id": "k5-c3-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000576
+    },
+    {
+      "root_id": "k5-c3-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000577
+    },
+    {
+      "root_id": "k5-c3-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000578
+    },
+    {
+      "root_id": "k5-c3-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000579
+    },
+    {
+      "root_id": "k5-c3-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000580
+    },
+    {
+      "root_id": "k5-c3-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000581
+    },
+    {
+      "root_id": "k5-c3-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000582
+    },
+    {
+      "root_id": "k5-c3-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000583
+    },
+    {
+      "root_id": "k5-c3-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000584
+    },
+    {
+      "root_id": "k5-c3-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000585
+    },
+    {
+      "root_id": "k5-c3-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000586
+    },
+    {
+      "root_id": "k5-c3-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000587
+    },
+    {
+      "root_id": "k5-c3-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000588
+    },
+    {
+      "root_id": "k5-c3-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000589
+    },
+    {
+      "root_id": "k5-c3-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000590
+    },
+    {
+      "root_id": "k5-c3-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000591
+    },
+    {
+      "root_id": "k5-c3-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000592
+    },
+    {
+      "root_id": "k5-c3-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000593
+    },
+    {
+      "root_id": "k5-c3-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000594
+    },
+    {
+      "root_id": "k5-c3-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000595
+    },
+    {
+      "root_id": "k5-c3-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000596
+    },
+    {
+      "root_id": "k5-c3-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000597
+    },
+    {
+      "root_id": "k5-c3-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000598
+    },
+    {
+      "root_id": "k5-c3-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000599
+    },
+    {
+      "root_id": "k5-c4-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000600
+    },
+    {
+      "root_id": "k5-c4-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000601
+    },
+    {
+      "root_id": "k5-c4-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000602
+    },
+    {
+      "root_id": "k5-c4-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000603
+    },
+    {
+      "root_id": "k5-c4-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000604
+    },
+    {
+      "root_id": "k5-c4-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000605
+    },
+    {
+      "root_id": "k5-c4-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000606
+    },
+    {
+      "root_id": "k5-c4-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000607
+    },
+    {
+      "root_id": "k5-c4-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000608
+    },
+    {
+      "root_id": "k5-c4-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000609
+    },
+    {
+      "root_id": "k5-c4-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000610
+    },
+    {
+      "root_id": "k5-c4-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000611
+    },
+    {
+      "root_id": "k5-c4-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000612
+    },
+    {
+      "root_id": "k5-c4-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000613
+    },
+    {
+      "root_id": "k5-c4-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000614
+    },
+    {
+      "root_id": "k5-c4-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000615
+    },
+    {
+      "root_id": "k5-c4-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000616
+    },
+    {
+      "root_id": "k5-c4-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000617
+    },
+    {
+      "root_id": "k5-c4-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000618
+    },
+    {
+      "root_id": "k5-c4-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000619
+    },
+    {
+      "root_id": "k5-c4-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000620
+    },
+    {
+      "root_id": "k5-c4-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000621
+    },
+    {
+      "root_id": "k5-c4-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000622
+    },
+    {
+      "root_id": "k5-c4-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000623
+    },
+    {
+      "root_id": "k5-c5-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000624
+    },
+    {
+      "root_id": "k5-c5-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000625
+    },
+    {
+      "root_id": "k5-c5-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000626
+    },
+    {
+      "root_id": "k5-c5-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000627
+    },
+    {
+      "root_id": "k5-c5-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000628
+    },
+    {
+      "root_id": "k5-c5-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000629
+    },
+    {
+      "root_id": "k5-c5-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000630
+    },
+    {
+      "root_id": "k5-c5-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000631
+    },
+    {
+      "root_id": "k5-c5-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000632
+    },
+    {
+      "root_id": "k5-c5-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000633
+    },
+    {
+      "root_id": "k5-c5-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000634
+    },
+    {
+      "root_id": "k5-c5-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000635
+    },
+    {
+      "root_id": "k5-c5-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000636
+    },
+    {
+      "root_id": "k5-c5-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000637
+    },
+    {
+      "root_id": "k5-c5-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000638
+    },
+    {
+      "root_id": "k5-c5-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000639
+    },
+    {
+      "root_id": "k5-c5-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000640
+    },
+    {
+      "root_id": "k5-c5-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000641
+    },
+    {
+      "root_id": "k5-c5-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000642
+    },
+    {
+      "root_id": "k5-c5-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000643
+    },
+    {
+      "root_id": "k5-c5-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000644
+    },
+    {
+      "root_id": "k5-c5-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000645
+    },
+    {
+      "root_id": "k5-c5-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000646
+    },
+    {
+      "root_id": "k5-c5-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000647
+    },
+    {
+      "root_id": "k5-c6-r0-env",
+      "rng_role": "environment",
+      "seed": 9630000648
+    },
+    {
+      "root_id": "k5-c6-r0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000649
+    },
+    {
+      "root_id": "k5-c6-r0-policy",
+      "rng_role": "policy",
+      "seed": 9630000650
+    },
+    {
+      "root_id": "k5-c6-r1-env",
+      "rng_role": "environment",
+      "seed": 9630000651
+    },
+    {
+      "root_id": "k5-c6-r1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000652
+    },
+    {
+      "root_id": "k5-c6-r1-policy",
+      "rng_role": "policy",
+      "seed": 9630000653
+    },
+    {
+      "root_id": "k5-c6-r2-env",
+      "rng_role": "environment",
+      "seed": 9630000654
+    },
+    {
+      "root_id": "k5-c6-r2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000655
+    },
+    {
+      "root_id": "k5-c6-r2-policy",
+      "rng_role": "policy",
+      "seed": 9630000656
+    },
+    {
+      "root_id": "k5-c6-r3-env",
+      "rng_role": "environment",
+      "seed": 9630000657
+    },
+    {
+      "root_id": "k5-c6-r3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000658
+    },
+    {
+      "root_id": "k5-c6-r3-policy",
+      "rng_role": "policy",
+      "seed": 9630000659
+    },
+    {
+      "root_id": "k5-c6-r4-env",
+      "rng_role": "environment",
+      "seed": 9630000660
+    },
+    {
+      "root_id": "k5-c6-r4-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000661
+    },
+    {
+      "root_id": "k5-c6-r4-policy",
+      "rng_role": "policy",
+      "seed": 9630000662
+    },
+    {
+      "root_id": "k5-c6-r5-env",
+      "rng_role": "environment",
+      "seed": 9630000663
+    },
+    {
+      "root_id": "k5-c6-r5-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000664
+    },
+    {
+      "root_id": "k5-c6-r5-policy",
+      "rng_role": "policy",
+      "seed": 9630000665
+    },
+    {
+      "root_id": "k5-c6-r6-env",
+      "rng_role": "environment",
+      "seed": 9630000666
+    },
+    {
+      "root_id": "k5-c6-r6-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000667
+    },
+    {
+      "root_id": "k5-c6-r6-policy",
+      "rng_role": "policy",
+      "seed": 9630000668
+    },
+    {
+      "root_id": "k5-c6-r7-env",
+      "rng_role": "environment",
+      "seed": 9630000669
+    },
+    {
+      "root_id": "k5-c6-r7-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9630000670
+    },
+    {
+      "root_id": "k5-c6-r7-policy",
+      "rng_role": "policy",
+      "seed": 9630000671
+    }
+  ],
+  "manifest_sha256": "d6f1ae77ea67e9978ab6bdfb8e1cfa9570265ae705a91daa7fd131d08387c390"
+}

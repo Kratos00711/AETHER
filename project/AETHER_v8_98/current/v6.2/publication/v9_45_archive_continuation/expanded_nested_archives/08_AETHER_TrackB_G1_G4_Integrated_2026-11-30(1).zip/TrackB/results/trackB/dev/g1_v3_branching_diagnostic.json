@@ -1,0 +1,112 @@
+{
+  "classification": "development-only diagnostic; not a confirmatory G1 run",
+  "testbed": {
+    "agent_id": "branch_eval",
+    "layers": [
+      2,
+      3,
+      3
+    ],
+    "projects": 8,
+    "horizon": 5,
+    "contexts": 3
+  },
+  "exact_bayes_adaptive_value": 1.383722958740304,
+  "payoff_range_per_step": 0.65,
+  "normalization_denominator": 3.25,
+  "evaluation": {
+    "worlds": 120,
+    "episodes_per_world": 2,
+    "seed": 880031
+  },
+  "methods": {
+    "psr32": {
+      "mean": 1.3927291666666666,
+      "se": 0.022122276768134174,
+      "wall": 2.2026297690026695
+    },
+    "exp1": {
+      "mean": 1.3772291666666667,
+      "se": 0.023357320525330294,
+      "wall": 0.012052058002154808
+    },
+    "exp2": {
+      "mean": 1.3915833333333334,
+      "se": 0.023640410090824814,
+      "wall": 0.02297743199960678
+    },
+    "exp3": {
+      "mean": 1.3862291666666666,
+      "se": 0.022711444146778944,
+      "wall": 0.030437490000622347
+    }
+  },
+  "paired_comparisons": {
+    "exp1": {
+      "raw_reward_improvement": 0.015500000000000019,
+      "raw_ci95": [
+        -0.005584374999999979,
+        0.03654218750000003
+      ],
+      "normalized_improvement": 0.004769230769230775,
+      "normalized_ci95": [
+        -0.0017182692307692244,
+        0.011243750000000009
+      ],
+      "positive_roots": 60,
+      "n_roots": 120
+    },
+    "exp2": {
+      "raw_reward_improvement": 0.0011458333333333173,
+      "raw_ci95": [
+        -0.02499999999999999,
+        0.027146874999999966
+      ],
+      "normalized_improvement": 0.0003525641025640976,
+      "normalized_ci95": [
+        -0.007692307692307689,
+        0.008352884615384606
+      ],
+      "positive_roots": 49,
+      "n_roots": 120
+    },
+    "exp3": {
+      "raw_reward_improvement": 0.006499999999999992,
+      "raw_ci95": [
+        -0.019562500000000003,
+        0.03295937499999996
+      ],
+      "normalized_improvement": 0.0019999999999999974,
+      "normalized_ci95": [
+        -0.006019230769230771,
+        0.010141346153846141
+      ],
+      "positive_roots": 60,
+      "n_roots": 120
+    }
+  },
+  "interpretation": "Posterior-sampled rollout at 32 rollouts/decision did not establish a practically meaningful advantage over depth-2 expectimax. CI includes zero; observed raw difference is far below delta_nec=0.02 after normalization.",
+  "compute_matched_budget30_vs_expectimax_depth2": {
+    "posterior_rollout_budget_per_decision": 30,
+    "posterior_rollout_total_transitions": 108000,
+    "expectimax_depth2_transition_proxy": 107040,
+    "transition_count_ratio": 1.0089686098654709,
+    "posterior_rollout_eval_mean": 1.3793333333333335,
+    "expectimax_depth2_eval_mean": 1.3915833333333334,
+    "paired_raw_improvement": -0.012250000000000013,
+    "paired_raw_ci95": [
+      -0.03643750000000002,
+      0.011794270833333299
+    ],
+    "paired_normalized_improvement": -0.003769230769230773,
+    "paired_normalized_ci95": [
+      -0.011211538461538467,
+      0.0036290064102563998
+    ],
+    "positive_roots": 48,
+    "n_roots": 120,
+    "posterior_rollout_eval_wall_seconds": 0.9639341149995744,
+    "expectimax_depth2_policy_decision_seconds": 0.007946081983391196,
+    "note": "Transition counts are closely matched; wall-clock is not. Expectimax is much faster in this Python implementation. This is a development comparison, not a formal G1 run."
+  }
+}

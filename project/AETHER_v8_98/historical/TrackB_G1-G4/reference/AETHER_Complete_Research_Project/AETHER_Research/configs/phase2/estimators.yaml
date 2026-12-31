@@ -1,0 +1,15 @@
+phase: 2
+benchmark:
+  name: T1 one-step fixed-continuation estimator benchmark
+  continuation_policy: terminate_after_current_action
+  actions: [A0, A1, A2]
+  opponent_actions: [B0, B1, B2]
+  payoff_matrix: [[0, -1, 1], [1, 0, -1], [-1, 1, 0]]
+posterior:
+  family: independent_contextual_dirichlet
+  prior: [1.0, 1.0, 1.0]
+experiments:
+  posterior_models: [256, 1024]
+  rollout_replicates: [8, 32, 128]
+  seed: 20261127
+  evpi_reference_samples: 200000

@@ -1,0 +1,18 @@
+{
+  "version": "v9.25",
+  "classification": "development_only",
+  "exact_small_state_bellman_oracle_available": true,
+  "oracle_task": "independent Beta-Bernoulli arms; integer posterior counts; finite computation horizon; mandatory STOP; fixed per-computation cost; terminal reward is selected arm latent mean",
+  "horizon_aware_approximate_candidate_implemented": false,
+  "one_step_candidate_semantics_unchanged": true,
+  "oracle_action_agreement": {"agreements": 47, "cells": 60, "fraction": 0.7833333333333333},
+  "oracle_horizon_sensitive_slices": {"sensitive": 4, "total": 12},
+  "focused_tests": {"passed": 18, "failed": 0},
+  "bmps_family_tests": {"passed": 143, "failed": 0, "warnings": 1},
+  "confirmatory_seeds_generated": false,
+  "general_aether_rcomp_claim_approved": false,
+  "evpi_rcomp_closure_approved": false,
+  "superiority_claim_approved": false,
+  "external_validity_claim_approved": false,
+  "decision": "DEVELOPMENT_ORACLE_AVAILABLE_HORIZON_AWARE_CANDIDATE_NOT_IMPLEMENTED_CONFIRMATORY_NOT_AUTHORIZED"
+}

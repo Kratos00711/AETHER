@@ -1,0 +1,46 @@
+{
+  "action_counts": {
+    "a": 439,
+    "b": 561
+  },
+  "classification": "DEVELOPMENT_INTEGRATION_SMOKE_NOT_CONFIRMATORY_NOT_PAPER_REPRODUCTION",
+  "environment_steps": 1000,
+  "gamma": 0.95,
+  "limitations": [
+    "Single deterministic environment trajectory; not an estimator of expected performance.",
+    "10 simulations/decision and max depth 32 are bounded development settings, not paper's 10\u201310,000 sweep.",
+    "No claim of meeting the paper's 0.25 seconds/step cap; timing is machine-local.",
+    "No comparison against SBOSS, BEB, BFS3 or reported BAMCP return.",
+    "No confirmatory seeds, tuning campaign, or gate promotion."
+  ],
+  "max_search_depth": 32,
+  "mean_lazy_rows_sampled_per_simulation": 12.741700000000002,
+  "mean_reward_per_step": 0.25,
+  "planning_time_seconds": {
+    "max": 0.04612400099995284,
+    "mean": 0.0014737197120111886,
+    "median": 0.0013485365002452454,
+    "p95_nearest_rank": 0.0018291550004505552
+  },
+  "posterior_transition_observations": 1000,
+  "reward_by_100_step_block": [
+    17.0,
+    21.0,
+    23.0,
+    25.0,
+    25.0,
+    27.0,
+    24.0,
+    32.0,
+    30.0,
+    26.0
+  ],
+  "rollout_epsilon": 0.5,
+  "rollout_learning_rate": 0.1,
+  "rollout_learning_rate_status": "AETHER engineering setting; paper Appendix B does not specify this exact value",
+  "schema": "aether.bamcp-double-loop-development-run.v1",
+  "seed": 76705,
+  "simulations_per_decision": 10,
+  "total_undiscounted_reward": 250.0,
+  "uct_exploration_constant": 3.0
+}

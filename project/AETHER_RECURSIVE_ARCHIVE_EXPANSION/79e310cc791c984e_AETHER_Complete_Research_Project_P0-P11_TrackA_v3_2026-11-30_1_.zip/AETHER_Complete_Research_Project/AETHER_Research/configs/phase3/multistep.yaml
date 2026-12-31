@@ -1,0 +1,14 @@
+phase: 3
+benchmark:
+  name: T1 multi-step fixed-continuation estimator validation
+  continuation_policy: posterior_predictive_greedy_after_forced_root_action
+  horizons: [2, 3]
+  prior: [1.2, 1.0, 0.9]
+  actions: [A0, A1, A2]
+  opponent_actions: [B0, B1, B2]
+  payoff_matrix: [[0, -1, 1], [1, 0, -1], [-1, 1, 0]]
+experiments:
+  posterior_models: 64
+  rollout_replicates: [16, 64, 256]
+  seed_base: 20261127
+  common_random_numbers: true

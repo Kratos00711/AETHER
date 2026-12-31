@@ -1,0 +1,14 @@
+{
+  "schema": "aether.bbrl.source_lexical_audit_run_status.v788",
+  "actual_upstream_source_available": false,
+  "audit_executed_on_upstream_source": false,
+  "reason": "The prior commit-pinned GitHub acquisition attempt failed because external DNS resolution was unavailable.",
+  "fixture_validation": {
+    "test_file": "tests/test_bayes_rl_bbrl_source_audit_v788.py",
+    "tests_passed": 2
+  },
+  "native_build_attempted": false,
+  "native_semantic_parity_established": false,
+  "gate_changes": [],
+  "next_action": "Acquire a commit-pinned BBRL source archive, verify its acquisition and ingestion manifests, then run tools/audit_bbrl_source_v788.py against the extracted source before manual source review and native build/conformance testing."
+}

@@ -1,0 +1,235 @@
+{
+  "counts": {
+    "failed": 0,
+    "passed": 21,
+    "timeout": 0
+  },
+  "interpretation": "Checkpointed diagnostic partitions; not a single full-suite run.",
+  "pytest_args": [],
+  "results": [
+    {
+      "elapsed_seconds": 6.543,
+      "file": "tests/test_advanced_baseline_checkpoint_v694_v696.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "...............                                                          [100%]\n15 passed in 2.75s\n"
+    },
+    {
+      "elapsed_seconds": 5.686,
+      "file": "tests/test_advanced_baseline_pipeline_v692_v693.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "..........                                                               [100%]\n10 passed in 2.41s\n"
+    },
+    {
+      "elapsed_seconds": 1.622,
+      "file": "tests/test_allocator.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".....                                                                    [100%]\n5 passed in 0.04s\n"
+    },
+    {
+      "elapsed_seconds": 1.922,
+      "file": "tests/test_arena_chain.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".....                                                                    [100%]\n5 passed in 0.10s\n"
+    },
+    {
+      "elapsed_seconds": 1.723,
+      "file": "tests/test_arena_exact.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".                                                                        [100%]\n1 passed in 0.05s\n"
+    },
+    {
+      "elapsed_seconds": 1.723,
+      "file": "tests/test_artifact_manifest_v737.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "..                                                                       [100%]\n2 passed in 0.05s\n"
+    },
+    {
+      "elapsed_seconds": 1.873,
+      "file": "tests/test_bamcp_eval.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".......                                                                  [100%]\n7 passed in 0.21s\n"
+    },
+    {
+      "elapsed_seconds": 2.173,
+      "file": "tests/test_bamcp_exact_reference_v749.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "..                                                                       [100%]\n2 passed in 0.50s\n"
+    },
+    {
+      "elapsed_seconds": 1.721,
+      "file": "tests/test_bandit_baselines.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "...                                                                      [100%]\n3 passed in 0.06s\n"
+    },
+    {
+      "elapsed_seconds": 1.923,
+      "file": "tests/test_bandit_pipeline_v681_v682.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".......                                                                  [100%]\n7 passed in 0.09s\n"
+    },
+    {
+      "elapsed_seconds": 2.031,
+      "file": "tests/test_bandit_tree_v624.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "..............                                                           [100%]\n14 passed in 0.30s\n"
+    },
+    {
+      "elapsed_seconds": 1.723,
+      "file": "tests/test_baseline_contract_v660.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".....                                                                    [100%]\n5 passed in 0.04s\n"
+    },
+    {
+      "elapsed_seconds": 6.639,
+      "file": "tests/test_baseline_instrumentation_v668.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "...............                                                          [100%]\n15 passed in 2.86s\n"
+    },
+    {
+      "elapsed_seconds": 3.442,
+      "file": "tests/test_bmps.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "..                                                                       [100%]\n2 passed in 0.98s\n"
+    },
+    {
+      "elapsed_seconds": 1.969,
+      "file": "tests/test_bmps_dp_horizon25_feasibility_v667.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".........                                                                [100%]\n9 passed in 0.05s\n"
+    },
+    {
+      "elapsed_seconds": 2.931,
+      "file": "tests/test_bmps_dp_resource_probe_v663.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".                                                                        [100%]\n1 passed in 0.79s\n"
+    },
+    {
+      "elapsed_seconds": 5.046,
+      "file": "tests/test_bmps_dqn_v663.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".........                                                                [100%]\n9 passed in 1.97s\n"
+    },
+    {
+      "elapsed_seconds": 2.794,
+      "file": "tests/test_bmps_execution_preflight_v666.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "......                                                                   [100%]\n6 passed in 0.81s\n"
+    },
+    {
+      "elapsed_seconds": 3.129,
+      "file": "tests/test_bmps_fidelity_v665.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "....                                                                     [100%]\n4 passed in 1.06s\n"
+    },
+    {
+      "elapsed_seconds": 2.93,
+      "file": "tests/test_bmps_horizon_v615.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": ".........                                                                [100%]\n9 passed in 0.73s\n"
+    },
+    {
+      "elapsed_seconds": 3.834,
+      "file": "tests/test_bmps_mc_untruncated_v65.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "....                                                                     [100%]\n4 passed in 1.67s\n"
+    }
+  ],
+  "runner": "resumable-one-file-per-process-group",
+  "schema": "aether.test-diagnostics.v723",
+  "slowest_files": [
+    {
+      "elapsed_seconds": 6.639,
+      "file": "tests/test_baseline_instrumentation_v668.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 6.543,
+      "file": "tests/test_advanced_baseline_checkpoint_v694_v696.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 5.686,
+      "file": "tests/test_advanced_baseline_pipeline_v692_v693.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 5.046,
+      "file": "tests/test_bmps_dqn_v663.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 3.834,
+      "file": "tests/test_bmps_mc_untruncated_v65.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 3.442,
+      "file": "tests/test_bmps.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 3.129,
+      "file": "tests/test_bmps_fidelity_v665.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 2.931,
+      "file": "tests/test_bmps_dp_resource_probe_v663.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 2.93,
+      "file": "tests/test_bmps_horizon_v615.py",
+      "status": "passed"
+    },
+    {
+      "elapsed_seconds": 2.794,
+      "file": "tests/test_bmps_execution_preflight_v666.py",
+      "status": "passed"
+    }
+  ],
+  "test_file_count_discovered": 129,
+  "timeout_seconds": 45.0
+}

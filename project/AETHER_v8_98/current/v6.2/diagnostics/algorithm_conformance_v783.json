@@ -1,0 +1,57 @@
+{
+  "schema": "aether.bbrl.algorithm_conformance.v783",
+  "date": "2026-12-05",
+  "parent": "v7.82",
+  "active_branch": "current/v6.2",
+  "source": {
+    "document": "Castronovo et al. (2016), Benchmarking for Bayesian Reinforcement Learning",
+    "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+    "sections": ["Appendix A, Algorithms 6-8", "Section 3 protocol"],
+    "separate_s1_s2_s3_pdf_endpoints_accessible": false,
+    "author_cpp_checkout_or_build": false
+  },
+  "bfs3": {
+    "previous_version": "bfs3_v782",
+    "new_version": "bfs3_v783",
+    "new_status": "INDEPENDENT_PSEUDOCODE_PORT_WITH_SHARED_DEPTH_STATE_BOUNDS",
+    "changes": [
+      "independent FSSS invocation per root successor sample",
+      "shared upper/lower bounds keyed by (depth,state) within each FSSS invocation",
+      "configured depth passed directly to FSSS; rollouts start at level zero",
+      "K rollouts per FSSS invocation",
+      "C samples per action at each newly visited node",
+      "optimistic successor selection by (U-L)*N"
+    ],
+    "engineering_deviations": [
+      "hard FSSS node cap; behavior changes if cap is reached",
+      "Python implementation; author C++ parity not established",
+      "reward-bound initialization is an explicit finite-horizon implementation"
+    ],
+    "author_cpp_parity": false
+  },
+  "paired_development_smoke": {
+    "file": "results/dev/bfs3_parallel_version_smoke_v783.json",
+    "suite_count": 6,
+    "trajectory_count": 24,
+    "agents": ["bfs3_v782", "bfs3_v783"],
+    "tasks": ["gc", "gdl", "grid"],
+    "prior_cases": ["accurate", "inaccurate"],
+    "paired_mdp_fingerprints_verified": true,
+    "node_cap_reached": false,
+    "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY"
+  },
+  "validation": {
+    "focused_test_count": 48,
+    "focused_tests_passed": 48,
+    "full_integrated_suite": "TIMED_OUT_AT_APPROX_57_PERCENT_AFTER_300_SECONDS_NO_FAILURES_OBSERVED_BEFORE_TIMEOUT"
+  },
+  "unchanged_blockers": [
+    "BBRL C++ source checkout and commit pin",
+    "author-code offline-training and agent serialization parity",
+    "BEB transition-count zero semantics",
+    "separate S1/S2/S3 supporting PDFs"
+  ],
+  "gate_status_changed": false,
+  "confirmatory_experiments_run": false,
+  "tuning_campaign_run": false
+}

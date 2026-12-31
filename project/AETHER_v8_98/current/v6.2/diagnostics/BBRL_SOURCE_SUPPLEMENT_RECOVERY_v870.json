@@ -1,0 +1,46 @@
+{
+  "artifact_bytes_acquired": false,
+  "attempted_endpoints": [
+    {
+      "artifact": "latest_commit_metadata",
+      "reason": "endpoint could not be opened through available retrieval route",
+      "status": "not_retrieved",
+      "url": "https://api.github.com/repos/mcastron/BBRL/commits?per_page=1"
+    },
+    {
+      "artifact": "repository_metadata",
+      "reason": "endpoint could not be opened through available retrieval route",
+      "status": "not_retrieved",
+      "url": "https://api.github.com/repos/mcastron/BBRL"
+    },
+    {
+      "artifact": "S2_pdf",
+      "reason": "direct PDF endpoint could not be opened through available retrieval route",
+      "status": "not_retrieved",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0157088.s002&type=supplementary"
+    },
+    {
+      "artifact": "S3_pdf",
+      "reason": "direct PDF endpoint could not be opened through available retrieval route",
+      "status": "not_retrieved",
+      "url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0157088.s003&type=supplementary"
+    }
+  ],
+  "canonical_repository": "https://github.com/mcastron/BBRL",
+  "commit_sha": null,
+  "date": "2026-12-05",
+  "interpretation": "Acquisition was blocked in this retrieval route; this is not evidence that upstream artifacts are unavailable.",
+  "native_build": false,
+  "native_execution": false,
+  "native_parity": false,
+  "paper_doi": "10.1371/journal.pone.0157088",
+  "s2_sha256": null,
+  "s3_sha256": null,
+  "schema": "aether.bbrl.source_recovery_attempt.v870",
+  "source_archive_sha256": null,
+  "source_claims_supported_by_publisher_article": {
+    "library_language": "C++",
+    "paper_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+    "repository_named_in_data_availability": true
+  }
+}

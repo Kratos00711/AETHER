@@ -1,0 +1,86 @@
+{
+  "blocking_reasons": [
+    "DQN comparator is not implemented in the active package.",
+    "Exact discrete cost values are not specified in the paper text and must be independently resolved before freezing the grid.",
+    "The GP-BO optimizer settings are not source-code-equivalent to the authors' implementation.",
+    "Feature Monte Carlo sample count is an implementation choice, not a paper-reported budget.",
+    "No complete exact-DP feasibility demonstration exists for all arm counts at horizon 25.",
+    "No matched compute-count and end-to-end wall-clock accounting has been completed.",
+    "No independent reviewer approval or confirmatory authorization exists."
+  ],
+  "classification": "NON_EXECUTING_DEVELOPMENT_PREFLIGHT_NOT_REPLICATION",
+  "exact_dp_state_upper_bounds": {
+    "2": 20475,
+    "3": 593775,
+    "4": 10518300,
+    "5": 131128140
+  },
+  "missing_comparators": [
+    "DQN"
+  ],
+  "proposed_protocol": {
+    "arms": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "bo_iterations": 10,
+    "cost_grid_status": "USER_OR_REVIEWER_SPECIFIED_NOT_ASSERTED_AS_PAPER_EXACT",
+    "costs": [
+      0.0001,
+      0.00031622776601683794,
+      0.001,
+      0.0031622776601683794,
+      0.01,
+      0.03162277660168379,
+      0.1
+    ],
+    "horizon_total_actions": 25,
+    "max_computations": 24,
+    "mc_samples_per_feature_call": 3000,
+    "selection_episodes_per_candidate": 5000,
+    "selection_top_k": 5,
+    "test_episodes_per_condition": 2000,
+    "train_episodes_per_iteration": 1000
+  },
+  "ready_for_paper_scale_execution": false,
+  "source": "Callaway et al. (2018), Learning to Select Computations, Section 4.2.1-4.2.2",
+  "source_reported": {
+    "arms": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "bo_iterations": 10,
+    "comparators": [
+      "BMPS",
+      "optimal_metalevel_DP",
+      "meta_greedy",
+      "blinkered",
+      "full_deliberation",
+      "DQN"
+    ],
+    "cost_range": [
+      0.0001,
+      0.1
+    ],
+    "exact_discrete_cost_values_in_text": false,
+    "horizon_total_actions": 25,
+    "max_computations": 24,
+    "selection_episodes_per_candidate": 5000,
+    "selection_top_k": 5,
+    "test_episodes_per_condition": 2000,
+    "train_episodes_per_iteration": 1000
+  },
+  "workload": {
+    "conditions": 28,
+    "episodes_per_condition": 37000,
+    "interpretation": "Conservative upper bounds; actual episodes may stop early and the exact number of feature calls is policy-dependent.",
+    "max_feature_calls_per_episode": 24,
+    "max_posterior_draw_rows_per_condition": 2664000000,
+    "total_episodes": 1036000,
+    "upper_bound_scalar_beta_draws_across_grid": 261072000000
+  }
+}

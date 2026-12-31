@@ -1,0 +1,26 @@
+{
+  "schema": "aether.bbrl.source_acquisition.v785",
+  "repository": "https://github.com/mcastron/BBRL",
+  "repository_identity": "Public GitHub repository; page identifies BBRL as C++ open-source Bayesian-RL benchmark library",
+  "repository_page_observed": true,
+  "repository_page_ref": "turn204251view0",
+  "reported_branch": "master",
+  "reported_commit_count": 104,
+  "exact_head_commit_sha": null,
+  "source_tree_downloaded": false,
+  "source_files_inspected": false,
+  "local_git_checkout": false,
+  "access_attempts": [
+    {"method": "GitHub repository HTML", "result": "metadata and README/history visible; source folder navigation inaccessible through web retrieval"},
+    {"method": "GitHub codeload ZIP", "result": "not accessible through web retrieval"},
+    {"method": "git clone", "result": "failed: DNS resolution for github.com unavailable in execution container"}
+  ],
+  "evidence": {
+    "repository_history_mentions": ["BFS3Agent", "SBOSSAgent", "BEBAgent"],
+    "history_version": "1.3",
+    "repository_license": "GPL-2.0"
+  },
+  "status": "SOURCE_REPOSITORY_IDENTIFIED_BUT_REVISION_NOT_PINNED_OR_CODE_INSPECTED",
+  "parity_claim": false,
+  "next_required_action": "Acquire repository archive or git bundle, record exact commit SHA, inspect native BFS3/SBOSS/BEB and serialization source before any parity claim"
+}

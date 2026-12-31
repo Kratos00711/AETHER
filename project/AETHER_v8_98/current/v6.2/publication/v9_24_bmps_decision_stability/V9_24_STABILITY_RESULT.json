@@ -1,0 +1,3783 @@
+{
+  "classification": "development_only_monte_carlo_decision_stability_audit",
+  "candidate": "v9.19 one-step expected-EVPI-reduction heuristic",
+  "seed": 92401,
+  "replicates_per_cell": 24,
+  "design": {
+    "costs": [
+      0.005,
+      0.01,
+      0.02
+    ],
+    "horizons": [
+      1,
+      2,
+      5
+    ],
+    "sample_sizes": [
+      128,
+      512,
+      2048
+    ],
+    "states": [
+      {
+        "name": "symmetric_prior",
+        "alpha": [
+          1,
+          1
+        ],
+        "beta": [
+          1,
+          1
+        ]
+      },
+      {
+        "name": "clear_leader",
+        "alpha": [
+          8,
+          2
+        ],
+        "beta": [
+          2,
+          8
+        ]
+      },
+      {
+        "name": "close_posterior",
+        "alpha": [
+          6,
+          4
+        ],
+        "beta": [
+          5,
+          5
+        ]
+      },
+      {
+        "name": "three_arm_mixed",
+        "alpha": [
+          7,
+          4,
+          3
+        ],
+        "beta": [
+          3,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "rows": [
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 13,
+        "COMPUTE_ARM_1": 11
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 17.586787549555524
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 10,
+        "COMPUTE_ARM_1": 14
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.4166666666666667,
+        "COMPUTE_ARM_1": 0.5833333333333334
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4166666666666667,
+        "COMPUTE_ARM_1": 0.5833333333333334
+      },
+      "dominant_action_frequency": 0.5833333333333334,
+      "mean_selected_reduction_per_cost": 18.199920270055646
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 11,
+        "COMPUTE_ARM_1": 13
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 17.246920779199417
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 12,
+        "COMPUTE_ARM_1": 12
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5,
+        "COMPUTE_ARM_1": 0.5
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5,
+        "COMPUTE_ARM_1": 0.5
+      },
+      "dominant_action_frequency": 0.5,
+      "mean_selected_reduction_per_cost": 17.95813491600549
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 11,
+        "COMPUTE_ARM_1": 13
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 17.735531333492517
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 13,
+        "COMPUTE_ARM_1": 11
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 16.709921148032283
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 12,
+        "COMPUTE_ARM_1": 12
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5,
+        "COMPUTE_ARM_1": 0.5
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5,
+        "COMPUTE_ARM_1": 0.5
+      },
+      "dominant_action_frequency": 0.5,
+      "mean_selected_reduction_per_cost": 8.977413079832145
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 16,
+        "COMPUTE_ARM_1": 8
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.6666666666666666,
+        "COMPUTE_ARM_1": 0.3333333333333333
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.6666666666666666,
+        "COMPUTE_ARM_1": 0.3333333333333333
+      },
+      "dominant_action_frequency": 0.6666666666666666,
+      "mean_selected_reduction_per_cost": 8.861808238902336
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 13,
+        "COMPUTE_ARM_1": 11
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 8.501309562523637
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 14,
+        "COMPUTE_ARM_1": 10
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5833333333333334,
+        "COMPUTE_ARM_1": 0.4166666666666667
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5833333333333334,
+        "COMPUTE_ARM_1": 0.4166666666666667
+      },
+      "dominant_action_frequency": 0.5833333333333334,
+      "mean_selected_reduction_per_cost": 8.334537572706394
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 13,
+        "COMPUTE_ARM_1": 11
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5416666666666666,
+        "COMPUTE_ARM_1": 0.4583333333333333
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 8.810079251013475
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 12,
+        "COMPUTE_ARM_1": 12
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.5,
+        "COMPUTE_ARM_1": 0.5
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5,
+        "COMPUTE_ARM_1": 0.5
+      },
+      "dominant_action_frequency": 0.5,
+      "mean_selected_reduction_per_cost": 8.43247179461185
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 7,
+        "COMPUTE_ARM_1": 17
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.2916666666666667,
+        "COMPUTE_ARM_1": 0.7083333333333334
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.2916666666666667,
+        "COMPUTE_ARM_1": 0.7083333333333334
+      },
+      "dominant_action_frequency": 0.7083333333333334,
+      "mean_selected_reduction_per_cost": 4.681516269379934
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 9,
+        "COMPUTE_ARM_1": 15
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.375,
+        "COMPUTE_ARM_1": 0.625
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.375,
+        "COMPUTE_ARM_1": 0.625
+      },
+      "dominant_action_frequency": 0.625,
+      "mean_selected_reduction_per_cost": 4.26515257274288
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 9,
+        "COMPUTE_ARM_1": 15
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.375,
+        "COMPUTE_ARM_1": 0.625
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.375,
+        "COMPUTE_ARM_1": 0.625
+      },
+      "dominant_action_frequency": 0.625,
+      "mean_selected_reduction_per_cost": 4.129761878441324
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 11,
+        "COMPUTE_ARM_1": 13
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 4.73181558197735
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 11,
+        "COMPUTE_ARM_1": 13
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4583333333333333,
+        "COMPUTE_ARM_1": 0.5416666666666666
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 4.3455667525726405
+    },
+    {
+      "state": "symmetric_prior",
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 0,
+        "COMPUTE_ARM_0": 15,
+        "COMPUTE_ARM_1": 9
+      },
+      "action_frequencies": {
+        "STOP": 0.0,
+        "COMPUTE_ARM_0": 0.625,
+        "COMPUTE_ARM_1": 0.375
+      },
+      "stop_frequency": 0.0,
+      "compute_any_frequency": 1.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.625,
+        "COMPUTE_ARM_1": 0.375
+      },
+      "dominant_action_frequency": 0.625,
+      "mean_selected_reduction_per_cost": 4.2699511930076115
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 12,
+        "COMPUTE_ARM_0": 5,
+        "COMPUTE_ARM_1": 7
+      },
+      "action_frequencies": {
+        "STOP": 0.5,
+        "COMPUTE_ARM_0": 0.20833333333333334,
+        "COMPUTE_ARM_1": 0.2916666666666667
+      },
+      "stop_frequency": 0.5,
+      "compute_any_frequency": 0.5,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4166666666666667,
+        "COMPUTE_ARM_1": 0.5833333333333334
+      },
+      "dominant_action_frequency": 0.5,
+      "mean_selected_reduction_per_cost": 3.3515285348002983
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 15,
+        "COMPUTE_ARM_0": 7,
+        "COMPUTE_ARM_1": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.625,
+        "COMPUTE_ARM_0": 0.2916666666666667,
+        "COMPUTE_ARM_1": 0.08333333333333333
+      },
+      "stop_frequency": 0.625,
+      "compute_any_frequency": 0.375,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.7777777777777778,
+        "COMPUTE_ARM_1": 0.2222222222222222
+      },
+      "dominant_action_frequency": 0.625,
+      "mean_selected_reduction_per_cost": 1.8826990891612891
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 23,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.9583333333333334,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.041666666666666664
+      },
+      "stop_frequency": 0.9583333333333334,
+      "compute_any_frequency": 0.04166666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 1.0000000000000009
+      },
+      "dominant_action_frequency": 0.9583333333333334,
+      "mean_selected_reduction_per_cost": 1.0196602557046397
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 17,
+        "COMPUTE_ARM_0": 2,
+        "COMPUTE_ARM_1": 5
+      },
+      "action_frequencies": {
+        "STOP": 0.7083333333333334,
+        "COMPUTE_ARM_0": 0.08333333333333333,
+        "COMPUTE_ARM_1": 0.20833333333333334
+      },
+      "stop_frequency": 0.7083333333333334,
+      "compute_any_frequency": 0.29166666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.28571428571428575,
+        "COMPUTE_ARM_1": 0.7142857142857144
+      },
+      "dominant_action_frequency": 0.7083333333333334,
+      "mean_selected_reduction_per_cost": 4.130224574601968
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 20,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 4
+      },
+      "action_frequencies": {
+        "STOP": 0.8333333333333334,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.16666666666666666
+      },
+      "stop_frequency": 0.8333333333333334,
+      "compute_any_frequency": 0.16666666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 1.0000000000000002
+      },
+      "dominant_action_frequency": 0.8333333333333334,
+      "mean_selected_reduction_per_cost": 2.3013212590805523
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 21,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.875,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.08333333333333333
+      },
+      "stop_frequency": 0.875,
+      "compute_any_frequency": 0.125,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3333333333333333,
+        "COMPUTE_ARM_1": 0.6666666666666666
+      },
+      "dominant_action_frequency": 0.875,
+      "mean_selected_reduction_per_cost": 1.4065437652390071
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 15,
+        "COMPUTE_ARM_0": 3,
+        "COMPUTE_ARM_1": 6
+      },
+      "action_frequencies": {
+        "STOP": 0.625,
+        "COMPUTE_ARM_0": 0.125,
+        "COMPUTE_ARM_1": 0.25
+      },
+      "stop_frequency": 0.625,
+      "compute_any_frequency": 0.375,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3333333333333333,
+        "COMPUTE_ARM_1": 0.6666666666666666
+      },
+      "dominant_action_frequency": 0.625,
+      "mean_selected_reduction_per_cost": 1.4707185294366512
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 19,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 4
+      },
+      "action_frequencies": {
+        "STOP": 0.7916666666666666,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.16666666666666666
+      },
+      "stop_frequency": 0.7916666666666666,
+      "compute_any_frequency": 0.20833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.19999999999999996,
+        "COMPUTE_ARM_1": 0.7999999999999998
+      },
+      "dominant_action_frequency": 0.7916666666666666,
+      "mean_selected_reduction_per_cost": 1.2772109815536314
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 19,
+        "COMPUTE_ARM_0": 3,
+        "COMPUTE_ARM_1": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.7916666666666666,
+        "COMPUTE_ARM_0": 0.125,
+        "COMPUTE_ARM_1": 0.08333333333333333
+      },
+      "stop_frequency": 0.7916666666666666,
+      "compute_any_frequency": 0.20833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5999999999999999,
+        "COMPUTE_ARM_1": 0.3999999999999999
+      },
+      "dominant_action_frequency": 0.7916666666666666,
+      "mean_selected_reduction_per_cost": 1.8106778801839378
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 23,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 0.9583333333333334,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 0.9583333333333334,
+      "compute_any_frequency": 0.04166666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 1.0000000000000009,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "dominant_action_frequency": 0.9583333333333334,
+      "mean_selected_reduction_per_cost": 1.0301012782870544
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 22,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.9166666666666666,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.041666666666666664
+      },
+      "stop_frequency": 0.9166666666666666,
+      "compute_any_frequency": 0.08333333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4999999999999998,
+        "COMPUTE_ARM_1": 0.4999999999999998
+      },
+      "dominant_action_frequency": 0.9166666666666666,
+      "mean_selected_reduction_per_cost": 1.8209288561708226
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 23,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 0.9583333333333334,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 0.9583333333333334,
+      "compute_any_frequency": 0.04166666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 1.0000000000000009,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "dominant_action_frequency": 0.9583333333333334,
+      "mean_selected_reduction_per_cost": 1.3042922824305903
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "clear_leader",
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 14,
+        "COMPUTE_ARM_0": 5,
+        "COMPUTE_ARM_1": 5
+      },
+      "action_frequencies": {
+        "STOP": 0.5833333333333334,
+        "COMPUTE_ARM_0": 0.20833333333333334,
+        "COMPUTE_ARM_1": 0.20833333333333334
+      },
+      "stop_frequency": 0.5833333333333334,
+      "compute_any_frequency": 0.41666666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5000000000000001,
+        "COMPUTE_ARM_1": 0.5000000000000001
+      },
+      "dominant_action_frequency": 0.5833333333333334,
+      "mean_selected_reduction_per_cost": 3.4208455201114396
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 12,
+        "COMPUTE_ARM_0": 3,
+        "COMPUTE_ARM_1": 9
+      },
+      "action_frequencies": {
+        "STOP": 0.5,
+        "COMPUTE_ARM_0": 0.125,
+        "COMPUTE_ARM_1": 0.375
+      },
+      "stop_frequency": 0.5,
+      "compute_any_frequency": 0.5,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.25,
+        "COMPUTE_ARM_1": 0.75
+      },
+      "dominant_action_frequency": 0.5,
+      "mean_selected_reduction_per_cost": 1.7801950060353766
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 23,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 0.9583333333333334,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 0.9583333333333334,
+      "compute_any_frequency": 0.04166666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 1.0000000000000009,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "dominant_action_frequency": 0.9583333333333334,
+      "mean_selected_reduction_per_cost": 1.2404429848164005
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 12,
+        "COMPUTE_ARM_0": 4,
+        "COMPUTE_ARM_1": 8
+      },
+      "action_frequencies": {
+        "STOP": 0.5,
+        "COMPUTE_ARM_0": 0.16666666666666666,
+        "COMPUTE_ARM_1": 0.3333333333333333
+      },
+      "stop_frequency": 0.5,
+      "compute_any_frequency": 0.5,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3333333333333333,
+        "COMPUTE_ARM_1": 0.6666666666666666
+      },
+      "dominant_action_frequency": 0.5,
+      "mean_selected_reduction_per_cost": 3.2310442815492038
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 19,
+        "COMPUTE_ARM_0": 3,
+        "COMPUTE_ARM_1": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.7916666666666666,
+        "COMPUTE_ARM_0": 0.125,
+        "COMPUTE_ARM_1": 0.08333333333333333
+      },
+      "stop_frequency": 0.7916666666666666,
+      "compute_any_frequency": 0.20833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5999999999999999,
+        "COMPUTE_ARM_1": 0.3999999999999999
+      },
+      "dominant_action_frequency": 0.7916666666666666,
+      "mean_selected_reduction_per_cost": 1.891183211010049
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 20,
+        "COMPUTE_ARM_0": 2,
+        "COMPUTE_ARM_1": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.8333333333333334,
+        "COMPUTE_ARM_0": 0.08333333333333333,
+        "COMPUTE_ARM_1": 0.08333333333333333
+      },
+      "stop_frequency": 0.8333333333333334,
+      "compute_any_frequency": 0.16666666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5000000000000001,
+        "COMPUTE_ARM_1": 0.5000000000000001
+      },
+      "dominant_action_frequency": 0.8333333333333334,
+      "mean_selected_reduction_per_cost": 1.0454808034755434
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 16,
+        "COMPUTE_ARM_0": 5,
+        "COMPUTE_ARM_1": 3
+      },
+      "action_frequencies": {
+        "STOP": 0.6666666666666666,
+        "COMPUTE_ARM_0": 0.20833333333333334,
+        "COMPUTE_ARM_1": 0.125
+      },
+      "stop_frequency": 0.6666666666666666,
+      "compute_any_frequency": 0.33333333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.625,
+        "COMPUTE_ARM_1": 0.37499999999999994
+      },
+      "dominant_action_frequency": 0.6666666666666666,
+      "mean_selected_reduction_per_cost": 2.041236474166633
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 19,
+        "COMPUTE_ARM_0": 4,
+        "COMPUTE_ARM_1": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.7916666666666666,
+        "COMPUTE_ARM_0": 0.16666666666666666,
+        "COMPUTE_ARM_1": 0.041666666666666664
+      },
+      "stop_frequency": 0.7916666666666666,
+      "compute_any_frequency": 0.20833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.7999999999999998,
+        "COMPUTE_ARM_1": 0.19999999999999996
+      },
+      "dominant_action_frequency": 0.7916666666666666,
+      "mean_selected_reduction_per_cost": 1.085431112288297
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 17,
+        "COMPUTE_ARM_0": 3,
+        "COMPUTE_ARM_1": 4
+      },
+      "action_frequencies": {
+        "STOP": 0.7083333333333334,
+        "COMPUTE_ARM_0": 0.125,
+        "COMPUTE_ARM_1": 0.16666666666666666
+      },
+      "stop_frequency": 0.7083333333333334,
+      "compute_any_frequency": 0.29166666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4285714285714286,
+        "COMPUTE_ARM_1": 0.5714285714285715
+      },
+      "dominant_action_frequency": 0.7083333333333334,
+      "mean_selected_reduction_per_cost": 2.099927511924812
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 22,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.9166666666666666,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.041666666666666664
+      },
+      "stop_frequency": 0.9166666666666666,
+      "compute_any_frequency": 0.08333333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4999999999999998,
+        "COMPUTE_ARM_1": 0.4999999999999998
+      },
+      "dominant_action_frequency": 0.9166666666666666,
+      "mean_selected_reduction_per_cost": 1.3080384552310365
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 22,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.9166666666666666,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.041666666666666664
+      },
+      "stop_frequency": 0.9166666666666666,
+      "compute_any_frequency": 0.08333333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4999999999999998,
+        "COMPUTE_ARM_1": 0.4999999999999998
+      },
+      "dominant_action_frequency": 0.9166666666666666,
+      "mean_selected_reduction_per_cost": 1.2631175580034602
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 18,
+        "COMPUTE_ARM_0": 4,
+        "COMPUTE_ARM_1": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.75,
+        "COMPUTE_ARM_0": 0.16666666666666666,
+        "COMPUTE_ARM_1": 0.08333333333333333
+      },
+      "stop_frequency": 0.75,
+      "compute_any_frequency": 0.25,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.6666666666666666,
+        "COMPUTE_ARM_1": 0.3333333333333333
+      },
+      "dominant_action_frequency": 0.75,
+      "mean_selected_reduction_per_cost": 1.1818112264333822
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "close_posterior",
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 6,
+        "COMPUTE_ARM_0": 6,
+        "COMPUTE_ARM_1": 2,
+        "COMPUTE_ARM_2": 10
+      },
+      "action_frequencies": {
+        "STOP": 0.25,
+        "COMPUTE_ARM_0": 0.25,
+        "COMPUTE_ARM_1": 0.08333333333333333,
+        "COMPUTE_ARM_2": 0.4166666666666667
+      },
+      "stop_frequency": 0.25,
+      "compute_any_frequency": 0.75,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3333333333333333,
+        "COMPUTE_ARM_1": 0.1111111111111111,
+        "COMPUTE_ARM_2": 0.5555555555555556
+      },
+      "dominant_action_frequency": 0.4166666666666667,
+      "mean_selected_reduction_per_cost": 3.5888640842502
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 11,
+        "COMPUTE_ARM_0": 6,
+        "COMPUTE_ARM_1": 3,
+        "COMPUTE_ARM_2": 4
+      },
+      "action_frequencies": {
+        "STOP": 0.4583333333333333,
+        "COMPUTE_ARM_0": 0.25,
+        "COMPUTE_ARM_1": 0.125,
+        "COMPUTE_ARM_2": 0.16666666666666666
+      },
+      "stop_frequency": 0.4583333333333333,
+      "compute_any_frequency": 0.5416666666666667,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.46153846153846145,
+        "COMPUTE_ARM_1": 0.23076923076923073,
+        "COMPUTE_ARM_2": 0.30769230769230765
+      },
+      "dominant_action_frequency": 0.4583333333333333,
+      "mean_selected_reduction_per_cost": 1.8487491546050774
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 22,
+        "COMPUTE_ARM_0": 2,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 0.9166666666666666,
+        "COMPUTE_ARM_0": 0.08333333333333333,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 0.9166666666666666,
+      "compute_any_frequency": 0.08333333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.9999999999999996,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "dominant_action_frequency": 0.9166666666666666,
+      "mean_selected_reduction_per_cost": 1.1262675899496377
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 13,
+        "COMPUTE_ARM_0": 4,
+        "COMPUTE_ARM_1": 6,
+        "COMPUTE_ARM_2": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.5416666666666666,
+        "COMPUTE_ARM_0": 0.16666666666666666,
+        "COMPUTE_ARM_1": 0.25,
+        "COMPUTE_ARM_2": 0.041666666666666664
+      },
+      "stop_frequency": 0.5416666666666666,
+      "compute_any_frequency": 0.45833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3636363636363636,
+        "COMPUTE_ARM_1": 0.5454545454545454,
+        "COMPUTE_ARM_2": 0.0909090909090909
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 3.459615796836529
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 13,
+        "COMPUTE_ARM_0": 4,
+        "COMPUTE_ARM_1": 5,
+        "COMPUTE_ARM_2": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.5416666666666666,
+        "COMPUTE_ARM_0": 0.16666666666666666,
+        "COMPUTE_ARM_1": 0.20833333333333334,
+        "COMPUTE_ARM_2": 0.08333333333333333
+      },
+      "stop_frequency": 0.5416666666666666,
+      "compute_any_frequency": 0.45833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3636363636363636,
+        "COMPUTE_ARM_1": 0.45454545454545453,
+        "COMPUTE_ARM_2": 0.1818181818181818
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 1.890744436627272
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.005,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 21,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 2,
+        "COMPUTE_ARM_2": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.875,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.08333333333333333,
+        "COMPUTE_ARM_2": 0.041666666666666664
+      },
+      "stop_frequency": 0.875,
+      "compute_any_frequency": 0.125,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.6666666666666666,
+        "COMPUTE_ARM_2": 0.3333333333333333
+      },
+      "dominant_action_frequency": 0.875,
+      "mean_selected_reduction_per_cost": 1.520696313580298
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 18,
+        "COMPUTE_ARM_0": 2,
+        "COMPUTE_ARM_1": 1,
+        "COMPUTE_ARM_2": 3
+      },
+      "action_frequencies": {
+        "STOP": 0.75,
+        "COMPUTE_ARM_0": 0.08333333333333333,
+        "COMPUTE_ARM_1": 0.041666666666666664,
+        "COMPUTE_ARM_2": 0.125
+      },
+      "stop_frequency": 0.75,
+      "compute_any_frequency": 0.25,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3333333333333333,
+        "COMPUTE_ARM_1": 0.16666666666666666,
+        "COMPUTE_ARM_2": 0.5
+      },
+      "dominant_action_frequency": 0.75,
+      "mean_selected_reduction_per_cost": 1.616845614834309
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 20,
+        "COMPUTE_ARM_0": 2,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.8333333333333334,
+        "COMPUTE_ARM_0": 0.08333333333333333,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.08333333333333333
+      },
+      "stop_frequency": 0.8333333333333334,
+      "compute_any_frequency": 0.16666666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.5000000000000001,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.5000000000000001
+      },
+      "dominant_action_frequency": 0.8333333333333334,
+      "mean_selected_reduction_per_cost": 1.4887285032383195
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 13,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 5,
+        "COMPUTE_ARM_2": 5
+      },
+      "action_frequencies": {
+        "STOP": 0.5416666666666666,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.20833333333333334,
+        "COMPUTE_ARM_2": 0.20833333333333334
+      },
+      "stop_frequency": 0.5416666666666666,
+      "compute_any_frequency": 0.45833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.0909090909090909,
+        "COMPUTE_ARM_1": 0.45454545454545453,
+        "COMPUTE_ARM_2": 0.45454545454545453
+      },
+      "dominant_action_frequency": 0.5416666666666666,
+      "mean_selected_reduction_per_cost": 2.4075968568085124
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 19,
+        "COMPUTE_ARM_0": 2,
+        "COMPUTE_ARM_1": 2,
+        "COMPUTE_ARM_2": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.7916666666666666,
+        "COMPUTE_ARM_0": 0.08333333333333333,
+        "COMPUTE_ARM_1": 0.08333333333333333,
+        "COMPUTE_ARM_2": 0.041666666666666664
+      },
+      "stop_frequency": 0.7916666666666666,
+      "compute_any_frequency": 0.20833333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.3999999999999999,
+        "COMPUTE_ARM_1": 0.3999999999999999,
+        "COMPUTE_ARM_2": 0.19999999999999996
+      },
+      "dominant_action_frequency": 0.7916666666666666,
+      "mean_selected_reduction_per_cost": 1.1405285419573805
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.01,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 1,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 20,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 1,
+        "COMPUTE_ARM_2": 2
+      },
+      "action_frequencies": {
+        "STOP": 0.8333333333333334,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.041666666666666664,
+        "COMPUTE_ARM_2": 0.08333333333333333
+      },
+      "stop_frequency": 0.8333333333333334,
+      "compute_any_frequency": 0.16666666666666663,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.25000000000000006,
+        "COMPUTE_ARM_1": 0.25000000000000006,
+        "COMPUTE_ARM_2": 0.5000000000000001
+      },
+      "dominant_action_frequency": 0.8333333333333334,
+      "mean_selected_reduction_per_cost": 1.1700099951302803
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 2,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 128,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 22,
+        "COMPUTE_ARM_0": 1,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 1
+      },
+      "action_frequencies": {
+        "STOP": 0.9166666666666666,
+        "COMPUTE_ARM_0": 0.041666666666666664,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.041666666666666664
+      },
+      "stop_frequency": 0.9166666666666666,
+      "compute_any_frequency": 0.08333333333333337,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": 0.4999999999999998,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.4999999999999998
+      },
+      "dominant_action_frequency": 0.9166666666666666,
+      "mean_selected_reduction_per_cost": 1.1742301529591994
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 512,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    },
+    {
+      "state": "three_arm_mixed",
+      "alpha": [
+        7,
+        4,
+        3
+      ],
+      "beta": [
+        3,
+        6,
+        7
+      ],
+      "cost": 0.02,
+      "remaining_horizon": 5,
+      "mc_samples": 2048,
+      "replicates": 24,
+      "action_counts": {
+        "STOP": 24,
+        "COMPUTE_ARM_0": 0,
+        "COMPUTE_ARM_1": 0,
+        "COMPUTE_ARM_2": 0
+      },
+      "action_frequencies": {
+        "STOP": 1.0,
+        "COMPUTE_ARM_0": 0.0,
+        "COMPUTE_ARM_1": 0.0,
+        "COMPUTE_ARM_2": 0.0
+      },
+      "stop_frequency": 1.0,
+      "compute_any_frequency": 0.0,
+      "conditional_compute_arm_frequencies": {
+        "COMPUTE_ARM_0": null,
+        "COMPUTE_ARM_1": null,
+        "COMPUTE_ARM_2": null
+      },
+      "dominant_action_frequency": 1.0,
+      "mean_selected_reduction_per_cost": null
+    }
+  ],
+  "structural_findings": [
+    "For every positive remaining horizon, the adapter uses the same one-step action rule; horizon magnitude does not enter action values.",
+    "At zero remaining horizon the adapter always returns STOP.",
+    "Monte Carlo seed variation can change selected arm or STOP near the ratio threshold.",
+    "Action-frequency stability is not a guarantee of policy-value stability or general AETHER correctness."
+  ],
+  "limitations": [
+    "Finite posterior-state grid; not a population-wide stability guarantee.",
+    "Independent Monte Carlo seeds estimate algorithmic decision variability, not evaluation-world uncertainty.",
+    "No confirmatory seeds, benchmark superiority claims, or external-validity claims."
+  ]
+}

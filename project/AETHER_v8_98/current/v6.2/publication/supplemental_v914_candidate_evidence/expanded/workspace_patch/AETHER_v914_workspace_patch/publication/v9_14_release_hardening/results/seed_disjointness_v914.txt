@@ -1,0 +1,7 @@
+Seed family F914 = 914000001..914004096 (4096 values).
+Method: grep -rIhoE '\b[0-9]{9,10}\b' over *.json, *.py, *.md, *.txt, *.csv, *.tsv, *.yaml in the AETHER_v8_98 workspace;
+45,722 distinct 9-10 digit whole numbers collected; membership tested for every value in the family.
+Result: 0 collisions.
+Note: a first, sloppier substring scan (pattern 9140[0-9]{5} without word boundaries) printed false alarms that were
+fragments of longer numbers; it was replaced by the whole-number scan above before any run.
+Limitation: numbers outside 9-10 digits, binary files and non-listed file types were not scanned.

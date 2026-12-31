@@ -1,0 +1,238 @@
+{
+  "schema": "aether.rng-source-review.v729",
+  "status": "source_review_complete_runtime_unverified",
+  "source_inventory_schema": "aether.launcher-seed-audit.v728",
+  "review_scope": "All 15 RNG-bearing Python experiment scripts identified by the v7.28 static inventory.",
+  "counts": {
+    "development_outcome_evaluation": 1,
+    "development_search_replay": 2,
+    "posthoc_model_and_resampling_analysis": 1,
+    "posthoc_oracle_reanalysis": 1,
+    "posthoc_precision_planning": 1,
+    "posthoc_resampling_analysis": 7,
+    "synthetic_calibration": 2
+  },
+  "experiment_sources_reviewed": 15,
+  "entries": [
+    {
+      "path": "experiments/g2_plugin_estimator_calibration.py",
+      "sha256": "f17f1c37f8dca9d042ec2890742ae6e0b8674f5184fd369d95e140b28d55eac9",
+      "classification": "synthetic_calibration",
+      "source_review": "Runs seeded Monte Carlo calibration cases on exact finite latent-world models; writes calibration results. Development calibration, not a registered comparator launcher.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+      "sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb",
+      "classification": "synthetic_calibration",
+      "source_review": "Runs seeded Monte Carlo coverage/width calibration over configured sample sizes; writes development calibration output.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+      "sha256": "4266bd0a96c3e55a2ab144bb25003458351fe374d31eb11a2f8abb82e4958fe5",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads v6.44 records and performs paired cluster bootstrap/multiplicity sensitivity; no environment or UCT search construction in this source.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_coverage_robust_association_audit_v639.py",
+      "sha256": "e170cf53d0810e8efc122c91bc9183b5c2f8a57d9d864e15fb214bd0aa5e428d",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads v6.38 policy-map audit data and computes bootstrap association intervals; no new environment/search execution.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_disagreement_predictive_value_v648.py",
+      "sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "classification": "posthoc_model_and_resampling_analysis",
+      "source_review": "Loads existing checkpoint-derived data and fits grouped predictive models with seeded resampling; no new UCT search.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "choice",
+        "default_rng",
+        "permutation"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads and hash-verifies completed v6.44 checkpoints, then computes run metrics and bootstrap uncertainty; it does not launch UCT.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_hierarchical_bootstrap_v636.py",
+      "sha256": "d547ab4878accc83c48aeb50336ecc5cd25af02309202c66ac4da892a93b3ce1",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads existing v6.35 nested UCT records and performs hierarchical bootstrap; no fresh environment/search run.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_metric_inference_review_v646.py",
+      "sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads and verifies checkpoint/source data and performs estimand/inference sensitivity with bootstrap; no new UCT search.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_nested_precision_inference_v637.py",
+      "sha256": "46b3155cd4810168d4d0e7d487eea8f6d3328ccbb828c8daada1a5aabe207828",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads existing v6.37 world-replicate records and computes world-cluster bootstrap intervals; no new environment/search run.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_oracle_action_quality_audit_v647.py",
+      "sha256": "65661b7c5c72fe8fedc9ef4da2ff080c9fdabcbd9a15801a520b47149570c42a",
+      "classification": "posthoc_oracle_reanalysis",
+      "source_review": "Loads and verifies v6.44 candidate/policy checkpoints, reconstructs latent environments for exact oracle labels, and reanalyses saved policies; does not rerun UCT search.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": false,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_policy_observability_audit_v638.py",
+      "sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "classification": "development_search_replay",
+      "source_review": "Constructs environments and runs UCTLeafRolloutSampler over a deterministic replay of the v6.37 seed design; this is actual algorithm execution, explicitly described as development replay, not independent replication or confirmatory.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_policy_visitation_instrumentation_v640.py",
+      "sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "classification": "development_search_replay",
+      "source_review": "Constructs environments and runs UCTLeafRolloutSampler to capture visitation/policy instrumentation under the same deterministic v6.37 seed design; development replay, not independent replication or confirmatory.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_precision_plan_v643.py",
+      "sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "classification": "posthoc_precision_planning",
+      "source_review": "Loads verified v6.41 run-level records and bootstraps projected precision/sample size; planning analysis, not an experiment launch.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "classification": "development_outcome_evaluation",
+      "source_review": "Loads verified saved UCT policy maps, reconstructs latent environments, and generates separate seeded Monte Carlo evaluation draws to estimate realized returns; it executes evaluation rollouts but does not rerun UCT search.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "choice",
+        "default_rng",
+        "integers",
+        "permutation"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "path": "experiments/uct_within_world_runlevel_audit_v641.py",
+      "sha256": "79ed2d2a6486aebe56f5b07dd2cc46a4c85ab8669f364917b84df533e316ea63",
+      "classification": "posthoc_resampling_analysis",
+      "source_review": "Loads existing v6.40 run-level records and computes within-world association/bootstrap analyses; no new UCT search.",
+      "has_main_guard": true,
+      "rng_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "direct_registered_family_pipeline_calls": [],
+      "source_declares_confirmatory": true,
+      "runtime_execution_reviewed": false
+    }
+  ],
+  "limitations": [
+    "Classification is based on source inspection and declared dataflow; scripts were not executed.",
+    "This inventory does not establish actual runtime reachability, seed consumption, preregistration, or confirmatory authorization.",
+    "The two UCT replay scripts and v6.49 realized-return evaluation perform new development computation and must not be described as post-hoc-only analysis.",
+    "Static discovery can miss notebooks, shell launchers, dynamic imports, generated code, and external orchestration."
+  ],
+  "confirmatory_authorization": false
+}

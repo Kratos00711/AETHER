@@ -1,0 +1,180 @@
+{
+  "schema": "aether.bmps-canonical-resource-dev-schedule.v953",
+  "classification": "development_only_resource_measurement_no_rewards",
+  "confirmatory_authorization": false,
+  "protocol_sha256": "4cb7d025d06d8d5c4fb9527c42d0957cdd2ab88c949ba80c90ce1aed8d6fb39c",
+  "inventory_sha256": "c8dd4812d13c26fdb46ed45d2483f6fd3808acc661c9092790b1e51b553aa3f4",
+  "seed_policy": "fixed deterministic development roots; no seed generation",
+  "exact_literal_or_known_root_overlap_count": 0,
+  "arms": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "costs": [
+    0.0001,
+    0.00031622776601683794,
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.03162277660168379,
+    0.1
+  ],
+  "config": {
+    "horizon": 25,
+    "bo_iterations": 10,
+    "train_episodes": 1000,
+    "selection_top_k": 5,
+    "selection_episodes": 5000,
+    "selection_budget_mode": "per_candidate",
+    "test_episodes": 2000,
+    "mc_samples": 3000,
+    "initial_random": 3,
+    "ei_candidate_pool": 512
+  },
+  "cells": [
+    {
+      "arms": 2,
+      "cost": 0.0001,
+      "development_seed_root": 1970000000
+    },
+    {
+      "arms": 2,
+      "cost": 0.00031622776601683794,
+      "development_seed_root": 1970000001
+    },
+    {
+      "arms": 2,
+      "cost": 0.001,
+      "development_seed_root": 1970000002
+    },
+    {
+      "arms": 2,
+      "cost": 0.0031622776601683794,
+      "development_seed_root": 1970000003
+    },
+    {
+      "arms": 2,
+      "cost": 0.01,
+      "development_seed_root": 1970000004
+    },
+    {
+      "arms": 2,
+      "cost": 0.03162277660168379,
+      "development_seed_root": 1970000005
+    },
+    {
+      "arms": 2,
+      "cost": 0.1,
+      "development_seed_root": 1970000006
+    },
+    {
+      "arms": 3,
+      "cost": 0.0001,
+      "development_seed_root": 1970000007
+    },
+    {
+      "arms": 3,
+      "cost": 0.00031622776601683794,
+      "development_seed_root": 1970000008
+    },
+    {
+      "arms": 3,
+      "cost": 0.001,
+      "development_seed_root": 1970000009
+    },
+    {
+      "arms": 3,
+      "cost": 0.0031622776601683794,
+      "development_seed_root": 1970000010
+    },
+    {
+      "arms": 3,
+      "cost": 0.01,
+      "development_seed_root": 1970000011
+    },
+    {
+      "arms": 3,
+      "cost": 0.03162277660168379,
+      "development_seed_root": 1970000012
+    },
+    {
+      "arms": 3,
+      "cost": 0.1,
+      "development_seed_root": 1970000013
+    },
+    {
+      "arms": 4,
+      "cost": 0.0001,
+      "development_seed_root": 1970000014
+    },
+    {
+      "arms": 4,
+      "cost": 0.00031622776601683794,
+      "development_seed_root": 1970000015
+    },
+    {
+      "arms": 4,
+      "cost": 0.001,
+      "development_seed_root": 1970000016
+    },
+    {
+      "arms": 4,
+      "cost": 0.0031622776601683794,
+      "development_seed_root": 1970000017
+    },
+    {
+      "arms": 4,
+      "cost": 0.01,
+      "development_seed_root": 1970000018
+    },
+    {
+      "arms": 4,
+      "cost": 0.03162277660168379,
+      "development_seed_root": 1970000019
+    },
+    {
+      "arms": 4,
+      "cost": 0.1,
+      "development_seed_root": 1970000020
+    },
+    {
+      "arms": 5,
+      "cost": 0.0001,
+      "development_seed_root": 1970000021
+    },
+    {
+      "arms": 5,
+      "cost": 0.00031622776601683794,
+      "development_seed_root": 1970000022
+    },
+    {
+      "arms": 5,
+      "cost": 0.001,
+      "development_seed_root": 1970000023
+    },
+    {
+      "arms": 5,
+      "cost": 0.0031622776601683794,
+      "development_seed_root": 1970000024
+    },
+    {
+      "arms": 5,
+      "cost": 0.01,
+      "development_seed_root": 1970000025
+    },
+    {
+      "arms": 5,
+      "cost": 0.03162277660168379,
+      "development_seed_root": 1970000026
+    },
+    {
+      "arms": 5,
+      "cost": 0.1,
+      "development_seed_root": 1970000027
+    }
+  ],
+  "planned_cell_count": 28,
+  "completed_cells": 0
+}

@@ -1,0 +1,18 @@
+{
+  "command": "CUA_DD_PYTHON_TOOL_WARM_SPREADSHEET_RUNTIME=false python -m pytest -q",
+  "working_directory": "current/v6.2",
+  "python": "3.13.5",
+  "pytest": "9.0.2",
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "collected_tests": 1479,
+  "passed": 1479,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 1,
+  "duration_seconds": 161.48,
+  "duration_human": "2m 41s",
+  "status": "PASS",
+  "environment_note": "CUA_DD_PYTHON_TOOL_WARM_SPREADSHEET_RUNTIME=false prevents the host spreadsheet-runtime startup hook from hanging Python child processes spawned by subprocess-budget tests. No pytest timeout was set.",
+  "warning": "One sklearn GaussianProcessRegressor ConvergenceWarning in tests/test_bmps_protocol_v616.py::test_protocol_uses_disjoint_train_selection_test_partitions; all tests passed."
+}

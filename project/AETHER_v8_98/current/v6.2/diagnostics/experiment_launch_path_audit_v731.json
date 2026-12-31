@@ -1,0 +1,4386 @@
+{
+  "schema": "aether.experiment-launch-path-audit.v731",
+  "status": "bounded_static_import_graph_review_runtime_unverified",
+  "experiment_scripts": 38,
+  "registered_families": [
+    "bandit",
+    "voc",
+    "bmps",
+    "bamcp",
+    "uct",
+    "exact_dp",
+    "dqn"
+  ],
+  "family_path_counts": {
+    "bandit": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    },
+    "voc": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    },
+    "bmps": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    },
+    "bamcp": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    },
+    "uct": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    },
+    "exact_dp": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    },
+    "dqn": {
+      "entrypoint_symbol_referenced": 0,
+      "adapter_module_import_reachable_no_entrypoint_call": 0,
+      "not_found_in_resolved_import_graph": 38
+    }
+  },
+  "entries": [
+    {
+      "experiment": "experiments/bandit_tree_environment_v6_24.py",
+      "sha256": "4fb8c2d0f5a9c4f251d014b74a722684f3e5fe58fd26abac946b028d0fd684c0",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 15
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 12
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 13
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "experiments/bandit_tree_environment_v6_24.py",
+          "module": "experiment:experiments/bandit_tree_environment_v6_24.py",
+          "sha256": "4fb8c2d0f5a9c4f251d014b74a722684f3e5fe58fd26abac946b028d0fd684c0"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/bandit_tree_environment_v6_24.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/budget_matched_policy_uct_v631.py",
+      "sha256": "0e676f4700b8892b0c3522ae16d40bd57a355bfe9f7f50aecc281d9ecfa3ff0f",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "train_budgeted_frozen_policy",
+          "local_name": "train_budgeted_frozen_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "symbol": "evaluate_frozen_policy",
+          "local_name": "evaluate_frozen_policy"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 23
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 21
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 65
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 87
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 90
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 91
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "train_budgeted_frozen_policy",
+          "call_expression": "train_budgeted_frozen_policy",
+          "line": 73
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 75
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 76
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/frozen_policy.py",
+          "module": "aether_v6.frozen_policy",
+          "sha256": "f5ff5a203794f7ff65bc4de84eb4d727a88b932bcff93c5d7660b84312e59eaf"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/budget_matched_policy_uct_v631.py",
+          "module": "experiment:experiments/budget_matched_policy_uct_v631.py",
+          "sha256": "0e676f4700b8892b0c3522ae16d40bd57a355bfe9f7f50aecc281d9ecfa3ff0f"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/budget_matched_policy_uct_v631.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/budget_matched_policy_uct_v631.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/budget_matched_policy_uct_v631.py",
+          "to": "aether_v6.frozen_policy",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/budget_matched_policy_uct_v631.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/frozen_policy_transfer_v629.py",
+      "sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "symbol": "train_majority_frozen_policy",
+          "local_name": "train_majority_frozen_policy"
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "symbol": "evaluate_frozen_policy",
+          "local_name": "evaluate_frozen_policy"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.rollout_decomposition",
+          "symbol": "decompose_leaf_rollout",
+          "local_name": "decompose_leaf_rollout"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 16
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 14
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "train_majority_frozen_policy",
+          "call_expression": "train_majority_frozen_policy",
+          "line": 30
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 29
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 35
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 45
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 46
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 47
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 48
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/frozen_policy.py",
+          "module": "aether_v6.frozen_policy",
+          "sha256": "f5ff5a203794f7ff65bc4de84eb4d727a88b932bcff93c5d7660b84312e59eaf"
+        },
+        {
+          "path": "src/aether_v6/rollout_decomposition.py",
+          "module": "aether_v6.rollout_decomposition",
+          "sha256": "3574b95502ce2d3302fd56579f1e36ebba92e598dbfd861036e15cc717f47b70"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/frozen_policy_transfer_v629.py",
+          "module": "experiment:experiments/frozen_policy_transfer_v629.py",
+          "sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/frozen_policy_transfer_v629.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/frozen_policy_transfer_v629.py",
+          "to": "aether_v6.frozen_policy",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/frozen_policy_transfer_v629.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/frozen_policy_transfer_v629.py",
+          "to": "aether_v6.rollout_decomposition",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [
+        {
+          "module": "experiment:experiments/frozen_policy_transfer_v629.py",
+          "call": "__import__"
+        }
+      ],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/g2_plugin_estimator_calibration.py",
+      "sha256": "f17f1c37f8dca9d042ec2890742ae6e0b8674f5184fd369d95e140b28d55eac9",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/g2_plugin_estimator_calibration.py",
+          "module": "experiment:experiments/g2_plugin_estimator_calibration.py",
+          "sha256": "f17f1c37f8dca9d042ec2890742ae6e0b8674f5184fd369d95e140b28d55eac9"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+      "sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.g2_intervals",
+          "symbol": "regret_component_intervals",
+          "local_name": "regret_component_intervals"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.g2_intervals",
+          "imported_symbol": "regret_component_intervals",
+          "call_expression": "regret_component_intervals",
+          "line": 31
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/g2_intervals.py",
+          "module": "aether_v6.g2_intervals",
+          "sha256": "7e0a22b897a390e274dae3aeacc05d4ba19ff3f630552ecf7337c5d14a93bbae"
+        },
+        {
+          "path": "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+          "module": "experiment:experiments/g2_tie_robust_interval_calibration_v6_4.py",
+          "sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/g2_tie_robust_interval_calibration_v6_4.py",
+          "to": "aether_v6.g2_intervals",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/gaussian_kg_policy_development_v761.py",
+      "sha256": "e7b5801bda79fb91ec47c577bcca3287bc359a2105a4f9a0e40b2ad105b0aec5",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.gaussian_kg_policy_v760",
+          "symbol": "run_gaussian_kg_episode",
+          "local_name": "run_gaussian_kg_episode"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.gaussian_kg_policy_v760",
+          "imported_symbol": "run_gaussian_kg_episode",
+          "call_expression": "run_gaussian_kg_episode",
+          "line": 32
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/gaussian_kg_policy_v760.py",
+          "module": "aether_v6.gaussian_kg_policy_v760",
+          "sha256": "c6adf7679e1e5572f3a4c5d614f69c0999492de3e18eddda4cd020092abe191b"
+        },
+        {
+          "path": "experiments/gaussian_kg_policy_development_v761.py",
+          "module": "experiment:experiments/gaussian_kg_policy_development_v761.py",
+          "sha256": "e7b5801bda79fb91ec47c577bcca3287bc359a2105a4f9a0e40b2ad105b0aec5"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/gaussian_kg_policy_development_v761.py",
+          "to": "aether_v6.gaussian_kg_policy_v760",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/ids_extreme_scaling_v69.py",
+      "sha256": "c40acbd618516b666b22e7f84950bddc023090369104bb1f52cd806ce02d2e21",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_baselines",
+          "symbol": "ids_statistics",
+          "local_name": "ids_statistics"
+        },
+        {
+          "module": "aether_v6.ids_quadrature",
+          "symbol": "beta_bernoulli_ids_reference",
+          "local_name": "beta_bernoulli_ids_reference"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.ids_quadrature",
+          "imported_symbol": "beta_bernoulli_ids_reference",
+          "call_expression": "beta_bernoulli_ids_reference",
+          "line": 38
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "ids_statistics",
+          "call_expression": "ids_statistics",
+          "line": 43
+        },
+        {
+          "module": "aether_v6.ids_quadrature",
+          "imported_symbol": "beta_bernoulli_ids_reference",
+          "call_expression": "beta_bernoulli_ids_reference",
+          "line": 61
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_baselines.py",
+          "module": "aether_v6.bandit_baselines",
+          "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+        },
+        {
+          "path": "src/aether_v6/ids_quadrature.py",
+          "module": "aether_v6.ids_quadrature",
+          "sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b"
+        },
+        {
+          "path": "experiments/ids_extreme_scaling_v69.py",
+          "module": "experiment:experiments/ids_extreme_scaling_v69.py",
+          "sha256": "c40acbd618516b666b22e7f84950bddc023090369104bb1f52cd806ce02d2e21"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/ids_extreme_scaling_v69.py",
+          "to": "aether_v6.bandit_baselines",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/ids_extreme_scaling_v69.py",
+          "to": "aether_v6.ids_quadrature",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/ids_high_precision_crosscheck_v611.py",
+      "sha256": "c191a6005cadf16408219cd7ecf5fe3481184e430991a754fcdb3bc51c93a551",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.ids_quadrature",
+          "symbol": "beta_bernoulli_ids_reference",
+          "local_name": "beta_bernoulli_ids_reference"
+        },
+        {
+          "module": "aether_v6.ids_high_precision_reference",
+          "symbol": "beta_bernoulli_ids_high_precision",
+          "local_name": "beta_bernoulli_ids_high_precision"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.ids_high_precision_reference",
+          "imported_symbol": "beta_bernoulli_ids_high_precision",
+          "call_expression": "beta_bernoulli_ids_high_precision",
+          "line": 16
+        },
+        {
+          "module": "aether_v6.ids_quadrature",
+          "imported_symbol": "beta_bernoulli_ids_reference",
+          "call_expression": "beta_bernoulli_ids_reference",
+          "line": 17
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/ids_high_precision_reference.py",
+          "module": "aether_v6.ids_high_precision_reference",
+          "sha256": "47ee0f4bf4c98ef551193e42ec69b5a6dc676009955228a32b9527b0c99e63eb"
+        },
+        {
+          "path": "src/aether_v6/ids_quadrature.py",
+          "module": "aether_v6.ids_quadrature",
+          "sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b"
+        },
+        {
+          "path": "experiments/ids_high_precision_crosscheck_v611.py",
+          "module": "experiment:experiments/ids_high_precision_crosscheck_v611.py",
+          "sha256": "c191a6005cadf16408219cd7ecf5fe3481184e430991a754fcdb3bc51c93a551"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/ids_high_precision_crosscheck_v611.py",
+          "to": "aether_v6.ids_quadrature",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/ids_high_precision_crosscheck_v611.py",
+          "to": "aether_v6.ids_high_precision_reference",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/ids_quadrature_validation_v68.py",
+      "sha256": "4084b38a63d53a9b4face42c1e51ff73817e45c3032c68f452cb057fd118c4b9",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_baselines",
+          "symbol": "ids_statistics",
+          "local_name": "ids_statistics"
+        },
+        {
+          "module": "aether_v6.ids_quadrature",
+          "symbol": "beta_bernoulli_ids_reference",
+          "local_name": "beta_bernoulli_ids_reference"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.ids_quadrature",
+          "imported_symbol": "beta_bernoulli_ids_reference",
+          "call_expression": "beta_bernoulli_ids_reference",
+          "line": 26
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "ids_statistics",
+          "call_expression": "ids_statistics",
+          "line": 27
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_baselines.py",
+          "module": "aether_v6.bandit_baselines",
+          "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+        },
+        {
+          "path": "src/aether_v6/ids_quadrature.py",
+          "module": "aether_v6.ids_quadrature",
+          "sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b"
+        },
+        {
+          "path": "experiments/ids_quadrature_validation_v68.py",
+          "module": "experiment:experiments/ids_quadrature_validation_v68.py",
+          "sha256": "4084b38a63d53a9b4face42c1e51ff73817e45c3032c68f452cb057fd118c4b9"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/ids_quadrature_validation_v68.py",
+          "to": "aether_v6.bandit_baselines",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/ids_quadrature_validation_v68.py",
+          "to": "aether_v6.ids_quadrature",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/ids_vids_mc_convergence.py",
+      "sha256": "ca376ae01fbef8b6f00b1397225e8f3133397afd43b480d2d1ddb25d37962d6b",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_baselines",
+          "symbol": "ids_statistics",
+          "local_name": "ids_statistics"
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "symbol": "_best_two_point_mix",
+          "local_name": "_best_two_point_mix"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "ids_statistics",
+          "call_expression": "ids_statistics",
+          "line": 24
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "_best_two_point_mix",
+          "call_expression": "_best_two_point_mix",
+          "line": 25
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "_best_two_point_mix",
+          "call_expression": "_best_two_point_mix",
+          "line": 25
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "ids_statistics",
+          "call_expression": "ids_statistics",
+          "line": 32
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "_best_two_point_mix",
+          "call_expression": "_best_two_point_mix",
+          "line": 37
+        },
+        {
+          "module": "aether_v6.bandit_baselines",
+          "imported_symbol": "_best_two_point_mix",
+          "call_expression": "_best_two_point_mix",
+          "line": 37
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_baselines.py",
+          "module": "aether_v6.bandit_baselines",
+          "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+        },
+        {
+          "path": "experiments/ids_vids_mc_convergence.py",
+          "module": "experiment:experiments/ids_vids_mc_convergence.py",
+          "sha256": "ca376ae01fbef8b6f00b1397225e8f3133397afd43b480d2d1ddb25d37962d6b"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/ids_vids_mc_convergence.py",
+          "to": "aether_v6.bandit_baselines",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/run_bamcp_double_loop_development_v767.py",
+      "sha256": "4bb51005674c0552bf21ea5caf3c283ce7f851b8c10b5e82470e131d7cf45678",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "symbol": "DoubleLoopBAMCPPlanner",
+          "local_name": "DoubleLoopBAMCPPlanner"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "DISCOUNT",
+          "local_name": "DISCOUNT"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "ENVIRONMENT_STEPS",
+          "local_name": "ENVIRONMENT_STEPS"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "START_STATE",
+          "local_name": "START_STATE"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "true_step",
+          "local_name": "true_step"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "imported_symbol": "DoubleLoopBAMCPPlanner",
+          "call_expression": "DoubleLoopBAMCPPlanner",
+          "line": 21
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "true_step",
+          "call_expression": "true_step",
+          "line": 40
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bamcp_double_loop_planner_v766.py",
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "sha256": "8e7835edeb92afa6bdb11689a4f6c3e7a452fa5e767110fb59a8f33a2b384548"
+        },
+        {
+          "path": "src/aether_v6/bamcp_double_loop_v764.py",
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "sha256": "46363844dc15eeb8c8783dd0ffe9d5d6637760670c382976c1cd8eb8b1af464d"
+        },
+        {
+          "path": "experiments/run_bamcp_double_loop_development_v767.py",
+          "module": "experiment:experiments/run_bamcp_double_loop_development_v767.py",
+          "sha256": "4bb51005674c0552bf21ea5caf3c283ce7f851b8c10b5e82470e131d7cf45678"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/run_bamcp_double_loop_development_v767.py",
+          "to": "aether_v6.bamcp_double_loop_planner_v766",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/run_bamcp_double_loop_development_v767.py",
+          "to": "aether_v6.bamcp_double_loop_v764",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+      "sha256": "45ca29d4e3e44c57940e410dacf7fc50eb091a2bf8faaa95f8bde5565298cd1b",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "DoubleLoopSpec",
+          "local_name": "DoubleLoopSpec"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "true_step",
+          "local_name": "true_step"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "symbol": "DoubleLoopBAMCPPlanner",
+          "local_name": "DoubleLoopBAMCPPlanner"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_paper_protocol_v769",
+          "symbol": "DoubleLoopReproductionConfig",
+          "local_name": "DoubleLoopReproductionConfig"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bamcp_double_loop_paper_protocol_v769",
+          "imported_symbol": "DoubleLoopReproductionConfig",
+          "call_expression": "DoubleLoopReproductionConfig",
+          "line": 21
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "imported_symbol": "DoubleLoopBAMCPPlanner",
+          "call_expression": "DoubleLoopBAMCPPlanner",
+          "line": 23
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "true_step",
+          "call_expression": "true_step",
+          "line": 31
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bamcp_double_loop_paper_protocol_v769.py",
+          "module": "aether_v6.bamcp_double_loop_paper_protocol_v769",
+          "sha256": "d8777f634073450be24be02ca5afad140fb855ce161b06f4a25f0fc3e7cadfc0"
+        },
+        {
+          "path": "src/aether_v6/bamcp_double_loop_planner_v766.py",
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "sha256": "8e7835edeb92afa6bdb11689a4f6c3e7a452fa5e767110fb59a8f33a2b384548"
+        },
+        {
+          "path": "src/aether_v6/bamcp_double_loop_v764.py",
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "sha256": "46363844dc15eeb8c8783dd0ffe9d5d6637760670c382976c1cd8eb8b1af464d"
+        },
+        {
+          "path": "experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+          "module": "experiment:experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+          "sha256": "45ca29d4e3e44c57940e410dacf7fc50eb091a2bf8faaa95f8bde5565298cd1b"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+          "to": "aether_v6.bamcp_double_loop_v764",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+          "to": "aether_v6.bamcp_double_loop_planner_v766",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+          "to": "aether_v6.bamcp_double_loop_paper_protocol_v769",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/run_bayes_rl_baseline_smoke_v778.py",
+      "sha256": "7e9698e2fd47adaf83540832b370c8926a305def07e6369320cd176f3ce4ffb1",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bayes_rl_double_loop_adapter_v775",
+          "symbol": "make_double_loop_posterior",
+          "local_name": "make_double_loop_posterior"
+        },
+        {
+          "module": "aether_v6.bayes_rl_double_loop_adapter_v775",
+          "symbol": "true_double_loop_step",
+          "local_name": "true_double_loop_step"
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "symbol": "BEBReferenceAgent",
+          "local_name": "BEBReferenceAgent"
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "symbol": "BEBConfig",
+          "local_name": "BEBConfig"
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "symbol": "SBOSSReferenceAgent",
+          "local_name": "SBOSSReferenceAgent"
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "symbol": "SBOSSConfig",
+          "local_name": "SBOSSConfig"
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "symbol": "BFS3FSSSReferenceAgent",
+          "local_name": "BFS3FSSSReferenceAgent"
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "symbol": "BFS3Config",
+          "local_name": "BFS3Config"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "symbol": "DoubleLoopBAMCPPlanner",
+          "local_name": "DoubleLoopBAMCPPlanner"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bayes_rl_double_loop_adapter_v775",
+          "imported_symbol": "make_double_loop_posterior",
+          "call_expression": "make_double_loop_posterior",
+          "line": 13
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "imported_symbol": "DoubleLoopBAMCPPlanner",
+          "call_expression": "DoubleLoopBAMCPPlanner",
+          "line": 14
+        },
+        {
+          "module": "aether_v6.bayes_rl_double_loop_adapter_v775",
+          "imported_symbol": "true_double_loop_step",
+          "call_expression": "true_double_loop_step",
+          "line": 26
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "imported_symbol": "BEBReferenceAgent",
+          "call_expression": "BEBReferenceAgent",
+          "line": 15
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "imported_symbol": "BEBConfig",
+          "call_expression": "BEBConfig",
+          "line": 15
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "imported_symbol": "SBOSSReferenceAgent",
+          "call_expression": "SBOSSReferenceAgent",
+          "line": 16
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "imported_symbol": "SBOSSConfig",
+          "call_expression": "SBOSSConfig",
+          "line": 16
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "imported_symbol": "BFS3FSSSReferenceAgent",
+          "call_expression": "BFS3FSSSReferenceAgent",
+          "line": 17
+        },
+        {
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "imported_symbol": "BFS3Config",
+          "call_expression": "BFS3Config",
+          "line": 17
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bamcp_double_loop_planner_v766.py",
+          "module": "aether_v6.bamcp_double_loop_planner_v766",
+          "sha256": "8e7835edeb92afa6bdb11689a4f6c3e7a452fa5e767110fb59a8f33a2b384548"
+        },
+        {
+          "path": "src/aether_v6/bayes_rl_double_loop_adapter_v775.py",
+          "module": "aether_v6.bayes_rl_double_loop_adapter_v775",
+          "sha256": "588af768348aa0829daf24e0f9c87a21b333cde8b451e1a8200f0dc3fa3bba12"
+        },
+        {
+          "path": "src/aether_v6/bayes_rl_reference_baselines_v774.py",
+          "module": "aether_v6.bayes_rl_reference_baselines_v774",
+          "sha256": "ec692fdd3d7ee06ead60de714fd0046ec2b769fd55e6992d865eb27b5d42bc95"
+        },
+        {
+          "path": "experiments/run_bayes_rl_baseline_smoke_v778.py",
+          "module": "experiment:experiments/run_bayes_rl_baseline_smoke_v778.py",
+          "sha256": "7e9698e2fd47adaf83540832b370c8926a305def07e6369320cd176f3ce4ffb1"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/run_bayes_rl_baseline_smoke_v778.py",
+          "to": "aether_v6.bayes_rl_double_loop_adapter_v775",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/run_bayes_rl_baseline_smoke_v778.py",
+          "to": "aether_v6.bayes_rl_reference_baselines_v774",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/run_bayes_rl_baseline_smoke_v778.py",
+          "to": "aether_v6.bamcp_double_loop_planner_v766",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/same_world_frozen_policy_v630.py",
+      "sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "symbol": "train_frozen_policy_from_arm_observations",
+          "local_name": "train_frozen_policy_from_arm_observations"
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "symbol": "evaluate_frozen_policy",
+          "local_name": "evaluate_frozen_policy"
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "symbol": "exact_optimal_actions",
+          "local_name": "exact_optimal_actions"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 16
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 14
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 29
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "exact_optimal_actions",
+          "call_expression": "exact_optimal_actions",
+          "line": 31
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "train_frozen_policy_from_arm_observations",
+          "call_expression": "train_frozen_policy_from_arm_observations",
+          "line": 34
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 40
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 41
+        },
+        {
+          "module": "aether_v6.frozen_policy",
+          "imported_symbol": "evaluate_frozen_policy",
+          "call_expression": "evaluate_frozen_policy",
+          "line": 42
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 43
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/frozen_policy.py",
+          "module": "aether_v6.frozen_policy",
+          "sha256": "f5ff5a203794f7ff65bc4de84eb4d727a88b932bcff93c5d7660b84312e59eaf"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/same_world_frozen_policy_v630.py",
+          "module": "experiment:experiments/same_world_frozen_policy_v630.py",
+          "sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/same_world_frozen_policy_v630.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/same_world_frozen_policy_v630.py",
+          "to": "aether_v6.frozen_policy",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/same_world_frozen_policy_v630.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_checkpointed_replication_v644.py",
+      "sha256": "3db1923b1ef7e562216aeca342c6459796559ba3165db13ec570573ac3642573",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 189
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 38
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 42
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 200
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 204
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 205
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_checkpointed_replication_v644.py",
+          "module": "experiment:experiments/uct_checkpointed_replication_v644.py",
+          "sha256": "3db1923b1ef7e562216aeca342c6459796559ba3165db13ec570573ac3642573"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_checkpointed_replication_v644.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_checkpointed_replication_v644.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_checkpointed_replication_v644.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_checkpointed_replication_v644.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+      "sha256": "4266bd0a96c3e55a2ab144bb25003458351fe374d31eb11a2f8abb82e4958fe5",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+          "module": "experiment:experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+          "sha256": "4266bd0a96c3e55a2ab144bb25003458351fe374d31eb11a2f8abb82e4958fe5"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_coverage_robust_association_audit_v639.py",
+      "sha256": "e170cf53d0810e8efc122c91bc9183b5c2f8a57d9d864e15fb214bd0aa5e428d",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_coverage_robust_association_audit_v639.py",
+          "module": "experiment:experiments/uct_coverage_robust_association_audit_v639.py",
+          "sha256": "e170cf53d0810e8efc122c91bc9183b5c2f8a57d9d864e15fb214bd0aa5e428d"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_disagreement_predictive_value_v648.py",
+      "sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_disagreement_predictive_value_v648.py",
+          "module": "experiment:experiments/uct_disagreement_predictive_value_v648.py",
+          "sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [
+        {
+          "module": "experiment:experiments/uct_disagreement_predictive_value_v648.py",
+          "call": "importlib.util.spec_from_file_location"
+        },
+        {
+          "module": "experiment:experiments/uct_disagreement_predictive_value_v648.py",
+          "call": "importlib.util.module_from_spec"
+        }
+      ],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+          "module": "experiment:experiments/uct_effort_adjusted_replication_analysis_v644.py",
+          "sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_frozen_parameter_replication_v634.py",
+      "sha256": "d19e375bf635fd4573be3ae2dc32b78e72d9793d870be023f7cfdac30e552cf1",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 30
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 29
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 41
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 46
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 50
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 52
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_frozen_parameter_replication_v634.py",
+          "module": "experiment:experiments/uct_frozen_parameter_replication_v634.py",
+          "sha256": "d19e375bf635fd4573be3ae2dc32b78e72d9793d870be023f7cfdac30e552cf1"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_frozen_parameter_replication_v634.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_frozen_parameter_replication_v634.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_frozen_parameter_replication_v634.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_frozen_parameter_replication_v634.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_heldout_hyperparameter_audit_v633.py",
+      "sha256": "02c3e2e58cb9a299b1aef2752a49e33802a9285b351b482721f4ece0671635df",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 27
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 43
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 47
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 49
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 25
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 74
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 93
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_heldout_hyperparameter_audit_v633.py",
+          "module": "experiment:experiments/uct_heldout_hyperparameter_audit_v633.py",
+          "sha256": "02c3e2e58cb9a299b1aef2752a49e33802a9285b351b482721f4ece0671635df"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_heldout_hyperparameter_audit_v633.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_heldout_hyperparameter_audit_v633.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_heldout_hyperparameter_audit_v633.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_heldout_hyperparameter_audit_v633.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_hierarchical_bootstrap_v636.py",
+      "sha256": "d547ab4878accc83c48aeb50336ecc5cd25af02309202c66ac4da892a93b3ce1",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_hierarchical_bootstrap_v636.py",
+          "module": "experiment:experiments/uct_hierarchical_bootstrap_v636.py",
+          "sha256": "d547ab4878accc83c48aeb50336ecc5cd25af02309202c66ac4da892a93b3ce1"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_metric_inference_review_v646.py",
+      "sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_metric_inference_review_v646.py",
+          "module": "experiment:experiments/uct_metric_inference_review_v646.py",
+          "sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_nested_precision_audit_v637.py",
+      "sha256": "f2e0e4a6754013c87e6a360f931c5b7632fbd70564cb13cdc6f849d83e5a6158",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 25
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 24
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 35
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 43
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 47
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 48
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_nested_precision_audit_v637.py",
+          "module": "experiment:experiments/uct_nested_precision_audit_v637.py",
+          "sha256": "f2e0e4a6754013c87e6a360f931c5b7632fbd70564cb13cdc6f849d83e5a6158"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_nested_precision_audit_v637.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_nested_precision_audit_v637.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_nested_precision_audit_v637.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_nested_precision_audit_v637.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_nested_precision_inference_v637.py",
+      "sha256": "46b3155cd4810168d4d0e7d487eea8f6d3328ccbb828c8daada1a5aabe207828",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_nested_precision_inference_v637.py",
+          "module": "experiment:experiments/uct_nested_precision_inference_v637.py",
+          "sha256": "46b3155cd4810168d4d0e7d487eea8f6d3328ccbb828c8daada1a5aabe207828"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_oracle_action_quality_audit_v647.py",
+      "sha256": "65661b7c5c72fe8fedc9ef4da2ff080c9fdabcbd9a15801a520b47149570c42a",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 31
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 29
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 124
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "experiments/uct_oracle_action_quality_audit_v647.py",
+          "module": "experiment:experiments/uct_oracle_action_quality_audit_v647.py",
+          "sha256": "65661b7c5c72fe8fedc9ef4da2ff080c9fdabcbd9a15801a520b47149570c42a"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_oracle_action_quality_audit_v647.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_policy_extraction_audit_v632.py",
+      "sha256": "409af90fff963574ec21278417e8b0c5e85250e8ed178840c59812faf6c19cf6",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 16
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 14
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 31
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 38
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 43
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 45
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_policy_extraction_audit_v632.py",
+          "module": "experiment:experiments/uct_policy_extraction_audit_v632.py",
+          "sha256": "409af90fff963574ec21278417e8b0c5e85250e8ed178840c59812faf6c19cf6"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_policy_extraction_audit_v632.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_extraction_audit_v632.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_extraction_audit_v632.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_extraction_audit_v632.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_policy_observability_audit_v638.py",
+      "sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 22
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 21
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 48
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 56
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 58
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 59
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_policy_observability_audit_v638.py",
+          "module": "experiment:experiments/uct_policy_observability_audit_v638.py",
+          "sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_policy_observability_audit_v638.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_observability_audit_v638.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_observability_audit_v638.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_observability_audit_v638.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_policy_visitation_instrumentation_v640.py",
+      "sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 22
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 21
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 48
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 56
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 58
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 59
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_policy_visitation_instrumentation_v640.py",
+          "module": "experiment:experiments/uct_policy_visitation_instrumentation_v640.py",
+          "sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_policy_visitation_instrumentation_v640.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_visitation_instrumentation_v640.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_visitation_instrumentation_v640.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_policy_visitation_instrumentation_v640.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_precision_plan_v643.py",
+      "sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_precision_plan_v643.py",
+          "module": "experiment:experiments/uct_precision_plan_v643.py",
+          "sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_realized_return_external_outcome_v649.py",
+      "sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_policy_evaluation",
+          "symbol": "evaluate_fixed_first_action",
+          "local_name": "evaluate_fixed_first_action"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 252
+        },
+        {
+          "module": "aether_v6.uct_policy_evaluation",
+          "imported_symbol": "evaluate_fixed_first_action",
+          "call_expression": "evaluate_fixed_first_action",
+          "line": 279
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_evaluation.py",
+          "module": "aether_v6.uct_policy_evaluation",
+          "sha256": "4ab4e3432d5e06e2d6acafe14be7f5b3db96363c5aa688e07be717cec3697e60"
+        },
+        {
+          "path": "experiments/uct_realized_return_external_outcome_v649.py",
+          "module": "experiment:experiments/uct_realized_return_external_outcome_v649.py",
+          "sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_realized_return_external_outcome_v649.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_realized_return_external_outcome_v649.py",
+          "to": "aether_v6.uct_policy_evaluation",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [
+        {
+          "module": "experiment:experiments/uct_realized_return_external_outcome_v649.py",
+          "call": "importlib.util.spec_from_file_location"
+        },
+        {
+          "module": "experiment:experiments/uct_realized_return_external_outcome_v649.py",
+          "call": "importlib.util.module_from_spec"
+        }
+      ],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_rollout_dependence_audit_v627.py",
+      "sha256": "043a1840b40dcea6a57a9168e7ec93e3b278453d0ec8dc2b6e109309c90528f5",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.rollout_diagnostics",
+          "symbol": "diagnose_rollout_sequence",
+          "local_name": "diagnose_rollout_sequence"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 20
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 17
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 33
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 39
+        },
+        {
+          "module": "aether_v6.rollout_diagnostics",
+          "imported_symbol": "diagnose_rollout_sequence",
+          "call_expression": "diagnose_rollout_sequence",
+          "line": 43
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/rollout_diagnostics.py",
+          "module": "aether_v6.rollout_diagnostics",
+          "sha256": "8d1654a897a1ff6c0d655b207672509bc906b830fde0ba50b3504e235501d3e5"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_rollout_dependence_audit_v627.py",
+          "module": "experiment:experiments/uct_rollout_dependence_audit_v627.py",
+          "sha256": "043a1840b40dcea6a57a9168e7ec93e3b278453d0ec8dc2b6e109309c90528f5"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_rollout_dependence_audit_v627.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_rollout_dependence_audit_v627.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_rollout_dependence_audit_v627.py",
+          "to": "aether_v6.rollout_diagnostics",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_rollout_error_decomposition_v628.py",
+      "sha256": "d45179eea56bdc06ef996cc13f70b2259037870dde687cfb7abee3eb67e6450f",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.rollout_decomposition",
+          "symbol": "decompose_leaf_rollout",
+          "local_name": "decompose_leaf_rollout"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 15
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 13
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 27
+        },
+        {
+          "module": "aether_v6.rollout_decomposition",
+          "imported_symbol": "decompose_leaf_rollout",
+          "call_expression": "decompose_leaf_rollout",
+          "line": 34
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 36
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/rollout_decomposition.py",
+          "module": "aether_v6.rollout_decomposition",
+          "sha256": "3574b95502ce2d3302fd56579f1e36ebba92e598dbfd861036e15cc717f47b70"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_rollout_error_decomposition_v628.py",
+          "module": "experiment:experiments/uct_rollout_error_decomposition_v628.py",
+          "sha256": "d45179eea56bdc06ef996cc13f70b2259037870dde687cfb7abee3eb67e6450f"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_rollout_error_decomposition_v628.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_rollout_error_decomposition_v628.py",
+          "to": "aether_v6.rollout_decomposition",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_rollout_error_decomposition_v628.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_variance_decomposition_v635.py",
+      "sha256": "23fc0f060eb8089df61e52d43c19cfb1ee87f9ba3a0dd2e9e038490d55f9aeb1",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "symbol": "extract_uct_policy",
+          "local_name": "extract_uct_policy"
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "symbol": "exact_frozen_policy_value",
+          "local_name": "exact_frozen_policy_value"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 24
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 23
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 36
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 44
+        },
+        {
+          "module": "aether_v6.uct_policy_extraction",
+          "imported_symbol": "extract_uct_policy",
+          "call_expression": "extract_uct_policy",
+          "line": 48
+        },
+        {
+          "module": "aether_v6.budgeted_frozen_policy",
+          "imported_symbol": "exact_frozen_policy_value",
+          "call_expression": "exact_frozen_policy_value",
+          "line": 49
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/budgeted_frozen_policy.py",
+          "module": "aether_v6.budgeted_frozen_policy",
+          "sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24"
+        },
+        {
+          "path": "src/aether_v6/uct_policy_extraction.py",
+          "module": "aether_v6.uct_policy_extraction",
+          "sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/uct_variance_decomposition_v635.py",
+          "module": "experiment:experiments/uct_variance_decomposition_v635.py",
+          "sha256": "23fc0f060eb8089df61e52d43c19cfb1ee87f9ba3a0dd2e9e038490d55f9aeb1"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/uct_variance_decomposition_v635.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_variance_decomposition_v635.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_variance_decomposition_v635.py",
+          "to": "aether_v6.uct_policy_extraction",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/uct_variance_decomposition_v635.py",
+          "to": "aether_v6.budgeted_frozen_policy",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/uct_within_world_runlevel_audit_v641.py",
+      "sha256": "79ed2d2a6486aebe56f5b07dd2cc46a4c85ab8669f364917b84df533e316ea63",
+      "direct_aether_imports": [],
+      "direct_imported_symbol_calls": [],
+      "resolved_local_modules": [
+        {
+          "path": "experiments/uct_within_world_runlevel_audit_v641.py",
+          "module": "experiment:experiments/uct_within_world_runlevel_audit_v641.py",
+          "sha256": "79ed2d2a6486aebe56f5b07dd2cc46a4c85ab8669f364917b84df533e316ea63"
+        }
+      ],
+      "resolved_import_edges": [],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/validate_bamcp_double_loop_v765.py",
+      "sha256": "8b5563ddabfe1e0330c979f2d20998405513f111b05e4e57e2e599afd3a1ad21",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "ACTION_A",
+          "local_name": "ACTION_A"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "ACTION_B",
+          "local_name": "ACTION_B"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "DIRICHLET_COMPONENT_ALPHA",
+          "local_name": "DIRICHLET_COMPONENT_ALPHA"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "DoubleLoopSpec",
+          "local_name": "DoubleLoopSpec"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "LazyRootSampledModel",
+          "local_name": "LazyRootSampledModel"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "STATE_COUNT",
+          "local_name": "STATE_COUNT"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "dirichlet_parameters",
+          "local_name": "dirichlet_parameters"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "initial_transition_counts",
+          "local_name": "initial_transition_counts"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "posterior_predictive",
+          "local_name": "posterior_predictive"
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "symbol": "validate_source_domain",
+          "local_name": "validate_source_domain"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "DoubleLoopSpec",
+          "call_expression": "DoubleLoopSpec",
+          "line": 18
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "validate_source_domain",
+          "call_expression": "validate_source_domain",
+          "line": 19
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "initial_transition_counts",
+          "call_expression": "initial_transition_counts",
+          "line": 20
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "dirichlet_parameters",
+          "call_expression": "dirichlet_parameters",
+          "line": 21
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "posterior_predictive",
+          "call_expression": "posterior_predictive",
+          "line": 24
+        },
+        {
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "imported_symbol": "LazyRootSampledModel",
+          "call_expression": "LazyRootSampledModel",
+          "line": 33
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bamcp_double_loop_v764.py",
+          "module": "aether_v6.bamcp_double_loop_v764",
+          "sha256": "46363844dc15eeb8c8783dd0ffe9d5d6637760670c382976c1cd8eb8b1af464d"
+        },
+        {
+          "path": "experiments/validate_bamcp_double_loop_v765.py",
+          "module": "experiment:experiments/validate_bamcp_double_loop_v765.py",
+          "sha256": "8b5563ddabfe1e0330c979f2d20998405513f111b05e4e57e2e599afd3a1ad21"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/validate_bamcp_double_loop_v765.py",
+          "to": "aether_v6.bamcp_double_loop_v764",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/voc_terminal_policy_audit_v6_18.py",
+      "sha256": "66822cdd00899f4deb379e6e00e4b3f36d96f41d7bb0f00e6f7d20cb0c7bac74",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.voc",
+          "symbol": "GaussianBanditTree",
+          "local_name": "GaussianBanditTree"
+        },
+        {
+          "module": "aether_v6.voc_experiment",
+          "symbol": "bayes_terminal_root_values",
+          "local_name": "bayes_terminal_root_values"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.voc",
+          "imported_symbol": "GaussianBanditTree",
+          "call_expression": "GaussianBanditTree",
+          "line": 14
+        },
+        {
+          "module": "aether_v6.voc_experiment",
+          "imported_symbol": "bayes_terminal_root_values",
+          "call_expression": "bayes_terminal_root_values",
+          "line": 21
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/voc.py",
+          "module": "aether_v6.voc",
+          "sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243"
+        },
+        {
+          "path": "src/aether_v6/voc_experiment.py",
+          "module": "aether_v6.voc_experiment",
+          "sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84"
+        },
+        {
+          "path": "experiments/voc_terminal_policy_audit_v6_18.py",
+          "module": "experiment:experiments/voc_terminal_policy_audit_v6_18.py",
+          "sha256": "66822cdd00899f4deb379e6e00e4b3f36d96f41d7bb0f00e6f7d20cb0c7bac74"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/voc_terminal_policy_audit_v6_18.py",
+          "to": "aether_v6.voc",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/voc_terminal_policy_audit_v6_18.py",
+          "to": "aether_v6.voc_experiment",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    },
+    {
+      "experiment": "experiments/voc_uct_rollout_calibration_v626.py",
+      "sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26",
+      "direct_aether_imports": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "BanditTreeConfig",
+          "local_name": "BanditTreeConfig"
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "symbol": "sample_bandit_tree",
+          "local_name": "sample_bandit_tree"
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "symbol": "UCTLeafRolloutSampler",
+          "local_name": "UCTLeafRolloutSampler"
+        }
+      ],
+      "direct_imported_symbol_calls": [
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "BanditTreeConfig",
+          "call_expression": "BanditTreeConfig",
+          "line": 11
+        },
+        {
+          "module": "aether_v6.bandit_tree",
+          "imported_symbol": "sample_bandit_tree",
+          "call_expression": "sample_bandit_tree",
+          "line": 15
+        },
+        {
+          "module": "aether_v6.uct_rollout_sampler",
+          "imported_symbol": "UCTLeafRolloutSampler",
+          "call_expression": "UCTLeafRolloutSampler",
+          "line": 20
+        }
+      ],
+      "resolved_local_modules": [
+        {
+          "path": "src/aether_v6/bandit_tree.py",
+          "module": "aether_v6.bandit_tree",
+          "sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a"
+        },
+        {
+          "path": "src/aether_v6/uct_rollout_sampler.py",
+          "module": "aether_v6.uct_rollout_sampler",
+          "sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b"
+        },
+        {
+          "path": "experiments/voc_uct_rollout_calibration_v626.py",
+          "module": "experiment:experiments/voc_uct_rollout_calibration_v626.py",
+          "sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26"
+        }
+      ],
+      "resolved_import_edges": [
+        {
+          "from": "experiment:experiments/voc_uct_rollout_calibration_v626.py",
+          "to": "aether_v6.bandit_tree",
+          "kind": "from_import"
+        },
+        {
+          "from": "experiment:experiments/voc_uct_rollout_calibration_v626.py",
+          "to": "aether_v6.uct_rollout_sampler",
+          "kind": "from_import"
+        }
+      ],
+      "registered_family_paths": {
+        "bandit": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "voc": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bmps": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "bamcp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "uct": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "exact_dp": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        },
+        "dqn": {
+          "adapter_module_import_reachable": false,
+          "entrypoint_names_referenced": [],
+          "status": "not_found_in_resolved_import_graph"
+        }
+      },
+      "dynamic_execution_calls": [],
+      "unresolved_imports": [],
+      "static_reachability_only": true,
+      "runtime_execution_reviewed": false
+    }
+  ],
+  "limitations": [
+    "Static import/call reachability does not prove runtime execution.",
+    "Aliases, dynamic imports, reflection, generated code, notebooks, shell scripts and external launchers may be unresolved.",
+    "An entrypoint symbol reference can be unreachable under runtime control flow.",
+    "No experiment script or comparator pipeline was executed."
+  ],
+  "confirmatory_authorization": false
+}

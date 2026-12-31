@@ -1,0 +1,71 @@
+{
+  "run_id": "AETHER-P9-E5-PREDICTIVE-INDEX-2026-11-29-001",
+  "seed_role": "confirmatory_test",
+  "master_plan_sha256": "c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6",
+  "pilot_seed_root": 2157276969,
+  "evaluation_seed_root": 1461418966,
+  "test_only_policy_split": {
+    "train_policies": [
+      "test_sparse_counter",
+      "test_guarded_reactive"
+    ],
+    "heldout_policies": [
+      "test_switchback",
+      "test_state_aware"
+    ]
+  },
+  "entropy_mix_grid": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "context_aliasing_grid": [
+    0.0,
+    0.5
+  ],
+  "shift_regimes": [
+    false,
+    true
+  ],
+  "state_strata": [
+    {
+      "name": "healthy_close",
+      "player_hp": 10,
+      "distance": 0
+    },
+    {
+      "name": "mid_health_medium",
+      "player_hp": 6,
+      "distance": 1
+    },
+    {
+      "name": "critical_far",
+      "player_hp": 3,
+      "distance": 2
+    }
+  ],
+  "shift_at": 4,
+  "pilot_samples_per_context": 20,
+  "evaluation_replicates_per_regime": 30,
+  "posterior_models": 256,
+  "pilot_rollout_count": 32,
+  "simulation_budget": 96,
+  "batch_size": 4,
+  "kg_mc_samples": 64,
+  "fixed_mcts_depth": 4,
+  "delta_normalized_regret": 0.02,
+  "h5_spearman_threshold": 0.6,
+  "bootstrap_replicates": 10000,
+  "source_files": [
+    "scripts/run_phase9_e5_predictive_index.py",
+    "src/triage/planners/triage_policy.py",
+    "src/triage/planners/baselines.py",
+    "src/triage/models/dirichlet_model.py",
+    "src/triage/envs/arena_n.py"
+  ],
+  "development_pilot_seed_root": 2331896144,
+  "development_seed_root": 2230530000,
+  "development_replicates_per_regime": 10
+}

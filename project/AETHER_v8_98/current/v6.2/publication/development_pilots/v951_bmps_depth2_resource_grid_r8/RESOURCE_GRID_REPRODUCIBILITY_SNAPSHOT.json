@@ -1,0 +1,84 @@
+{
+  "classification": "development-resource-reproduction-snapshot-not-confirmatory-lock",
+  "manifest_sha256": "d6f1ae77ea67e9978ab6bdfb8e1cfa9570265ae705a91daa7fd131d08387c390",
+  "environment": {
+    "python": "3.13.6 (tags/v3.13.6:4e66535, Aug  6 2025, 14:36:00) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "2.3.3",
+      "scipy": "1.18.1"
+    }
+  },
+  "sources": [
+    {
+      "path": "tools/run_bmps_resource_grid_pilot_v951.py",
+      "bytes": 6845,
+      "sha256": "f92a7757ad81a51b20dab0eaa1d679b82aacd328f68de1d8998edfdc877eb96b"
+    },
+    {
+      "path": "tools/run_bmps_resource_parity_pilot_v950.py",
+      "bytes": 12494,
+      "sha256": "8af78e3d8d54cf5f52eff2268dc0b9483c67e2029cf424c4b7dedecd5ce94c6b"
+    },
+    {
+      "path": "src/aether_v6/bmps.py",
+      "bytes": 22289,
+      "sha256": "4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4"
+    },
+    {
+      "path": "src/aether_v6/bmps_bounded_lookahead_v926.py",
+      "bytes": 3337,
+      "sha256": "0885bdc135983f5dc5b255c34e0baca67804cc584e5346cf88979daf27375e46"
+    },
+    {
+      "path": "src/aether_v6/resource_parity_panel_v945.py",
+      "bytes": 6026,
+      "sha256": "50770ddbfaa23040f4464ad7a4226bc2d4facc7aef3596c6b2dc35e4f90015f2"
+    },
+    {
+      "path": "src/aether_v6/isolated_lifecycle_v700.py",
+      "bytes": 11377,
+      "sha256": "de38499de3a90cacfb1d4a77e2ebbb2de361534308bee8245abc2bbf828213c8"
+    },
+    {
+      "path": "tests/test_resource_parity_panel_v945.py",
+      "bytes": 3515,
+      "sha256": "a99a40f427a11c79839f60d3bb8bc9940abe1ac9d87041f0def1887dfe6082ee"
+    },
+    {
+      "path": "publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+      "bytes": 13557,
+      "sha256": "e1d33e94b1b3bd0a5311d630e224c8db647f7ccc814b33199581770674196951"
+    },
+    {
+      "path": "publication/development_pilots/v951_bmps_depth2_resource_grid_r8/DEVELOPMENT_ONLY_MANIFEST.json",
+      "bytes": 74883,
+      "sha256": "fd2040fb99828aba2ff2eddafd911616664e77a22f36b5cd38693e991f83a41a"
+    },
+    {
+      "path": "publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_RESULT.json",
+      "bytes": 2841472,
+      "sha256": "83ee2c01d0639bd6add9927fe6f7c8491e1197ae49d24235dc90e8024f919c33"
+    },
+    {
+      "path": "publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_ANALYSIS.md",
+      "bytes": 6210,
+      "sha256": "47030e549ad18ccea2e83c13222947a2f6086b426a8055068a59f691458b72b3"
+    },
+    {
+      "path": "publication/development_oracle_checks/v951_depth2_k4_k5_short_horizon/EXACT_ORACLE_GRID_RESULT.json",
+      "bytes": 109874,
+      "sha256": "efa41d373d8954609610f025e626dc68328efbb1aeef19a2904e8a1cc41ddaf6"
+    },
+    {
+      "path": "tools/run_bmps_depth2_exact_oracle_grid_v951.py",
+      "bytes": 3590,
+      "sha256": "4e5f6a94281f45d494073449a3f0fd47693f9bc3e988eeceb90d0c8f84e7209c"
+    },
+    {
+      "path": "tests/test_bmps_depth2_exact_oracle_grid_v951.py",
+      "bytes": 564,
+      "sha256": "bff9ca16599f8fda8472abbdef249ac48dade0c8e1260e00ba1f02e351495320"
+    }
+  ]
+}

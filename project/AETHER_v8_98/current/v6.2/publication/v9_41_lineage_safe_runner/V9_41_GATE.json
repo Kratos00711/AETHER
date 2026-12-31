@@ -1,0 +1,19 @@
+{
+  "version": "v9.41",
+  "decision": "STAGE_2_RNG_DOMAIN_AUDIT_INCOMPLETE",
+  "focused_tests": {"passed": 25, "failed": 0, "duration_seconds": 1.07},
+  "development_lineage_safe_runner_added": true,
+  "historical_v921_runner_preserved": true,
+  "confirmatory_seed_generation_authorized": false,
+  "experiments_executed": false,
+  "stage2_frozen": false,
+  "stage3_authorized": false,
+  "remaining_blockers": [
+    "Legacy policy APIs still require uint32 decision-seed handoffs",
+    "No global cross-episode or cross-launcher collision registry",
+    "Historical transformed-seed lineage not fully reconciled",
+    "Optimizer/bootstrap/diagnostic RNG roles not yet routed through a common manifest-bound service",
+    "Manifest-bound launcher and runtime reachability audit remain incomplete",
+    "Independent review pending"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "v9.42",
+  "decision": "STAGE_2_RNG_SERVICE_IMPLEMENTED_NOT_INTEGRATED",
+  "manifest_bound_rng_service_added": true,
+  "supported_roles": [
+    "bootstrap",
+    "diagnostic",
+    "environment",
+    "evaluation",
+    "optimizer",
+    "policy",
+    "potential_outcomes",
+    "test",
+    "validation"
+  ],
+  "confirmatory_seed_generation_authorized": false,
+  "experiments_executed": false,
+  "stage2_frozen": false,
+  "stage3_authorized": false,
+  "remaining_blockers": [
+    "Exact historical transformed-seed lineage reconciliation remains incomplete",
+    "Service not integrated into every active launcher and RNG callsite",
+    "Global cross-process uniqueness and reservation ledger not implemented",
+    "Protocol and power/MC stability gates remain open",
+    "Independent review pending"
+  ],
+  "focused_tests": {
+    "passed": 34,
+    "failed": 0,
+    "duration_seconds": 1.14
+  }
+}

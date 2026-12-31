@@ -1,0 +1,31 @@
+{
+  "version": "v9.34",
+  "parent": "v9.33",
+  "active_branch": "current/v6.2",
+  "classification": "prospective_protocol_addendum",
+  "decision": "STAGE_2_DESIGN_RULES_EXTENDED_BUT_NOT_FROZEN",
+  "confirmatory_seed_generation_authorized": false,
+  "confirmatory_runs_authorized": false,
+  "resource_accounting": {
+    "vector_contract_specified": true,
+    "isolated_per_method_measurement_implemented": false,
+    "shared_pair_metrics_must_not_be_attributed_per_method": true
+  },
+  "monte_carlo": {
+    "candidate_ladder": [512, 2048, 8192],
+    "proposed_hard_ceiling_per_decision": 8192,
+    "stability_threshold_frozen": false,
+    "near_tie_rule_specified": true
+  },
+  "power": {
+    "bmps_provisional_n_per_condition": 2000,
+    "bmps_final_power_calculation_complete": false,
+    "trackb_power_calculation_complete": false,
+    "delta_min_frozen": false
+  },
+  "seed_inventory": {
+    "archive_wide_inventory_complete": false,
+    "disjointness_verified": false
+  },
+  "independent_review_complete": false
+}

@@ -1,0 +1,72 @@
+{
+  "classification": "development_smoke_only_not_paper_replication_or_confirmatory",
+  "config": {
+    "arms": 2,
+    "batch_size": 64,
+    "epsilon_decay_steps": 3000,
+    "epsilon_end": 0.05,
+    "epsilon_start": 1.0,
+    "gamma": 1.0,
+    "gradient_clip_norm": 10.0,
+    "hidden_sizes": [
+      64,
+      64
+    ],
+    "horizon": 6,
+    "learning_rate": 0.001,
+    "replay_capacity": 10000,
+    "target_update_interval": 250,
+    "train_steps": 5000,
+    "warmup_steps": 500
+  },
+  "evaluation": {
+    "episodes": 500,
+    "mean_computations": 3.156,
+    "mean_return": 0.5879240188727441,
+    "sd_return": 0.26222416213915617,
+    "se_return": 0.011727021037721597
+  },
+  "exact_dp_reference": {
+    "max_computations": 5,
+    "states": 126,
+    "total_horizon": 6,
+    "value": 0.5908333333333333
+  },
+  "interpretation": "single small condition; 5,000 local training steps rather than the paper-reported 5,000,000; 500 evaluation episodes rather than 2,000; hyperparameters are local implementation choices, not source-verified author settings",
+  "train_summary": {
+    "algorithm": "vanilla_dqn_bernoulli_metalevel_v663",
+    "config": {
+      "arms": 2,
+      "batch_size": 64,
+      "epsilon_decay_steps": 3000,
+      "epsilon_end": 0.05,
+      "epsilon_start": 1.0,
+      "gamma": 1.0,
+      "gradient_clip_norm": 10.0,
+      "hidden_sizes": [
+        64,
+        64
+      ],
+      "horizon": 6,
+      "learning_rate": 0.001,
+      "replay_capacity": 10000,
+      "target_update_interval": 250,
+      "train_steps": 5000,
+      "warmup_steps": 500
+    },
+    "cost": 0.01,
+    "episodes_completed": 1288,
+    "gradient_steps": 4501,
+    "loss_checkpoints": [
+      0.0015291173476725817,
+      0.002413577865809202,
+      0.0026821261271834373,
+      0.0024318136274814606,
+      0.0022601052187383175
+    ],
+    "recent_training_return_mean": 0.5669857142857143,
+    "source_fidelity": "paper reports 5,000,000 steps; network/replay/optimizer details here are explicit implementation choices, not verified author settings",
+    "steps_executed": 5000
+  },
+  "training_wall_seconds": 7.178153738999754
+}

@@ -1,0 +1,68 @@
+{
+  "benchmark_target": {
+    "mdp_count": 500,
+    "allocation_scope": "per_experiment_per_condition",
+    "scope_status": "RESOLVED_FROM_BBRL_2_0_REFERENCE_LUA_CONFIG_AND_V8_94_RECONSTRUCTION",
+    "source_files": [
+      "BBRL-master/scripts/lua_scripts/data/experiments_accurate.lua",
+      "BBRL-master/scripts/lua_scripts/data/experiments_inaccurate.lua"
+    ]
+  },
+  "claims_policy": [
+    "smoke tests are not confirmatory evidence",
+    "wall time and CPU time are not algorithm-independent work units",
+    "no compute-normalized BEB-vs-BFS3 claim without a shared native counter",
+    "incomplete or malformed conditions are excluded from admitted results"
+  ],
+  "condition_requirements": {
+    "algorithms": [
+      "BEBAgent",
+      "BFS3Agent"
+    ],
+    "execution_order": "deterministic_randomized_serial",
+    "input_identity": "byte_identical_within_matched_prior_pair",
+    "paired_seed_policy": "same_offline_seed_and_run_seed_within_each_algorithm_environment_parameter_prior_pair",
+    "prior_identity": "distinct_hashed_artifact_per_prior",
+    "priors": [
+      "accurate",
+      "inaccurate"
+    ],
+    "benchmark_count": 3,
+    "condition_count": 12,
+    "trajectories_per_condition": 500,
+    "total_condition_trajectories": 6000,
+    "shared_test_experiment": "same serialized 500-MDP test experiment within each algorithm/environment prior pair"
+  },
+  "limits": {
+    "max_infrastructure_retries": 1,
+    "max_parallel_conditions": 1,
+    "per_condition_wall_seconds": 300,
+    "rss_sampling_interval_ms": 100,
+    "threads_per_condition": 1,
+    "total_batch_wall_seconds": 3600
+  },
+  "protocol_id": "AETHER-BBRL-CONFIRMATORY-500MDP-PER-EXPERIMENT",
+  "protocol_sha256": "f8c78420fc768a252927e4bda33d95176a51c9fe172894647d6744ed5b08b2cb",
+  "resource_policy": {
+    "cpu_time": "process_or_process_tree_measurement_with_method_recorded",
+    "rss": "sampled_process_tree_estimate_not_os_exact_high_water_mark",
+    "shared_native_work_counter": null,
+    "wall_time": "external_elapsed_measurement"
+  },
+  "result_admission": {
+    "complete_mdp_and_reward_vector_counts_required": true,
+    "gamma": 0.95,
+    "horizon": 250,
+    "safe_simulations": true,
+    "trailing_bytes": 0
+  },
+  "retry_policy": {
+    "never_retry_scientific_or_parser_failure": true,
+    "retry_only_infrastructure_failures": true,
+    "retry_requires_new_attempt_id_and_preserved_failed_logs": true
+  },
+  "schema": "aether.bbrl_confirmatory_protocol.v907",
+  "status": "SCOPE_RESOLVED_NATIVE_500_MDP_SMOKE_PASSED_COMPARATOR_RUNS_PENDING",
+  "supersedes": "v9.07 unresolved allocation scope; historical v9.07 gate retained unchanged",
+  "s3_statistical_status": "OPEN_DISPERSION_VARIANCE_VS_STANDARD_DEVIATION_NOTATION_AMBIGUITY"
+}

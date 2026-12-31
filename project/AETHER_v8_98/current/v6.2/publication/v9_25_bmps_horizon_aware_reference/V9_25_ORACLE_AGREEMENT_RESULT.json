@@ -1,0 +1,1402 @@
+{
+  "candidate": "v9.19 one-step expected-EVPI-reduction heuristic",
+  "classification": "development_only_oracle_agreement_audit_not_confirmatory",
+  "design": {
+    "candidate_mc_samples": 2048,
+    "candidate_seed_base": 92500,
+    "costs": [
+      0.005,
+      0.02,
+      0.05
+    ],
+    "max_states": 250000,
+    "remaining_computations": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "states": [
+      {
+        "alpha": [
+          1,
+          1
+        ],
+        "beta": [
+          1,
+          1
+        ],
+        "name": "symmetric_prior"
+      },
+      {
+        "alpha": [
+          2,
+          2,
+          1
+        ],
+        "beta": [
+          1,
+          2,
+          3
+        ],
+        "name": "three_arm_imbalanced"
+      },
+      {
+        "alpha": [
+          8,
+          2
+        ],
+        "beta": [
+          2,
+          8
+        ],
+        "name": "clear_leader"
+      },
+      {
+        "alpha": [
+          6,
+          4
+        ],
+        "beta": [
+          5,
+          5
+        ],
+        "name": "close_posterior"
+      }
+    ]
+  },
+  "horizon_sensitivity": [
+    {
+      "cost": 0.005,
+      "has_action_change": true,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0"
+      ],
+      "state": "symmetric_prior"
+    },
+    {
+      "cost": 0.02,
+      "has_action_change": true,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0"
+      ],
+      "state": "symmetric_prior"
+    },
+    {
+      "cost": 0.05,
+      "has_action_change": true,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0"
+      ],
+      "state": "symmetric_prior"
+    },
+    {
+      "cost": 0.005,
+      "has_action_change": true,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0",
+        "COMPUTE_ARM_0"
+      ],
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "cost": 0.02,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "cost": 0.05,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "cost": 0.005,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "clear_leader"
+    },
+    {
+      "cost": 0.02,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "clear_leader"
+    },
+    {
+      "cost": 0.05,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "clear_leader"
+    },
+    {
+      "cost": 0.005,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "close_posterior"
+    },
+    {
+      "cost": 0.02,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "close_posterior"
+    },
+    {
+      "cost": 0.05,
+      "has_action_change": false,
+      "oracle_actions_by_horizon": [
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP",
+        "STOP"
+      ],
+      "state": "close_posterior"
+    }
+  ],
+  "limitations": [
+    "Exact DP is an exponential small-state oracle; it is not claimed scalable to the full benchmark horizon/grid.",
+    "Action agreement is not policy-value equivalence.",
+    "Candidate uses finite Monte Carlo estimates; this grid does not establish population-wide decision stability.",
+    "This oracle comparison does not establish general AETHER R_comp or EVPI + R_comp closure.",
+    "No confirmatory seeds, superiority claims, or external-validity claims are produced."
+  ],
+  "oracle": "exact_meta_dp finite-horizon Bellman optimum for independent Beta-Bernoulli arms",
+  "rows": [
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5783333333333334,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_0",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5783333333333334,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5994444444444444,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.6025,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_0",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5633333333333332,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_0",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5633333333333332,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5644444444444444,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5644444444444444,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_0",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5333333333333333,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5333333333333333,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5333333333333333,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        1,
+        1
+      ],
+      "beta": [
+        1,
+        1
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.5333333333333333,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "symmetric_prior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "COMPUTE_ARM_2",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 7,
+      "remaining_computations": 1,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.6766666666666666,
+      "oracle_states_expanded": 28,
+      "remaining_computations": 2,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.6766666666666666,
+      "oracle_states_expanded": 84,
+      "remaining_computations": 3,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "COMPUTE_ARM_2",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "COMPUTE_ARM_0",
+      "oracle_bellman_value": 0.681,
+      "oracle_states_expanded": 210,
+      "remaining_computations": 4,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 7,
+      "remaining_computations": 1,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 28,
+      "remaining_computations": 2,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 84,
+      "remaining_computations": 3,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 210,
+      "remaining_computations": 4,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 7,
+      "remaining_computations": 1,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 28,
+      "remaining_computations": 2,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 84,
+      "remaining_computations": 3,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        2,
+        2,
+        1
+      ],
+      "beta": [
+        1,
+        2,
+        3
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.6666666666666666,
+      "oracle_states_expanded": 210,
+      "remaining_computations": 4,
+      "state": "three_arm_imbalanced"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": false,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "COMPUTE_ARM_1",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        8,
+        2
+      ],
+      "beta": [
+        2,
+        8
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.8,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "clear_leader"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.005,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.02,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 1,
+      "remaining_computations": 0,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 5,
+      "remaining_computations": 1,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 15,
+      "remaining_computations": 2,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 35,
+      "remaining_computations": 3,
+      "state": "close_posterior"
+    },
+    {
+      "action_agreement": true,
+      "alpha": [
+        6,
+        4
+      ],
+      "beta": [
+        5,
+        5
+      ],
+      "candidate_action": "STOP",
+      "candidate_mc_samples": 2048,
+      "cost": 0.05,
+      "oracle_action": "STOP",
+      "oracle_bellman_value": 0.5454545454545454,
+      "oracle_states_expanded": 70,
+      "remaining_computations": 4,
+      "state": "close_posterior"
+    }
+  ],
+  "summary": {
+    "action_agreement_fraction": 0.7833333333333333,
+    "action_agreements": 47,
+    "cells": 60,
+    "horizon_sensitive_slices": 4,
+    "oracle_horizon_slices": 12
+  }
+}

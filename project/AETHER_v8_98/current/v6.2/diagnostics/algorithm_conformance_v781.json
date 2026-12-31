@@ -1,0 +1,65 @@
+{
+  "schema": "aether.bbrl.algorithm_conformance.v781",
+  "date": "2026-12-05",
+  "source": "Castronovo et al. (2016), Algorithms 6-11 in accessible author manuscript",
+  "algorithms": {
+    "BFS3_FSSS": {
+      "source_steps": [
+        "Compute posterior-mean MDP",
+        "For each root action draw C successor/reward samples from mean MDP",
+        "Evaluate each successor with FSSS",
+        "FSSS performs t optimistic rollouts",
+        "At an unvisited depth-state node sample C transitions per action and initialize child upper/lower bounds",
+        "Select optimistic action and successor maximizing (U-L)*N, recurse, and back up"
+      ],
+      "python_port": {
+        "root_mean_mdp_sampling": true,
+        "fsss_optimistic_rollouts": true,
+        "successor_selection_uses_bound_gap_times_frequency": true,
+        "posterior_sampled_model_scope": "one sampled model per planning call",
+        "explicit_node_cap": true
+      },
+      "status": "HIGH_LEVEL_PSEUDOCODE_ALIGNMENT_NOT_AUTHOR_CODE_PARITY",
+      "open_questions": ["exact author C++ sampling/model lifetime", "effect of node cap on output under cap pressure"]
+    },
+    "SBOSS": {
+      "source_steps": [
+        "Compute posterior-mean transition matrix",
+        "Compute drift per state-action as sum_y abs(P_t-P_last)/sigma",
+        "Rebuild at t=1 or when any drift exceeds delta",
+        "Sample K_t=max_y(sigma^2/epsilon) transition vectors per state-action",
+        "Merge sampled transitions into an MDP, solve it, and project the expanded action index modulo |U|"
+      ],
+      "python_port": {
+        "posterior_mean_drift_trigger": true,
+        "variance_driven_sample_count": true,
+        "sample_count_rounding": "ceil, minimum one",
+        "sample_cap": true,
+        "action_projection": "original base-action labels retained; not exact expanded-action modulo mapping"
+      },
+      "status": "PARTIAL_PSEUDOCODE_ALIGNMENT_WITH_KNOWN_ACTION_MAPPING_DEVIATION",
+      "open_questions": ["expanded action ordering in merged MDP", "author integer conversion and zero-sample behavior"]
+    },
+    "BEB_2016": {
+      "source_expression": "beta / c_<s,a,s'>^(t)",
+      "count_prose": "number of times the transition has been observed at time t",
+      "zero_count": "undefined",
+      "prior_concentration_in_count": "not established",
+      "status": "BLOCKED_NOT_IMPLEMENTED"
+    }
+  },
+  "supplement_and_source_status": {
+    "S1_pdf": "listed by PLOS; direct PDF retrieval failed",
+    "S2_pdf": "listed by PLOS; direct PDF retrieval failed",
+    "BBRL_repository_page": "public repository landing page inspected",
+    "Cxx_source_checkout": false,
+    "Cxx_compilation": false,
+    "commit_sha_pinned": false
+  },
+  "references": [
+    {"topic": "BFS3 Algorithms 6-8", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "902-972"},
+    {"topic": "SBOSS Algorithms 9-10", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "978-1023"},
+    {"topic": "BEB Algorithm 11", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "1025-1042"},
+    {"topic": "S1/S2 availability", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088", "lines": "567-579"}
+  ]
+}

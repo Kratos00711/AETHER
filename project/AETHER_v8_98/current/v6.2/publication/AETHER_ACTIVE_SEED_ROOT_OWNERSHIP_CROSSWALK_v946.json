@@ -1,0 +1,529 @@
+{
+  "schema": "aether.active-seed-root-ownership-crosswalk.v946",
+  "classification": "source-and-artifact-based partial ownership reconciliation; not global disjointness",
+  "active_branch": "current/v6.2",
+  "stage2_status": "OPEN_NOT_FROZEN",
+  "stage3_authorized": false,
+  "seed_inventory_source": {
+    "path": "AETHER_COMPLETE_SEED_CANDIDATE_INVENTORY.json",
+    "sha256": "c8dd4812d13c26fdb46ed45d2483f6fd3808acc661c9092790b1e51b553aa3f4",
+    "schema": "v9.35 candidate inventory",
+    "explicit_literal_occurrences": 238339,
+    "scope_note": "inventory predates latest changes to current BMPS protocol/bootstrap; source-hash matching controls inclusion"
+  },
+  "transform_inventory_source": {
+    "path": "AETHER_v8_98/current/v6.2/diagnostics/current_seed_transform_inventory_v946.json",
+    "sha256": "e918cf86c40e73ff18bbc363de288c5534f85d6b556490062d7fc33d21e48f52",
+    "transform_files": 45
+  },
+  "hash_match_summary": {
+    "transform_sources_total": 45,
+    "exact_hash_matches_to_v9_35_inventory": 43,
+    "not_hash_matched": [
+      {
+        "path": "src/aether_v6/bmps_protocol.py",
+        "reason": "v9.35 inventory source hash absent or stale; current source is authoritative"
+      },
+      {
+        "path": "src/aether_v6/full_pipeline_bootstrap_v659.py",
+        "reason": "v9.35 inventory source hash absent or stale; current source is authoritative"
+      }
+    ],
+    "matched_source_files_with_seed_literal_occurrences": 16,
+    "literal_occurrences_in_hash_matched_transform_sources": 34,
+    "unique_literal_values": 20,
+    "value_occurrences": {
+      "0": 13,
+      "22": 1,
+      "100": 2,
+      "92500": 1,
+      "639000": 1,
+      "700000": 1,
+      "730000": 1,
+      "740000": 1,
+      "750000": 1,
+      "831000": 1,
+      "840000": 1,
+      "850000": 1,
+      "860000": 1,
+      "6432026": 1,
+      "6442026": 1,
+      "6462026": 1,
+      "6482026": 1,
+      "6492026": 1,
+      "63800000": 2,
+      "83400000": 1
+    }
+  },
+  "ownership_cases": [
+    {
+      "case_id": "UCT v6.38/v6.40 shared bootstrap root",
+      "status": "resolved_as_intentional_within_development_replay; not independent replication",
+      "root_literal": 63800000,
+      "source_occurrences": [
+        {
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\experiments\\uct_policy_visitation_instrumentation_v640.py",
+          "line": 116,
+          "key": "seed",
+          "value": "63800000"
+        },
+        {
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\experiments\\uct_policy_observability_audit_v638.py",
+          "line": 95,
+          "key": "seed",
+          "value": "63800000"
+        }
+      ],
+      "derived_seed_count_per_source": 24,
+      "derived_seeds": [
+        {
+          "depth": 3,
+          "model_index": 0,
+          "grid_index": 0,
+          "correlation_bootstrap_seed": 64100000,
+          "slope_bootstrap_seed": 64100001
+        },
+        {
+          "depth": 3,
+          "model_index": 0,
+          "grid_index": 1,
+          "correlation_bootstrap_seed": 64100100,
+          "slope_bootstrap_seed": 64100101
+        },
+        {
+          "depth": 3,
+          "model_index": 0,
+          "grid_index": 2,
+          "correlation_bootstrap_seed": 64100200,
+          "slope_bootstrap_seed": 64100201
+        },
+        {
+          "depth": 3,
+          "model_index": 1,
+          "grid_index": 0,
+          "correlation_bootstrap_seed": 64110000,
+          "slope_bootstrap_seed": 64110001
+        },
+        {
+          "depth": 3,
+          "model_index": 1,
+          "grid_index": 1,
+          "correlation_bootstrap_seed": 64110100,
+          "slope_bootstrap_seed": 64110101
+        },
+        {
+          "depth": 3,
+          "model_index": 1,
+          "grid_index": 2,
+          "correlation_bootstrap_seed": 64110200,
+          "slope_bootstrap_seed": 64110201
+        },
+        {
+          "depth": 4,
+          "model_index": 0,
+          "grid_index": 0,
+          "correlation_bootstrap_seed": 64200000,
+          "slope_bootstrap_seed": 64200001
+        },
+        {
+          "depth": 4,
+          "model_index": 0,
+          "grid_index": 1,
+          "correlation_bootstrap_seed": 64200100,
+          "slope_bootstrap_seed": 64200101
+        },
+        {
+          "depth": 4,
+          "model_index": 0,
+          "grid_index": 2,
+          "correlation_bootstrap_seed": 64200200,
+          "slope_bootstrap_seed": 64200201
+        },
+        {
+          "depth": 4,
+          "model_index": 1,
+          "grid_index": 0,
+          "correlation_bootstrap_seed": 64210000,
+          "slope_bootstrap_seed": 64210001
+        },
+        {
+          "depth": 4,
+          "model_index": 1,
+          "grid_index": 1,
+          "correlation_bootstrap_seed": 64210100,
+          "slope_bootstrap_seed": 64210101
+        },
+        {
+          "depth": 4,
+          "model_index": 1,
+          "grid_index": 2,
+          "correlation_bootstrap_seed": 64210200,
+          "slope_bootstrap_seed": 64210201
+        }
+      ],
+      "formula": "63800000 + depth*100000 + model_index*10000 + grid_index*100; slope bootstrap uses each condition seed + 1",
+      "domains": {
+        "depth": [
+          3,
+          4
+        ],
+        "model_index": [
+          0,
+          1
+        ],
+        "grid_index": [
+          0,
+          1,
+          2
+        ]
+      },
+      "evidence": [
+        "Both current source files state they replay the v6.37 deterministic world/search seed design.",
+        "Both use the identical formula for cluster-bootstrap confidence intervals over the same 48-world condition layout.",
+        "Existing result artifacts carry the same depth-3 correlations and confidence intervals for overlapping statistics; depth-4 metrics differ where analysis outcomes differ."
+      ],
+      "interpretation": "Treat the v6.38 and v6.40 result sets as related analyses with intentionally shared resampling indices, not independent replications. The 24 actual 32-bit roots are identical across these scripts; source/result artifacts do not cryptographically bind source revision to run output. These roots are consumed historical development analysis seeds and are not available for a new independent seed namespace.",
+      "derived_seed_value_exact_literal_occurrences_in_v9_35_inventory": {
+        "64100000": 0,
+        "64100001": 0,
+        "64100100": 0,
+        "64100101": 0,
+        "64100200": 0,
+        "64100201": 0,
+        "64110000": 0,
+        "64110001": 0,
+        "64110100": 0,
+        "64110101": 0,
+        "64110200": 0,
+        "64110201": 0,
+        "64200000": 0,
+        "64200001": 0,
+        "64200100": 0,
+        "64200101": 0,
+        "64200200": 0,
+        "64200201": 0,
+        "64210000": 0,
+        "64210001": 0,
+        "64210100": 0,
+        "64210101": 0,
+        "64210200": 0,
+        "64210201": 0
+      }
+    },
+    {
+      "case_id": "VOC UCT calibration seed family 100-107",
+      "status": "source-derived family confirmed by existing development result; broader ownership partly unresolved",
+      "root_expression": "100 + replicate_index, replicate_index=0..7",
+      "derived_values": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ],
+      "evidence": [
+        "Source loops over eight replicates and passes 100+replicate_index to UCT sampler.",
+        "Existing v6.26 development result explicitly records sampler seeds 100 through 107.",
+        "The v9.35 literal inventory contains exact seed-keyword occurrences for 100 and 101 in test/result/other source contexts; 102-107 appear in this calibration result rows, not as separate source literals."
+      ],
+      "selected_exact_literal_hits_100_107": [
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_RECURSIVE_ARCHIVE_EXPANSION\\354d825691e9cfb2_AETHER_v6_2_Development_Repair_2026-12-01.zip\\aether_v61_work\\AETHER_v6_1_Research_Cycle\\tests\\test_voc.py",
+          "line": 60,
+          "key": "seed"
+        },
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\experiments\\voc_uct_rollout_calibration_v626.py",
+          "line": 21,
+          "key": "seed"
+        },
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\experiments\\voc_uct_rollout_calibration_v626.py",
+          "line": 24,
+          "key": "seed"
+        },
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\tests\\test_voc.py",
+          "line": 60,
+          "key": "seed"
+        },
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 21,
+          "key": "seed"
+        },
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\tests\\test_rollout_sequence_diagnostics_v661.py",
+          "line": 55,
+          "key": "seed"
+        },
+        {
+          "value": "100",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\v9_45_archive_continuation\\expanded_nested_archives\\07_AETHER_v6_2_Development_Repair_2026-12-01.zip\\aether_v61_work\\AETHER_v6_1_Research_Cycle\\tests\\test_voc.py",
+          "line": 60,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_RECURSIVE_ARCHIVE_EXPANSION\\79e310cc791c984e_AETHER_Complete_Research_Project_P0-P11_TrackA_v3_2026-11-30_1_.zip\\AETHER_Complete_Research_Project\\AETHER_Research\\tests\\phase3\\test_multistep_estimators.py",
+          "line": 47,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\historical\\TrackB_G1-G4\\scripts\\run_g1_development.py",
+          "line": 39,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\tests\\test_v942_manifest_bound_rng_service.py",
+          "line": 18,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 31,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_RECURSIVE_ARCHIVE_EXPANSION\\6c3a3c5308f19578_AETHER_TrackB_G1_G4_Integrated_2026-11-30_1_.zip\\TrackB\\scripts\\run_g1_development.py",
+          "line": 39,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\v9_45_archive_continuation\\expanded_nested_archives\\11_AETHER_Complete_Research_Project_P0-P11_TrackA_v3_2026-11-30(1).zip\\AETHER_Complete_Research_Project\\AETHER_Research\\tests\\phase3\\test_multistep_estimators.py",
+          "line": 47,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_RECURSIVE_ARCHIVE_EXPANSION\\6c3a3c5308f19578_AETHER_TrackB_G1_G4_Integrated_2026-11-30_1_.zip\\TrackB\\reference\\AETHER_Complete_Research_Project\\AETHER_Research\\tests\\phase3\\test_multistep_estimators.py",
+          "line": 47,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\v9_45_archive_continuation\\expanded_nested_archives\\08_AETHER_TrackB_G1_G4_Integrated_2026-11-30(1).zip\\TrackB\\scripts\\run_g1_development.py",
+          "line": 39,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\v9_45_archive_continuation\\expanded_nested_archives\\02_AETHER_Complete_Research_Project_P0-P11_TrackA_v3_2026-11-30.zip\\AETHER_Complete_Research_Project\\AETHER_Research\\tests\\phase3\\test_multistep_estimators.py",
+          "line": 47,
+          "key": "seed"
+        },
+        {
+          "value": "101",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\v9_45_archive_continuation\\expanded_nested_archives\\08_AETHER_TrackB_G1_G4_Integrated_2026-11-30(1).zip\\TrackB\\reference\\AETHER_Complete_Research_Project\\AETHER_Research\\tests\\phase3\\test_multistep_estimators.py",
+          "line": 47,
+          "key": "seed"
+        },
+        {
+          "value": "102",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 41,
+          "key": "seed"
+        },
+        {
+          "value": "103",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 51,
+          "key": "seed"
+        },
+        {
+          "value": "104",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 61,
+          "key": "seed"
+        },
+        {
+          "value": "105",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 71,
+          "key": "seed"
+        },
+        {
+          "value": "106",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 81,
+          "key": "seed"
+        },
+        {
+          "value": "107",
+          "source": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\results\\dev\\uct_rollout_calibration_v6_26.json",
+          "line": 91,
+          "key": "seed"
+        }
+      ],
+      "interpretation": "This is a development calibration family. Exact literal hits alone do not prove another call consumed the same value: tests are test-only, and historical G1 bootstrap_ci has default seed=101 but its main-path calls explicitly override with 2026 or 2027. The family is treated as consumed development provenance; do not reuse as a prospective independent family. Derived outputs were compared only to the literal inventory, not to transformed outputs or all runtime streams."
+    }
+  ],
+  "remaining_open": [
+    "Only two formula families received contextual ownership review; the other 74 transforms remain unmapped to owner manifests/ranges.",
+    "The seed candidate inventory is text/key based and one historical snapshot; it misses derived values unless they are persisted in result files.",
+    "No complete transformed-value collision analysis across all active/historical sources has been run.",
+    "Historical and cross-host lineage require independent review."
+  ],
+  "confirmatory_seed_generation_authorized": false,
+  "confirmatory_seeds_generated": false,
+  "confirmatory_experiments_run": false,
+  "source_hashes": [
+    {
+      "label": "transform_inventory",
+      "path": "AETHER_v8_98/current/v6.2/diagnostics/current_seed_transform_inventory_v946.json",
+      "bytes": 112351,
+      "sha256": "e918cf86c40e73ff18bbc363de288c5534f85d6b556490062d7fc33d21e48f52"
+    },
+    {
+      "label": "seed_inventory",
+      "path": "AETHER_COMPLETE_SEED_CANDIDATE_INVENTORY.json",
+      "bytes": 149593103,
+      "sha256": "c8dd4812d13c26fdb46ed45d2483f6fd3808acc661c9092790b1e51b553aa3f4"
+    },
+    {
+      "label": "source_audit_v730",
+      "path": "AETHER_v8_98/current/v6.2/diagnostics/experiment_source_audit_v730.json",
+      "bytes": 36146,
+      "sha256": "7c074078fa82df4b548d8765926c18768fd791c941f57b30674c5a53193d55ac"
+    },
+    {
+      "label": "uct_v638_source",
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_policy_observability_audit_v638.py",
+      "bytes": 8479,
+      "sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6"
+    },
+    {
+      "label": "uct_v638_result",
+      "path": "AETHER_v8_98/current/v6.2/results/dev/uct_policy_observability_audit_v6_38.json",
+      "bytes": 16925156,
+      "sha256": "24726264c2aa1581944e5a945d64e0b6e9316da29852789ea373f6688676e52d"
+    },
+    {
+      "label": "uct_v640_source",
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_policy_visitation_instrumentation_v640.py",
+      "bytes": 10633,
+      "sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b"
+    },
+    {
+      "label": "uct_v640_result",
+      "path": "AETHER_v8_98/current/v6.2/results/dev/uct_policy_visitation_instrumentation_v6_40.json",
+      "bytes": 25964472,
+      "sha256": "6fbe8d2736d9669f70d877b939e21fd19649b9d8237a37cb4834eb8c00b296df"
+    },
+    {
+      "label": "uct_v626_source",
+      "path": "AETHER_v8_98/current/v6.2/experiments/voc_uct_rollout_calibration_v626.py",
+      "bytes": 3322,
+      "sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26"
+    },
+    {
+      "label": "uct_v626_result",
+      "path": "AETHER_v8_98/current/v6.2/results/dev/uct_rollout_calibration_v6_26.json",
+      "bytes": 3642,
+      "sha256": "5450af17fee676306294376e74d1833da4dcf24fff1a71e3ef2d2bc254079f82"
+    },
+    {
+      "label": "g1_source",
+      "path": "AETHER_v8_98/historical/TrackB_G1-G4/scripts/run_g1_development.py",
+      "bytes": 6864,
+      "sha256": "c96fc93d5e4886ee0f8f2d72223a1fe70c7b3a5834275e4e4d013744969609a1"
+    },
+    {
+      "label": "g1_result",
+      "path": "AETHER_v8_98/historical/TrackB_G1-G4/results/trackB/dev/g1_development_evaluation.json",
+      "bytes": 44313,
+      "sha256": "5db6448974558ec2f8a156c0379438108d842f1dab296be5a65f6d94dbb816e7"
+    },
+    {
+      "label": "voc_test",
+      "path": "AETHER_v8_98/current/v6.2/tests/test_voc.py",
+      "bytes": 3735,
+      "sha256": "791640dae3b1f1d91fb89390858a33703ffc78f353faf62bcb74d0bf6b57a595"
+    },
+    {
+      "label": "manifest_service_test",
+      "path": "AETHER_v8_98/current/v6.2/tests/test_v942_manifest_bound_rng_service.py",
+      "bytes": 4785,
+      "sha256": "b46f11b3132fb22a50fe3622a8fc07a0d0e36b95968648841b244f5183284848"
+    }
+  ],
+  "hash_matched_transform_source_paths": [
+    "experiments/budget_matched_policy_uct_v631.py",
+    "experiments/frozen_policy_transfer_v629.py",
+    "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+    "experiments/run_bamcp_double_loop_development_v767.py",
+    "experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+    "experiments/run_bayes_rl_baseline_smoke_v778.py",
+    "experiments/same_world_frozen_policy_v630.py",
+    "experiments/uct_checkpointed_replication_v644.py",
+    "experiments/uct_disagreement_predictive_value_v648.py",
+    "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+    "experiments/uct_frozen_parameter_replication_v634.py",
+    "experiments/uct_heldout_hyperparameter_audit_v633.py",
+    "experiments/uct_metric_inference_review_v646.py",
+    "experiments/uct_nested_precision_audit_v637.py",
+    "experiments/uct_policy_observability_audit_v638.py",
+    "experiments/uct_policy_visitation_instrumentation_v640.py",
+    "experiments/uct_precision_plan_v643.py",
+    "experiments/uct_realized_return_external_outcome_v649.py",
+    "experiments/uct_variance_decomposition_v635.py",
+    "experiments/voc_uct_rollout_calibration_v626.py",
+    "src/aether_v6/bamcp_double_loop_planner_v766.py",
+    "src/aether_v6/bandit_experiment.py",
+    "src/aether_v6/bandit_pipeline_v681_v682.py",
+    "src/aether_v6/bayes_rl_bfs3_conformance_v783.py",
+    "src/aether_v6/bayes_rl_bfs3_conformance_v784.py",
+    "src/aether_v6/bayes_rl_bfs3_conformance_v785.py",
+    "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+    "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+    "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+    "src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+    "src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+    "src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+    "src/aether_v6/bayes_rl_paired_panel_v807.py",
+    "src/aether_v6/bayes_rl_reference_baselines_v774.py",
+    "src/aether_v6/bmps.py",
+    "src/aether_v6/bmps_horizon_aware_reference_v925.py",
+    "src/aether_v6/nested_grouped_cv_v654.py",
+    "src/aether_v6/rollout_decomposition.py",
+    "src/aether_v6/sparse_dirichlet_prior_v771.py",
+    "src/aether_v6/v649_analysis_schema_v655.py",
+    "src/aether_v6/voc.py",
+    "src/aether_v6/voc_experiment.py",
+    "src/aether_v6/voc_pipeline_v683_v684.py"
+  ],
+  "not_hash_matched_sources": [
+    {
+      "path": "src/aether_v6/bmps_protocol.py",
+      "reason": "v9.35 inventory source hash absent or stale; current source is authoritative"
+    },
+    {
+      "path": "src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "reason": "v9.35 inventory source hash absent or stale; current source is authoritative"
+    }
+  ],
+  "validation": {
+    "checks": [
+      "43 of 45 transform-source hashes exactly matched the v9.35 candidate inventory; two edited source files were excluded from the old-literal join.",
+      "v6.26 saved result lists sampler seeds 100 through 107.",
+      "G1 source default seed 101 is overridden in both main bootstrap_ci calls with 2026 and 2027.",
+      "v6.38/v6.40 source formulas match; all six overlapping depth-3 point estimates and bootstrap intervals in the saved result artifacts are equal."
+    ],
+    "method": "read-only source/result assertions and exact literal lookups; no reproduction or experiment execution",
+    "status": "passed"
+  }
+}

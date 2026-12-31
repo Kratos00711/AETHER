@@ -1,0 +1,121 @@
+{
+  "schema": "aether.bbrl.historical_paired_sampled_z.v889",
+  "source": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+  "source_location": "Appendix C, printed pp. 34-35",
+  "pairing": {
+    "same_sampled_mdp_set": true,
+    "n_pairs": 30,
+    "mdp_ids_in_a_order": [
+      "synthetic-mdp-00",
+      "synthetic-mdp-01",
+      "synthetic-mdp-02",
+      "synthetic-mdp-03",
+      "synthetic-mdp-04",
+      "synthetic-mdp-05",
+      "synthetic-mdp-06",
+      "synthetic-mdp-07",
+      "synthetic-mdp-08",
+      "synthetic-mdp-09",
+      "synthetic-mdp-10",
+      "synthetic-mdp-11",
+      "synthetic-mdp-12",
+      "synthetic-mdp-13",
+      "synthetic-mdp-14",
+      "synthetic-mdp-15",
+      "synthetic-mdp-16",
+      "synthetic-mdp-17",
+      "synthetic-mdp-18",
+      "synthetic-mdp-19",
+      "synthetic-mdp-20",
+      "synthetic-mdp-21",
+      "synthetic-mdp-22",
+      "synthetic-mdp-23",
+      "synthetic-mdp-24",
+      "synthetic-mdp-25",
+      "synthetic-mdp-26",
+      "synthetic-mdp-27",
+      "synthetic-mdp-28",
+      "synthetic-mdp-29"
+    ],
+    "pairing_key": "mdp_id",
+    "differences_a_minus_b": [
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "summary": {
+    "mean_difference": 1.5,
+    "sum_squared_deviation": 7.5,
+    "printed_sbar_d_expression_value": 0.25,
+    "printed_sbar_d_is_variance_like_not_sd": true,
+    "population_sd_from_printed_expression": 0.5,
+    "sample_sd": 0.5085476277156078
+  },
+  "test": {
+    "H0": "mu_d = 0",
+    "H_alpha": "mu_d > 0",
+    "one_sided": true,
+    "alpha": 0.05,
+    "critical_z": 1.645,
+    "source_N_ge_30_condition_satisfied": true,
+    "branches_by_dispersion_interpretation": {
+      "paper_literal_mean_squared_deviation_used_as_sigma": {
+        "sigma_used": 0.25,
+        "standard_error": 0.04564354645876384,
+        "z_statistic": 32.86335345030997,
+        "decision": "reject_H0_in_favor_of_A_greater_than_B"
+      },
+      "square_root_of_printed_mean_squared_deviation_population_sd": {
+        "sigma_used": 0.5,
+        "standard_error": 0.09128709291752768,
+        "z_statistic": 16.431676725154986,
+        "decision": "reject_H0_in_favor_of_A_greater_than_B"
+      },
+      "conventional_unbiased_sample_sd": {
+        "sigma_used": 0.5085476277156078,
+        "standard_error": 0.09284766908852593,
+        "z_statistic": 16.155494421403514,
+        "decision": "reject_H0_in_favor_of_A_greater_than_B"
+      }
+    },
+    "decision_boundary_note": "Appendix C Step 3 says Z > Z_alpha; Step 4 uses Z >= Z_alpha. This implementation follows the Step 4 decision bullet and records the discrepancy.",
+    "non_rejection_label": "not significantly different under the source's wording; not a formal equivalence result",
+    "formal_equivalence_test": false
+  },
+  "source_caveats": [
+    "Appendix C calls sbar_d a standard deviation but prints the mean squared deviation divided by N without a square root.",
+    "The literal formula, its square root, and the conventional sample SD are reported as separate branches; none is silently designated as the unique correct source interpretation.",
+    "The manuscript states N >= 30 for its normal-approximation claim; below that size, decisions are withheld.",
+    "The hypotheses are directional (A greater than B), not a two-sided test or equivalence procedure."
+  ],
+  "scope": "historical BBRL paired sampled-MDP analysis only; does not certify AETHER protocol equivalence",
+  "fixture_classification": "synthetic unit-test fixture only; not empirical evidence or a reproduced BBRL result"
+}

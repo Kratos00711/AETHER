@@ -1,0 +1,191 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.82in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{booktabs,tabularx,array}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,calc}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setcounter{secnumdepth}{3}
+\title{AETHER: Multi-Step Value of Computation and Shared-Budget Allocation in Synthetic Decision Problems}
+\author{Anmol Sharna\\\small Department of SCOPE, Vellore Institute of Technology -- AP\\\small \href{mailto:anmol.25bca7042@vitapstudent.ac.in}{anmol.25bca7042@vitapstudent.ac.in}}
+\date{Draft for ICMICS 2027 \\ 7 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+An agent can spend computation to improve a decision, gather information about an uncertain environment, or do both. We study AETHER as a research program for structuring these choices, with emphasis on non-myopic computation value, adaptive stopping, and allocation of a shared reasoning budget. The strongest confirmatory evidence in the current archive is Track B v4: a preregistered synthetic stress test designed so that terminal parity reward depends on a complementary sequence of diagnostic computations. Across 356 registered primary roots, the full-horizon planner improved normalized reward over one-step and depth-two alternatives by 0.2252 (paired 95\% bootstrap interval [0.1652, 0.2852]); adaptive stopping and posterior-conditioned allocation also exceeded their registered baselines in that constructed environment. These results demonstrate mechanisms in a deliberately structured synthetic task, not external validity or general superiority. A separate exploratory BMPS pilot compared a bounded depth-two candidate with a local BMPS implementation on 896 paired synthetic worlds. Its arm-count estimates were mixed and every planned family-adjusted interval included zero. Preserved Dynamic VOC and Bayesian reinforcement-learning smoke records contain no AETHER arm. Thus current evidence supports a scoped proof-of-mechanism and identifies failure regimes; it does not establish that AETHER outperforms established methods. We report studies separately, distinguish confirmatory from exploratory and historical evidence, and document remaining reproducibility and comparison limitations.
+\end{abstract}
+
+\textbf{Keywords:} metareasoning; value of computation; computational regret; Bayesian planning; adaptive stopping; resource allocation; synthetic benchmark.
+
+\section{Introduction}
+Intelligent systems often choose not only what action to take, but whether to think longer, what information to acquire, and how to divide limited computation among competing decisions. Rational metareasoning treats computation as an action whose value depends on how it changes the eventual decision, less its cost \citep{russell1991principles,hay2012selecting}. This perspective differs from policies that value information alone: a computation can reduce uncertainty without changing the selected action, while computational work can improve action selection without acquiring new environmental information.
+
+AETHER is the project’s framework for organizing this problem. Its motivating decomposition separates environmental information value from finite-computation value and asks how stopping, probing, and shared-budget allocation should respond to both. The archive contains multiple implementations and study generations, not one single unified algorithm. We therefore treat the project as a set of explicitly scoped studies: (i) Track B v4, a preregistered synthetic stress test of multi-step computation and shared-budget allocation; (ii) earlier Track A evidence, including negative findings that remain part of the record; (iii) a separate exploratory BMPS versus bounded-depth-two pilot; and (iv) limited external-method smoke tests that do not include an AETHER condition.
+
+Our main contribution is an auditable synthesis of what these studies do and do not establish. Track B v4 was designed to create delayed complementarity: a terminal parity decision remains at chance accuracy until a sequence of diagnostic bits has been acquired. Consequently, a shallow policy can undervalue an initial computation whose utility appears only after later computations. In another task, a shared query budget creates a posterior-conditioned allocation problem across projects. The experiments test these mechanisms under fixed synthetic assumptions; they do not claim broad empirical dominance.
+
+\textbf{Contributions.} (1) We formalize the information/computation distinction used to interpret AETHER’s decision problems. (2) We summarize the registered Track B v4 synthetic results with their exact scope. (3) We report the separate BMPS pilot as exploratory, including its uncertainty and cost heterogeneity. (4) We characterize missing direct comparisons with Dynamic VOC and BBRL methods. (5) We state the implementation, reproducibility, and external-validity boundaries that constrain current claims.
+
+\section{Decision model and AETHER perspective}
+Let $s$ denote the agent’s current information state, $a\in\mathcal{A}$ an external action, and $c\in\mathcal{C}$ an available computation. A computation produces an internal observation $z$ according to $p(z\mid s,c)$ and incurs cost $k(c)$. If the agent stops at state $s$, its best expected terminal value is
+\begin{equation}
+V_{\mathrm{stop}}(s)=\max_{a\in\mathcal{A}}\mathbb{E}[U(a,\theta)\mid s],
+\end{equation}
+where $\theta$ represents the uncertain environment. For a single computation, the expected value of computation is
+\begin{equation}
+\operatorname{VOC}_1(c\mid s)=\mathbb{E}_{z\mid s,c}[V_{\mathrm{stop}}(s,z)]-V_{\mathrm{stop}}(s)-k(c).
+\end{equation}
+This one-step quantity is myopic: it does not account for a computation that is useful only because it enables a later computation. The finite-horizon metareasoning value instead obeys a Bellman recursion,
+\begin{equation}
+V_h(s)=\max\left\{V_{\mathrm{stop}}(s),\;\max_{c\in\mathcal{C}}\left[-k(c)+\mathbb{E}_{z\mid s,c}V_{h-1}(s,z)\right]\right\},\quad V_0(s)=V_{\mathrm{stop}}(s).
+\end{equation}
+The resulting finite-horizon policy can still incur truncation regret relative to a longer computation horizon. We use “AETHER” for the project’s organizing framework and name the specific implementation under evaluation in each study; a bounded depth-two local candidate is not treated as the complete framework.
+
+Information value and computation value are related but not interchangeable. Let $V^{\mathrm{PI}}(s)$ be the expected value under perfect information about $\theta$. The expected value of perfect information is $\operatorname{EVPI}(s)=V^{\mathrm{PI}}(s)-V_{\mathrm{stop}}(s)$. EVPI is an upper bound on the value of an information acquisition under the same terminal decision, not a measure of finite computation’s realized value. Finite-computation regret can be defined relative to a specified computational oracle as $R_H(s)=V_H^*(s)-V_H^{\pi}(s)$, with the horizon, action set, and oracle made explicit. An EVPI–regret decomposition is meaningful only when both terms share a consistent utility scale and information structure; this paper does not claim that all project implementations have validated such a decomposition.
+
+For multiple projects $i=1,\dots,m$ under a shared budget $B$, an allocation vector $b=(b_1,\dots,b_m)$ must satisfy $\sum_i b_i\leq B$. A posterior-conditioned allocator chooses $b$ from the current beliefs, whereas an equal-share or fixed-prior allocator uses a non-adaptive allocation rule. Performance depends on the reward, indivisibility constraints, and terminal scoring. A baseline that cannot complete complementary work units can be weak; comparisons therefore require pair-aware and budget-matched alternatives.
+
+The project also uses the idea of a computation reducibility ratio (CRR) to ask how much computation can be saved at a specified decision quality. A CRR is only interpretable when the reference method, quality tolerance, resource unit, and stopping rule are fixed. The current archive does not establish a single validated CRR across its studies; we therefore make no quantitative CRR claim.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[node distance=7mm and 8mm, every node/.style={font=\small}, box/.style={draw,rounded corners,align=center,minimum height=9mm,text width=30mm}, decision/.style={draw,diamond,aspect=2.0,align=center,inner sep=1.5pt,text width=23mm}, arr/.style={-{Stealth[length=2mm]},thick}]
+\node[box] (state) {Belief state $s$\\and remaining budget $B$};
+\node[box,right=of state] (estimate) {Estimate terminal action values\\and uncertainty};
+\node[decision,right=of estimate] (choose) {Stop or compute?};
+\node[box,above right=of choose] (stop) {Choose terminal action\\report expected utility};
+\node[box,below right=of choose] (probe) {Select computation / project\\pay cost $k(c)$};
+\node[box,below=of probe] (update) {Observe result $z$\\update belief and budget};
+\draw[arr] (state)--(estimate);\draw[arr] (estimate)--(choose);\draw[arr] (choose)--node[above,sloped]{stop}(stop);\draw[arr] (choose)--node[below,sloped]{continue}(probe);\draw[arr] (probe)--(update);\draw[arr] (update.west) -| ([yshift=-4mm]state.south) -- (state.south);
+\end{tikzpicture}
+\caption{Conceptual AETHER decision loop. The diagram describes the research framework; individual archived implementations instantiate only subsets of this loop.}
+\label{fig:workflow}
+\end{figure}
+
+\section{Related work}
+Classical rational metareasoning models internal computation as a choice whose utility is the change it induces in the eventual external action \citep{russell1991principles,halpern2010decision,hay2012selecting}. Learning computational policies from metalevel features offers one route when exact metalevel planning is intractable; BMPS is an adjacent method, not an automatically interchangeable implementation of AETHER \citep{callaway2018learning}. Static and dynamic values of computation in Monte Carlo tree search explicitly distinguish immediate computation value from value that depends on future search \citep{sezener2020static,tolpin2012mcts}. These works motivate the delayed-complementarity question in Track B v4, but the local synthetic stress test does not reproduce their full planning environments or comparator implementations.
+
+Information-directed sampling, knowledge-gradient methods, and Bayes-adaptive Monte Carlo tree search address related but distinct decision objects: information acquisition, sequential experimental design, and planning under posterior uncertainty \citep{russo2018learning,frazier2008knowledge,guez2013scalable}. Their objectives, state transitions, and resource accounting differ. A head-to-head claim requires faithful adapters on a common task and matched information and budgets; the current archive does not contain that complete comparison set.
+
+\section{Studies and evidence classes}
+The archive preserves multiple branches and study generations. We classify evidence by its design and provenance rather than pooling all results into a single ranking. Table~\ref{tab:panels} summarizes the evidence relevant to the present synthesis.
+\begin{table}[t]
+\centering\small
+\begin{tabularx}{\linewidth}{p{28mm}p{29mm}X}
+\toprule
+Panel & Evidence & Permitted interpretation\\
+\midrule
+Track B v4 & Registered synthetic confirmatory study; 356 primary roots consumed & Mechanistic effects in the designed parity and allocation tasks; no external-method superiority claim.\\
+Track A & Earlier separate study, including negative outcomes & Retain as a distinct study; do not erase or pool with Track B.\\
+BMPS vs. depth-2 & 896 paired synthetic development worlds; 32 per arm-count/cost cell & Exploratory local comparison; not confirmatory; family-adjusted arm intervals include zero.\\
+Track B v9.17 & Historical 206-root adaptive vs. pair-fixed result & Report only as its archived protocol result; arithmetic check is not independent reproduction.\\
+Dynamic VOC & Eight-seed restricted pilot without AETHER & No AETHER head-to-head inference.\\
+BBRL & One-seed, 100-step smoke test without AETHER & Implementation smoke evidence only; no comparative performance inference.\\
+Resource profile & 28 BMPS full-lifecycle cells, one run per cell, rewards discarded & Resource description only; not parity, quality, or superiority evidence.\\
+\bottomrule
+\end{tabularx}
+\caption{Evidence classes in the consolidated project record. Distinct tasks, outcomes, and study statuses are not pooled.}
+\label{tab:panels}
+\end{table}
+
+\subsection{Track B v4 preregistered synthetic stress test}
+Track B v4 was designed to test whether a full-horizon planner can exploit delayed computation complementarity, whether adaptive stopping can outperform a fixed budget, and whether posterior-conditioned allocation can improve shared-budget use. The parity task makes terminal accuracy remain at chance until both diagnostic bits have been observed; thus a first screen can be valuable only through a later pair of computations. The allocation task distributes a fixed query budget across four projects. The design is a stress test of specified mechanisms, not an external benchmark.
+
+The frozen protocol registered 64 primary roots for the multi-step test, 100 independent Monte Carlo replications for estimator calibration, 64 roots for an oracle-headroom diagnostic, and 64 roots each for adaptive stopping and paired allocation comparisons. In total, 356 registered primary roots were executed once; 39 reserve roots were unused. The archived manuscript reports the following outcomes:
+\begin{itemize}
+\item Full-horizon planning improved normalized reward over both the one-step baseline B1 and depth-two expectimax by 0.2252 (paired 95\% bootstrap interval [0.1652, 0.2852]).
+\item All four estimator RMSE upper 95\% bounds fell below the preregistered 0.025 calibration tolerance.
+\item A privileged latent-quality oracle exceeded the registered equal-share allocator by 0.09809 macro-normalized return (95\% interval [0.07934, 0.11737]); this is an upper-bound diagnostic, not a deployable policy.
+\item Adaptive stopping exceeded the best fixed-budget baseline by 0.02897 net utility (95\% interval [0.02149, 0.03644]) while using 2.03 rather than 3 query units on average.
+\item Posterior-conditioned allocation exceeded the registered equal-share baseline by 0.11791 normalized return (95\% interval [0.09809, 0.13827]). Under the registered 10 ms end-to-end p95 cap, measured p95 latency was 0.0452 ms for dynamic allocation and 0.0327 ms for equal split.
+\end{itemize}
+The registered H2/H3/H4 family passed Holm-adjusted one-sided tests in the archive. These outcomes support the specific hypotheses in the registered synthetic task. They do not imply that AETHER wins on other tasks or against methods excluded from the comparator roster. The equal-share baseline allocates indivisible diagnostic pairs as [2,2,1,1], completing only two projects; this makes pair-aware baselines especially important.
+
+\subsection{BMPS versus bounded depth-two: exploratory comparison}
+The saved BMPS pilot compares a local feature-linear BMPS implementation with a bounded Bellman-lookahead depth-two candidate on paired Beta--Bernoulli synthetic worlds. There are 32 paired worlds for each of four arm counts and seven computation costs (896 total). Both methods receive the same latent world and per-arm potential outcomes. The primary outcome is posterior-expected net reward; latent-world net reward is secondary. Differences are depth-two minus BMPS, so positive values favor depth-two.
+\begin{table}[t]
+\centering\small
+\begin{tabular}{rrrr}
+\toprule
+Arms & Mean primary difference & Pointwise 95\% interval & Four-test adjusted 95\% interval\\
+\midrule
+2 & 0.00029 & [-0.01888, 0.01947] & [-0.02422, 0.02480]\\
+3 & 0.00924 & [-0.00617, 0.02464] & [-0.01046, 0.02893]\\
+4 & 0.02296 & [0.00440, 0.04152] & [-0.00079, 0.04672]\\
+5 & 0.01569 & [0.00253, 0.02885] & [-0.00115, 0.03252]\\
+\bottomrule
+\end{tabular}
+\caption{Exploratory BMPS pilot: equal-cost-weighted arm-count differences in posterior-expected net reward. All family-adjusted intervals include zero.}
+\label{tab:bmps}
+\end{table}
+The point estimates are positive for all arm counts except effectively near-zero at two arms, but every four-test family-adjusted interval includes zero. Cost-specific effects are heterogeneous, with gains and losses across the grid. The equal-weighted 28-cell average of 0.01205 (ordinary interval [0.00371, 0.02038]) is a post-hoc aggregate and is not a confirmatory superiority test. Thirty-two pairs per cell are development data; the carried 0.01 minimum-effect value is a local planning choice, not an externally validated practical threshold.
+
+\subsection{Other comparisons and resource evidence}
+The historical v9.17 Track B pair-aware comparison reports a paired difference of +0.03229 across 206 roots, with an archived percentile-bootstrap 95\% interval [0.02580, 0.03889]. Recalculation from preserved rows reproduces the saved mean, standard deviation, test statistic, and p value. This is an arithmetic consistency check, not an independent rerun; it is a distinct task and must not be pooled with Track B v4 or the BMPS pilot.
+
+The Dynamic VOC development record contains eight seeds comparing static, dynamic, UCT, and random policies in a restricted tree environment, without an AETHER condition. The BBRL smoke record contains one 100-step trajectory per BAMCP, BEB, SBOSS, and BFS3, also without an AETHER condition. Neither establishes a head-to-head result. The v9.53 resource-only sweep completed all 28 BMPS arm/cost cells at the local canonical budget (horizon 25; 10 BO proposals with 1,000 training episodes each; five candidates with 5,000 validation episodes each; 2,000 test episodes; MC=3,000). It used one run per cell, retained no rewards, and measured no matched depth-two lifecycle. It therefore informs resource planning but establishes neither parity nor an efficiency advantage.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[every node/.style={font=\small}, ev/.style={draw,rounded corners,align=center,text width=43mm,minimum height=16mm}]
+\node[ev,fill=blue!6] (confirm) {Confirmatory\\Track B v4\\designed synthetic tasks};
+\node[ev,right=12mm of confirm,fill=orange!12] (explore) {Exploratory\\BMPS--depth-2 pilot\\896 paired worlds};
+\node[ev,below=10mm of confirm,fill=gray!12] (history) {Historical\\Track B v9.17 and Track A\\separate estimands};
+\node[ev,right=12mm of history,fill=red!6] (external) {External-method status\\Dynamic VOC: 8 seeds, no AETHER\\BBRL: 1-seed smoke, no AETHER};
+\node[draw,dashed,rounded corners,fit=(confirm)(explore)(history)(external),inner sep=6mm,label=above:{\small Distinct evidence classes; no pooled ranking}] {};
+\end{tikzpicture}
+\caption{Evidence map. The arrows indicate project context, not statistical pooling or causal dependence.}
+\label{fig:evidence}
+\end{figure}
+
+\section{Interpretation: information, computation, and regret}
+The results motivate a distinction between information-driven value and computation-driven value. Environmental observation can reduce uncertainty about $\theta$, whereas internal computation can improve the choice of action using information already available. In realistic systems the two interact: a computation may reveal which observation to acquire, and an observation may make a previously wasteful computation worthwhile. A one-step EVPI-reduction heuristic cannot by itself characterize all such interactions.
+
+The Track B v4 delayed-complementarity construction provides direct evidence that shallow planning can miss a useful sequence under its stipulated reward structure. It does not establish a universal advantage for deeper search: finite-horizon planning can consume resources without sufficient benefit, and its value depends on cost, horizon, prior, outcome structure, and terminal decision rule. In the frozen stopping policy, the inability to skip the initial screen produces a failure regime at the highest tested query price, where no computation is better. The project also reports that the allocator score did not identify a unique positive blend weight over the tested grid. These negative and non-identifiability findings constrain the contribution.
+
+The current implementation record should not be described as a complete THINK--PROBE--ACT controller. The project’s evidence includes a one-step EVPI-reduction candidate and a scoped depth-two bounded-lookahead implementation, while Track B v4 is a synthetic stress test with its own full-horizon planner and allocation policies. Cross-study synthesis can motivate a unified architecture, but the code and experiments do not yet show that one deployed controller jointly implements information gathering, adaptive stopping, shared budgets, and multi-step computation across tasks.
+
+\section{Threats to validity and limitations}
+\paragraph{Synthetic external validity.} The parity chain and four-project allocator are deliberately constructed to expose non-myopic effects. Their effect sizes do not estimate performance in real agents, scientific workflows, or general planning domains. Transfer requires tasks with independently justified priors, costs, transition models, and outcomes.
+
+\paragraph{Comparator fidelity and coverage.} Track B v4 explicitly excludes faithful BMPS, Dynamic VOC, canonical IDS, and independent BAMCP implementations. The BMPS pilot is a local implementation comparison with a bounded local candidate and is exploratory. The saved Dynamic VOC and BBRL records do not contain AETHER conditions. No general ranking across these methods is supported.
+
+\paragraph{Baseline strength and resource parity.} Equal-share allocation may be weak under indivisible pair complementarity. Although Track B v4 reports a fixed-prior exploratory comparison, an adequately matched set of pair-aware and tuned non-adaptive baselines remains important. The BMPS resource-only grid used one observation per cell and lacks a matched depth-two training/shortlist profile, repeated cap uncertainty, and approved resource caps.
+
+\paragraph{Reproducibility and RNG lineage.} The current project index records P4, P7, P8, and P9 as open or partial, and P11 as conditional. The local BMPS manifest-bound seed changes and a 46-file development bundle improve traceability but do not close historical/transformed stream ownership, complete runtime launcher coverage, clean locked-environment reproduction, or a full prospective run bundle. No new confirmatory seeds or experiments were generated for this synthesis.
+
+\paragraph{Review and provenance.} The historical v9.17 result is internally recomputed from saved rows but not independently reproduced. The Track B v4 manuscript and underlying record are preserved; a separate independent domain/statistical review and author sign-off are not claimed here. Version boundaries, exclusions, failures, reserves, and analysis choices should remain available in the accompanying archive.
+
+\section{Implications for a broader study}
+A stronger external evaluation should first freeze a task and estimand shared by AETHER and each comparator. For BMPS, this requires source-faithful method configuration, clear training and shortlist budgets, and an explicit relationship between the local depth-two candidate and the studied AETHER claim. For Dynamic VOC, it requires a source-faithful graph/MCTS implementation with matched observation model, legal actions, rollouts, and stopping. For BBRL, the task, algorithm, license, interface, and environment must be fixed, and AETHER must have a principled mapping to the same decision problem. Each panel needs independent development data for tuning, held-out paired roots, identical information access, separate equal-simulation and equal-wall-clock budgets, and preregistered analysis.
+
+Before confirmatory allocation, the project must reconcile seed ownership and transformed streams, enforce manifest bindings across actual launchers, establish single-laptop registry use, complete matched repeated resource measurement, lock environment and analysis artifacts, and record effective execution authorization after applicable gates close. The current package supports planning these steps; it is not itself authorization to execute them.
+
+\section{Conclusion}
+AETHER provides a useful organizing lens for reasoning about information, computation, stopping, and shared resources. Track B v4 demonstrates multi-step computation and posterior-conditioned allocation effects in a preregistered synthetic environment, while the BMPS pilot does not establish a robust advantage for the bounded depth-two candidate. Historical Track B, Track A, Dynamic VOC, BBRL, and resource-only evidence remain separate in scope and evidential strength. The defensible conclusion is a synthetic proof-of-mechanism with identified limitations and failure regimes—not general superiority over established methods. A unified, reproducible external comparison remains future work.
+
+\section*{Data and materials}
+The consolidated source archive contains the historical checkpoints, code, tests, protocols, saved results, and integrity manifests. The ICMICS package addendum dated 7 December 2026 distinguishes evidence classes and gives current project status. Confirmatory seed generation and new confirmatory experiments were not performed for this manuscript synthesis.
+
+\section*{Author contributions}
+Anmol Sharna is the sole author and reports responsibility for the complete project and the work presented here, including conceptualization, methodology, software, validation, formal analysis, investigation, data curation, visualization, project administration, and manuscript preparation and revision.
+
+\section*{Declarations}
+\textbf{Funding:} Funding information is not specified in the project record and must be confirmed by the author before submission.\\
+\textbf{Competing interests:} The author should confirm and complete this declaration before submission.\\
+\textbf{Ethics:} The studies summarized here use synthetic computational tasks and do not report experiments with human participants or animals.\\
+\textbf{Data and code availability:} The consolidated project archive contains the code, protocols, and saved research artifacts. A stable public repository or DOI has not been specified in this draft.\\
+\textbf{Use of AI tools:} AI-assisted drafting and editing support was used in preparing this manuscript. The sole author is responsible for reviewing and approving the final text and for the accuracy of all claims.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}
+

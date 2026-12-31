@@ -1,0 +1,23 @@
+run_id: AETHER-P9-E2-THINK-2026-11-29-001
+seed_role: confirmatory_test
+seed_root: 3403755539
+heldout_test_policies:
+  - test_switchback
+  - test_state_aware
+episodes_per_policy: 30
+max_decisions: 6
+simulation_budget: 48
+high_budget_reference: 512
+batch_size: 2
+posterior_models: 256
+kg_mc_samples: 64
+mcts_depth: 4
+entropy_threshold: 0.75
+lucb_delta: 0.05
+delta_normalized_regret: 0.02
+master_plan_sha256: c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6
+source_files:
+  - scripts/run_phase9_e2_think.py
+  - src/triage/planners/triage_policy.py
+  - src/triage/planners/baselines.py
+  - src/triage/envs/arena_n.py

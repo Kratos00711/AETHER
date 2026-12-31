@@ -1,0 +1,67 @@
+{
+  "equal": {
+    "allocation": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "mean": 1.30911875,
+    "transitions": 57360,
+    "sum_eval_wall_seconds": 0.5134879830002319
+  },
+  "learned": {
+    "allocation": [
+      32,
+      8,
+      8,
+      32,
+      8,
+      8
+    ],
+    "mean": 1.3688812500000003,
+    "transitions": 56388,
+    "sum_eval_wall_seconds": 0.45635626099829096,
+    "improvement_vs_equal": 0.05976249999999998,
+    "ci95": [
+      0.009916614583333322,
+      0.11004197916666664
+    ],
+    "positive_roots": 24
+  },
+  "oracle": {
+    "allocation": [
+      16,
+      8,
+      32,
+      16,
+      16,
+      8
+    ],
+    "mean": 1.3833770833333334,
+    "transitions": 57360,
+    "sum_eval_wall_seconds": 0.46926448100202833,
+    "improvement_vs_equal": 0.07425833333333338,
+    "ci95": [
+      0.023639166666666718,
+      0.12356328124999996
+    ],
+    "positive_roots": 27
+  },
+  "classification": "development-only out-of-sample allocator diagnostic; not formal G3",
+  "agents": 6,
+  "candidate_rollout_budgets": [
+    8,
+    16,
+    32
+  ],
+  "total_rollout_budget": 96,
+  "training_roots_learned_allocator": 12,
+  "training_roots_oracle_curve": 40,
+  "heldout_roots": 40,
+  "episodes_per_world": 1,
+  "allocation_metric": "empirical marginal reward gain per additional rollout budget unit; oracle uses larger development curve",
+  "caveat": "Actual simulated transition counts and policy time are reported. Total rollout count is fixed at 96, but transition counts vary slightly by allocation; this is not an exact equal-transition budget experiment."
+}

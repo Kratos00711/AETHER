@@ -1,0 +1,24 @@
+........................................................................ [ 34%]
+........................................................................ [ 69%]
+..............................................................           [100%]
+============================== warnings summary ===============================
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_bmps_protocol_v616.py::test_protocol_uses_disjoint_train_selection_test_partitions
+tests/test_bmps_protocol_v616.py::test_manifest_bound_protocol_uses_declared_roles_and_seedless_entry
+tests/test_v944_manifest_rng_bindings.py::test_bmps_protocol_integrates_with_real_manifest_service_and_registry
+  C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:445: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+    warnings.warn(
+
+tests/test_bmps_protocol_v616.py::test_manifest_bound_protocol_uses_declared_roles_and_seedless_entry
+tests/test_v944_manifest_rng_bindings.py::test_bmps_protocol_integrates_with_real_manifest_service_and_registry
+  C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:445: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+206 passed, 1 skipped, 6 warnings in 14.98s

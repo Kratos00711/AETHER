@@ -1,0 +1,402 @@
+{
+  "checkpoint": "v8.94",
+  "parent": "v8.93",
+  "active_branch": "current/v6.2",
+  "source_archive": {
+    "path": "external_evidence/BBRL/BBRL-master.zip",
+    "sha256": "88b0365eb6fe6e49bf8070a107eea03dc663bc62778a2725d9ad8b3fbe5016af",
+    "declared_commit": "5bc9913f022973dee8b5890fbae15edb900fdb0f",
+    "commit_linkage_status": "PASS_METADATA_LINKAGE",
+    "signed_tag_attestation": "OPEN"
+  },
+  "experiment_protocol": {
+    "test_distributions": [
+      {
+        "benchmark": "GC",
+        "accurate_prior": "GC-distrib.dat",
+        "inaccurate_prior": "UGC-distrib.dat",
+        "test": "GC-distrib.dat",
+        "states": 5,
+        "actions": 3
+      },
+      {
+        "benchmark": "GDL",
+        "accurate_prior": "GDL-distrib.dat",
+        "inaccurate_prior": "UGDL-distrib.dat",
+        "test": "GDL-distrib.dat",
+        "states": 9,
+        "actions": 2
+      },
+      {
+        "benchmark": "Grid",
+        "accurate_prior": "Grid-distrib.dat",
+        "inaccurate_prior": "UGrid-distrib.dat",
+        "test": "Grid-distrib.dat",
+        "states": 25,
+        "actions": 4
+      }
+    ],
+    "conditions": [
+      "accurate",
+      "inaccurate"
+    ],
+    "mdps_per_experiment": 500,
+    "trajectories_per_mdp": 1,
+    "discount_factor": 0.95,
+    "horizon_limit_steps": 250,
+    "run_options": {
+      "n_threads": 1,
+      "safe_simulations": {
+        "intended": true,
+        "reference_script_placement": "makeRE.lua run_experiment command",
+        "native_consumption": "new_experiment only",
+        "effective_in_checked_in_makeInit_output": false,
+        "status": "SCRIPT_WIRING_MISMATCH"
+      },
+      "compress_output": true,
+      "refresh_frequency_seconds": 60,
+      "backup_frequency_seconds": 900
+    },
+    "seed": {
+      "value": null,
+      "status": "UNSPECIFIED_IN_PAPER_AND_OMITTED_BY_REFERENCE_RUN_SCRIPT"
+    },
+    "evaluation_metric": "per-MDP discounted trajectory return; empirical mean across 500 sampled MDPs",
+    "uncertainty_interval": "paper reports 95% interval using mean +/- 2 * empirical_SD / sqrt(N)",
+    "timing_metrics": [
+      "offline training time stored in agent artifact",
+      "per-trajectory online computation time stored in result artifact"
+    ],
+    "time_budget_policy": "No computation budget is passed to agents; time is measured post hoc. Per-algorithm parameter settings induce different compute-time ranges."
+  },
+  "agents": {
+    "RandomAgent": {
+      "parameters": {},
+      "paper_core": true
+    },
+    "EGreedyAgent": {
+      "epsilon": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "paper_core": true
+    },
+    "SoftMaxAgent": {
+      "tau": [
+        0.05,
+        0.1,
+        0.2,
+        0.33,
+        0.5,
+        1.0,
+        2.0,
+        3.0,
+        5.0,
+        25.0
+      ],
+      "paper_core": true
+    },
+    "OPPSDSAgent": {
+      "formula_sets": {
+        "F2": {
+          "k_paper": 12,
+          "n_draws": [
+            50,
+            500,
+            1250,
+            2500,
+            5000,
+            10000,
+            100000,
+            1000000
+          ]
+        },
+        "F3": {
+          "k_paper": 43,
+          "n_draws": [
+            50,
+            500,
+            1250,
+            2500,
+            5000,
+            10000,
+            100000,
+            1000000
+          ]
+        },
+        "F4": {
+          "k_paper": 226,
+          "n_draws": [
+            1250,
+            2500,
+            5000,
+            10000,
+            100000,
+            1000000
+          ]
+        },
+        "F5": {
+          "k_paper": 1210,
+          "n_draws": [
+            1250,
+            2500,
+            5000,
+            10000,
+            100000,
+            1000000
+          ]
+        },
+        "F6": {
+          "k_paper": 7407,
+          "n_draws": [
+            7500,
+            10000,
+            100000,
+            1000000
+          ]
+        }
+      },
+      "fixed_offline_options": {
+        "c": 660.0,
+        "variables": [
+          "QMean",
+          "QSelf",
+          "QUniform"
+        ],
+        "discount_factor": 0.95
+      },
+      "horizon": "T from experiment",
+      "paper_core": true
+    },
+    "BAMCPAgent": {
+      "K_low": [
+        1,
+        500,
+        1250,
+        2500
+      ],
+      "K_high": [
+        5000,
+        10000,
+        25000
+      ],
+      "D": [
+        15,
+        25,
+        50
+      ],
+      "paper_core": true
+    },
+    "BFS3Agent": {
+      "K_low": [
+        1,
+        500,
+        1250
+      ],
+      "K_high": [
+        2500,
+        5000,
+        10000
+      ],
+      "C": [
+        2,
+        5,
+        10,
+        15
+      ],
+      "D": [
+        15,
+        25,
+        50
+      ],
+      "paper_core": true
+    },
+    "SBOSSAgent": {
+      "epsilon_low": [
+        1.0,
+        0.1,
+        0.01,
+        0.001
+      ],
+      "epsilon_high": [
+        0.0001,
+        1e-05,
+        1e-06
+      ],
+      "delta_low": [
+        9,
+        7,
+        5,
+        3,
+        1,
+        0.1,
+        0.01,
+        0.001
+      ],
+      "delta_high": [
+        0.0001,
+        1e-05,
+        1e-06
+      ],
+      "paper_core": true
+    },
+    "BEBAgent": {
+      "beta": [
+        0.25,
+        0.5,
+        1,
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        8,
+        16
+      ],
+      "paper_core": true
+    },
+    "ANNAgent": {
+      "present_in_v2_reference_scripts": true,
+      "paper_core": false,
+      "note": "Added in BBRL 2.0; not among the seven algorithms discussed in the 2016 paper comparison."
+    }
+  },
+  "formula_generation": {
+    "n_variables": 3,
+    "tokens": [
+      "ABS",
+      "LN",
+      "SQRT",
+      "INV",
+      "OPP",
+      "SUB",
+      "DIV",
+      "ADD2",
+      "MUL2",
+      "MIN2",
+      "MAX2"
+    ],
+    "max_size_by_set": {
+      "F2": 2,
+      "F3": 3,
+      "F4": 4,
+      "F5": 5,
+      "F6": 6
+    },
+    "n_points": 1000,
+    "points_range": [
+      -100.0,
+      100.0
+    ]
+  },
+  "reproduction_gaps": [
+    {
+      "id": "GAP-01",
+      "issue": "The reference Lua run script omits --seed; no seed is stated in the paper. Exact original random streams cannot be reconstructed from these materials.",
+      "status": "OPEN",
+      "handling": "Use explicit preregistered seeds for new reproducibility runs and label them as controlled re-runs, not bitwise reproductions."
+    },
+    {
+      "id": "GAP-02",
+      "issue": "The reference Lua config sets T=250 for every benchmark, while the paper describes choosing T from epsilon=0.01 and a reward-bound formula. These statements are not reconciled in the available artifacts.",
+      "status": "OPEN",
+      "handling": "Honor T=250 for script-faithful replication; separately record the paper formula as a protocol discrepancy."
+    },
+    {
+      "id": "GAP-03",
+      "issue": "The paper states F5 cardinality 1210, while a comment in agents.lua labels it 1208. Controlled generation with seed 894200 and documented F5 settings produced 1210 formulas, matching the paper; exact historical formula membership remains unverified because the original seed/generated artifact is absent.",
+      "status": "RESOLVED_CARDINALITY_ONLY",
+      "handling": "Use the controlled F5 artifact for deterministic reruns; do not claim identity with the historical F5 formula set."
+    },
+    {
+      "id": "GAP-04",
+      "issue": "The Lua scripts include ANNAgent configuration, while the 2016 paper comparison describes seven algorithm families and does not include ANNAgent.",
+      "status": "RESOLVED_SCOPE",
+      "handling": "Exclude ANNAgent from the 2016 paper-core reproduction; preserve it as a post-paper extension."
+    },
+    {
+      "id": "GAP-05",
+      "issue": "Native result serialization retains mdpList and rList; a seeded 3-MDP diagnostic confirmed mdp_count=3, rList_count=3, 250 rewards per MDP, and nextMDP=3. Reward sequences are positional to mdpList, but no external stable MDP ID is present. Reference config leaves save_trajectories disabled, so full transition trajectories are not saved.",
+      "status": "PARTIALLY_RESOLVED",
+      "handling": "The new parser validates positional mapping for a 3-MDP run. Keep full trajectory storage as a separate optional diagnostic, not silently enabled in the paper-script-faithful condition."
+    },
+    {
+      "id": "GAP-06",
+      "issue": "The checked-in scripts put --safe_simulations in makeRE.lua, but native source consumes this flag only in newExperiment(); makeInit.lua omits it. Thus generated experiment files have safeSim=false and the later run-stage flag does not override the serialized value.",
+      "status": "OPEN_SCRIPT_WIRING_MISMATCH",
+      "handling": "For controlled runs, pass --safe_simulations during --new_experiment. Preserve an exact script-faithful reproduction as a separate mode with this source/script defect explicitly reported."
+    }
+  ],
+  "source_map": {
+    "paper": "external_evidence/BBRL/BBRL_2016_PLOS_ONE_article.pdf; Sections 3.2, 4, 5.1, 5.2, 5.3",
+    "S1": "external_evidence/BBRL/S1_Pseudocode_of_Algorithms.pdf",
+    "S2": "external_evidence/BBRL/S2_MDP_Distributions_in_Detail.pdf",
+    "S3": "external_evidence/BBRL/S3_Paired_Sampled_Z_Test.pdf",
+    "reference_config": "external_evidence/BBRL/BBRL-master.zip; scripts/lua_scripts/data/*.lua and scripts/lua_scripts/make*.lua",
+    "cli_manual": "external_evidence/BBRL/BBRL-master.zip; doc/command-line manual (BBRL-DDS).txt"
+  },
+  "native_pilot": {
+    "metadata_path": "external_evidence/BBRL/native_pilot_v894/PILOT_METADATA_v894.json",
+    "status": "PASS_SMOKE_ONLY",
+    "n_mdps": 1,
+    "agent": "RandomAgent",
+    "expected_return_stdout": 63.4271,
+    "not_empirical_reproduction": true,
+    "multi_mdp_alignment": {
+      "path": "external_evidence/BBRL/native_pilot_v894/multi_mdp_alignment/PARSED_ALIGNMENT_RESULT.json",
+      "status": "PASS",
+      "mdps": 3,
+      "reward_vectors": 3,
+      "reward_lengths": [
+        250,
+        250,
+        250
+      ]
+    },
+    "safe_simulation_corrected": {
+      "path": "external_evidence/BBRL/native_pilot_v894/safe_simulation_corrected",
+      "status": "PASS",
+      "one_mdp": {
+        "seed_generation": 894300,
+        "seed_run": 894301,
+        "safe_simulations": true,
+        "expected_return_stdout": 23.9548,
+        "online_time_ms": 0.0109863
+      },
+      "three_mdp": {
+        "seed_generation": 894400,
+        "seed_run": 894401,
+        "safe_simulations": true,
+        "mdps": 3,
+        "reward_vectors": 3,
+        "reward_lengths": [
+          250,
+          250,
+          250
+        ],
+        "next_mdp": 3,
+        "online_time_ms": 0.0100098
+      }
+    }
+  },
+  "formula_generation_audit": {
+    "path": "external_evidence/BBRL/formula_generation_v894/FORMULA_GENERATION_AUDIT_v894.json",
+    "seed": 894200,
+    "completed_sets": [
+      "F2",
+      "F3",
+      "F4",
+      "F5"
+    ],
+    "F6_status": "TIMEOUT"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "spec": {
+    "layers": [
+      2,
+      3,
+      3
+    ],
+    "horizon": 5,
+    "contexts": 3
+  },
+  "exact_bayes_adaptive_value": 1.383722958740304,
+  "rows": [
+    {
+      "method": "B1",
+      "mean": 1.354760416666667,
+      "se_world_clustered": 0.018103200098320504,
+      "n_worlds": 240,
+      "episodes_per_world": 2,
+      "evaluation_seconds": 0.029196324001532048,
+      "planner_stats": {
+        "posterior_draws": 0,
+        "expanded_state_actions": 0,
+        "model_transitions": 0,
+        "planning_seconds": 0.0
+      }
+    },
+    {
+      "method": "Expectimax-d2",
+      "mean": 1.3676979166666667,
+      "se_world_clustered": 0.016852600505865314,
+      "n_worlds": 240,
+      "episodes_per_world": 2,
+      "evaluation_seconds": 0.01251464999950258,
+      "planner_stats": {
+        "posterior_draws": 0,
+        "expanded_state_actions": 0,
+        "model_transitions": 0,
+        "planning_seconds": 0.0
+      }
+    },
+    {
+      "method": "PSRL-sampled-model-DP",
+      "mean": 1.3612604166666669,
+      "se_world_clustered": 0.01798110835197658,
+      "n_worlds": 240,
+      "episodes_per_world": 2,
+      "evaluation_seconds": 3.4631124939987785,
+      "planner_stats": {
+        "posterior_draws": 2400,
+        "expanded_state_actions": 1251360,
+        "model_transitions": 2502720,
+        "planning_seconds": 3.450832495043869
+      }
+    }
+  ],
+  "paired_vs_B1": {
+    "mean_diff": 0.00650000000000002,
+    "ci95": [
+      -0.01152083333333332,
+      0.024291666666666673
+    ],
+    "positive_clusters": 133,
+    "n": 240
+  },
+  "paired_vs_expectimax_d2": {
+    "mean_diff": -0.0064375000000000075,
+    "ci95": [
+      -0.023156249999999996,
+      0.010479166666666657
+    ],
+    "positive_clusters": 93,
+    "n": 240
+  },
+  "normalizer": 3.25,
+  "note": "Development-only diagnostic. Same 240 latent-world roots and episode RNG seeds across methods. PSRL sampled-model DP is a new posterior-sampling baseline; no confirmatory roots used."
+}

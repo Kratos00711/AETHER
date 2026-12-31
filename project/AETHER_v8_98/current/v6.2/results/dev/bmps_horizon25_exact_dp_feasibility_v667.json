@@ -1,0 +1,62 @@
+{
+  "audit": "bmps_horizon25_exact_dp_feasibility",
+  "conditions": [
+    {
+      "arms": 2,
+      "classification": "analytical_state_count_plus_single_probe_linear_extrapolation_not_measured",
+      "estimated_python_tracemalloc_bytes_at_empirical_rate": 3759440,
+      "estimated_seconds_at_empirical_rate": 0.24914527986296792,
+      "exact_reachable_count_state_upper_bound": 20475,
+      "max_computations": 24,
+      "total_actions": 25
+    },
+    {
+      "arms": 3,
+      "classification": "analytical_state_count_plus_single_probe_linear_extrapolation_not_measured",
+      "estimated_python_tracemalloc_bytes_at_empirical_rate": 109023782,
+      "estimated_seconds_at_empirical_rate": 7.22521311602607,
+      "exact_reachable_count_state_upper_bound": 593775,
+      "max_computations": 24,
+      "total_actions": 25
+    },
+    {
+      "arms": 4,
+      "classification": "analytical_state_count_plus_single_probe_linear_extrapolation_not_measured",
+      "estimated_python_tracemalloc_bytes_at_empirical_rate": 1931278432,
+      "estimated_seconds_at_empirical_rate": 127.98948948389038,
+      "exact_reachable_count_state_upper_bound": 10518300,
+      "max_computations": 24,
+      "total_actions": 25
+    },
+    {
+      "arms": 5,
+      "classification": "analytical_state_count_plus_single_probe_linear_extrapolation_not_measured",
+      "estimated_python_tracemalloc_bytes_at_empirical_rate": 24076604460,
+      "estimated_seconds_at_empirical_rate": 1595.6023022325,
+      "exact_reachable_count_state_upper_bound": 131128140,
+      "max_computations": 24,
+      "total_actions": 25
+    }
+  ],
+  "decision": "do_not_schedule_current_python_lru_cache_exact_dp_at_h25_without_a_separate_memory_and_runtime_budget_or_a_re-engineered_solver",
+  "empirical_anchor": {
+    "arms": 5,
+    "bytes_per_state": 183.61127108185931,
+    "elapsed_seconds": 0.236648469,
+    "python_tracemalloc_peak_bytes": 3570872,
+    "seconds_per_state": 1.216826763677499e-05,
+    "source_artifact": "results/dev/bmps_exact_dp_resource_probe_v663.json",
+    "total_actions": 8,
+    "visited_states": 19448
+  },
+  "execution_performed": false,
+  "limitations": [
+    "state counts are exact for the current count-state representation and horizon",
+    "memory and runtime are linear extrapolations from one k=5,h=8 observation, not measurements or guarantees",
+    "tracemalloc excludes some native/process memory and is not peak RSS",
+    "hardware, interpreter, allocator, cache behavior and recursion overhead may change resource use",
+    "no h=25 exact DP, paper-scale benchmark or confirmatory run was executed"
+  ],
+  "state_count_derivation": "stars_and_bars: C(computations + 2*arms, 2*arms)",
+  "version": "v6.67"
+}

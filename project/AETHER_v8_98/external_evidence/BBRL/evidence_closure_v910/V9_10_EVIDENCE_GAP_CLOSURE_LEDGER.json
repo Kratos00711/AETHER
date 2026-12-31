@@ -1,0 +1,180 @@
+{
+  "schema": "aether.evidence_closure.v910",
+  "version": "v9.10",
+  "active_branch": "current/v6.2",
+  "generated_utc": "2026-12-06",
+  "source_sha256": {
+    "S3_supplement": "6dcf214c4ccf7fcd7c916bf376ef19dec465a83f7f79ebd02b5709d30a40c5a8",
+    "accurate_lua": "f9236c3a4f8d286d310b7e96b9f0a76cc0253dc5dc566afaf8642f6cb12fb102",
+    "inaccurate_lua": "b305042055ca659dae10f226d06cf503e23a49a341626e567ae88925621924aa",
+    "experiment_options_lua": "c862f1b76b8ce7c6955481b8e921245d17b277d4f41e4a122e1a45c6f89263d4",
+    "native_main_cpp": "7f9fa01859ccdfdc3a9b462170ef74d89b88bd965a1153a0ed21f229dd09baca",
+    "v908_matrix": "d97174d18d0ded90285491ae919c25adbc465e0d8ae3b80c59ca633a906906e4",
+    "v909_identity_audit": "4df913ec1b45c5364277256ffb59e6dfc91705370b6e2877dc7517687e49ccef"
+  },
+  "entries": [
+    {
+      "id": "E01",
+      "topic": "S3 dispersion formula",
+      "status": "OPEN",
+      "finding": "The printed expression is a mean squared deviation, but accompanying prose calls the quantity a standard deviation; the displayed notation does not document an unambiguous square-root conversion.",
+      "basis": "S3 supplement page 1, extracted directly from the retained PDF.",
+      "claim_boundary": "Do not report an S3-derived canonical z-test until the authors\u2019 intended dispersion estimator is independently established.",
+      "next_action": "Obtain authoritative erratum, author clarification, or a defensible preregistered alternative analysis."
+    },
+    {
+      "id": "E02",
+      "topic": "S3 one-sided direction",
+      "status": "OPEN",
+      "finding": "The alternative is H\u03b1: \u03bcd > 0 for d = score(A) \u2212 score(B); swapping A and B reverses the tested direction.",
+      "basis": "S3 supplement pages 1\u20132.",
+      "claim_boundary": "Any implementation must freeze A/B ordering and direction before observing confirmatory outcomes.",
+      "next_action": "Lock a signed contrast convention and multiplicity plan before confirmatory runs."
+    },
+    {
+      "id": "E03",
+      "topic": "S3 z statistic interpretation",
+      "status": "OPEN",
+      "finding": "The statistic is printed using \u03c3d and \u221aN, while the displayed s-bar expression ambiguity leaves the estimator plugged into \u03c3d unclear.",
+      "basis": "S3 supplement pages 1\u20132.",
+      "claim_boundary": "Do not treat the implementation\u2019s sample-SD normal test as a verified reproduction of S3.",
+      "next_action": "Resolve E01 and E02, then independently review the exact estimator and critical region."
+    },
+    {
+      "id": "E04",
+      "topic": "F6 formula-count timeout",
+      "status": "OPEN",
+      "finding": "Prior attempts timed out at 120s and 240s; no successful completion evidence is available in the current record.",
+      "basis": "v8.94/v9.08 historical execution notes.",
+      "claim_boundary": "No exact F6 count or successful completion may be claimed.",
+      "next_action": "Revisit only with bounded symbolic decomposition and preserved resource logs."
+    },
+    {
+      "id": "E05",
+      "topic": "GAP-06 safe-simulation flag placement",
+      "status": "OPEN",
+      "finding": "Original Lua workflow places --safe_simulations in run options, while native source consumes the flag at experiment creation; historical artifacts indicate safeSim=false.",
+      "basis": "experiments_options.lua and native src/main.cpp; historical experiment evidence.",
+      "claim_boundary": "Historical outputs remain as-is; corrected v9.08 artifacts are controlled reruns, not byte-identical historical reproductions.",
+      "next_action": "Keep provenance distinction explicit; do not rewrite frozen historical data."
+    },
+    {
+      "id": "E06",
+      "topic": "Historical experiment configuration provenance",
+      "status": "CLOSED",
+      "finding": "Accurate and inaccurate reference Lua configurations specify N=500, gamma=0.95, and T=250 for GC, GDL, and Grid.",
+      "basis": "Checked-in reference Lua files and their recorded hashes.",
+      "claim_boundary": "Attribute N=500 to the reference configuration/reconstruction, not to article prose alone.",
+      "next_action": "none"
+    },
+    {
+      "id": "E07",
+      "topic": "BEB parameter mapping",
+      "status": "CLOSED",
+      "finding": "The native BEB command accepts --beta; beta=1.0 was used in the recorded v9.04 smoke.",
+      "basis": "Native CLI/source audit and v9.04 smoke record.",
+      "claim_boundary": "Smoke execution does not establish optimality or confirmatory performance.",
+      "next_action": "none"
+    },
+    {
+      "id": "E08",
+      "topic": "BFS3 parameter mapping",
+      "status": "CLOSED",
+      "finding": "The native BFS3 CLI exposes K, C, and optional D; recorded smoke used K=1, C=2, D=15.",
+      "basis": "Native source audit and v9.03 smoke record.",
+      "claim_boundary": "These pilot settings are not evidence of tuned or universally comparable compute budgets.",
+      "next_action": "none"
+    },
+    {
+      "id": "E09",
+      "topic": "500-MDP scope and allocation",
+      "status": "CLOSED",
+      "finding": "The two reference Lua configurations specify 500 MDPs per experiment; the planned matrix has 12 conditions, 6,000 condition trajectories, and 1,500 unique test MDPs reused within prior pairs.",
+      "basis": "v9.08 allocation audit and source Lua configuration.",
+      "claim_boundary": "Do not imply 6,000 unique MDPs; paired accurate/inaccurate prior conditions share each benchmark test experiment.",
+      "next_action": "none"
+    },
+    {
+      "id": "E10",
+      "topic": "Paired-seed/test-set requirements",
+      "status": "CLOSED",
+      "finding": "The matrix binds accurate/inaccurate prior conditions to the same serialized test experiment per benchmark and algorithm; paired outcome analysis still requires complete aligned observations.",
+      "basis": "v9.08 matrix and v9.09 strict-pair diagnostics.",
+      "claim_boundary": "A shared test experiment alone does not prove matched stochastic trajectory seeds unless run records verify them.",
+      "next_action": "none"
+    },
+    {
+      "id": "E11",
+      "topic": "Prior and experiment artifact identities",
+      "status": "CLOSED",
+      "finding": "The v9.09 identity audit rehashed 24 of 24 artifact bindings across 12 planned conditions; all matched.",
+      "basis": "V9_09_MATRIX_ARTIFACT_IDENTITY_AUDIT.json.",
+      "claim_boundary": "Identity verification is not execution evidence; all 12 confirmatory conditions remain unexecuted.",
+      "next_action": "none"
+    },
+    {
+      "id": "E12",
+      "topic": "Algorithm-independent work accounting",
+      "status": "OPEN",
+      "finding": "Native source audit found no shared algorithm-independent work counter for BEB and BFS3.",
+      "basis": "v9.06 source accounting audit and native implementation.",
+      "claim_boundary": "Do not claim compute-normalized fairness from wall time, CPU time, or sampled RSS alone.",
+      "next_action": "Retain as limitation or design a separately validated common work metric."
+    },
+    {
+      "id": "E13",
+      "topic": "Resource measurement semantics",
+      "status": "CLOSED",
+      "finding": "Wall time, CPU time, and sampled process-tree RSS are recorded separately; sampled RSS is not an exact OS high-water mark.",
+      "basis": "v9.09 robustness module and resource sampler calibration evidence.",
+      "claim_boundary": "No exact peak-memory claim; no resource metric is a substitute for algorithmic work.",
+      "next_action": "none"
+    },
+    {
+      "id": "E14",
+      "topic": "Registered hypotheses and decision criteria",
+      "status": "OPEN",
+      "finding": "The historical Track A record reports five registered hypotheses failed acceptance criteria; current BBRL confirmatory inference remains blocked pending S3 interpretation and analysis-plan lock.",
+      "basis": "Historical Track A record; v9.08 statistical audit.",
+      "claim_boundary": "Do not retrofit thresholds or reinterpret failed Track A hypotheses as successes.",
+      "next_action": "Cross-check the canonical registration documents during final manuscript closure."
+    },
+    {
+      "id": "E15",
+      "topic": "Pilot metric reconciliation",
+      "status": "CLOSED",
+      "finding": "RandomAgent 500-MDP execution is infrastructure-only; BEB and BFS3 results are small pilots with different run seeds/settings and are not paired confirmatory evidence.",
+      "basis": "v8.95\u2013v9.04 pilot reports and v9.08 RandomAgent smoke report.",
+      "claim_boundary": "No cross-algorithm superiority, significance, or confirmatory claim from these pilots.",
+      "next_action": "none"
+    },
+    {
+      "id": "E16",
+      "topic": "Bibliography/source integrity",
+      "status": "OPEN",
+      "finding": "Source PDFs and code archive are retained with checksums; full bibliographic cross-check and citation-to-claim audit are not yet complete.",
+      "basis": "Retained article/supplements/source archive and prior source intake notes.",
+      "claim_boundary": "Do not label references independently verified until metadata and in-text claims are reconciled.",
+      "next_action": "Perform final reference metadata and claim-level citation audit in v9.11."
+    },
+    {
+      "id": "E17",
+      "topic": "Track A negative findings preservation",
+      "status": "CLOSED",
+      "finding": "Track A remains frozen historical evidence with five registered hypotheses failing acceptance criteria; no retrospective rewriting is authorized.",
+      "basis": "Project historical Track A record and prior frozen-evidence policy.",
+      "claim_boundary": "Present negative findings transparently and separate them from Track B results.",
+      "next_action": "none"
+    },
+    {
+      "id": "E18",
+      "topic": "Track B confirmatory status",
+      "status": "OPEN",
+      "finding": "A 12-condition 500-MDP matrix is prepared and artifact-bound, but native BEB/BFS3 confirmatory conditions have not been executed.",
+      "basis": "v9.08 matrix and v9.09 execution status.",
+      "claim_boundary": "No claim that the independent reproduction is complete or that pilot improvements generalize.",
+      "next_action": "Execute the frozen matrix only after the statistical interpretation and analysis plan are signed off."
+    }
+  ],
+  "interpretation": "CLOSED means documentary/provenance audit complete only; it does not imply scientific confirmation. OPEN and NOT_RESOLVABLE remain explicit blockers."
+}

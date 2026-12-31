@@ -1,0 +1,71 @@
+{
+  "run_id": "AETHER-P9-E4-PROBE-2026-11-29-001",
+  "seed_role": "confirmatory_test",
+  "master_plan_sha256": "c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6",
+  "t1_seed_root": 588558724,
+  "t1_episodes": 64,
+  "t1_horizon": 6,
+  "t1_prior": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "h_eff_scales": [
+    0.0,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "context_frequencies": [
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333
+  ],
+  "probe_models": 512,
+  "bamcp_simulations": 256,
+  "bamcp_exploration": 1.4142135623730951,
+  "epsilon_normalized": 0.02,
+  "arena_calibration_seed_root": 2225279635,
+  "arena_evaluation_seed_root": 1555669166,
+  "arena_evaluation_episodes": 30,
+  "calibration_episodes_per_policy": 30,
+  "arena_policies": [
+    "test_switchback",
+    "test_state_aware",
+    "test_switchback",
+    "test_state_aware"
+  ],
+  "arena_config": {
+    "deadline_budget": 2,
+    "max_ticks": 80,
+    "think_tick_budget": 8,
+    "think_batch_size": 4,
+    "think_models": 32,
+    "think_mc_samples": 16,
+    "probe_models": 128,
+    "probe_h_eff_scale": 1.0,
+    "probe_remaining_reuse_decisions": 6,
+    "b8_states": 25,
+    "b8_replicates_per_state": 3,
+    "b8_simulation_budgets": [
+      256,
+      512,
+      2048
+    ],
+    "bootstrap_replicates": 5000
+  },
+  "ess_stress_seed": 1491066460,
+  "bootstrap_replicates": 5000,
+  "source_files": [
+    "scripts/run_phase9_e4_probe.py",
+    "scripts/run_phase6_probe.py",
+    "scripts/run_phase6_scientific_validation.py",
+    "src/triage/planners/arena_probe.py",
+    "src/triage/planners/bamcp.py",
+    "src/aether/oracles/t1_dp.py",
+    "src/aether/planners/ids.py",
+    "src/aether/estimators/uncertainty.py",
+    "src/aether/planners/__init__.py"
+  ]
+}

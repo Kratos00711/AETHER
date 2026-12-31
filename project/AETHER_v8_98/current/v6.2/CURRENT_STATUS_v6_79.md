@@ -1,0 +1,3 @@
+# AETHER v6.79 — Current Status
+
+Completed a source-level execution-boundary audit. The 33 top-level experiment scripts are a mixed collection of diagnostic, audit, calibration and reanalysis scripts, not 33 canonical benchmark runners. Actual method execution is distributed across bandit, VOC, BAMCP/UCT, BMPS, DQN and dedicated BMPS protocol modules. The v6.78 recorder also needed post-call counter extraction because several native counters are only available from returned results. No source implementation, experiments, seeds, or gates changed. See `docs/review/AETHER_v6_79_Comparator_Execution_Boundary_Audit.md` and `STATE_v6_79_CONTINUATION.md`.

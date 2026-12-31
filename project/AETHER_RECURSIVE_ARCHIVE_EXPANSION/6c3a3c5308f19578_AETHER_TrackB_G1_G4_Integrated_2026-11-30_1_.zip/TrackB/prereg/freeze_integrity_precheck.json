@@ -1,0 +1,63 @@
+{
+  "classification": "pre-freeze_integrity_screen_only_not_G6_freeze",
+  "created_utc": "2026-11-29T23:52:27.835325+00:00",
+  "python": "3.13.5",
+  "files": [
+    {
+      "path": "prereg/prereg_v2.md",
+      "sha256": "43354b511b3c8cc3be1516c572008fd570e3cb8f398b7aac90f665ce77ea160c",
+      "bytes": 4031
+    },
+    {
+      "path": "configs/trackB/development_seed_roots.json",
+      "sha256": "5e9820c87b25481d347087227a223f8687630d63772f9a53c830705872e54e07",
+      "bytes": 7395
+    },
+    {
+      "path": "gate_spec.md",
+      "sha256": "5b4d1c3f935bca1169b44261db752e017ded1b951c0b7fd68d5763dd397a914b",
+      "bytes": 16452
+    },
+    {
+      "path": "src/triage_b/arena_deep_stateful.py",
+      "sha256": "7be76aa55135219f1372ae4b80c4a60dadf33861e4d1715774a762d329024020",
+      "bytes": 9383
+    },
+    {
+      "path": "src/triage_b/posterior_sampling_stateful.py",
+      "sha256": "b92e274fe27e84c5437391f4283792396344c6b76877fa48038f2c86ad159bac",
+      "bytes": 6446
+    },
+    {
+      "path": "run_g1_mcts_v1.py",
+      "sha256": "d702fe42fca5ffc144194944837ee00f68abe5a214e0ca19f430918559abfb7f",
+      "bytes": 5291
+    },
+    {
+      "path": "scripts/run_g3_headroom_dev.py",
+      "sha256": "7a68bc026076b3ec177245979fd8624e49f8271665c89532396f709197a82e53",
+      "bytes": 4318
+    },
+    {
+      "path": "results/trackB/dev/g3_headroom_pilot.json",
+      "sha256": "272f02988f542ad727ddf8307943bd6f4aab7b56a88c91e5b88372f610b1199d",
+      "bytes": 3696
+    },
+    {
+      "path": "results/trackB/dev/g5_runtime_microbenchmark.json",
+      "sha256": "c9fc92c3f14857989a08e98a0b92e41caebdfd384a6c7b21d1d18233375cf13e",
+      "bytes": 698
+    }
+  ],
+  "confirmatory_seed_manifest_created": false,
+  "confirmatory_roots_generated": false,
+  "G6_status": "BLOCKED",
+  "blockers": [
+    "G1 necessity gate failed on development evidence",
+    "G3 headroom pilot did not show headroom and is not a full gate pass",
+    "G4 baseline fidelity/tuning parity incomplete",
+    "G5 full-study power/runtime not established",
+    "independent human review of definitions/preregistration absent"
+  ],
+  "note": "This hash screen does not freeze the study, create confirmatory seeds, or authorize a confirmatory run."
+}

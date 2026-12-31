@@ -1,0 +1,108 @@
+{
+  "classification": "development_gate_G2_v3",
+  "M": 256,
+  "replications": 100,
+  "tolerance_rmse_upper95_reward_units": 0.11,
+  "quadrature_convergence_tolerance": 0.0005,
+  "exact_closure_tolerance": 1e-10,
+  "agents": [
+    {
+      "agent": "g2-low",
+      "horizon": 4,
+      "quadrature64": {
+        "V_BA": 1.049999999999999,
+        "V_PI": 1.42497712408587,
+        "V_B1": 0.34083333333333443,
+        "EVPI": 0.374977124085871,
+        "R_comp_B1": 0.7091666666666645,
+        "R_total_B1": 1.0841437907525355,
+        "closure_error": 0.0,
+        "quadrature_order": 64,
+        "quadrature_nodes": 4096,
+        "exact_bayes_adaptive_dp": 1.05
+      },
+      "quadrature32_vs64_max_abs": 0.00021544435452369726,
+      "metrics": {
+        "V_BA": {
+          "bias": 0.010107918864938333,
+          "rmse": 0.04288847449529108,
+          "rmse_upper95_bootstrap": 0.04736143563147209,
+          "mae": 0.03458010936865972
+        },
+        "V_PI": {
+          "bias": 0.006409239426654684,
+          "rmse": 0.035296724238168646,
+          "rmse_upper95_bootstrap": 0.03873627677144059,
+          "mae": 0.02948365447681533
+        },
+        "EVPI": {
+          "bias": -0.0036986794382836484,
+          "rmse": 0.0371183496406323,
+          "rmse_upper95_bootstrap": 0.04204544859509439,
+          "mae": 0.029605634725899034
+        },
+        "R_comp": {
+          "bias": 0.007987777969597603,
+          "rmse": 0.03585547628511587,
+          "rmse_upper95_bootstrap": 0.0395018463975905,
+          "mae": 0.029229495964018814
+        }
+      },
+      "closure_max_abs": 1.1102230246251565e-16,
+      "closure_rmse": 5.0876810486276013e-17
+    },
+    {
+      "agent": "g2-mid",
+      "horizon": 6,
+      "quadrature64": {
+        "V_BA": 3.1799999999999997,
+        "V_PI": 3.746207370004463,
+        "V_B1": 0.7625130498327678,
+        "EVPI": 0.5662073700044634,
+        "R_comp_B1": 2.417486950167232,
+        "R_total_B1": 2.9836943201716952,
+        "closure_error": 0.0,
+        "quadrature_order": 64,
+        "quadrature_nodes": 4096,
+        "exact_bayes_adaptive_dp": 3.1800000000000006
+      },
+      "quadrature32_vs64_max_abs": 0.00011961367524904176,
+      "metrics": {
+        "V_BA": {
+          "bias": 0.009460056496781437,
+          "rmse": 0.09657717521884898,
+          "rmse_upper95_bootstrap": 0.10727032216086388,
+          "mae": 0.07622563681881721
+        },
+        "V_PI": {
+          "bias": 0.004794833612055269,
+          "rmse": 0.08619259513344349,
+          "rmse_upper95_bootstrap": 0.09589905602285544,
+          "mae": 0.06987397186623687
+        },
+        "EVPI": {
+          "bias": -0.0046652228847261674,
+          "rmse": 0.06214421464365325,
+          "rmse_upper95_bootstrap": 0.07006811598029891,
+          "mae": 0.04759879208887103
+        },
+        "R_comp": {
+          "bias": 0.007823174702377478,
+          "rmse": 0.07946242403428304,
+          "rmse_upper95_bootstrap": 0.08856203844539162,
+          "mae": 0.06229829467400175
+        }
+      },
+      "closure_max_abs": 4.440892098500626e-16,
+      "closure_rmse": 1.66162967242209e-16
+    }
+  ],
+  "wall_time_seconds": 123.42402601242065,
+  "G2_pass": true,
+  "limitations": [
+    "Development-only gate check; not confirmatory.",
+    "Estimator computes exact conditional full-trajectory policy values at posterior draws, then estimates prior expectations by Monte Carlo. It is not a noisy one-step reward estimator.",
+    "R_comp is for B1 as the declared finite-computation policy; posterior-sampled planner-specific R_comp is not calibrated because G1 did not establish a viable planner.",
+    "Quadrature order 64 is a numerical reference supported by order convergence and exact DP checks, not a formal analytic certificate."
+  ]
+}

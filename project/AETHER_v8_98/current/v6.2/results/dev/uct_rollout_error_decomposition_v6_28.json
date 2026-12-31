@@ -1,0 +1,2006 @@
+{
+  "experiment": "uct_rollout_error_decomposition_v6_28",
+  "classification": "development diagnostic; not confirmatory or paper-scale",
+  "design": {
+    "depths": [
+      3,
+      4
+    ],
+    "models": [
+      "correlated_gaussian",
+      "uncorrelated_uniform"
+    ],
+    "environment_replicates_per_condition": 4,
+    "pst_height": 1,
+    "all_frontier_state_actions": true,
+    "samples_per_control": 4096,
+    "uct_exploration": 0.5,
+    "oracle_policy_warning": "Oracle policy uses evaluation-world latent arm means; privileged diagnostic only, not a fair learned-policy baseline."
+  },
+  "rows": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 831000,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.7996215672337791,
+      "successor_values": [
+        0.8338971045553614,
+        0.696794955269032
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.0035244373760495514,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.7978174950223742,
+      "oracle_policy_noisy_mean": 0.800502280826692,
+      "oracle_policy_noise_free_variance": 0.007065001585930472,
+      "oracle_policy_noisy_variance": 0.10545511058653599,
+      "oracle_policy_mc_gap": -0.0018040722114048835,
+      "adaptive_uct_mean": 0.793150214358739,
+      "adaptive_uct_variance": 0.1096042375863334,
+      "adaptive_uct_bias_vs_q_star": -0.006471352875040082,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 831000,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.7310704925906144,
+      "successor_values": [
+        0.696794955269032,
+        0.8338971045553614
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.0035244373760495514,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.7301539570420637,
+      "oracle_policy_noisy_mean": 0.7325487607436032,
+      "oracle_policy_noise_free_variance": 0.0069380609598548035,
+      "oracle_policy_noisy_variance": 0.10360891756825225,
+      "oracle_policy_mc_gap": -0.0009165355485507565,
+      "adaptive_uct_mean": 0.7270079809506681,
+      "adaptive_uct_variance": 0.11209998446602902,
+      "adaptive_uct_bias_vs_q_star": -0.004062511639946309,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 831000,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 1.0595342437799873,
+      "successor_values": [
+        0.9495070274252231,
+        1.3896158928442797
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.03631796501633423,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.0519764073877977,
+      "oracle_policy_noisy_mean": 1.0589026183794805,
+      "oracle_policy_noise_free_variance": 0.06765894477566227,
+      "oracle_policy_noisy_variance": 0.16713114674202215,
+      "oracle_policy_mc_gap": -0.007557836392189543,
+      "adaptive_uct_mean": 1.0559345595561902,
+      "adaptive_uct_variance": 0.17714703699827025,
+      "adaptive_uct_bias_vs_q_star": -0.003599684223797084,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 831000,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 1.2795886764895155,
+      "successor_values": [
+        1.3896158928442797,
+        0.9495070274252231
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.03631796501633423,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.2807353700074913,
+      "oracle_policy_noisy_mean": 1.2853409806219225,
+      "oracle_policy_noise_free_variance": 0.054258430807146284,
+      "oracle_policy_noisy_variance": 0.15251840059518396,
+      "oracle_policy_mc_gap": 0.0011466935179758053,
+      "adaptive_uct_mean": 1.2784485428700465,
+      "adaptive_uct_variance": 0.15462323440532527,
+      "adaptive_uct_bias_vs_q_star": -0.0011401336194689637,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 831001,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 1.2484552932032285,
+      "successor_values": [
+        1.4698889354927567,
+        0.584154366334643
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.1470985738128205,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.2368263840188711,
+      "oracle_policy_noisy_mean": 1.241636690401489,
+      "oracle_policy_noise_free_variance": 0.21735819439877155,
+      "oracle_policy_noisy_variance": 0.3276544944388585,
+      "oracle_policy_mc_gap": -0.011628909184357328,
+      "adaptive_uct_mean": 1.238783399986311,
+      "adaptive_uct_variance": 0.3123872138723822,
+      "adaptive_uct_bias_vs_q_star": -0.009671893216917526,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 831001,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.8055880086241715,
+      "successor_values": [
+        0.584154366334643,
+        1.4698889354927567
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.1470985738128205,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.8051574684648732,
+      "oracle_policy_noisy_mean": 0.80311118729642,
+      "oracle_policy_noise_free_variance": 0.19747342637400228,
+      "oracle_policy_noisy_variance": 0.294649380986238,
+      "oracle_policy_mc_gap": -0.00043054015929822054,
+      "adaptive_uct_mean": 0.7962630849226089,
+      "adaptive_uct_variance": 0.29881227241047953,
+      "adaptive_uct_bias_vs_q_star": -0.00932492370156257,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 831001,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.6370660752003329,
+      "successor_values": [
+        0.7642090412482863,
+        0.2556371770564726
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.048496001446413105,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.637674361545675,
+      "oracle_policy_noisy_mean": 0.6461846147339918,
+      "oracle_policy_noise_free_variance": 0.11593761822375344,
+      "oracle_policy_noisy_variance": 0.20869436195886756,
+      "oracle_policy_mc_gap": 0.0006082863453421572,
+      "adaptive_uct_mean": 0.637809558588283,
+      "adaptive_uct_variance": 0.2175174335152863,
+      "adaptive_uct_bias_vs_q_star": 0.0007434833879501612,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 831001,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.382780143104426,
+      "successor_values": [
+        0.2556371770564726,
+        0.7642090412482863
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.048496001446413105,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.367750699612669,
+      "oracle_policy_noisy_mean": 0.382130775082145,
+      "oracle_policy_noise_free_variance": 0.17727149693911678,
+      "oracle_policy_noisy_variance": 0.27174556309005277,
+      "oracle_policy_mc_gap": -0.015029443491757,
+      "adaptive_uct_mean": 0.3806245850458533,
+      "adaptive_uct_variance": 0.2627149007299916,
+      "adaptive_uct_bias_vs_q_star": -0.002155558058572704,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 831002,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 1.7977113460005425,
+      "successor_values": [
+        1.766512863342355,
+        1.891306793975105
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.002920035960519674,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.7968114639232708,
+      "oracle_policy_noisy_mean": 1.7958125105385312,
+      "oracle_policy_noise_free_variance": 0.007730998090885479,
+      "oracle_policy_noisy_variance": 0.10567171166630103,
+      "oracle_policy_mc_gap": -0.000899882077271652,
+      "adaptive_uct_mean": 1.797964745124175,
+      "adaptive_uct_variance": 0.11904800231215631,
+      "adaptive_uct_bias_vs_q_star": 0.0002533991236324251,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 831002,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 1.8601083113169175,
+      "successor_values": [
+        1.891306793975105,
+        1.766512863342355
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.002920035960519674,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.8630749268147395,
+      "oracle_policy_noisy_mean": 1.8599316277212967,
+      "oracle_policy_noise_free_variance": 0.006332319076593765,
+      "oracle_policy_noisy_variance": 0.10476652947275968,
+      "oracle_policy_mc_gap": 0.002966615497822067,
+      "adaptive_uct_mean": 1.8511697407014758,
+      "adaptive_uct_variance": 0.11143218740671902,
+      "adaptive_uct_bias_vs_q_star": -0.008938570615441677,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 831002,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5690604515401553,
+      "successor_values": [
+        0.49346714061819963,
+        0.7958403843060221
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.017143045968430363,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.565018786233954,
+      "oracle_policy_noisy_mean": 0.5652125212292326,
+      "oracle_policy_noise_free_variance": 0.016580978669124478,
+      "oracle_policy_noisy_variance": 0.12222434756480902,
+      "oracle_policy_mc_gap": -0.004041665306201314,
+      "adaptive_uct_mean": 0.5658853787938194,
+      "adaptive_uct_variance": 0.11473971058435359,
+      "adaptive_uct_bias_vs_q_star": -0.003175072746335883,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 831002,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.7202470733840665,
+      "successor_values": [
+        0.7958403843060221,
+        0.49346714061819963
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.017143045968430363,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.7233566319332496,
+      "oracle_policy_noisy_mean": 0.7224065260544486,
+      "oracle_policy_noise_free_variance": 0.01669594029671211,
+      "oracle_policy_noisy_variance": 0.12373560620171159,
+      "oracle_policy_mc_gap": 0.0031095585491831557,
+      "adaptive_uct_mean": 0.7140615553960317,
+      "adaptive_uct_variance": 0.11790728360750681,
+      "adaptive_uct_bias_vs_q_star": -0.006185517988034794,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 831003,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.7027154048059118,
+      "successor_values": [
+        0.1835288864902719,
+        2.2602749597528313
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.8086639224021486,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.702659897608779,
+      "oracle_policy_noisy_mean": 0.7143988905815657,
+      "oracle_policy_noise_free_variance": 0.9123729948967922,
+      "oracle_policy_noisy_variance": 1.0347104463704608,
+      "oracle_policy_mc_gap": -5.550719713276475e-05,
+      "adaptive_uct_mean": 0.7076085378039181,
+      "adaptive_uct_variance": 1.0431001580039654,
+      "adaptive_uct_bias_vs_q_star": 0.004893132998006311,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 831003,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 1.7410884414371917,
+      "successor_values": [
+        2.2602749597528313,
+        0.1835288864902719
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.8086639224021487,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.726438277445457,
+      "oracle_policy_noisy_mean": 1.750051824306835,
+      "oracle_policy_noise_free_variance": 0.9054780148528713,
+      "oracle_policy_noisy_variance": 0.9656941591098424,
+      "oracle_policy_mc_gap": -0.014650163991734688,
+      "adaptive_uct_mean": 1.7317468498684194,
+      "adaptive_uct_variance": 1.008293118270254,
+      "adaptive_uct_bias_vs_q_star": -0.009341591568772234,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 831003,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 1.8131284008350546,
+      "successor_values": [
+        1.465160612969564,
+        2.857031764431526
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.36324474417600905,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.7902519832600203,
+      "oracle_policy_noisy_mean": 1.8302344156604677,
+      "oracle_policy_noise_free_variance": 0.5516958591680315,
+      "oracle_policy_noisy_variance": 0.650289054560169,
+      "oracle_policy_mc_gap": -0.022876417575034225,
+      "adaptive_uct_mean": 1.8219861770892194,
+      "adaptive_uct_variance": 0.6383469497008482,
+      "adaptive_uct_bias_vs_q_star": 0.00885777625416484,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 831003,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 2.509063976566036,
+      "successor_values": [
+        2.857031764431526,
+        1.465160612969564
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.36324474417600905,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 2.514179482806599,
+      "oracle_policy_noisy_mean": 2.5021325116756468,
+      "oracle_policy_noise_free_variance": 0.4296044830660299,
+      "oracle_policy_noisy_variance": 0.5434593020400211,
+      "oracle_policy_mc_gap": 0.005115506240563228,
+      "adaptive_uct_mean": 2.48401273675829,
+      "adaptive_uct_variance": 0.5793417699242533,
+      "adaptive_uct_bias_vs_q_star": -0.02505123980774604,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 831100,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.4847050017951177,
+      "successor_values": [
+        0.4729283464516775,
+        0.5200349678254386
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.000416068833234541,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.4836628952515265,
+      "oracle_policy_noisy_mean": 0.48419459233820394,
+      "oracle_policy_noise_free_variance": 0.000830421055387723,
+      "oracle_policy_noisy_variance": 0.011140154139746037,
+      "oracle_policy_mc_gap": -0.0010421065435912147,
+      "adaptive_uct_mean": 0.483046887252892,
+      "adaptive_uct_variance": 0.011048354718964135,
+      "adaptive_uct_bias_vs_q_star": -0.001658114542225697,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 831100,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5082583124819983,
+      "successor_values": [
+        0.5200349678254386,
+        0.4729283464516775
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00041606883323454106,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5077570944175661,
+      "oracle_policy_noisy_mean": 0.5101685089556939,
+      "oracle_policy_noise_free_variance": 0.0014124484408860292,
+      "oracle_policy_noisy_variance": 0.011344640447578293,
+      "oracle_policy_mc_gap": -0.0005012180644321518,
+      "adaptive_uct_mean": 0.5029604659808482,
+      "adaptive_uct_variance": 0.012033299861992716,
+      "adaptive_uct_bias_vs_q_star": -0.005297846501150061,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 831100,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5118221184752404,
+      "successor_values": [
+        0.520606879387151,
+        0.4854678357395085
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00023151607283829808,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5116211156448511,
+      "oracle_policy_noisy_mean": 0.5110808525592543,
+      "oracle_policy_noise_free_variance": 0.0002909201490353714,
+      "oracle_policy_noisy_variance": 0.010367767726593454,
+      "oracle_policy_mc_gap": -0.00020100283038926303,
+      "adaptive_uct_mean": 0.5102016790453027,
+      "adaptive_uct_variance": 0.011192060586029454,
+      "adaptive_uct_bias_vs_q_star": -0.0016204394299377256,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 831100,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.49425259665141913,
+      "successor_values": [
+        0.4854678357395085,
+        0.520606879387151
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00023151607283829808,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.4943362478064767,
+      "oracle_policy_noisy_mean": 0.49288426139858754,
+      "oracle_policy_noise_free_variance": 0.00042012342179179415,
+      "oracle_policy_noisy_variance": 0.010144351829421203,
+      "oracle_policy_mc_gap": 8.36511550575958e-05,
+      "adaptive_uct_mean": 0.4914191112692297,
+      "adaptive_uct_variance": 0.010821033410258063,
+      "adaptive_uct_bias_vs_q_star": -0.0028334853821894157,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 831101,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5152659594316138,
+      "successor_values": [
+        0.5169436983642726,
+        0.5102327426336375
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 8.444423778476943e-06,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5154702788729664,
+      "oracle_policy_noisy_mean": 0.5162876483010104,
+      "oracle_policy_noise_free_variance": 0.00021265306464744068,
+      "oracle_policy_noisy_variance": 0.01002072579493623,
+      "oracle_policy_mc_gap": 0.00020431944135257396,
+      "adaptive_uct_mean": 0.5148503471346763,
+      "adaptive_uct_variance": 0.010439414622669944,
+      "adaptive_uct_bias_vs_q_star": -0.00041561229693753976,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 831101,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5119104815662963,
+      "successor_values": [
+        0.5102327426336375,
+        0.5169436983642726
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 8.444423778476943e-06,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5119544916455373,
+      "oracle_policy_noisy_mean": 0.5122232666125119,
+      "oracle_policy_noise_free_variance": 0.0006523985615830042,
+      "oracle_policy_noisy_variance": 0.010573164504710035,
+      "oracle_policy_mc_gap": 4.401007924104139e-05,
+      "adaptive_uct_mean": 0.507207284233649,
+      "adaptive_uct_variance": 0.011338341640157033,
+      "adaptive_uct_bias_vs_q_star": -0.004703197332647235,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 831101,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.4887851328775629,
+      "successor_values": [
+        0.46910748596563023,
+        0.5478180736133609
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.001161629363972079,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.48962984416365846,
+      "oracle_policy_noisy_mean": 0.4875562537832967,
+      "oracle_policy_noise_free_variance": 0.001231525651300399,
+      "oracle_policy_noisy_variance": 0.010975843278176453,
+      "oracle_policy_mc_gap": 0.0008447112860955341,
+      "adaptive_uct_mean": 0.48700648635440835,
+      "adaptive_uct_variance": 0.011586717734605586,
+      "adaptive_uct_bias_vs_q_star": -0.00177864652315457,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 831101,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5281404267014282,
+      "successor_values": [
+        0.5478180736133609,
+        0.46910748596563023
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.001161629363972079,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5281714283941068,
+      "oracle_policy_noisy_mean": 0.5269956610003521,
+      "oracle_policy_noise_free_variance": 0.001165000173233684,
+      "oracle_policy_noisy_variance": 0.011570792433249343,
+      "oracle_policy_mc_gap": 3.1001692678556125e-05,
+      "adaptive_uct_mean": 0.5312358982557507,
+      "adaptive_uct_variance": 0.01141001075570027,
+      "adaptive_uct_bias_vs_q_star": 0.0030954715543224376,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 831102,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5249429920161227,
+      "successor_values": [
+        0.5347870745739742,
+        0.4954107443425682
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00029071788421738867,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5255465612559439,
+      "oracle_policy_noisy_mean": 0.5250493006878546,
+      "oracle_policy_noise_free_variance": 0.0004556170318556999,
+      "oracle_policy_noisy_variance": 0.010202540198824639,
+      "oracle_policy_mc_gap": 0.0006035692398211889,
+      "adaptive_uct_mean": 0.5188695431448727,
+      "adaptive_uct_variance": 0.01141261618013091,
+      "adaptive_uct_bias_vs_q_star": -0.006073448871250053,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 831102,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5052548269004198,
+      "successor_values": [
+        0.4954107443425682,
+        0.5347870745739742
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00029071788421738867,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5052499733734508,
+      "oracle_policy_noisy_mean": 0.5055533175978004,
+      "oracle_policy_noise_free_variance": 0.0005616549137664554,
+      "oracle_policy_noisy_variance": 0.01051983456473575,
+      "oracle_policy_mc_gap": -4.853526968995325e-06,
+      "adaptive_uct_mean": 0.502504920104946,
+      "adaptive_uct_variance": 0.010887819679116938,
+      "adaptive_uct_bias_vs_q_star": -0.002749906795473822,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 831102,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.49839854107103154,
+      "successor_values": [
+        0.5072710945119125,
+        0.4717808807483884
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.0002361666136838695,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.4980877901830335,
+      "oracle_policy_noisy_mean": 0.49759861774437814,
+      "oracle_policy_noise_free_variance": 0.0010186969639975744,
+      "oracle_policy_noisy_variance": 0.01136506898933934,
+      "oracle_policy_mc_gap": -0.00031075088799803474,
+      "adaptive_uct_mean": 0.49738801678177685,
+      "adaptive_uct_variance": 0.011319950148175049,
+      "adaptive_uct_bias_vs_q_star": -0.0010105242892546884,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 831102,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.4806534341892695,
+      "successor_values": [
+        0.4717808807483884,
+        0.5072710945119125
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00023616661368386948,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.48056440132475126,
+      "oracle_policy_noisy_mean": 0.4814570245578604,
+      "oracle_policy_noise_free_variance": 0.0004946697866582509,
+      "oracle_policy_noisy_variance": 0.010563710639723556,
+      "oracle_policy_mc_gap": -8.903286451822368e-05,
+      "adaptive_uct_mean": 0.47853841802090213,
+      "adaptive_uct_variance": 0.010719036496264494,
+      "adaptive_uct_bias_vs_q_star": -0.002115016168367345,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 831103,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.517475692810619,
+      "successor_values": [
+        0.5144346490314733,
+        0.5265988241480561
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 2.774384180004253e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.517497387578015,
+      "oracle_policy_noisy_mean": 0.5177697792925181,
+      "oracle_policy_noise_free_variance": 0.0004764630859950331,
+      "oracle_policy_noisy_variance": 0.01048743970050736,
+      "oracle_policy_mc_gap": 2.1694767395996628e-05,
+      "adaptive_uct_mean": 0.5116573760956411,
+      "adaptive_uct_variance": 0.010999724680406562,
+      "adaptive_uct_bias_vs_q_star": -0.0058183167149779,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 831103,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5235577803689104,
+      "successor_values": [
+        0.5265988241480561,
+        0.5144346490314733
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 2.774384180004253e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.523497355561153,
+      "oracle_policy_noisy_mean": 0.5231720279439744,
+      "oracle_policy_noise_free_variance": 0.0002846708603380712,
+      "oracle_policy_noisy_variance": 0.009991358379190202,
+      "oracle_policy_mc_gap": -6.0424807757475385e-05,
+      "adaptive_uct_mean": 0.51952371660466,
+      "adaptive_uct_variance": 0.010437882754084724,
+      "adaptive_uct_bias_vs_q_star": -0.004034063764250417,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 831103,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.49328707121360454,
+      "successor_values": [
+        0.4871970842717094,
+        0.5115570320392899
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00011126382285735984,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.49322600724114823,
+      "oracle_policy_noisy_mean": 0.49408961857665457,
+      "oracle_policy_noise_free_variance": 0.0001453408460644757,
+      "oracle_policy_noisy_variance": 0.010262832096382053,
+      "oracle_policy_mc_gap": -6.106397245631001e-05,
+      "adaptive_uct_mean": 0.49162572245492636,
+      "adaptive_uct_variance": 0.010380022306636753,
+      "adaptive_uct_bias_vs_q_star": -0.0016613487586781828,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 831103,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5054670450973948,
+      "successor_values": [
+        0.5115570320392899,
+        0.4871970842717094
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00011126382285735984,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5054929558400566,
+      "oracle_policy_noisy_mean": 0.506338875263068,
+      "oracle_policy_noise_free_variance": 0.00014947920589524725,
+      "oracle_policy_noisy_variance": 0.009934098598657232,
+      "oracle_policy_mc_gap": 2.591074266178328e-05,
+      "adaptive_uct_mean": 0.4998594684078873,
+      "adaptive_uct_variance": 0.010800347597050416,
+      "adaptive_uct_bias_vs_q_star": -0.00560757668950751,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 832000,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 1.195321167604352,
+      "successor_values": [
+        1.2953524069871567,
+        0.895227449455938
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.030018746557379915,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.1790007214811715,
+      "oracle_policy_noisy_mean": 1.186636341343485,
+      "oracle_policy_noise_free_variance": 0.36505348531167686,
+      "oracle_policy_noisy_variance": 0.44202382516720073,
+      "oracle_policy_mc_gap": -0.01632044612318051,
+      "adaptive_uct_mean": 1.1652000117685337,
+      "adaptive_uct_variance": 0.4510666309208324,
+      "adaptive_uct_bias_vs_q_star": -0.030121155835818314,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 832000,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.9952586888387427,
+      "successor_values": [
+        0.895227449455938,
+        1.2953524069871567
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.030018746557379915,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.983621225091992,
+      "oracle_policy_noisy_mean": 1.002793601007851,
+      "oracle_policy_noise_free_variance": 0.38976699146080956,
+      "oracle_policy_noisy_variance": 0.47022826532007883,
+      "oracle_policy_mc_gap": -0.011637463746750676,
+      "adaptive_uct_mean": 0.9463410324052857,
+      "adaptive_uct_variance": 0.3942831141233643,
+      "adaptive_uct_bias_vs_q_star": -0.048917656433457024,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 832000,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 1.3606006530876165,
+      "successor_values": [
+        1.7711492114059215,
+        0.12895497813270101
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.5056503562117163,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 1.3508209647531644,
+      "oracle_policy_noisy_mean": 1.3422262088716916,
+      "oracle_policy_noise_free_variance": 1.0018012801000056,
+      "oracle_policy_noisy_variance": 1.0967282564015142,
+      "oracle_policy_mc_gap": -0.009779688334452086,
+      "adaptive_uct_mean": 1.3562119940178394,
+      "adaptive_uct_variance": 1.1208507667895884,
+      "adaptive_uct_bias_vs_q_star": -0.0043886590697770345,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 0,
+      "environment_seed": 832000,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5395035364510061,
+      "successor_values": [
+        0.12895497813270101,
+        1.7711492114059215
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.5056503562117163,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.5653503210775004,
+      "oracle_policy_noisy_mean": 0.5524256370736236,
+      "oracle_policy_noise_free_variance": 0.9015266691312733,
+      "oracle_policy_noisy_variance": 0.9525098313781006,
+      "oracle_policy_mc_gap": 0.025846784626494257,
+      "adaptive_uct_mean": 0.5156919831413245,
+      "adaptive_uct_variance": 0.9829571946544463,
+      "adaptive_uct_bias_vs_q_star": -0.023811553309681655,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 832001,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": -0.3469470129271562,
+      "successor_values": [
+        -0.4890509154635589,
+        0.0793646946820519
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.060580557348226316,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": -0.3492569447977052,
+      "oracle_policy_noisy_mean": -0.3383801663504204,
+      "oracle_policy_noise_free_variance": 0.16776605567716366,
+      "oracle_policy_noisy_variance": 0.2583341807089326,
+      "oracle_policy_mc_gap": -0.002309931870549009,
+      "adaptive_uct_mean": -0.41692866768846365,
+      "adaptive_uct_variance": 0.3885731315433449,
+      "adaptive_uct_bias_vs_q_star": -0.06998165476130747,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 832001,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": -0.0627392078543508,
+      "successor_values": [
+        0.0793646946820519,
+        -0.4890509154635589
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.060580557348226316,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": -0.05748173480237433,
+      "oracle_policy_noisy_mean": -0.05841511210262185,
+      "oracle_policy_noise_free_variance": 0.10176904380740956,
+      "oracle_policy_noisy_variance": 0.20094728767504882,
+      "oracle_policy_mc_gap": 0.00525747305197647,
+      "adaptive_uct_mean": -0.15312540762846266,
+      "adaptive_uct_variance": 0.3150325353558969,
+      "adaptive_uct_bias_vs_q_star": -0.09038619977411186,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 832001,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.3528550582853501,
+      "successor_values": [
+        0.10051371763065481,
+        1.1098790802494358
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.19102845661022688,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.36833366745809093,
+      "oracle_policy_noisy_mean": 0.3544681147354521,
+      "oracle_policy_noise_free_variance": 0.3030969196468966,
+      "oracle_policy_noisy_variance": 0.3891435374321188,
+      "oracle_policy_mc_gap": 0.015478609172740854,
+      "adaptive_uct_mean": 0.3156436389635985,
+      "adaptive_uct_variance": 0.37519476081084085,
+      "adaptive_uct_bias_vs_q_star": -0.03721141932175159,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 1,
+      "environment_seed": 832001,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.8575377395947406,
+      "successor_values": [
+        1.1098790802494358,
+        0.10051371763065481
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.19102845661022688,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 0.8678173959713597,
+      "oracle_policy_noisy_mean": 0.859773936947104,
+      "oracle_policy_noise_free_variance": 0.2860338874938758,
+      "oracle_policy_noisy_variance": 0.3852393954449568,
+      "oracle_policy_mc_gap": 0.010279656376619095,
+      "adaptive_uct_mean": 0.8549391552859037,
+      "adaptive_uct_variance": 0.3840351860483603,
+      "adaptive_uct_bias_vs_q_star": -0.00259858430883686,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 832002,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": -0.4875425574414601,
+      "successor_values": [
+        -0.3631936906343179,
+        -0.8605891578628866
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.046387922028661155,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": -0.4708922440897043,
+      "oracle_policy_noisy_mean": -0.4789104178281085,
+      "oracle_policy_noise_free_variance": 0.35942457018224216,
+      "oracle_policy_noisy_variance": 0.44984721990320115,
+      "oracle_policy_mc_gap": 0.016650313351755763,
+      "adaptive_uct_mean": -0.73524770760101,
+      "adaptive_uct_variance": 0.40746051306196673,
+      "adaptive_uct_bias_vs_q_star": -0.24770515015954991,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 832002,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": -0.7362402910557445,
+      "successor_values": [
+        -0.8605891578628866,
+        -0.3631936906343179
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.046387922028661155,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": -0.7411274421921468,
+      "oracle_policy_noisy_mean": -0.7626571268485776,
+      "oracle_policy_noise_free_variance": 0.5941605221474879,
+      "oracle_policy_noisy_variance": 0.7458981078470237,
+      "oracle_policy_mc_gap": -0.004887151136402257,
+      "adaptive_uct_mean": -0.7538992586439145,
+      "adaptive_uct_variance": 0.7080943687254543,
+      "adaptive_uct_bias_vs_q_star": -0.017658967588169983,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 832002,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": -0.10040972379290139,
+      "successor_values": [
+        0.28338086492235826,
+        -1.2517814899386803
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.4418856479592168,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": -0.07435005480371043,
+      "oracle_policy_noisy_mean": -0.09690274741806515,
+      "oracle_policy_noise_free_variance": 0.7346839327492718,
+      "oracle_policy_noisy_variance": 0.8429713949692144,
+      "oracle_policy_mc_gap": 0.02605966898919096,
+      "adaptive_uct_mean": -0.19126066160223865,
+      "adaptive_uct_variance": 1.0527521575747754,
+      "adaptive_uct_bias_vs_q_star": -0.09085093780933726,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 2,
+      "environment_seed": 832002,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": -0.8679909012234207,
+      "successor_values": [
+        -1.2517814899386803,
+        0.28338086492235826
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.4418856479592168,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": -0.879504891700533,
+      "oracle_policy_noisy_mean": -0.865584277624125,
+      "oracle_policy_noise_free_variance": 0.6272941279409833,
+      "oracle_policy_noisy_variance": 0.7375932553770198,
+      "oracle_policy_mc_gap": -0.011513990477112324,
+      "adaptive_uct_mean": -0.9431074331664003,
+      "adaptive_uct_variance": 0.8091368125451763,
+      "adaptive_uct_bias_vs_q_star": -0.07511653194297963,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 832003,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 2.8199892980754617,
+      "successor_values": [
+        2.76690953025412,
+        2.9792286015394867
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00845238525590263,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 2.814171306924283,
+      "oracle_policy_noisy_mean": 2.8103300677876084,
+      "oracle_policy_noise_free_variance": 0.2221767207501833,
+      "oracle_policy_noisy_variance": 0.33432397658067703,
+      "oracle_policy_mc_gap": -0.0058179911511788696,
+      "adaptive_uct_mean": 2.816864259282908,
+      "adaptive_uct_variance": 0.3462253561143726,
+      "adaptive_uct_bias_vs_q_star": -0.0031250387925538803,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 832003,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 2.926148833718145,
+      "successor_values": [
+        2.9792286015394867,
+        2.76690953025412
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00845238525590263,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 2.9323243342172973,
+      "oracle_policy_noisy_mean": 2.923687682577058,
+      "oracle_policy_noise_free_variance": 0.1983123387688858,
+      "oracle_policy_noisy_variance": 0.30521743024531583,
+      "oracle_policy_mc_gap": 0.0061755004991521645,
+      "adaptive_uct_mean": 2.914221123855982,
+      "adaptive_uct_variance": 0.3264947947110495,
+      "adaptive_uct_bias_vs_q_star": -0.011927709862163294,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 832003,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 2.2851963316866595,
+      "successor_values": [
+        2.1661844273701485,
+        2.6422320446361933
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.04249150010712726,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 2.281295425563023,
+      "oracle_policy_noisy_mean": 2.2926329296892236,
+      "oracle_policy_noise_free_variance": 0.21794252784861426,
+      "oracle_policy_noisy_variance": 0.3075566649755118,
+      "oracle_policy_mc_gap": -0.0039009061236363607,
+      "adaptive_uct_mean": 2.2865074621679584,
+      "adaptive_uct_variance": 0.32443536090192115,
+      "adaptive_uct_bias_vs_q_star": 0.0013111304812989388,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "environment_replicate": 3,
+      "environment_seed": 832003,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 2.5232201403196823,
+      "successor_values": [
+        2.6422320446361933,
+        2.1661844273701485
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.04249150010712726,
+      "terminal_observation_noise_variance": 0.1,
+      "oracle_policy_noise_free_mean": 2.517228811889318,
+      "oracle_policy_noisy_mean": 2.5346589835632196,
+      "oracle_policy_noise_free_variance": 0.15882091013702862,
+      "oracle_policy_noisy_variance": 0.25459226049983585,
+      "oracle_policy_mc_gap": -0.00599132843036454,
+      "adaptive_uct_mean": 2.5214247082972148,
+      "adaptive_uct_variance": 0.2788618989866821,
+      "adaptive_uct_bias_vs_q_star": -0.001795432022467569,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 832100,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5179571108667211,
+      "successor_values": [
+        0.5217214411050816,
+        0.5066641201516402
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 4.251054643030207e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5176859279929226,
+      "oracle_policy_noisy_mean": 0.5159282999993586,
+      "oracle_policy_noise_free_variance": 0.0008702152624718309,
+      "oracle_policy_noisy_variance": 0.011429207789324311,
+      "oracle_policy_mc_gap": -0.00027118287379857,
+      "adaptive_uct_mean": 0.5092017516809251,
+      "adaptive_uct_variance": 0.011399713336149336,
+      "adaptive_uct_bias_vs_q_star": -0.008755359185796063,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 832100,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5104284503900005,
+      "successor_values": [
+        0.5066641201516402,
+        0.5217214411050816
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 4.251054643030208e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5105414005450943,
+      "oracle_policy_noisy_mean": 0.5122774654954331,
+      "oracle_policy_noise_free_variance": 0.0008109273469252331,
+      "oracle_policy_noisy_variance": 0.010807449023460328,
+      "oracle_policy_mc_gap": 0.00011295015509382722,
+      "adaptive_uct_mean": 0.5039595861995247,
+      "adaptive_uct_variance": 0.011417917493285993,
+      "adaptive_uct_bias_vs_q_star": -0.006468864190475765,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 832100,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5167291159799666,
+      "successor_values": [
+        0.5188666470315698,
+        0.5103165228251568
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 1.3707116989704256e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5164402182292391,
+      "oracle_policy_noisy_mean": 0.515014131489115,
+      "oracle_policy_noise_free_variance": 0.0009613815086305907,
+      "oracle_policy_noisy_variance": 0.011167430011391343,
+      "oracle_policy_mc_gap": -0.00028889775072749035,
+      "adaptive_uct_mean": 0.5064112345021241,
+      "adaptive_uct_variance": 0.011797011156072573,
+      "adaptive_uct_bias_vs_q_star": -0.010317881477842517,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 0,
+      "environment_seed": 832100,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.51245405387676,
+      "successor_values": [
+        0.5103165228251568,
+        0.5188666470315698
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 1.3707116989704256e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5118689717584802,
+      "oracle_policy_noisy_mean": 0.512064169836763,
+      "oracle_policy_noise_free_variance": 0.0007559776775560584,
+      "oracle_policy_noisy_variance": 0.01045135044978483,
+      "oracle_policy_mc_gap": -0.0005850821182797894,
+      "adaptive_uct_mean": 0.5043464248159885,
+      "adaptive_uct_variance": 0.011718811275473251,
+      "adaptive_uct_bias_vs_q_star": -0.00810762906077156,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 832101,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.4943226747216478,
+      "successor_values": [
+        0.49064843044042217,
+        0.5053454075653248
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 4.050021311435811e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.4941108974315881,
+      "oracle_policy_noisy_mean": 0.49678157644792753,
+      "oracle_policy_noise_free_variance": 0.0008031287847921266,
+      "oracle_policy_noisy_variance": 0.010762431898975057,
+      "oracle_policy_mc_gap": -0.00021177729005972257,
+      "adaptive_uct_mean": 0.48753080497774853,
+      "adaptive_uct_variance": 0.011514391728677508,
+      "adaptive_uct_bias_vs_q_star": -0.0067918697438992814,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 832101,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5016711632840991,
+      "successor_values": [
+        0.5053454075653248,
+        0.49064843044042217
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 4.050021311435811e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5016996054264465,
+      "oracle_policy_noisy_mean": 0.5005241990833789,
+      "oracle_policy_noise_free_variance": 0.0009064083980790705,
+      "oracle_policy_noisy_variance": 0.010681750401041022,
+      "oracle_policy_mc_gap": 2.8442142347429034e-05,
+      "adaptive_uct_mean": 0.49174721677647326,
+      "adaptive_uct_variance": 0.011706324101378776,
+      "adaptive_uct_bias_vs_q_star": -0.009923946507625847,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 832101,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5253223083250785,
+      "successor_values": [
+        0.5317274714351954,
+        0.506106818994728
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00012307834340160535,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5249047927039501,
+      "oracle_policy_noisy_mean": 0.5248392748268664,
+      "oracle_policy_noise_free_variance": 0.0009033760025342553,
+      "oracle_policy_noisy_variance": 0.010660465607510458,
+      "oracle_policy_mc_gap": -0.0004175156211284614,
+      "adaptive_uct_mean": 0.5161614704833722,
+      "adaptive_uct_variance": 0.011920507763100116,
+      "adaptive_uct_bias_vs_q_star": -0.009160837841706293,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 1,
+      "environment_seed": 832101,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5125119821048448,
+      "successor_values": [
+        0.506106818994728,
+        0.5317274714351954
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00012307834340160535,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5131459766116699,
+      "oracle_policy_noisy_mean": 0.5123036469610014,
+      "oracle_policy_noise_free_variance": 0.0012605940497250356,
+      "oracle_policy_noisy_variance": 0.010827075283099568,
+      "oracle_policy_mc_gap": 0.0006339945068251085,
+      "adaptive_uct_mean": 0.501772917070537,
+      "adaptive_uct_variance": 0.011520292193279245,
+      "adaptive_uct_bias_vs_q_star": -0.010739065034307882,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 832102,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5123742776189764,
+      "successor_values": [
+        0.5133082434038803,
+        0.5095723802642647
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 2.616876262113478e-06,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5122374248777004,
+      "oracle_policy_noisy_mean": 0.5112787568320767,
+      "oracle_policy_noise_free_variance": 0.0007616931717602469,
+      "oracle_policy_noisy_variance": 0.01059537268270401,
+      "oracle_policy_mc_gap": -0.00013685274127595015,
+      "adaptive_uct_mean": 0.5050303781035802,
+      "adaptive_uct_variance": 0.011838875100800325,
+      "adaptive_uct_bias_vs_q_star": -0.007343899515396157,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 832102,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5105063460491686,
+      "successor_values": [
+        0.5095723802642647,
+        0.5133082434038803
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 2.616876262113478e-06,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5107917653776574,
+      "oracle_policy_noisy_mean": 0.5087024404089838,
+      "oracle_policy_noise_free_variance": 0.0003543074198854188,
+      "oracle_policy_noisy_variance": 0.01010083152598634,
+      "oracle_policy_mc_gap": 0.0002854193284888007,
+      "adaptive_uct_mean": 0.5039954988526495,
+      "adaptive_uct_variance": 0.011328704726768276,
+      "adaptive_uct_bias_vs_q_star": -0.006510847196519065,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 832102,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5149053216144479,
+      "successor_values": [
+        0.5259932967187405,
+        0.4816413963015701
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00036882957574023765,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5146520246321873,
+      "oracle_policy_noisy_mean": 0.5137997669811422,
+      "oracle_policy_noise_free_variance": 0.0008374723679889073,
+      "oracle_policy_noisy_variance": 0.010562258406942124,
+      "oracle_policy_mc_gap": -0.00025329698226062014,
+      "adaptive_uct_mean": 0.5065330585527826,
+      "adaptive_uct_variance": 0.011287207349522835,
+      "adaptive_uct_bias_vs_q_star": -0.008372263061665275,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 2,
+      "environment_seed": 832102,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.4927293714058627,
+      "successor_values": [
+        0.4816413963015701,
+        0.5259932967187405
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00036882957574023765,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.49253354427441287,
+      "oracle_policy_noisy_mean": 0.4926626496310714,
+      "oracle_policy_noise_free_variance": 0.0005989991104975008,
+      "oracle_policy_noisy_variance": 0.010729554243686733,
+      "oracle_policy_mc_gap": -0.00019582713144983277,
+      "adaptive_uct_mean": 0.4862113195348731,
+      "adaptive_uct_variance": 0.011159876181949899,
+      "adaptive_uct_bias_vs_q_star": -0.006518051870989583,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 832103,
+      "leaf_key": [
+        "0",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5214657196473749,
+      "successor_values": [
+        0.5151367151438865,
+        0.54045273315784
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00012016889401552893,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5214534981874097,
+      "oracle_policy_noisy_mean": 0.5203093440395072,
+      "oracle_policy_noise_free_variance": 0.00041738501207985555,
+      "oracle_policy_noisy_variance": 0.010072371851832023,
+      "oracle_policy_mc_gap": -1.2221459965156e-05,
+      "adaptive_uct_mean": 0.5128802866592763,
+      "adaptive_uct_variance": 0.011310258325596196,
+      "adaptive_uct_bias_vs_q_star": -0.008585432988098551,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 832103,
+      "leaf_key": [
+        "0",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5341237286543516,
+      "successor_values": [
+        0.54045273315784,
+        0.5151367151438865
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 0.00012016889401552893,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5342669316220061,
+      "oracle_policy_noisy_mean": 0.5332551933076187,
+      "oracle_policy_noise_free_variance": 0.00039101803649701106,
+      "oracle_policy_noisy_variance": 0.01046067221477824,
+      "oracle_policy_mc_gap": 0.0001432029676544655,
+      "adaptive_uct_mean": 0.5259442089376385,
+      "adaptive_uct_variance": 0.011373889695622958,
+      "adaptive_uct_bias_vs_q_star": -0.008179519716713157,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 832103,
+      "leaf_key": [
+        "1",
+        "LEFT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5142129320330372,
+      "successor_values": [
+        0.5191636790071991,
+        0.4993606911105518
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 7.352968680651703e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5134694669163828,
+      "oracle_policy_noisy_mean": 0.5146193771224823,
+      "oracle_policy_noise_free_variance": 0.0011309717947691241,
+      "oracle_policy_noisy_variance": 0.011171444842711677,
+      "oracle_policy_mc_gap": -0.0007434651166543516,
+      "adaptive_uct_mean": 0.5040144398895212,
+      "adaptive_uct_variance": 0.011918550789615116,
+      "adaptive_uct_bias_vs_q_star": -0.01019849214351598,
+      "adaptive_uct_tree_simulations": 4096
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "environment_replicate": 3,
+      "environment_seed": 832103,
+      "leaf_key": [
+        "1",
+        "RIGHT"
+      ],
+      "samples": 4096,
+      "q_star": 0.5043114380847137,
+      "successor_values": [
+        0.4993606911105518,
+        0.5191636790071991
+      ],
+      "successor_probabilities": [
+        0.75,
+        0.25
+      ],
+      "first_transition_value_variance": 7.352968680651703e-05,
+      "terminal_observation_noise_variance": 0.01,
+      "oracle_policy_noise_free_mean": 0.5046578538751568,
+      "oracle_policy_noisy_mean": 0.5039619467465665,
+      "oracle_policy_noise_free_variance": 0.0008428099117483209,
+      "oracle_policy_noisy_variance": 0.010621621431261144,
+      "oracle_policy_mc_gap": 0.0003464157904431442,
+      "adaptive_uct_mean": 0.49426109892065023,
+      "adaptive_uct_variance": 0.011447922468994098,
+      "adaptive_uct_bias_vs_q_star": -0.010050339164063449,
+      "adaptive_uct_tree_simulations": 4096
+    }
+  ]
+}

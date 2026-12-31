@@ -1,0 +1,116 @@
+{
+  "schema": "aether.workspace-manifest-delta.v7_30_to_v7_33",
+  "baseline_archive": "AETHER_Full_Integrated_Workspace_v7_30_Expanded_Audit_Contract_Gates_2026-12-04.zip",
+  "metadata_self_excluded": [
+    "WORKSPACE_SHA256SUMS_v7_33.json",
+    "current/v6.2/WORKSPACE_MANIFEST_DELTA_v7_30_to_v7_33.json",
+    "current/v6.2/diagnostics/workspace_preservation_v733.json"
+  ],
+  "added": [
+    {
+      "path": "current/v6.2/CURRENT_STATUS_v7_33.md",
+      "sha256": "dc02faa62c48891ca37c29011be9072f0a6de35d7c03d1c39375629529f62a9a"
+    },
+    {
+      "path": "current/v6.2/STATE_v7_33_CONTINUATION.md",
+      "sha256": "25f05a536afa8d370cf87a362aa1d767d2524193f73f6d77e020bac426914862"
+    },
+    {
+      "path": "current/v6.2/diagnostics/execution_environment_capability_v733.json",
+      "sha256": "d371e4e13acfdc1d9428c95bec3bd9237acc702a15891f2e0275317017698543"
+    },
+    {
+      "path": "current/v6.2/diagnostics/experiment_launch_path_audit_v731.json",
+      "sha256": "14820173f9bd4033b9ea73298e5a085f31343ec338292ab5e6bbd1d97dedc8fd"
+    },
+    {
+      "path": "current/v6.2/diagnostics/integrated_suite_v733_final.exit",
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    {
+      "path": "current/v6.2/diagnostics/integrated_suite_v733_final.log",
+      "sha256": "0b8aaf28bbe12eab3419ae6de73c69a8362396f2a841c22d7d68b7d95f9d0318"
+    },
+    {
+      "path": "current/v6.2/diagnostics/integrated_suite_v733_final_status.json",
+      "sha256": "8c82d9f746b9ec9f3d92c3c766f952798d939ebdeb1b784229b8a0c9bbccdab9"
+    },
+    {
+      "path": "current/v6.2/diagnostics/lifecycle_source_phase_audit_v732.json",
+      "sha256": "cfe9d2fa1be4a9334099a6ff1eb030e3e7d8426604a2bc3eb4e57aa724782294"
+    },
+    {
+      "path": "current/v6.2/docs/AETHER_v7_33_Change_Log.md",
+      "sha256": "5cc317ec5edfe2625dfabaf5b170757938ab07faa1259c51c2b842ef1cff8beb"
+    },
+    {
+      "path": "current/v6.2/docs/AETHER_v7_33_Engineering_Amendment.md",
+      "sha256": "dc02faa62c48891ca37c29011be9072f0a6de35d7c03d1c39375629529f62a9a"
+    },
+    {
+      "path": "current/v6.2/tests/test_experiment_launch_paths_v731.py",
+      "sha256": "11b9056482227c79e813697512a1833897087af26264d5016a2e0d6a9874e5dd"
+    },
+    {
+      "path": "current/v6.2/tests/test_family_contract_records_v731.py",
+      "sha256": "61a48098edb1a2d78e8a2e2d784856d5412d58ae6179f13b4e80b4c866927679"
+    },
+    {
+      "path": "current/v6.2/tests/test_runtime_lifecycle_phase_audit_v732.py",
+      "sha256": "87837c3e1d32167dcb6c9fdb160cc5000a80cbd79da05bec318270a5ef4a93d9"
+    },
+    {
+      "path": "current/v6.2/tools/audit_experiment_launch_paths_v731.py",
+      "sha256": "b2eb809d44108b0c6178cea4d61620956fa61a24771f2cd800b76aa3406a1888"
+    },
+    {
+      "path": "current/v6.2/tools/audit_lifecycle_source_phases_v732.py",
+      "sha256": "a6c5c5c35166d49563d955dfe278b2083e5fb6ed94d9e1aed7fe4ba9a18593c6"
+    }
+  ],
+  "modified": [
+    {
+      "path": "NEXT_V6_EXECUTION_LOG.md",
+      "previous_sha256": "dce8c029ea82975ee88c0c5e044ab04d9cbda305e3dfa0e26692215a516c4805",
+      "current_sha256": "58a68184256e5e213c105e0b95d926f5c342b6d5360b14df735369911383fb1e"
+    },
+    {
+      "path": "README.md",
+      "previous_sha256": "aa9ec14659b4043f6e30e5ad42e6ebec4282c83bf65ae30690f23e46b3bba909",
+      "current_sha256": "3373fdd54f372a11763e4441896f68817c1cd3bf2abc1c681c691e60769ccb34"
+    },
+    {
+      "path": "current/v6.2/README.md",
+      "previous_sha256": "69a5e7ac9d6266cd6d99defa5823796adc60867ac9ac2316aaf22bc35ef4a6f0",
+      "current_sha256": "448c30c3cc50b728fa844a842ef575791518331be001eafcb60f89a5325a2b53"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/comparator_eligibility_v714.py",
+      "previous_sha256": "c34a54f0ea1fb278dd5e5a0432272cf06ddc67d65520b62959eb0f99fe6162d8",
+      "current_sha256": "fc37735d102017ca1a480515c70fe71057f808b4aac2faed77b7ae37d1537599"
+    },
+    {
+      "path": "current/v6.2/src/aether_v6/comparator_panel_audit_v727.py",
+      "previous_sha256": "02d13cc4495af798012382f2a40670a394202146dc35e961b1537facdf71b995",
+      "current_sha256": "5f8eb77cbaa75bb2407bee72ed45fc0908c039a3944ce60c6db3e80293aca0cd"
+    },
+    {
+      "path": "current/v6.2/tests/test_comparator_panel_audit_v727.py",
+      "previous_sha256": "d4ddd3d2599f2108c337a39e718ad233bc43619968f6813fcc150f81e0dea1b6",
+      "current_sha256": "2d5b719c16faa112c96818b36a3a5711babcbbcd08373c683605a59efadd2a78"
+    },
+    {
+      "path": "governance/GATE_LEDGER.md",
+      "previous_sha256": "6845e8e96ef7df95b6a3536f0f24e75d60067fa1b11b4c22bb5171161f833558",
+      "current_sha256": "59c3592119a6ce7c39954a9308460d98e555ef5396c81db54ebfcb01b313adda"
+    }
+  ],
+  "missing": [],
+  "counts": {
+    "baseline_files": 3863,
+    "current_files": 3878,
+    "added": 15,
+    "modified": 7,
+    "missing": 0
+  }
+}

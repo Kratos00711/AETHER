@@ -1,0 +1,556 @@
+{
+  "schema": "aether.full-suite-rng-reachability.v1",
+  "status": "test-suite-reachability_only_not_real_experiment_execution_audit",
+  "active_branch": "current/v6.2",
+  "test_run": {
+    "result": "1535 passed, 15 skipped, 23 failed",
+    "duration_seconds": 173.44,
+    "platform": "Windows / Python 3.13",
+    "scope": "all current-branch test_*.py except the POSIX-only test_bmps_dp_resource_probe_v663.py",
+    "coverage_instrumented": true,
+    "confirmatory_seeds_generated": false,
+    "confirmatory_experiments_run": false
+  },
+  "experiment_source_scope": {
+    "experiment_files_scanned": 38,
+    "rng_bearing_experiment_sources": 17,
+    "rng_api_callsites": 51,
+    "rng_api_callsites_on_lines_executed_by_suite": 11,
+    "experiment_sources_with_any_executed_lines": [
+      "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+      "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "experiments/uct_hierarchical_bootstrap_v636.py",
+      "experiments/uct_metric_inference_review_v646.py",
+      "experiments/uct_oracle_action_quality_audit_v647.py",
+      "experiments/uct_precision_plan_v643.py",
+      "experiments/uct_within_world_runlevel_audit_v641.py",
+      "experiments/validate_bamcp_double_loop_v765.py"
+    ],
+    "experiment_sources_with_rng_callsite_executed": [
+      "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+      "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "experiments/uct_hierarchical_bootstrap_v636.py",
+      "experiments/uct_precision_plan_v643.py",
+      "experiments/uct_within_world_runlevel_audit_v641.py",
+      "experiments/validate_bamcp_double_loop_v765.py"
+    ]
+  },
+  "interpretation": "Coverage identifies statements executed while tests ran. It does not establish production or real experiment launcher reachability, confirmatory compliance, absence of dynamic imports/bypasses, or cross-host behavior. Hash-bound test failures are preserved and not treated as scientific evidence.",
+  "sources": {
+    "launcher_inventory": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\diagnostics\\current_rng_launcher_inventory.json",
+    "coverage_json": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_FULL_RUNTIME_COVERAGE.json",
+    "test_log": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_FULL_RUNTIME_COVERAGE_TESTS.log"
+  },
+  "experiment_sources": [
+    {
+      "path": "experiments/g2_plugin_estimator_calibration.py",
+      "file_sha256": "f17f1c37f8dca9d042ec2890742ae6e0b8674f5184fd369d95e140b28d55eac9",
+      "rng_api_callsite_count": 3,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 24,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 11,
+          "line": 27,
+          "source": "rng.choice(len(p),size=(replicates,n),p=p)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 16,
+          "line": 29,
+          "source": "rng.choice(qv.shape[1],size=(replicates,n),p=policy)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+      "file_sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb",
+      "rng_api_callsite_count": 3,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 16,
+          "line": 26,
+          "source": "np.random.default_rng(seed+ci*10000+n)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 20,
+          "line": 29,
+          "source": "rng.choice(len(p),size=n,p=p)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 24,
+          "line": 30,
+          "source": "rng.choice(len(pi),size=n,p=pi)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/gaussian_kg_policy_development_v761.py",
+      "file_sha256": "e7b5801bda79fb91ec47c577bcca3287bc359a2105a4f9a0e40b2ad105b0aec5",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 22,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 14,
+          "line": 23,
+          "source": "rng.integers(0, len(x), size=(draws, len(x)))",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+      "file_sha256": "4266bd0a96c3e55a2ab144bb25003458351fe374d31eb11a2f8abb82e4958fe5",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 2,
+      "source_executed_lines_in_test_suite": 71,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 110,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": true
+        },
+        {
+          "call": "integers",
+          "column": 15,
+          "line": 120,
+          "source": "rng.integers(0,nworlds,size=nworlds)",
+          "executed_in_full_test_suite": true
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_coverage_robust_association_audit_v639.py",
+      "file_sha256": "e170cf53d0810e8efc122c91bc9183b5c2f8a57d9d864e15fb214bd0aa5e428d",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "integers",
+          "column": 10,
+          "line": 44,
+          "source": "rng.integers(0, n, size=(n_boot, n))",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 148,
+          "source": "np.random.default_rng(RNG_SEED)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_disagreement_predictive_value_v648.py",
+      "file_sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "rng_api_callsite_count": 4,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 12,
+          "line": 40,
+          "source": "np.random.default_rng(RNG_SEED+ci)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "permutation",
+          "column": 30,
+          "line": 41,
+          "source": "rng.permutation(len(worlds))",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 13,
+          "line": 61,
+          "source": "np.random.default_rng(RNG_SEED+1000+ci)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 19,
+          "line": 63,
+          "source": "brng.choice(world_ids,size=len(world_ids),replace=True)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "file_sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 2,
+      "source_executed_lines_in_test_suite": 61,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 132,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": true
+        },
+        {
+          "call": "integers",
+          "column": 15,
+          "line": 135,
+          "source": "rng.integers(0,len(blocks),size=len(blocks))",
+          "executed_in_full_test_suite": true
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_hierarchical_bootstrap_v636.py",
+      "file_sha256": "d547ab4878accc83c48aeb50336ecc5cd25af02309202c66ac4da892a93b3ce1",
+      "rng_api_callsite_count": 3,
+      "executed_rng_callsite_count": 2,
+      "source_executed_lines_in_test_suite": 19,
+      "call_sites": [
+        {
+          "call": "integers",
+          "column": 14,
+          "line": 22,
+          "source": "rng.integers(0,nw,size=nw)",
+          "executed_in_full_test_suite": true
+        },
+        {
+          "call": "integers",
+          "column": 25,
+          "line": 25,
+          "source": "rng.integers(0,nr,size=nr)",
+          "executed_in_full_test_suite": true
+        },
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 33,
+          "source": "np.random.default_rng(SEED)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_metric_inference_review_v646.py",
+      "file_sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 41,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 145,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 18,
+          "line": 148,
+          "source": "rng.choice(worlds, size=len(worlds), replace=True)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_nested_precision_inference_v637.py",
+      "file_sha256": "46b3155cd4810168d4d0e7d487eea8f6d3328ccbb828c8daada1a5aabe207828",
+      "rng_api_callsite_count": 3,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 167,
+          "line": 12,
+          "source": "np.random.default_rng(SEED)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 71,
+          "line": 17,
+          "source": "rng.integers(0,48,48)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 96,
+          "line": 21,
+          "source": "rng.integers(0,48,48)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_oracle_action_quality_audit_v647.py",
+      "file_sha256": "65661b7c5c72fe8fedc9ef4da2ff080c9fdabcbd9a15801a520b47149570c42a",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 66,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 193,
+          "source": "np.random.default_rng(SEED+(1 if outcome==\"mean_oracle_action_mismatch_fraction\" else 2))",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 12,
+          "line": 196,
+          "source": "rng.integers(0,len(blocks),size=len(blocks))",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_policy_observability_audit_v638.py",
+      "file_sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "rng_api_callsite_count": 4,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 31,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 11,
+          "line": 33,
+          "source": "rng.integers(0,n,n)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 37,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 11,
+          "line": 39,
+          "source": "rng.integers(0,n,n)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_policy_visitation_instrumentation_v640.py",
+      "file_sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "rng_api_callsite_count": 4,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 31,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 11,
+          "line": 33,
+          "source": "rng.integers(0,n,n)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 8,
+          "line": 37,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 11,
+          "line": 39,
+          "source": "rng.integers(0,n,n)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_precision_plan_v643.py",
+      "file_sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 2,
+      "source_executed_lines_in_test_suite": 45,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 43,
+          "source": "np.random.default_rng(seed + target_worlds)",
+          "executed_in_full_test_suite": true
+        },
+        {
+          "call": "integers",
+          "column": 17,
+          "line": 46,
+          "source": "rng.integers(0, len(clusters), size=target_worlds)",
+          "executed_in_full_test_suite": true
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "rng_api_callsite_count": 10,
+      "executed_rng_callsite_count": 0,
+      "source_executed_lines_in_test_suite": 0,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 104,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "permutation",
+          "column": 34,
+          "line": 105,
+          "source": "rng.permutation(len(worlds))",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 15,
+          "line": 133,
+          "source": "np.random.default_rng(seed + 100_000)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 17,
+          "line": 136,
+          "source": "boot_rng.choice(np.asarray(worlds), size=len(worlds), replace=True)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 177,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "choice",
+          "column": 17,
+          "line": 180,
+          "source": "rng.choice(np.asarray(worlds), size=len(worlds), replace=True)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 22,
+          "line": 270,
+          "source": "np.random.default_rng(\n                    evaluation_seed(depth, model, world, leaf_index)\n                )",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "random",
+          "column": 20,
+          "line": 275,
+          "source": "rng.random((episodes, remaining))",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "default_rng",
+          "column": 16,
+          "line": 357,
+          "source": "np.random.default_rng(RNG_SEED + 900_000)",
+          "executed_in_full_test_suite": false
+        },
+        {
+          "call": "integers",
+          "column": 40,
+          "line": 372,
+          "source": "macro_rng.integers(0, 96, size=96)",
+          "executed_in_full_test_suite": false
+        }
+      ]
+    },
+    {
+      "path": "experiments/uct_within_world_runlevel_audit_v641.py",
+      "file_sha256": "79ed2d2a6486aebe56f5b07dd2cc46a4c85ab8669f364917b84df533e316ea63",
+      "rng_api_callsite_count": 2,
+      "executed_rng_callsite_count": 2,
+      "source_executed_lines_in_test_suite": 78,
+      "call_sites": [
+        {
+          "call": "default_rng",
+          "column": 10,
+          "line": 39,
+          "source": "np.random.default_rng(seed)",
+          "executed_in_full_test_suite": true
+        },
+        {
+          "call": "choice",
+          "column": 17,
+          "line": 43,
+          "source": "rng.choice(worlds, size=len(worlds), replace=True)",
+          "executed_in_full_test_suite": true
+        }
+      ]
+    },
+    {
+      "path": "experiments/validate_bamcp_double_loop_v765.py",
+      "file_sha256": "8b5563ddabfe1e0330c979f2d20998405513f111b05e4e57e2e599afd3a1ad21",
+      "rng_api_callsite_count": 1,
+      "executed_rng_callsite_count": 1,
+      "source_executed_lines_in_test_suite": 41,
+      "call_sites": [
+        {
+          "call": "random",
+          "column": 10,
+          "line": 29,
+          "source": "random.Random(seed)",
+          "executed_in_full_test_suite": true
+        }
+      ]
+    }
+  ]
+}

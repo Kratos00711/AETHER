@@ -1,0 +1,35 @@
+project: AETHER
+phase: 1
+experiment: T1_repeated_game
+status: owner_approved_implementation
+python: "3.13.5"
+
+stage_game:
+  agent_actions: [A0, A1, A2]
+  opponent_actions: [B0, B1, B2]
+  payoff_matrix_agent: [[0, -1, 1], [1, 0, -1], [-1, 1, 0]]
+  payoff_interpretation: "agent-perspective cyclic game: win +1, draw 0, loss -1"
+
+horizon:
+  development: [4, 6]
+  extension: [8]
+
+opponent_model:
+  representation: three_independent_contextual_dirichlet_rows
+  context: agent_action_chosen_this_round
+  prior_each_row: [1.0, 1.0, 1.0]
+  response: categorical_from_selected_context_row
+  posterior_update: increment_selected_context_and_observed_response
+  latent_opponent_types: deferred
+
+observations:
+  opponent_response_observed_after_each_action: true
+  likelihood: P(opponent_response | counts, chosen_agent_action, opponent_model)
+
+oracle:
+  objective: exact_finite_horizon_bayes_optimal_expected_cumulative_reward
+  state: nine_contextual_response_counts
+  terminal_value: 0.0
+  tie_break: lowest_action_index
+  validation: independent_bottom_up_count_state_enumeration
+  monte_carlo_in_oracle: false

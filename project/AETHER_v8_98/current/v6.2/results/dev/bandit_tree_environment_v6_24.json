@@ -1,0 +1,43 @@
+{
+  "version": "v6.24",
+  "purpose": "environment implementation smoke diagnostic; not a benchmark result",
+  "source": "Sezener & Dayan, UAI 2020, Section 6.1 and Appendix D",
+  "seed": 20261202,
+  "correlated": {
+    "depth": 7,
+    "arms": 128,
+    "transition_requested_probability": 0.75,
+    "latent_mean_min": -2.59226470707567,
+    "latent_mean_max": 3.1497014562108863,
+    "latent_mean_average": 0.5209457956805527,
+    "observation_noise_sd": 0.1,
+    "root_action_values": {
+      "LEFT": 1.6510102107851732,
+      "RIGHT": 1.379354049422411
+    },
+    "optimal_root_action": "LEFT",
+    "objective_regret_if_other_action": 0.27165616136276216,
+    "mean_parameter": 0.5,
+    "kernel": "unit-amplitude RBF on binary path vectors, exp(-squared_distance/(2*ell^2)), ell=1",
+    "kernel_coordinate_convention": "implementation operationalization; not fully specified in paper appendix"
+  },
+  "uncorrelated": {
+    "depth": 7,
+    "arms": 128,
+    "transition_requested_probability": 0.75,
+    "latent_mean_min": 0.450006474279182,
+    "latent_mean_max": 0.5488386150495161,
+    "latent_mean_average": 0.4998594732017152,
+    "observation_noise_sd": 0.01,
+    "root_action_values": {
+      "LEFT": 0.5220617554363511,
+      "RIGHT": 0.5231027649929164
+    },
+    "optimal_root_action": "RIGHT",
+    "objective_regret_if_other_action": 0.0010410095565652755,
+    "latent_mean_support": [
+      0.45,
+      0.55
+    ]
+  }
+}

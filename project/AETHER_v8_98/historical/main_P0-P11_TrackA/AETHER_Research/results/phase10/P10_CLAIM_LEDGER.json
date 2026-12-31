@@ -1,0 +1,360 @@
+{
+  "H1": {
+    "status": "FAIL",
+    "criterion": "EVPI RMSE <=0.01 normalized at every M",
+    "observed": {
+      "4": false,
+      "8": false,
+      "16": false,
+      "32": false,
+      "64": false
+    },
+    "reference_is_analytic": false,
+    "reference_samples": 2000000,
+    "reference_mc_se_raw": 0.00020577103311857482
+  },
+  "H2": {
+    "status": "FAIL",
+    "criterion": "one-sided 95% upper bound on P4-minus-high-budget regret <=0.02",
+    "noninferiority": {
+      "n_pairs": 60,
+      "mean_p4_minus_high_reference_normalized_regret": 0.03238095238095238,
+      "paired_two_sided_95_ci": [
+        0.010346004689754688,
+        0.05532293921356421
+      ],
+      "one_sided_95_upper_bound": 0.051690205627705633,
+      "delta_normalized_regret": 0.02,
+      "noninferior_at_delta": false,
+      "bootstrap_stratification": "resample episodes within held-out policy, then equally combine policies"
+    },
+    "simulation_savings_vs_baselines": {
+      "B4_sequential_halving": {
+        "mean_p4_minus_baseline_simulations_per_decision": -36.24444444444444,
+        "paired_bootstrap_95_ci": [
+          -37.05,
+          -35.34444444444444
+        ],
+        "p4_uses_fewer_simulations": true,
+        "baseline_mean_simulations_per_decision": 48.0,
+        "bootstrap_stratification": "resample episodes within held-out policy"
+      },
+      "B5_KG_only": {
+        "mean_p4_minus_baseline_simulations_per_decision": -36.24444444444444,
+        "paired_bootstrap_95_ci": [
+          -37.06111111111111,
+          -35.35
+        ],
+        "p4_uses_fewer_simulations": true,
+        "baseline_mean_simulations_per_decision": 48.0,
+        "bootstrap_stratification": "resample episodes within held-out policy"
+      },
+      "B6_entropy_threshold": {
+        "mean_p4_minus_baseline_simulations_per_decision": -36.24444444444444,
+        "paired_bootstrap_95_ci": [
+          -37.05555555555556,
+          -35.388888888888886
+        ],
+        "p4_uses_fewer_simulations": true,
+        "baseline_mean_simulations_per_decision": 48.0,
+        "bootstrap_stratification": "resample episodes within held-out policy"
+      },
+      "B7_LUCB_stop": {
+        "mean_p4_minus_baseline_simulations_per_decision": -36.24444444444444,
+        "paired_bootstrap_95_ci": [
+          -37.06666666666667,
+          -35.37777777777777
+        ],
+        "p4_uses_fewer_simulations": true,
+        "baseline_mean_simulations_per_decision": 48.0,
+        "bootstrap_stratification": "resample episodes within held-out policy"
+      }
+    }
+  },
+  "H3": {
+    "status": "FAIL",
+    "criterion": "global allocator beats equal split and advantage gap grows with N",
+    "h3_gap_growth": {
+      "slope_per_log2_N": -0.00034901347663088473,
+      "bootstrap_95_ci": [
+        -0.0012384387339468073,
+        0.0005406570113079753
+      ],
+      "bootstrap_replicates": 20000,
+      "negative_slope_means_global_advantage_gap_grows_with_N": false
+    },
+    "global_minus_equal_by_N": {
+      "16": {
+        "paired_runs": 30,
+        "mean_difference_global_minus_baseline": 0.03376244167161093,
+        "paired_difference_sd": 0.056201214132744794,
+        "paired_bootstrap_95_ci": [
+          0.014418690556308868,
+          0.05367967024512648
+        ],
+        "cohens_dz_paired": 0.600742211580439,
+        "wilcoxon_signed_rank_p": 0.004338232800364494,
+        "global_lower_regret_fraction": 0.26666666666666666,
+        "difference_definition": "global mean decision regret minus baseline mean decision regret; negative favours global",
+        "mean_simulation_difference": 0.0,
+        "holm_adjusted_p_across_all_N_and_baselines": 0.005155770108103752
+      },
+      "256": {
+        "paired_runs": 40,
+        "mean_difference_global_minus_baseline": 0.022606984387966458,
+        "paired_difference_sd": 0.013735960969818736,
+        "paired_bootstrap_95_ci": [
+          0.018334783251825085,
+          0.02673228130878091
+        ],
+        "cohens_dz_paired": 1.6458247397207613,
+        "wilcoxon_signed_rank_p": 1.000444171950221e-10,
+        "global_lower_regret_fraction": 0.05,
+        "difference_definition": "global mean decision regret minus baseline mean decision regret; negative favours global",
+        "mean_simulation_difference": 0.0,
+        "holm_adjusted_p_across_all_N_and_baselines": 1.2005330063402653e-10
+      },
+      "4": {
+        "paired_runs": 30,
+        "mean_difference_global_minus_baseline": 0.03784677177609104,
+        "paired_difference_sd": 0.11533621350258888,
+        "paired_bootstrap_95_ci": [
+          -0.0031965502448537417,
+          0.07840892220466572
+        ],
+        "cohens_dz_paired": 0.3281430057979276,
+        "wilcoxon_signed_rank_p": 0.08793856762349606,
+        "global_lower_regret_fraction": 0.3333333333333333,
+        "difference_definition": "global mean decision regret minus baseline mean decision regret; negative favours global",
+        "mean_simulation_difference": 0.0,
+        "holm_adjusted_p_across_all_N_and_baselines": 0.26381570287048817
+      },
+      "64": {
+        "paired_runs": 117,
+        "mean_difference_global_minus_baseline": 0.030619917107660762,
+        "paired_difference_sd": 0.02975349029931625,
+        "paired_bootstrap_95_ci": [
+          0.025239886340047153,
+          0.036039590905631184
+        ],
+        "cohens_dz_paired": 1.0291201737889697,
+        "wilcoxon_signed_rank_p": 7.967249976374775e-16,
+        "global_lower_regret_fraction": 0.11965811965811966,
+        "difference_definition": "global mean decision regret minus baseline mean decision regret; negative favours global",
+        "mean_simulation_difference": 0.0,
+        "holm_adjusted_p_across_all_N_and_baselines": 2.3901749929124325e-15
+      }
+    },
+    "interpretation": "N16/N64/N256 paired intervals favour equal split; N4 is inconclusive; slope interval includes zero."
+  },
+  "H4": {
+    "status": "FAIL",
+    "criterion": "PROBE improves on ACT and stays within epsilon=0.02 normalized regret of exact T1 DP",
+    "t1_probe_vs_act": {
+      "mean_paired_probe_minus_act_regret_normalized": 0.015625,
+      "paired_ci95_normalized": [
+        -0.25019531249999993,
+        0.2734375
+      ],
+      "probe_better_if_upper_ci_below_zero": false,
+      "probe_minus_ids_regret_normalized": 0.0390625,
+      "probe_minus_ids_ci95_normalized": [
+        -0.203125,
+        0.28125
+      ],
+      "epsilon_normalized": 0.02,
+      "mean_regret_vs_exact_normalized": -0.015625,
+      "paired_regret_ci_vs_exact_normalized": [
+        -0.25,
+        0.2265625
+      ],
+      "within_epsilon_of_exact": false
+    },
+    "t1_probe_vs_ids_mean_difference": 0.0390625,
+    "within_epsilon_of_exact": false,
+    "arena_n_reward_per_event_ci95": [
+      -0.03881477569337048,
+      0.11902278609285444
+    ],
+    "arena_n_reward_per_served_decision_ci95": [
+      -0.06881372049703888,
+      0.14265669468515757
+    ],
+    "b8_exact_dp_calibration": {
+      "256": {
+        "runs": 75,
+        "states": 25,
+        "mean_exact_action_regret": 0.0390354938271605,
+        "state_cluster_bootstrap_95_ci": [
+          0.01810909391534394,
+          0.06229927799823628
+        ],
+        "action_agreement_rate": 0.5466666666666666,
+        "agreement_when_gap_gt_0_05": 0.7692307692307693,
+        "zero_regret_rate": 0.7333333333333333,
+        "states_with_gap_gt_0_05": 13
+      },
+      "512": {
+        "runs": 75,
+        "states": 25,
+        "mean_exact_action_regret": 0.03869907407407408,
+        "state_cluster_bootstrap_95_ci": [
+          0.020455340608465617,
+          0.059623082010582
+        ],
+        "action_agreement_rate": 0.6266666666666667,
+        "agreement_when_gap_gt_0_05": 0.717948717948718,
+        "zero_regret_rate": 0.7333333333333333,
+        "states_with_gap_gt_0_05": 13
+      },
+      "2048": {
+        "runs": 75,
+        "states": 25,
+        "mean_exact_action_regret": 0.015887125220458567,
+        "state_cluster_bootstrap_95_ci": [
+          0.004621235670194023,
+          0.030013662918871267
+        ],
+        "action_agreement_rate": 0.68,
+        "agreement_when_gap_gt_0_05": 0.9230769230769231,
+        "zero_regret_rate": 0.8666666666666667,
+        "states_with_gap_gt_0_05": 13
+      }
+    }
+  },
+  "H5": {
+    "status": "FAIL",
+    "criterion": "held-out Spearman pilot CRR vs quality-qualified savings >=0.60",
+    "heldout_primary": {
+      "spearman_pilot_crr_vs_quality_qualified_savings": -0.2495925682628412,
+      "bootstrap_95_ci_by_regime": [
+        -0.4387479261013433,
+        -0.045621090238456195
+      ],
+      "hypothesis_threshold": 0.6,
+      "h5_threshold_met": false
+    },
+    "development_descriptive_only": {
+      "n_regimes": 120,
+      "spearman_pilot_crr_vs_quality_qualified_savings": 0.15122455208721328,
+      "not_used_for_h5_decision": true
+    },
+    "secondary": {
+      "spearman_pilot_crr_vs_unqualified_compute_savings": -0.0726985823698317,
+      "mean_quality_qualified_savings_fraction": 0.5540625,
+      "fraction_regimes_noninferior": 0.925
+    }
+  },
+  "P7_shift_handling": {
+    "status": "MIXED",
+    "forgetting_0.90_paired_tests": [
+      {
+        "scenario": "abrupt_full_model",
+        "method": "forgetting_0.90",
+        "n_pairs": 40,
+        "mean_paired_delta_vs_no_forgetting": -16.333214285714284,
+        "wilcoxon_p": 1.8189894035458565e-12,
+        "holm_adjusted_p": 2.9103830456733704e-11
+      },
+      {
+        "scenario": "abrupt_single_context",
+        "method": "forgetting_0.90",
+        "n_pairs": 40,
+        "mean_paired_delta_vs_no_forgetting": -5.75205357142857,
+        "wilcoxon_p": 0.00010423679831750274,
+        "holm_adjusted_p": 0.00010423679831750274
+      },
+      {
+        "scenario": "gradual_full_model",
+        "method": "forgetting_0.90",
+        "n_pairs": 40,
+        "mean_paired_delta_vs_no_forgetting": -14.394273214285715,
+        "wilcoxon_p": 3.637978807091713e-12,
+        "holm_adjusted_p": 3.2741809263825417e-11
+      },
+      {
+        "scenario": "scheduled_full_model",
+        "method": "forgetting_0.90",
+        "n_pairs": 40,
+        "mean_paired_delta_vs_no_forgetting": -12.223035714285711,
+        "wilcoxon_p": 1.8189894035458565e-12,
+        "holm_adjusted_p": 2.9103830456733704e-11
+      }
+    ],
+    "bocpd_detection_fraction_by_regime": {
+      "abrupt_full_model": {
+        "bocpd_hazard_1_over_40": 0.0,
+        "forgetting_0.90": 0.0,
+        "forgetting_0.97": 0.0,
+        "forgetting_0.99": 0.0,
+        "no_forgetting": 0.0,
+        "oracle_known_shift_reset": 0.0
+      },
+      "abrupt_single_context": {
+        "bocpd_hazard_1_over_40": 0.0,
+        "forgetting_0.90": 0.0,
+        "forgetting_0.97": 0.0,
+        "forgetting_0.99": 0.0,
+        "no_forgetting": 0.0,
+        "oracle_known_shift_reset": 0.0
+      },
+      "gradual_full_model": {
+        "bocpd_hazard_1_over_40": 0.0,
+        "forgetting_0.90": 0.0,
+        "forgetting_0.97": 0.0,
+        "forgetting_0.99": 0.0,
+        "no_forgetting": 0.0,
+        "oracle_known_shift_reset": 0.0
+      },
+      "scheduled_full_model": {
+        "bocpd_hazard_1_over_40": 0.0,
+        "forgetting_0.90": 0.0,
+        "forgetting_0.97": 0.0,
+        "forgetting_0.99": 0.0,
+        "no_forgetting": 0.0,
+        "oracle_known_shift_reset": 0.0
+      }
+    },
+    "recovery_uncertainty": "seed-cluster bootstrap 95% CIs reported in E6_RECOVERY_SEED_CLUSTER_CI.csv"
+  },
+  "E7_sensitivity": {
+    "status": "NO_MONOTONIC_M_BENEFIT",
+    "posterior_model_sensitivity": {
+      "4": {
+        "n": 60,
+        "mean_normalized_regret": 0.08065476190476188,
+        "mean_simulations": 9.1,
+        "mean_crr": 0.6998840344464761,
+        "mean_evpi": 0.09689687856974054
+      },
+      "8": {
+        "n": 60,
+        "mean_normalized_regret": 0.08547619047619046,
+        "mean_simulations": 9.133333333333333,
+        "mean_crr": 0.7233246990607739,
+        "mean_evpi": 0.08893949183722709
+      },
+      "16": {
+        "n": 60,
+        "mean_normalized_regret": 0.08136904761904759,
+        "mean_simulations": 9.2,
+        "mean_crr": 0.7607961562169319,
+        "mean_evpi": 0.07308573935864304
+      },
+      "32": {
+        "n": 60,
+        "mean_normalized_regret": 0.08547619047619046,
+        "mean_simulations": 9.266666666666667,
+        "mean_crr": 0.7241201432634781,
+        "mean_evpi": 0.08467448813991013
+      },
+      "64": {
+        "n": 60,
+        "mean_normalized_regret": 0.08946428571428569,
+        "mean_simulations": 9.333333333333334,
+        "mean_crr": 0.7545582966334251,
+        "mean_evpi": 0.06265004951621686
+      }
+    }
+  }
+}

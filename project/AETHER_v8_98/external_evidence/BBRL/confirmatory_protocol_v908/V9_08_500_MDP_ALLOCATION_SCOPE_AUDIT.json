@@ -1,0 +1,47 @@
+{
+  "schema": "aether.bbrl_500_mdp_scope_audit.v908",
+  "status": "RESOLVED_PER_EXPERIMENT_FROM_REFERENCE_CONFIGURATION",
+  "paper_method": {
+    "section": "BBRL 2016 article, Section 4, experiment creation",
+    "finding": "An experiment is a set of N MDPs drawn from the test distribution; CLI accepts --n_mdps N.",
+    "article_sha256": "487027450e1406d76aebbc1af87010399ff5e221e7a31bfd604525241d85c2b5"
+  },
+  "reference_configuration": {
+    "finding": "Both accurate and inaccurate Lua experiment configurations specify N=500 for GC, GDL, and Grid.",
+    "files": {
+      "experiments_accurate.lua": "f9236c3a4f8d286d310b7e96b9f0a76cc0253dc5dc566afaf8642f6cb12fb102",
+      "experiments_inaccurate.lua": "b305042055ca659dae10f226d06cf503e23a49a341626e567ae88925621924aa"
+    },
+    "per_experiment_mdp_count": 500
+  },
+  "reconstruction": {
+    "source": "AETHER v8.94 protocol reconstruction",
+    "per_experiment_mdp_count": 500,
+    "trajectories_per_mdp": 1,
+    "gamma": 0.95,
+    "horizon": 250
+  },
+  "allocation": {
+    "mdps_per_condition": 500,
+    "benchmarks": [
+      "GC",
+      "GDL",
+      "Grid"
+    ],
+    "algorithms": [
+      "BEBAgent",
+      "BFS3Agent"
+    ],
+    "prior_conditions": [
+      "accurate",
+      "inaccurate"
+    ],
+    "condition_count": 12,
+    "condition_trajectories_total": 6000,
+    "unique_test_mdp_sets": 3,
+    "unique_test_mdps_total": 1500,
+    "pairing": "Within each benchmark and algorithm, accurate/inaccurate prior conditions use the exact same serialized test experiment."
+  },
+  "qualification": "The article defines N but the concrete N=500 value is supplied by the checked-in BBRL reference Lua configuration and v8.94 reconstruction; do not attribute the numeric 500 to the article text alone.",
+  "safe_simulation_note": "The original Lua workflow has GAP-06 flag-placement mismatch. v9.08 controlled experiment artifacts explicitly set --safe_simulations at new_experiment creation; these are corrected controlled reruns, not byte-identical historical script runs."
+}

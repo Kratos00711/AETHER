@@ -1,0 +1,34 @@
+{
+  "blocker": "GitHub DNS failure recorded in v7.91; no verified upstream source snapshot is present.",
+  "native_algorithm_parity_established": false,
+  "native_build_executed": false,
+  "native_runner_execution": "not executed; plan-only behavior and explicit execution guards covered by tests",
+  "release_scope": {
+    "v7.92": "retry-aware pinned acquisition",
+    "v7.93": "cross-report evidence validation",
+    "v7.94": "explicitly gated native build execution"
+  },
+  "research_gates_changed": false,
+  "schema": "aether.bbrl.release_batch.v794",
+  "source_acquisition_live_archive_downloaded": false,
+  "source_acquisition_live_attempt_in_v792": true,
+  "source_acquisition_live_commit_sha_obtained": false,
+  "source_acquisition_live_result": "failed_after_two_attempts_before_http_response: Temporary failure in name resolution",
+  "source_acquisition_succeeded": false,
+  "source_acquisition_test_mode": "mocked end-to-end API/archive success tests passed; live network attempt failed during DNS resolution",
+  "source_tree_available": false,
+  "validation": {
+    "bayesian_rl_tests_passed": 97,
+    "compileall_passed": true,
+    "full_repository_suite_run": false,
+    "json_errors": 0,
+    "json_files_checked": 1350,
+    "python_ast_errors": 0,
+    "python_ast_files_checked": 350
+  },
+  "versions": [
+    "v7.92",
+    "v7.93",
+    "v7.94"
+  ]
+}

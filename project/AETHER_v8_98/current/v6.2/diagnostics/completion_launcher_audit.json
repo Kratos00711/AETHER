@@ -1,0 +1,1728 @@
+{
+  "candidate_files": [
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "argparse",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\g2_plugin_estimator_calibration.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "argparse",
+        "json",
+        "numpy",
+        "path",
+        "regret_component_intervals"
+      ],
+      "path": "experiments\\g2_tie_robust_interval_calibration_v6_4.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "json",
+        "numpy",
+        "path",
+        "run_gaussian_kg_episode"
+      ],
+      "path": "experiments\\gaussian_kg_policy_development_v761.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\uct_coverage_multiplicity_sensitivity_v645.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "itertools",
+        "json",
+        "kendalltau",
+        "numpy",
+        "path",
+        "pearsonr",
+        "rankdata",
+        "spearmanr"
+      ],
+      "path": "experiments\\uct_coverage_robust_association_audit_v639.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "defaultdict",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "numpy",
+        "path",
+        "sys"
+      ],
+      "path": "experiments\\uct_disagreement_predictive_value_v648.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng",
+        "permutation"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "hashlib",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\uct_effort_adjusted_replication_analysis_v644.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\uct_hierarchical_bootstrap_v636.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "hashlib",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\uct_metric_inference_review_v646.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\uct_nested_precision_inference_v637.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "bandittreeconfig",
+        "defaultdict",
+        "hashlib",
+        "json",
+        "numpy",
+        "path",
+        "sample_bandit_tree"
+      ],
+      "path": "experiments\\uct_oracle_action_quality_audit_v647.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "bandittreeconfig",
+        "exact_frozen_policy_value",
+        "extract_uct_policy",
+        "itertools",
+        "json",
+        "numpy",
+        "path",
+        "sample_bandit_tree",
+        "time",
+        "uctleafrolloutsampler"
+      ],
+      "path": "experiments\\uct_policy_observability_audit_v638.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "bandittreeconfig",
+        "exact_frozen_policy_value",
+        "extract_uct_policy",
+        "itertools",
+        "json",
+        "numpy",
+        "path",
+        "sample_bandit_tree",
+        "time",
+        "uctleafrolloutsampler"
+      ],
+      "path": "experiments\\uct_policy_visitation_instrumentation_v640.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "json",
+        "numpy",
+        "path"
+      ],
+      "path": "experiments\\uct_precision_plan_v643.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "argparse",
+        "defaultdict",
+        "evaluate_fixed_first_action",
+        "hashlib",
+        "importlib.util",
+        "json",
+        "numpy",
+        "path",
+        "sample_bandit_tree",
+        "sys"
+      ],
+      "path": "experiments\\uct_realized_return_external_outcome_v649.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng",
+        "integers",
+        "permutation"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "itertools",
+        "json",
+        "kendalltau",
+        "numpy",
+        "path",
+        "rankdata"
+      ],
+      "path": "experiments\\uct_within_world_runlevel_audit_v641.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [
+        "run_comparator_pipeline"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "exact_meta_dp",
+        "executioncontext",
+        "hashlib",
+        "json",
+        "numpy",
+        "phasecall",
+        "phasemeasurement",
+        "pipelineplan",
+        "preflight_entrypoint",
+        "run_comparator_pipeline"
+      ],
+      "path": "src\\aether_v6\\advanced_baseline_pipeline_v692_v693.py",
+      "preflight_or_audit_calls": [
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "_validate_cost_horizon",
+        "_validate_multi_state",
+        "_validate_remaining",
+        "annotations",
+        "choose_meta_action",
+        "dataclass",
+        "math",
+        "metaactionvalue",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\aether_bmps_adapter_v919.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "math",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\bandit_baselines.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [
+        "run_bandit_episode"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "hashlib",
+        "numpy",
+        "select_action"
+      ],
+      "path": "src\\aether_v6\\bandit_experiment.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract",
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [
+        "run_comparator_pipeline"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "_u",
+        "annotations",
+        "any",
+        "canonical_fingerprint",
+        "executioncontext",
+        "hashlib",
+        "numpy",
+        "phasecall",
+        "phasemeasurement",
+        "pipelineplan",
+        "preflight_entrypoint",
+        "run_comparator_pipeline",
+        "select_action"
+      ],
+      "path": "src\\aether_v6\\bandit_pipeline_v681_v682.py",
+      "preflight_or_audit_calls": [
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "literal",
+        "lru_cache",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\bandit_tree.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "bmps_multi_action",
+        "callable",
+        "dataclass",
+        "exact_meta_dp",
+        "hashlib",
+        "json",
+        "numpy",
+        "platform",
+        "replace",
+        "resourcerecord",
+        "run_bmps_multi_episode",
+        "select_action",
+        "time"
+      ],
+      "path": "src\\aether_v6\\baseline_instrumentation_v668.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "bamcp_search",
+        "executioncontext",
+        "replace",
+        "resourcerecord",
+        "run_uct",
+        "time"
+      ],
+      "path": "src\\aether_v6\\baseline_workload_instrumentation_v670.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "asdict",
+        "dataclass",
+        "hashlib",
+        "iterable",
+        "json",
+        "os",
+        "path",
+        "random",
+        "re",
+        "tempfile"
+      ],
+      "path": "src\\aether_v6\\bbrl_experiment_matrix_v905.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "shuffle"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "hashlib",
+        "json",
+        "mapping",
+        "path",
+        "random",
+        "run_bbrl_pipeline",
+        "sequence",
+        "time"
+      ],
+      "path": "src\\aether_v6\\bbrl_protocol_v901.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "shuffle"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "beta",
+        "constantkernel",
+        "gaussianprocessregressor",
+        "lru_cache",
+        "matern",
+        "math",
+        "norm",
+        "numpy",
+        "quad",
+        "whitekernel"
+      ],
+      "path": "src\\aether_v6\\bmps.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "choose_aether_bmps_action",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\bmps_decision_stability_v924.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "asdict",
+        "dataclass",
+        "deque",
+        "math",
+        "nn",
+        "numpy",
+        "os",
+        "path",
+        "pickle",
+        "tarfile",
+        "tempfile",
+        "torch"
+      ],
+      "path": "src\\aether_v6\\bmps_dqn_v663.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "bmps_multi_action",
+        "choose_aether_bmps_action",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\bmps_paired_candidate_runner_v920.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "asdict",
+        "bmps_multi_action",
+        "choose_aether_bmps_action",
+        "hashlib",
+        "json",
+        "numpy",
+        "os",
+        "platform",
+        "resourcerecord",
+        "scipy",
+        "time"
+      ],
+      "path": "src\\aether_v6\\bmps_paired_resource_runner_v921.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "asdict",
+        "bmps_multi_action",
+        "child_uint32",
+        "choose_aether_bmps_action",
+        "hashlib",
+        "json",
+        "numpy",
+        "os",
+        "platform",
+        "resourcerecord",
+        "scipy",
+        "seedsequence_record",
+        "time",
+        "uint32handoffregistry"
+      ],
+      "path": "src\\aether_v6\\bmps_paired_resource_runner_v941.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "asdict",
+        "bmps_multi_action",
+        "choose_aether_bmps_action",
+        "hashlib",
+        "json",
+        "manifestrngbindings",
+        "numpy",
+        "os",
+        "platform",
+        "resourcerecord",
+        "scipy",
+        "time"
+      ],
+      "path": "src\\aether_v6\\bmps_paired_resource_runner_v943.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [
+        "run_bmps_multi_paper_protocol"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "audit_contract_record",
+        "bmps_protocol",
+        "counter",
+        "executioncontext",
+        "hashlib",
+        "json",
+        "numpy",
+        "pipelinerecorder",
+        "preflight_entrypoint",
+        "resourcerecord"
+      ],
+      "path": "src\\aether_v6\\bmps_pipeline_v691.py",
+      "preflight_or_audit_calls": [
+        "audit_contract_record",
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "constantkernel",
+        "gaussianprocessregressor",
+        "hashlib",
+        "json",
+        "matern",
+        "math",
+        "norm",
+        "numpy",
+        "run_bmps_multi_episode",
+        "whitekernel"
+      ],
+      "path": "src\\aether_v6\\bmps_protocol.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "choose_aether_bmps_action",
+        "exact_meta_dp",
+        "math",
+        "numpy",
+        "t"
+      ],
+      "path": "src\\aether_v6\\bmps_rcomp_diagnostic_v923.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "asdict",
+        "dataclass",
+        "hashlib",
+        "json",
+        "mapping",
+        "math",
+        "sequence"
+      ],
+      "path": "src\\aether_v6\\bmps_resource_accounting_v664.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [
+        "run_bmps_multi_paper_protocol"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "bmps",
+        "bmps_protocol",
+        "executioncontext",
+        "hashlib",
+        "json",
+        "numpy",
+        "replace",
+        "resourcerecord",
+        "rlock",
+        "time"
+      ],
+      "path": "src\\aether_v6\\bmps_tuning_instrumentation_v669.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "math",
+        "re"
+      ],
+      "path": "src\\aether_v6\\budget_objective_contract_v742.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "defaultdict",
+        "mapping",
+        "numpy",
+        "stochasticbandittree"
+      ],
+      "path": "src\\aether_v6\\budgeted_frozen_policy.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "iterable",
+        "mapping",
+        "math",
+        "re"
+      ],
+      "path": "src\\aether_v6\\comparator_eligibility_v714.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "audit_matched_comparison",
+        "datetime",
+        "hashlib",
+        "json",
+        "mapping",
+        "path",
+        "pureposixpath",
+        "resourcecaps",
+        "resourcerecord",
+        "sequence",
+        "verify_artifact_manifest",
+        "verify_preregistration_contract"
+      ],
+      "path": "src\\aether_v6\\comparator_panel_audit_v727.py",
+      "preflight_or_audit_calls": [
+        "audit_contract_record"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract",
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "assemble_pipeline_record",
+        "assembledpipeline",
+        "audit_contract_record",
+        "callable",
+        "count_fields",
+        "dataclass",
+        "executioncontext",
+        "field",
+        "mapping",
+        "phase_time_fields",
+        "phase_to_field",
+        "pipelinephase",
+        "preflight_entrypoint",
+        "resourcerecord",
+        "sequence",
+        "time"
+      ],
+      "path": "src\\aether_v6\\comparator_pipeline_v680.py",
+      "preflight_or_audit_calls": [
+        "audit_contract_record",
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "audit_contract_record",
+        "callable",
+        "preflight_development_execution",
+        "resourcerecord",
+        "validate_record_execution_context",
+        "validate_recorded_lifecycle_phases"
+      ],
+      "path": "src\\aether_v6\\direct_pipeline_validation_v725.py",
+      "preflight_or_audit_calls": [
+        "audit_contract_record",
+        "preflight_development_execution"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [
+        "run_dqn_lifecycle_pipeline"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "bernoullimetadqn",
+        "dataclass",
+        "dqnconfig",
+        "math",
+        "run_dqn_lifecycle_pipeline"
+      ],
+      "path": "src\\aether_v6\\dqn_spawn_worker_v709.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "b1_action",
+        "bamcp_action",
+        "depth_d_expectimax_action",
+        "exactstatefuldp",
+        "hashlib",
+        "numpy",
+        "posterior_mean",
+        "run_with_deadline",
+        "statefulspec",
+        "transition"
+      ],
+      "path": "src\\aether_v6\\evaluation.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "mapping",
+        "preflight_development_execution"
+      ],
+      "path": "src\\aether_v6\\evaluation_entrypoint_guard_v721.py",
+      "preflight_or_audit_calls": [
+        "preflight_development_execution"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "counter",
+        "mapping",
+        "numpy",
+        "stochasticbandittree"
+      ],
+      "path": "src\\aether_v6\\frozen_policy.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "defaultdict",
+        "feature_fields",
+        "hashlib",
+        "json",
+        "mapping",
+        "mean_squared_error",
+        "numpy",
+        "os",
+        "outcome_field",
+        "path",
+        "run_nested_grouped_cv",
+        "sequence",
+        "tempfile",
+        "validate_v649_run_records"
+      ],
+      "path": "src\\aether_v6\\full_pipeline_bootstrap_v659.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "gaussian_kg_indices",
+        "hashlib",
+        "literal",
+        "ndtri",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\gaussian_kg_policy_v760.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract"
+      ],
+      "direct_launch_calls": [
+        "run_spawn_isolated_adapter"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "audit_contract_record",
+        "executioncontext",
+        "hashlib",
+        "importlib",
+        "json",
+        "math",
+        "multiprocessing",
+        "os",
+        "pickle",
+        "preflight_development_execution",
+        "processtreesampler",
+        "replace",
+        "resourcerecord",
+        "time",
+        "traceback",
+        "validate_record_execution_context",
+        "validate_recorded_lifecycle_phases"
+      ],
+      "path": "src\\aether_v6\\isolated_family_runner_v706.py",
+      "preflight_or_audit_calls": [
+        "audit_contract_record",
+        "preflight_development_execution"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "_decode_worker_result_envelope",
+        "_make_worker_result_envelope",
+        "aggregate_phase_records",
+        "annotations",
+        "audit_contract_record",
+        "cloudpickle",
+        "executioncontext",
+        "mapping",
+        "math",
+        "measure_isolated_command",
+        "multiprocessing",
+        "os",
+        "path",
+        "preflight_development_execution",
+        "preflight_entrypoint",
+        "processtreesampler",
+        "replace",
+        "resourcerecord",
+        "sequence",
+        "time",
+        "traceback",
+        "validate_record_execution_context"
+      ],
+      "path": "src\\aether_v6\\isolated_lifecycle_v700.py",
+      "preflight_or_audit_calls": [
+        "audit_contract_record",
+        "preflight_development_execution",
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "executioncontext",
+        "json",
+        "mapping",
+        "math",
+        "os",
+        "path",
+        "processtreesampler",
+        "resourcerecord",
+        "sequence",
+        "signal",
+        "subprocess",
+        "sys",
+        "time"
+      ],
+      "path": "src\\aether_v6\\isolated_resource_harness_v669.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "gaussianposterior",
+        "hashable",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\partial_search_graph.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "aggregate_phase_records",
+        "annotations",
+        "any",
+        "asdict",
+        "callable",
+        "count_fields",
+        "dataclass",
+        "hashlib",
+        "json",
+        "mapping",
+        "math",
+        "os",
+        "phase_time_fields",
+        "replace",
+        "resource_fields",
+        "resourcerecord",
+        "sequence",
+        "time"
+      ],
+      "path": "src\\aether_v6\\pipeline_assembly_v678.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "dataclass",
+        "field",
+        "manifestboundrngservice",
+        "numpy",
+        "sqliteuint32handoffregistry",
+        "threading"
+      ],
+      "path": "src\\aether_v6\\rng_manifest_bindings_v944.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "dataclass",
+        "field",
+        "manifestboundrngservice",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\rng_manifest_integration_v943.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "dataclass",
+        "field",
+        "hashlib",
+        "json",
+        "manifestvalidationerror",
+        "numpy",
+        "validate_frozen_confirmatory_manifest"
+      ],
+      "path": "src\\aether_v6\\rng_manifest_service_v942.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "seedsequence"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "numpy",
+        "stochasticbandittree"
+      ],
+      "path": "src\\aether_v6\\rollout_decomposition.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract",
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [
+        "run_comparator_pipeline"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "asdict",
+        "bamcp_chain_search",
+        "bamcp_search",
+        "canonical_fingerprint",
+        "executioncontext",
+        "is_dataclass",
+        "mapping",
+        "numpy",
+        "phasecall",
+        "phasemeasurement",
+        "pipelineplan",
+        "platform",
+        "preflight_entrypoint",
+        "run_comparator_pipeline",
+        "run_uct"
+      ],
+      "path": "src\\aether_v6\\search_pipeline_v687_v688.py",
+      "preflight_or_audit_calls": [
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "mapping",
+        "math",
+        "random",
+        "sequence"
+      ],
+      "path": "src\\aether_v6\\sparse_dirichlet_prior_v771.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "gaussianposterior",
+        "hashable",
+        "lru_cache",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\stochastic_pst.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "mapping",
+        "numpy",
+        "sequence"
+      ],
+      "path": "src\\aether_v6\\study_protocol_v652.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers",
+        "permutation"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "field",
+        "hashable",
+        "iterable",
+        "math",
+        "numpy",
+        "protocol",
+        "typevar"
+      ],
+      "path": "src\\aether_v6\\uct_mcts.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "choice",
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "numpy"
+      ],
+      "path": "src\\aether_v6\\uct_policy_extraction.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "dataclass",
+        "gaussianposterior",
+        "hashable",
+        "numpy",
+        "persistentuct",
+        "stochasticbandittree"
+      ],
+      "path": "src\\aether_v6\\uct_rollout_sampler.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "numpy",
+        "voc_quadrature_reference",
+        "warnings"
+      ],
+      "path": "src\\aether_v6\\voc.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [],
+      "direct_launch_calls": [],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "expected_max_independent_normals",
+        "gaussianbandittree",
+        "numpy",
+        "run_hierarchical_ucb"
+      ],
+      "path": "src\\aether_v6\\voc_experiment.py",
+      "preflight_or_audit_calls": [],
+      "seed_generation_calls": [
+        "default_rng",
+        "integers"
+      ],
+      "static_unguarded_launch_candidate": false
+    },
+    {
+      "candidate": true,
+      "contract_or_manifest_signals": [
+        "evaluation_contract",
+        "evaluation_world_manifest_sha256",
+        "test_seed_block",
+        "test_seed_manifest_sha256"
+      ],
+      "direct_launch_calls": [
+        "run_comparator_pipeline"
+      ],
+      "experiment_source": false,
+      "imports": [
+        "annotations",
+        "any",
+        "canonical_fingerprint",
+        "executioncontext",
+        "gaussianbandittree",
+        "numpy",
+        "phasecall",
+        "phasemeasurement",
+        "pipelineplan",
+        "preflight_entrypoint",
+        "run_comparator_pipeline",
+        "voc_quadrature_reference"
+      ],
+      "path": "src\\aether_v6\\voc_pipeline_v683_v684.py",
+      "preflight_or_audit_calls": [
+        "preflight_entrypoint"
+      ],
+      "seed_generation_calls": [
+        "default_rng"
+      ],
+      "static_unguarded_launch_candidate": false
+    }
+  ],
+  "experiment_direct_launches": [],
+  "experiment_files_scanned": 0,
+  "experiment_seed_generators": [],
+  "limitations": [
+    "Static AST signals do not prove runtime reachability or actual seed consumption.",
+    "Dynamic imports, reflection, generated commands, notebooks, shell scripts, and external launchers may be missed.",
+    "A static unguarded candidate is a review target, not proof of a policy violation.",
+    "This inventory does not classify any run as confirmatory or authorize seed allocation."
+  ],
+  "parse_errors": [],
+  "python_files_scanned": 305,
+  "schema": "aether.launcher-seed-audit.v728",
+  "scope": [
+    "experiments",
+    "scripts",
+    "tools",
+    "src/aether_v6"
+  ],
+  "static_unguarded_launch_candidates": []
+}

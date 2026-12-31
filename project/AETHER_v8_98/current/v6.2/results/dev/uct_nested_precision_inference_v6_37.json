@@ -1,0 +1,358 @@
+{
+  "experiment": "uct_nested_precision_inference_v6_37",
+  "classification": "development-only world-cluster bootstrap; no coefficient selection; not confirmatory",
+  "source": "uct_nested_precision_audit_v6_37.json",
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 637037,
+    "resampling_unit": "48 independent latent worlds; within-world replicates averaged before cluster resampling"
+  },
+  "conditions": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.05461985758911597,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.0455047496551983,
+            0.06531046686347901
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.005107222977060448
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.03169529375824112,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.02657215534154892,
+            0.03792511203331438
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.002912039795717528
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.029656817743593272,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.025309920838436435,
+            0.03411765103375149
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.0022815320730532277
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_world_difference": 0.02292456383087485,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.015251549348853057,
+            0.03174438566599079
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_world_difference": 0.024963039845522696,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.016594123529640275,
+            0.03455641255508408
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_world_difference": 0.0020384760146478476,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.0037717527174164125,
+            0.007738899832758787
+          ],
+          "positive_means_first_higher_regret": true
+        }
+      ],
+      "policy_disagreement": [
+        {
+          "exploration": 0.5,
+          "overall_pairwise_state_action_disagreement": 0.3171502976190476,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "overall_pairwise_state_action_disagreement": 0.2650669642857143,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 2.0,
+          "overall_pairwise_state_action_disagreement": 0.24423363095238096,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.005908909119521025,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.005384914527445359,
+            0.006465627137829739
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.0002781830171465433
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.006109173794143062,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.005584010335250253,
+            0.00664880980160992
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.00027535020009953324
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.005945272098412468,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.005341084638098068,
+            0.006575330489227142
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.00032010653350210536
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_world_difference": -0.00020026467462203672,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.0006759245041691266,
+            0.0002692505273950197
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_world_difference": -3.6362978891442584e-05,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.00046372458557866715,
+            0.00037418989123070813
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_world_difference": 0.00016390169573059414,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.00039020651262939194,
+            0.000689886102927207
+          ],
+          "positive_means_first_higher_regret": true
+        }
+      ],
+      "policy_disagreement": [
+        {
+          "exploration": 0.5,
+          "overall_pairwise_state_action_disagreement": 0.4701450892857143,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "overall_pairwise_state_action_disagreement": 0.48409598214285715,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 2.0,
+          "overall_pairwise_state_action_disagreement": 0.4699590773809524,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.10981770777054782,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.09700761216739354,
+            0.12294305143310244
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.006813393309392034
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.07121191153850405,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.062152504071530064,
+            0.08194966015715689
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.005065079722372973
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.058695850083010544,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.05252432407100578,
+            0.06524903212472495
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.003349304309296539
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_world_difference": 0.038605796232043764,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.028115581705897646,
+            0.0492635582640897
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_world_difference": 0.05112185768753726,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.039808413701718094,
+            0.06287265547255193
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_world_difference": 0.012516061455493494,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.004034642115847159,
+            0.02144857685857272
+          ],
+          "positive_means_first_higher_regret": true
+        }
+      ],
+      "policy_disagreement": [
+        {
+          "exploration": 0.5,
+          "overall_pairwise_state_action_disagreement": 0.33717757936507936,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "overall_pairwise_state_action_disagreement": 0.28896949404761907,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 2.0,
+          "overall_pairwise_state_action_disagreement": 0.26785714285714285,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.009748380313664637,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.009190219564677604,
+            0.010334465207195394
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.00029818894223566136
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.010087344589145139,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.009516392968429942,
+            0.010714596483779726
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.0003163342689323653
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.01010087666149385,
+          "world_cluster_bootstrap_95pct_ci": [
+            0.00944393797012351,
+            0.010725576137509907
+          ],
+          "worlds": 48,
+          "replicates_per_world": 8,
+          "world_level_se": 0.00033131056596794907
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_world_difference": -0.000338964275480501,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.000886626492845973,
+            0.00019137689775574243
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_world_difference": -0.00035249634782921405,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.0008846968234185543,
+            0.00016484445162446277
+          ],
+          "positive_means_first_higher_regret": true
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_world_difference": -1.353207234871305e-05,
+          "world_cluster_bootstrap_95pct_ci": [
+            -0.0005377288866360328,
+            0.0004970083747431698
+          ],
+          "positive_means_first_higher_regret": true
+        }
+      ],
+      "policy_disagreement": [
+        {
+          "exploration": 0.5,
+          "overall_pairwise_state_action_disagreement": 0.4731832837301588,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "overall_pairwise_state_action_disagreement": 0.4694940476190476,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        },
+        {
+          "exploration": 2.0,
+          "overall_pairwise_state_action_disagreement": 0.4791356646825397,
+          "note": "world-level correlation unavailable because policy maps are not serialized in the compact candidate records"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Intervals are exploratory and unadjusted for multiple coefficient/condition comparisons.",
+    "Search replicates are averaged within world; inference targets the mean over sampled latent worlds.",
+    "The policy maps were not serialized in v6.37, so world-level regret/disagreement correlation cannot be estimated from this release.",
+    "Exact latent-world policy regret is an offline diagnostic, not an online observable."
+  ]
+}

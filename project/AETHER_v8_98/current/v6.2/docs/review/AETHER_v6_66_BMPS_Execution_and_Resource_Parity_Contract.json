@@ -1,0 +1,88 @@
+{
+  "version": "v6.66",
+  "source": "Callaway et al. (2018), Learning to Select Computations, UAI, Sections 3 and 4.2",
+  "source_url": "https://www.auai.org/uai2018/proceedings/papers/269.pdf",
+  "scope": "Bernoulli metalevel probability benchmark only; not a general-domain reproduction",
+  "source_supported": {
+    "features": [
+      "VOI1(c_i,b)",
+      "global VPI(b)",
+      "VPI_sub(c_i,b)"
+    ],
+    "relevance": "f(c_j,i)=1(j=i), one-hot computation-to-parameter relevance",
+    "weights": "w1,w2,w3 in [0,1], sum to 1; w4 in [1,h]",
+    "policy": "argmax over computation VOC estimates; terminate when no computation has positive estimated value",
+    "objective": "maximize expected cumulative metalevel reward by direct policy search",
+    "benchmark": "k=2..5, h=25 total metalevel actions, final action STOP, Beta(1,1) priors, computation cost range 1e-4..1e-1",
+    "reported_training": "10 BO iterations x 1,000 episodes",
+    "reported_selection": "five best weight vectors evaluated over 5,000 additional episodes; per-candidate versus pooled-total interpretation is not explicit in inspected prose",
+    "reported_test": "2,000 test episodes per cost x arm-count condition"
+  },
+  "implementation_choices_not_source_specified": {
+    "gp_kernel": "ConstantKernel x Mat\u00e9rn(nu=2.5) + WhiteKernel",
+    "acquisition": "expected improvement with xi=0.001 over 512 random candidates",
+    "initial_design": "three random points in the budget-separated protocol",
+    "simplex_parameterization": "stick-breaking map from three unit-cube coordinates",
+    "feature_mc_samples": 3000,
+    "feature_mc_stream": "independent per-feature-call posterior draws with domain-separated episode RNG streams",
+    "bo_variant_v666": {
+      "name": "aether_declared_gp_ei_v1",
+      "gp_kernel": "ConstantKernel(1.0)*Matern(nu=2.5)+WhiteKernel(1e-5)",
+      "normalize_y": true,
+      "optimizer_restarts": 1,
+      "acquisition": "expected_improvement",
+      "ei_xi": 0.001,
+      "candidate_pool_size": 512,
+      "initial_random_points": 3,
+      "initial_design": "uniform_unit_cube",
+      "simplex_map": "stick_breaking",
+      "feature_mc_draws": 3000,
+      "classification": "explicit_reproducible_variant_not_author_settings"
+    }
+  },
+  "validation_added_v665": {
+    "independent_reference": "deterministic scipy quadrature for two-arm global VPI and per-arm VPI_sub",
+    "mc_error": "compare fixed-seed Monte Carlo estimates against quadrature using reported standard errors",
+    "weight_geometry": "test simplex and [1,h] cost-weight constraints including boundaries",
+    "status": "development unit tests only; not benchmark replication or confirmatory evidence"
+  },
+  "unresolved": [
+    "exact discrete computation-cost vector used in paper plots",
+    "author BO kernel/acquisition/initial design details",
+    "author posterior Monte Carlo sample count and numerical integration settings",
+    "whether the 5,000 selection episodes were per candidate or total",
+    "full matched-resource BMPS versus all applicable canonical baselines",
+    "exact discrete computation-cost vector",
+    "independent author/reviewer resolution of shortlist interpretation",
+    "measured method-level resource parity",
+    "full h=25 exact-DP and all applicable comparator feasibility"
+  ],
+  "prohibited_claims": [
+    "exact author-code reproduction",
+    "paper-scale reproduction from targeted unit tests",
+    "AETHER superiority or general BMPS superiority",
+    "gate promotion or confirmatory evidence",
+    "paper protocol resolved by choosing either shortlist interpretation",
+    "resource parity demonstrated by synthetic fixtures"
+  ],
+  "shortlist_interpretation_v666": {
+    "source_status": "ambiguous_per_candidate_vs_pooled_total",
+    "per_candidate_variant": {
+      "episodes_per_candidate": 5000,
+      "candidate_episode_evaluations_total": 25000
+    },
+    "pooled_total_equal_allocation_variant": {
+      "episodes_per_candidate": 1000,
+      "candidate_episode_evaluations_total": 5000
+    },
+    "both_retained_as_sensitivity_protocols": true
+  },
+  "resource_parity_v666": {
+    "exact_test_seed_manifest_sha256_required": true,
+    "evaluation_world_manifest_sha256_required": true,
+    "common_test_episode_count_required": true,
+    "common_hardware_software_fingerprints_required": true,
+    "separate_equal_simulation_equal_wallclock_joint_cap_panels": true,
+    "synthetic_contract_tests_only": true
+  }
+}

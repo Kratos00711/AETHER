@@ -1,0 +1,119 @@
+{
+  "classification": "development_only_G4_v2_tuning_parity",
+  "gate": "G4",
+  "design": {
+    "instance": "8-project layered DAG (2,3,3), H=5, 3 contexts",
+    "tuning_roots": 16,
+    "heldout_roots": 16,
+    "candidate_configs": {
+      "B1": [
+        "fixed exact posterior-mean greedy"
+      ],
+      "expectimax": [
+        1,
+        2,
+        3
+      ],
+      "posterior_rollout": [
+        8,
+        16,
+        32
+      ]
+    },
+    "same_tuning_roots": true,
+    "same_heldout_roots": true,
+    "metric": "exact conditional expected policy return divided by payoff_range*horizon",
+    "selection": "maximum mean normalized conditional return on tuning roots only",
+    "tuning_wall_cap_seconds_per_method": 120,
+    "no_confirmatory_roots": true
+  },
+  "tuning_seconds": {
+    "B1": 0.004363142001238884,
+    "expectimax": 0.3641289660008624,
+    "posterior_rollout": 0.36868630000026315
+  },
+  "tuning_means": {
+    "B1": {
+      "None": 0.43819603904217697
+    },
+    "expectimax": {
+      "1": 0.43819603904217697,
+      "2": 0.44114800598183584,
+      "3": 0.4411480059818359
+    },
+    "posterior_rollout": {
+      "8": 0.3744259073048013,
+      "16": 0.41498909984930343,
+      "32": 0.43208299575018944
+    }
+  },
+  "selected_configs": {
+    "B1": null,
+    "expectimax": 3,
+    "posterior_rollout": 32
+  },
+  "heldout_means": {
+    "B1": 0.40412994263496693,
+    "expectimax": 0.40925693659107026,
+    "posterior_rollout": 0.39848400887293794
+  },
+  "heldout_root_values": {
+    "B1": [
+      0.4094916371422905,
+      0.29859694854592084,
+      0.31485069914439057,
+      0.41094932126847694,
+      0.44108546183144853,
+      0.33293311805947756,
+      0.49955217042878475,
+      0.5169092793937816,
+      0.4340784993942586,
+      0.4847363671151499,
+      0.3294609719895637,
+      0.42110952850903927,
+      0.3705526702764427,
+      0.4754325167648876,
+      0.3250832130329382,
+      0.4012566792626201
+    ],
+    "expectimax": [
+      0.4048483580463738,
+      0.3081143724180838,
+      0.32262802500914345,
+      0.4107111928491441,
+      0.4414946686789388,
+      0.3455392226275244,
+      0.4932173044435618,
+      0.5133518684777519,
+      0.4317293600534591,
+      0.48298077969223896,
+      0.345005004488863,
+      0.4555648731763376,
+      0.36845416369106593,
+      0.4752706837265398,
+      0.3525829806296829,
+      0.3966181274484145
+    ],
+    "posterior_rollout": [
+      0.40390456759348214,
+      0.3017975251074957,
+      0.3174070585170984,
+      0.41089322740159306,
+      0.4404792095644922,
+      0.333158008133732,
+      0.48415022331219026,
+      0.5106342690388684,
+      0.42913483010412723,
+      0.4690165211531049,
+      0.3386962923439114,
+      0.4370816108137886,
+      0.3637494859835312,
+      0.41497000132465534,
+      0.34099082334294734,
+      0.3796804882319889
+    ]
+  },
+  "wall_seconds": 1.1552775370000745,
+  "parity_result": "PASS for restricted implemented core set only",
+  "full_G4_result": "NOT PASSED: source-defined BMPS, dynamic VOC, canonical IDS, and independent BAMCP remain excluded and disclosed"
+}

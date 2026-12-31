@@ -1,0 +1,123 @@
+# AETHER / TRIAGE: Independent Review and Revision Plan (v2)
+
+**Reviewed:** `Finalpart1.zip` (AETHER_Research, package 1.8.0, P0-P11) | **Review date:** 29 November 2026
+**Purpose:** Handoff for the AI assistant that built the repository. Read fully before touching code.
+
+---
+
+## 0. Rules for the assistant
+
+1. **Do not modify or re-run anything that consumed P9 test seeds.** P9 raw results and the seed ledger are immutable. Any new confirmatory study needs a new preregistration and a new, disjoint seed family.
+2. Anything not preregistered must be labelled **exploratory / post-hoc** in every table, figure and sentence.
+3. Never invent results, numbers or citations. Mark unverified references `UNVERIFIED`.
+4. No "first", "novel" or "state of the art" wording unless a completed novelty search supports it.
+5. If you disagree with a finding below, show the evidence (file, line, number) before changing anything.
+
+---
+
+## 1. What was checked and what was not
+
+**Checked independently**
+- Extracted the zip (1,016 files, includes `.git`). Re-ran `pytest` on a different stack (Python 3.12, numba 0.68, pandas 3.0): **207 passed**.
+- Recomputed H5 from `results/phase10/H5_HELDOUT_PHASE_DIAGRAM.csv`: Spearman between pilot CRR and quality-qualified savings = **-0.2496** (matches the P10 report).
+- Read the README, P9/P10/P11 reports, the claim ledger, the preregistration, and the core planner code (`triage_policy.py`, `allocator.py`, `baselines.py`, `arena_n.py`, `dirichlet_model.py`).
+
+**Not done**
+- The P9 confirmatory experiments were not re-run (one-shot seeds, long runtime).
+- Citations in `docs/phase11/` were not independently verified. Treat every reference as `UNVERIFIED` until checked.
+
+**Process quality (credit where due):** frozen preregistration, hash-bound results, a seed-use ledger, retired-seed handling, and honest reporting that H1-H5 all fail. Keep this discipline.
+
+---
+
+## 2. Verdict
+
+The repository is a well-engineered, honest null result. **As it stands it cannot support a paper claiming that the proposed controller works.** All five preregistered gates (H1-H5) fail.
+
+The more important finding of this review: **several failures are explained by design flaws in the testbed and hypotheses, not only by the method being weak.** Fixing those flaws is what could make a publishable contribution.
+
+---
+
+## 3. Findings (ranked by importance)
+
+### F1. In the THINK/allocator core, "computation" only estimates a quantity the code already computes exactly (critical)
+- `src/triage/planners/allocator.py::_new_work` computes the exact one-step value `q = model.mean() · PAYOFF` for free.
+- `_run_batch` then "simulates" by sampling an opponent outcome from the same posterior-mean row and reading `PAYOFF[action, outcome]`. Its expectation is exactly `q`.
+- `triage_policy.py::estimate_decomposition` also computes `qbar` exactly and measures the noise of rollout-greedy choices against it. So `R_comp` is purely Monte Carlo noise around a known value.
+- The exact greedy baseline `b1_greedy_posterior` therefore has **zero compute regret with zero simulations** by construction.
+- Reviewer demonstration (random posteriors, 400 trials, equal split across arms): rollout-greedy agrees with the exact action only 32.5% / 52.2% / 82.0% of the time at 8 / 48 / 512 simulations, while exact greedy is 100% at no cost.
+- The confirmatory E2 summary lists B3-B7 and P4 but **not B1**, although the master plan required B1 to test "is search needed at all".
+- Consequences that match the data: normalized regret is almost flat across budgets (E2: 11.8 vs 512 simulations differ by about 0.03; E3: every allocator sits near 0.65), and every compute-allocation hypothesis (H2, H3, H5, E7) is effectively testing noise management in an artificial problem.
+- B3 and B0 do use multi-step tree rollouts, so E2 compares a one-step router against a multi-step planner. Check that this comparison is what you intend.
+
+### F2. H5 was registered with a sign that contradicts the framework's own logic (my master-plan wording, carried through)
+- Preregistration: `rho >= +0.60` between pilot CRR and quality-qualified savings.
+- The theory says low CRR means compute is wasted, so savings should be **higher** when CRR is low: a **negative** CRR-savings relationship. The master plan's H5 wording (Section 3.3) was ambiguous and the implementation took it literally.
+- Reviewer re-analysis (exploratory): `rho(1 - CRR, savings) = +0.25`, bootstrap 95% CI [0.04, 0.43]. This is the theory-consistent direction but far below 0.60.
+- Components do better than the ratio: `rho(R_comp, savings) = -0.51`; partial rank correlation of R_comp given EVPI = -0.34 (matches theory: more compute-reducible regret means less safe savings). Partial correlation of EVPI given R_comp = -0.16 (theory predicts positive), so only half the decomposition story holds.
+- CRR is degenerate: 12.5% of regimes have CRR exactly 0 and 3.3% exactly 1. Most H5 variation also tracks the `shifted` flag, not CRR.
+
+### F3. H1 failure is Monte Carlo scaling, not a conceptual failure
+- `results/phase10/E1_ESTIMATOR_PARETO.csv`: EVPI RMSE (normalized) is 0.087, 0.063, 0.035, 0.025, 0.0178 for M = 4, 8, 16, 32, 64. That is about `1/sqrt(M)`.
+- Reaching 0.01 needs roughly M = 200 or more, but the grid stopped at 64. The tolerance and the M grid were mismatched. Quasi-Monte Carlo, antithetic sampling, or quadrature/analytic EVPI for the one-step Dirichlet case would remove the problem.
+
+### F4. The global allocator index and implementation hurt H3
+- `allocator.py::_index` returns `raw * work.crr` (KG multiplied by CRR). With CRR frequently 0 or 1 and noisy at small batches, agents get starved: Jain fairness 0.74-0.85 versus about 0.98 for equal split.
+- Global call latency is large (about 0.45 s per call at N=256 versus 0.035 s for equal split), which dominates the equal-wall-clock study.
+- Myopic knowledge gradient is known to undervalue early samples when value of information is non-concave (Frazier & Powell 2010, `UNVERIFIED`); consider KG(*) or multi-step lookahead.
+- Fix F1 first. Otherwise this is moot.
+
+### F5. Protocol and naming notes
+- E3 needed two amendments and the final one changed sample sizes after runtime trouble. It was disclosed and appears handled correctly, but it weakens "frozen" claims. Keep the disclosure prominent.
+- The P11 audit reports a name collision with an arXiv paper titled TRIAGE (2026) and with other AETHER uses. Use a descriptive title. All P11 citations are `UNVERIFIED` until checked.
+- P11 also names closer prior work you must compare against: Callaway et al. 2018 (BMPS), Sezener & Dayan 2020 (dynamic VOC), Tuisov 2026. Verify and read each.
+
+### F6. What did hold up
+- E6: exponential forgetting (lambda = 0.90) lowers cumulative regret versus no forgetting in all four synthetic shift regimes. Exponential forgetting is textbook, so present this as a supporting result, not a contribution.
+- The decomposition identity (EVPI + R_comp) is correct and useful as a diagnostic. It is not a novelty claim by itself.
+
+---
+
+## 4. Required changes
+
+| ID | Change | Acceptance criterion |
+|---|---|---|
+| R1 | Add B1 (exact posterior-mean greedy, zero simulations) and an exact-Q reference to E2, E3 and E5 as a **labelled post-hoc** re-analysis | Report how much of each reported gap vanishes |
+| R2 | Make Figure 1 "What the budget buys": R_comp versus simulations against exact Q | Shows the curve and the exact-greedy line at zero cost |
+| R3 | Redesign so exact evaluation is **not** cheap: multi-step trajectories, longer horizon, richer state, or an external benchmark (microRTS or FightingICE are natural candidates) | **Necessity gate:** exact greedy and exact expectimax must lose to a simulation planner by a pre-set margin, otherwise redesign again |
+| R4 | Rollouts must sample full trajectories under each posterior sample theta(m) and fill a per-theta table (master plan Section 4.3) | Unit test: estimator differs from one-step payoff sampling |
+| R5 | Replace the CRR ratio as an allocation signal with the pair (R_comp, EVPI); stop on R_comp; define 0/0 behaviour | Preregister the sign of every correlation or use a sign-agnostic or partial-correlation statistic |
+| R6 | H1: M grid {64, 128, 256, 512, 1024}, variance reduction, exact or quadrature oracle for one-step Dirichlet EVPI; tolerance chosen from the expected 1/sqrt(M) rate | Oracle error below Monte Carlo error; RMSE curve plotted |
+| R7 | Allocator: index from expected reduction in R_comp per cost, optional KG(*), a minimum-share floor, Numba or vectorised KG, lazy heap updates | End-to-end latency reported, not only allocator-call time |
+| R8 | Baselines: BMPS, dynamic VOC (Sezener & Dayan), canonical IDS, an independent BAMCP implementation | Equal simulations **and** equal end-to-end time |
+| R9 | Independent expert review of definitions (regret, CRR, estimands); descriptive title; verify every citation | Claim chart updated; reviewers' comments logged |
+| R10 | New preregistration v2 with a fresh seed family; mark all P9 results as "used" | `prereg/prereg_v2.md` frozen and hash-bound before any run |
+
+---
+
+## 5. Two tracks
+
+### Track A: honest empirical paper (about 3-4 weeks, uses existing evidence)
+**Working title:** *When Does More Computation Not Help? Separating Information and Computation Regret in Shared-Budget Decisions: A Preregistered Stress Test.*
+
+Allowed claims (only these):
+- A diagnostic decomposition of decision regret (identity, not a theorem) and an estimator whose error scales as 1/sqrt(M).
+- A mechanistic finding that in known-model, low-depth decision problems, simulation budget buys only estimation noise relative to exact evaluation, with evidence (R1, R2).
+- A preregistered negative result for CRR as a predictor, including the sign error and the degeneracy of the ratio.
+- Bounded shift-adaptation result for forgetting (supporting).
+
+Work needed: R1, R2, R5 (as analysis), R6 (as a short validation), R9, then write. Frame everything as exploratory where not preregistered. Target venues that explicitly welcome rigorous null results; confirm dates and scope yourself.
+
+### Track B: redesigned study (about 3-4 months, higher ceiling)
+1. Redesign the testbed so computation is genuinely needed (R3, R4) and pass the necessity gate.
+2. Restrict to two claims: (i) the validated decomposition, (ii) one stopping or allocation rule that beats named baselines (R7, R8).
+3. Pre-register (R10), run once, report whatever happens.
+4. Add an external benchmark so the result is not synthetic-only.
+
+**Do not spend effort on:** PROBE (H4 failed), the BOCPD detector (zero detections), the heap allocator in its current form, or a Unity demo.
+
+---
+
+## 6. First message to paste
+
+> Read the attached review fully. Do not write code yet. Reply with: (1) confirmation or rebuttal of F1 with file and line evidence, including a small script that shows rollout-greedy versus exact greedy; (2) your proposed fix for the H5 sign issue and a sign-agnostic analysis plan; (3) a task list for Track A (R1, R2, R5, R6, R9) with file names and the exact figures and tables you will produce, each labelled exploratory or confirmatory. Wait for my approval. Never touch P9 seeds or raw results, never invent citations, and label everything unverified.

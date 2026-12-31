@@ -1,0 +1,56 @@
+{
+  "checkpoint": "v7.84",
+  "active_branch": "current/v6.2",
+  "bfs3": {
+    "source": "Castronovo et al. (2016), Appendix A, Algorithms 6-8",
+    "implementation": "BFS3FSSSVmaxVminAgentV784",
+    "unseen_child_bounds": "global Vmin/Vmax derived from bounded discounted rewards",
+    "bound_formula_convention": {
+      "vmin": "Rmin/(1-gamma)",
+      "vmax": "Rmax/(1-gamma)",
+      "source_status": "algorithm pseudocode names Vmin/Vmax; formulas are an explicit implementation convention, not quoted formulas"
+    },
+    "author_cpp_parity": false,
+    "node_cap": "engineering safeguard; changes behavior if reached"
+  },
+  "sboss": {
+    "implementation": "SBOSSExpandedActionReferenceAgentV782",
+    "source": "Castronovo et al. (2016), Appendix A, Algorithms 9-10",
+    "drift": "max state-action row sum over successor states of absolute mean-transition change divided by posterior standard deviation",
+    "sample_count": "max over successor states of ceil(posterior transition variance/epsilon)",
+    "action_projection": "expanded action index modulo number of base actions",
+    "unresolved": [
+      "native merged-action container ordering",
+      "native stochastic/deterministic policy selection",
+      "author C++ parity"
+    ]
+  },
+  "offline_artifact": {
+    "implementation": "OfflineArtifactLifecycleV784",
+    "format": "validated JSON with SHA-256 payload checksum",
+    "scope": "development lifecycle adapter only",
+    "native_bbrl_training_or_serialization": false
+  },
+  "validation": {
+    "bayesian_rl_tests_passed": 52,
+    "paired_smoke_suites": 6,
+    "paired_trajectories": 24,
+    "ordered_mdp_fingerprints_matched": true,
+    "node_cap_hits": 0,
+    "smoke_status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+    "python_files_ast_checked": 318,
+    "python_ast_errors": 0,
+    "json_files_checked": 1334,
+    "json_parse_errors": 0,
+    "full_integrated_suite": "not run in v7.84; v7.83 attempt timed out at approximately 57%"
+  },
+  "research_gates": {
+    "G0": "OPEN",
+    "G1": "NOT PASSED",
+    "G2": "OPEN/INCOMPLETE",
+    "G3": "OPEN/NOT DEMONSTRATED",
+    "G4": "OPEN/NOT PASSED",
+    "G5": "OPEN/INCOMPLETE",
+    "G6": "NOT FROZEN"
+  }
+}

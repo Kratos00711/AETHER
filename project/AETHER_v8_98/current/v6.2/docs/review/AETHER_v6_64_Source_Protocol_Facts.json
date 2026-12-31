@@ -1,0 +1,66 @@
+{
+  "version": "v6.64",
+  "classification": "source_audit_and_protocol_contract_only",
+  "source": {
+    "title": "Learning to Select Computations",
+    "authors": ["Frederick Callaway", "Sayan Gul", "Paul M. Krueger", "Thomas L. Griffiths", "Falk Lieder"],
+    "year": 2018,
+    "venue": "UAI",
+    "section": "4.2.1-4.2.3",
+    "url": "https://cocosci.princeton.edu/papers/callawayLearningToSelect.pdf"
+  },
+  "source_reported": {
+    "arms": [2, 3, 4, 5],
+    "total_metalevel_actions": 25,
+    "max_computations": 24,
+    "computation_cost_range": [0.0001, 0.1],
+    "exact_discrete_cost_vector_in_main_text": false,
+    "bmps_bo_iterations": 10,
+    "bmps_episodes_per_iteration": 1000,
+    "bmps_shortlisted_weight_vectors": 5,
+    "bmps_additional_selection_episodes_reported": 5000,
+    "bmps_selection_episode_interpretation": "ambiguous_per_candidate_vs_total_in_inspected_prose",
+    "dqn_training_steps": 5000000,
+    "dqn_training_episodes_reported_approx_lower_bound": 200000,
+    "test_episodes_per_condition": 2000,
+    "dqn_network_optimizer_replay_and_exploration_details_in_main_text": false,
+    "author_code_verified_for_this_exact_benchmark": false
+  },
+  "local_dqn": {
+    "classification": "transparent_vanilla_dqn_variant_not_author_code_reproduction",
+    "paper_step_budget_executed": false,
+    "paper_test_episode_budget_executed": false,
+    "v663_smoke_reinterpreted": false,
+    "v664_new_source_aligned_metric": "max_posterior_mean_minus_accumulated_computation_cost",
+    "legacy_metric_preserved": "latent_selected_arm_mean_minus_accumulated_computation_cost"
+  },
+  "cost_grid": {
+    "status": "UNRESOLVED_RANGE_ONLY",
+    "proposed_v662_log_grid_is_not_source_exact": true,
+    "confirmatory_use_authorized": false
+  },
+  "resource_contract": {
+    "vector_accounting": true,
+    "scalar_compute_equivalence_claim": false,
+    "comparison_views": ["equal_simulation", "equal_wallclock", "joint_cap"],
+    "requires_common_test_seed_block": true,
+    "requires_hardware_software_fingerprints": true,
+    "missing_measurements_are_not_zero": true,
+    "end_to_end_time_components": ["setup", "training", "tuning", "inference", "environment", "scoring", "logging"]
+  },
+  "gates": {
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN_INCOMPLETE",
+    "G3": "OPEN_NOT_DEMONSTRATED",
+    "G4": "OPEN_NOT_PASSED",
+    "G5": "OPEN_INCOMPLETE",
+    "G6": "NOT_FROZEN"
+  },
+  "execution": {
+    "new_experiments": false,
+    "dqn_training": false,
+    "bmps_tuning": false,
+    "confirmatory_runs": false
+  }
+}

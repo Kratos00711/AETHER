@@ -1,0 +1,26 @@
+{
+  "schema": "aether.execution-environment-capability.v733",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "system": "Linux",
+  "machine": "x86_64",
+  "multiprocessing_start_methods": [
+    "fork",
+    "spawn",
+    "forkserver"
+  ],
+  "torch": {
+    "available": true,
+    "version": "2.10.0+cpu",
+    "cuda_available": false,
+    "cuda_version": null,
+    "device_count": 0
+  },
+  "cross_platform_matrix": {
+    "linux_current_host": "available_and_tested_by_integrated_spawn_tests",
+    "windows": "not_available_in_this_execution_environment",
+    "macos": "not_available_in_this_execution_environment"
+  },
+  "gpu_determinism": "not_testable_cuda_unavailable_cpu_only_torch_build",
+  "confirmatory_authorization": false
+}

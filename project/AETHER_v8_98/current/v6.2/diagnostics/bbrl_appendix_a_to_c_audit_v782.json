@@ -1,0 +1,55 @@
+{
+  "schema": "aether.bbrl_appendix_a_to_c_audit.v782",
+  "date": "2026-12-05",
+  "parent": "v7.81",
+  "active_branch": "current/v6.2",
+  "source": {
+    "full_author_manuscript": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+    "appendices_inspected": ["A: algorithm pseudocode", "B: MDP distributions", "C: paired sampled Z-test"],
+    "supporting_information_dois": {
+      "S1": "https://doi.org/10.1371/journal.pone.0157088.s001",
+      "S2": "https://doi.org/10.1371/journal.pone.0157088.s002",
+      "S3": "https://doi.org/10.1371/journal.pone.0157088.s003"
+    },
+    "separate_supplement_pdf_retrieval": "NOT_AVAILABLE_IN_RUNTIME",
+    "author_cpp_checkout": false,
+    "author_cpp_compile": false,
+    "commit_sha_pinned": false
+  },
+  "algorithm_audit": {
+    "SBOSS": {
+      "source_algorithm": "Appendix A Algorithms 9-10",
+      "action_projection": "expanded_action_index modulo number_of_base_actions",
+      "v782_implementation": "implemented in separate versioned class",
+      "remaining_deviations": ["ceil sample count", "minimum one sample", "explicit sample cap", "merged-action ordering requires source-code confirmation"],
+      "author_cpp_parity": false
+    },
+    "BFS3_FSSS": {
+      "source_algorithms": "Appendix A Algorithms 6-8",
+      "source_flow": ["sample C root successors from posterior mean MDP", "average root Q over C", "run FSSS with t rollouts per root sample", "initialize C transitions per action at new nodes", "optimistic action U", "successor argmax (U-L)*N"],
+      "python_status": "pseudocode-derived independent implementation; source-code parity not checked"
+    },
+    "BEB_BBRL_2016": {
+      "source_algorithm": "Appendix A Algorithm 11",
+      "bonus": "beta / observed_transition_count(s,a,s')",
+      "zero_count": "undefined in accessible source pseudocode",
+      "implementation": "BLOCKED; no convention invented"
+    }
+  },
+  "paired_z_test": {
+    "source": "Appendix C",
+    "hypotheses": ["H0: mean paired difference = 0", "H_alpha: mean paired difference > 0"],
+    "minimum_n": 30,
+    "alpha": 0.05,
+    "critical_z": 1.645,
+    "printed_variance_denominator": "N",
+    "source_notation_issue": "Appendix calls mean squared deviation standard deviation; implementation labels it population variance and square-roots for sigma in Z statistic",
+    "implementation": "bayes_rl_bbrl_analysis_v782.paired_sampled_z_test"
+  },
+  "execution": {
+    "confirmatory_runs": false,
+    "benchmark_scale_runs": false,
+    "tuning": false,
+    "gate_promotion": false
+  }
+}

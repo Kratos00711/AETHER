@@ -1,0 +1,28 @@
+{
+  "article_text_verified": true,
+  "evidence_note": "Article text states one simulation per MDP in the experiment CLI, stores offline and per-trajectory computation times, and explicitly says no computation budget is given to agents; time is analyzed afterwards. It also describes a parameter grid and selecting the best average-performing agent under constraints before paired sampled Z testing. Exact supplement bytes and native source revision remain unverified.",
+  "immutable_native_commit_verified": false,
+  "native_build": false,
+  "native_execution": false,
+  "native_parity": false,
+  "native_source_archive_sha256": null,
+  "paper_doi": "10.1371/journal.pone.0157088",
+  "s2_doi": "10.1371/journal.pone.0157088.s002",
+  "s2_pdf_bytes_verified": false,
+  "s3_doi": "10.1371/journal.pone.0157088.s003",
+  "s3_pdf_bytes_verified": false,
+  "schema": "aether.bbrl.paper_protocol_audit.v851_v860",
+  "source_supported_facts": {
+    "computation_budget_given_to_agents": false,
+    "distribution_detail_supplement": "10.1371/journal.pone.0157088.s002",
+    "evaluation_unit": "sampled_mdp",
+    "offline_time_recorded": true,
+    "online_time_recorded_per_trajectory": true,
+    "paired_test_supplement": "10.1371/journal.pone.0157088.s003",
+    "parameterization": "reasonable_parameter_values_and_all_combinations",
+    "selection": "best_average_performance_agent_within_constraints_then_paired_sampled_z_test",
+    "simulations_per_mdp_in_documented_cli": 1,
+    "test_distribution_sample_size": "N MDPs",
+    "time_comparison": "retrospective_frontier_under_offline_and_online_time_bounds"
+  }
+}

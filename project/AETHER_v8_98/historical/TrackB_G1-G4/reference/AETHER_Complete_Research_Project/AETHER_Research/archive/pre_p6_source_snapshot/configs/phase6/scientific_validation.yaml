@@ -1,0 +1,26 @@
+version: 1
+experiment: P6_scientific_validation_development
+seed_role: development_only
+calibration_seed_base: 631000
+calibration_episodes_per_policy: 12
+evaluation_seed_base: 630000
+evaluation_episodes: 24
+policies:
+  - aggressive
+  - defensive
+  - reactive_counter
+  - shift_aggressive_to_evasive
+n_agents: 4
+max_ticks: 80
+deadline_budget: 2
+think_tick_budget: 8
+think_batch_size: 4
+think_models: 32
+think_mc_samples: 16
+probe_models: 128
+probe_h_eff_scale: 1.0
+probe_remaining_reuse_decisions: 6
+b8_states: 25
+b8_replicates_per_state: 3
+b8_simulation_budgets: [256, 512, 2048]
+bootstrap_replicates: 4000

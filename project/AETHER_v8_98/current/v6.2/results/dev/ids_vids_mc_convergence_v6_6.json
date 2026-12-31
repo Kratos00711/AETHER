@@ -1,0 +1,159 @@
+{
+  "classification": "development_only_not_confirmatory",
+  "reference_samples": 500000,
+  "repeats": 5,
+  "cases": {
+    "balanced_2": {
+      "reference_ids_ratio": 0.4918358150370677,
+      "reference_vids_ratio": 0.06579362981735797,
+      "levels": {
+        "5000": {
+          "delta_rmse_mean": 0.0018155671643893798,
+          "mutual_information_rmse_mean": 0.000592690021999692,
+          "variance_information_rmse_mean": 0.0018161104158041113,
+          "optimal_arm_probability_rmse_mean": 0.003744400000000003,
+          "ids_reference_objective_relative_excess_mean": 0.010488630156602952,
+          "vids_reference_objective_relative_excess_mean": 0.007465460395648771
+        },
+        "10000": {
+          "delta_rmse_mean": 0.001873584597739579,
+          "mutual_information_rmse_mean": 0.0006040632765040939,
+          "variance_information_rmse_mean": 0.0019304949211086913,
+          "optimal_arm_probability_rmse_mean": 0.004704400000000003,
+          "ids_reference_objective_relative_excess_mean": 0.008390904125282362,
+          "vids_reference_objective_relative_excess_mean": 0.007465460395648771
+        },
+        "25000": {
+          "delta_rmse_mean": 0.0012393352124507946,
+          "mutual_information_rmse_mean": 0.0003632380884476304,
+          "variance_information_rmse_mean": 0.0015041764126626233,
+          "optimal_arm_probability_rmse_mean": 0.002165999999999979,
+          "ids_reference_objective_relative_excess_mean": 0.006293178093961771,
+          "vids_reference_objective_relative_excess_mean": 0.004479276237389263
+        },
+        "50000": {
+          "delta_rmse_mean": 0.0009321430604058845,
+          "mutual_information_rmse_mean": 0.0002008079291849198,
+          "variance_information_rmse_mean": 0.001076031880545576,
+          "optimal_arm_probability_rmse_mean": 0.0015227999999999965,
+          "ids_reference_objective_relative_excess_mean": 0.006293178093961771,
+          "vids_reference_objective_relative_excess_mean": 0.004479276237389263
+        }
+      }
+    },
+    "imbalanced_3": {
+      "reference_ids_ratio": 0.02029126277440064,
+      "reference_vids_ratio": 0.003953973101641367,
+      "levels": {
+        "5000": {
+          "delta_rmse_mean": 0.0016134898490721213,
+          "mutual_information_rmse_mean": 0.0004956050798121153,
+          "variance_information_rmse_mean": 0.0018221850553864715,
+          "optimal_arm_probability_rmse_mean": 0.0030426399005040075,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        },
+        "10000": {
+          "delta_rmse_mean": 0.0012419870623616195,
+          "mutual_information_rmse_mean": 0.00040890038535707884,
+          "variance_information_rmse_mean": 0.0014485631310984291,
+          "optimal_arm_probability_rmse_mean": 0.002604639713020441,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        },
+        "25000": {
+          "delta_rmse_mean": 0.0008476479650884064,
+          "mutual_information_rmse_mean": 0.0003123066688140804,
+          "variance_information_rmse_mean": 0.0007741523880437044,
+          "optimal_arm_probability_rmse_mean": 0.0015671440118254526,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        },
+        "50000": {
+          "delta_rmse_mean": 0.0006592988253980337,
+          "mutual_information_rmse_mean": 0.0001980358385242304,
+          "variance_information_rmse_mean": 0.0007844574248983367,
+          "optimal_arm_probability_rmse_mean": 0.0011419039923573388,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        }
+      }
+    },
+    "close_4": {
+      "reference_ids_ratio": 0.4905160207356862,
+      "reference_vids_ratio": 0.008000109244309191,
+      "levels": {
+        "5000": {
+          "delta_rmse_mean": 0.0009358660643266516,
+          "mutual_information_rmse_mean": 0.0001727984681956174,
+          "variance_information_rmse_mean": 0.0009560881655350911,
+          "optimal_arm_probability_rmse_mean": 0.0044882076114885925,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        },
+        "10000": {
+          "delta_rmse_mean": 0.0008488136442729593,
+          "mutual_information_rmse_mean": 9.795861391486785e-05,
+          "variance_information_rmse_mean": 0.0008625757801252642,
+          "optimal_arm_probability_rmse_mean": 0.004650169335903306,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        },
+        "25000": {
+          "delta_rmse_mean": 0.0006011845643843766,
+          "mutual_information_rmse_mean": 6.357870562460204e-05,
+          "variance_information_rmse_mean": 0.0006140985717007513,
+          "optimal_arm_probability_rmse_mean": 0.002331148841557904,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        },
+        "50000": {
+          "delta_rmse_mean": 0.00045422687804561,
+          "mutual_information_rmse_mean": 5.128744692898828e-05,
+          "variance_information_rmse_mean": 0.0004460740540853464,
+          "optimal_arm_probability_rmse_mean": 0.001967317641103185,
+          "ids_reference_objective_relative_excess_mean": 0.0,
+          "vids_reference_objective_relative_excess_mean": 0.0
+        }
+      }
+    },
+    "dominant_3": {
+      "reference_ids_ratio": 2.8477878678478526e-16,
+      "reference_vids_ratio": 7.285622312665975e-26,
+      "levels": {
+        "5000": {
+          "delta_rmse_mean": 0.0005756651235810705,
+          "mutual_information_rmse_mean": 0.0,
+          "variance_information_rmse_mean": 0.0007486776645151365,
+          "optimal_arm_probability_rmse_mean": 0.0,
+          "ids_reference_objective_relative_excess_mean": null,
+          "vids_reference_objective_relative_excess_mean": null
+        },
+        "10000": {
+          "delta_rmse_mean": 0.00045567003759476127,
+          "mutual_information_rmse_mean": 0.0,
+          "variance_information_rmse_mean": 0.0005171603097557659,
+          "optimal_arm_probability_rmse_mean": 0.0,
+          "ids_reference_objective_relative_excess_mean": null,
+          "vids_reference_objective_relative_excess_mean": null
+        },
+        "25000": {
+          "delta_rmse_mean": 0.000202071106543037,
+          "mutual_information_rmse_mean": 0.0,
+          "variance_information_rmse_mean": 0.00035230531121538953,
+          "optimal_arm_probability_rmse_mean": 0.0,
+          "ids_reference_objective_relative_excess_mean": null,
+          "vids_reference_objective_relative_excess_mean": null
+        },
+        "50000": {
+          "delta_rmse_mean": 0.0002581468043218052,
+          "mutual_information_rmse_mean": 0.0,
+          "variance_information_rmse_mean": 0.00037369830730472474,
+          "optimal_arm_probability_rmse_mean": 0.0,
+          "ids_reference_objective_relative_excess_mean": null,
+          "vids_reference_objective_relative_excess_mean": null
+        }
+      }
+    }
+  }
+}

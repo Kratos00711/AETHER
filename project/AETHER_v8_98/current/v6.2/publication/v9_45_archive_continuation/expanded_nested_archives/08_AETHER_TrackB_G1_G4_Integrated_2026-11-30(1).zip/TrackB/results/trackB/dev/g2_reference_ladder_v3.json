@@ -1,0 +1,164 @@
+{
+  "classification": "development_only_G2_reference_planner_ladder_v3",
+  "quadrature_order": 32,
+  "agents": [
+    {
+      "agent": "g2-low",
+      "horizon": 4,
+      "V_BA_exact_DP": 1.05,
+      "V_PI_quadrature": 1.424761679731347,
+      "V_B1": 0.3408333333333341,
+      "exact_EVPI": 0.3747616797313469,
+      "exact_Rcomp_B1": 0.709166666666666,
+      "ladder": [
+        {
+          "depth": 1,
+          "V_BA_reference_policy": 1.0499999999999996,
+          "reference_gap_to_exact_BA": 4.440892098500626e-16,
+          "EVPI_reference": 0.37476167973134733,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.37476167973134733,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 0.7091666666666655,
+          "EVPI_reference_plus_Rcomp_reference": 1.0839283463980127,
+          "exact_total_regret_B1": 1.0839283463980127,
+          "split_sum_error": 0.0
+        },
+        {
+          "depth": 2,
+          "V_BA_reference_policy": 1.0499999999999996,
+          "reference_gap_to_exact_BA": 4.440892098500626e-16,
+          "EVPI_reference": 0.37476167973134733,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.37476167973134733,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 0.7091666666666655,
+          "EVPI_reference_plus_Rcomp_reference": 1.0839283463980127,
+          "exact_total_regret_B1": 1.0839283463980127,
+          "split_sum_error": 0.0
+        },
+        {
+          "depth": 3,
+          "V_BA_reference_policy": 1.0499999999999996,
+          "reference_gap_to_exact_BA": 4.440892098500626e-16,
+          "EVPI_reference": 0.37476167973134733,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.37476167973134733,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 0.7091666666666655,
+          "EVPI_reference_plus_Rcomp_reference": 1.0839283463980127,
+          "exact_total_regret_B1": 1.0839283463980127,
+          "split_sum_error": 0.0
+        },
+        {
+          "depth": 4,
+          "V_BA_reference_policy": 1.0499999999999996,
+          "reference_gap_to_exact_BA": 4.440892098500626e-16,
+          "EVPI_reference": 0.37476167973134733,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.37476167973134733,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 0.7091666666666655,
+          "EVPI_reference_plus_Rcomp_reference": 1.0839283463980127,
+          "exact_total_regret_B1": 1.0839283463980127,
+          "split_sum_error": 0.0
+        }
+      ]
+    },
+    {
+      "agent": "g2-mid",
+      "horizon": 6,
+      "V_BA_exact_DP": 3.1800000000000006,
+      "V_PI_quadrature": 3.746087756329224,
+      "V_B1": 0.7625130498327779,
+      "exact_EVPI": 0.5660877563292233,
+      "exact_Rcomp_B1": 2.4174869501672225,
+      "ladder": [
+        {
+          "depth": 1,
+          "V_BA_reference_policy": 3.1800000000000077,
+          "reference_gap_to_exact_BA": -7.105427357601002e-15,
+          "EVPI_reference": 0.5660877563292162,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.5660877563292162,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 2.4174869501672296,
+          "EVPI_reference_plus_Rcomp_reference": 2.9835747064964457,
+          "exact_total_regret_B1": 2.983574706496446,
+          "split_sum_error": -4.440892098500626e-16
+        },
+        {
+          "depth": 2,
+          "V_BA_reference_policy": 3.1800000000000077,
+          "reference_gap_to_exact_BA": -7.105427357601002e-15,
+          "EVPI_reference": 0.5660877563292162,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.5660877563292162,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 2.4174869501672296,
+          "EVPI_reference_plus_Rcomp_reference": 2.9835747064964457,
+          "exact_total_regret_B1": 2.983574706496446,
+          "split_sum_error": -4.440892098500626e-16
+        },
+        {
+          "depth": 3,
+          "V_BA_reference_policy": 3.1800000000000077,
+          "reference_gap_to_exact_BA": -7.105427357601002e-15,
+          "EVPI_reference": 0.5660877563292162,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.5660877563292162,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 2.4174869501672296,
+          "EVPI_reference_plus_Rcomp_reference": 2.9835747064964457,
+          "exact_total_regret_B1": 2.983574706496446,
+          "split_sum_error": -4.440892098500626e-16
+        },
+        {
+          "depth": 4,
+          "V_BA_reference_policy": 3.1800000000000077,
+          "reference_gap_to_exact_BA": -7.105427357601002e-15,
+          "EVPI_reference": 0.5660877563292162,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.5660877563292162,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 2.4174869501672296,
+          "EVPI_reference_plus_Rcomp_reference": 2.9835747064964457,
+          "exact_total_regret_B1": 2.983574706496446,
+          "split_sum_error": -4.440892098500626e-16
+        },
+        {
+          "depth": 5,
+          "V_BA_reference_policy": 3.1800000000000077,
+          "reference_gap_to_exact_BA": -7.105427357601002e-15,
+          "EVPI_reference": 0.5660877563292162,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.5660877563292162,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 2.4174869501672296,
+          "EVPI_reference_plus_Rcomp_reference": 2.9835747064964457,
+          "exact_total_regret_B1": 2.983574706496446,
+          "split_sum_error": -4.440892098500626e-16
+        },
+        {
+          "depth": 6,
+          "V_BA_reference_policy": 3.1800000000000077,
+          "reference_gap_to_exact_BA": -7.105427357601002e-15,
+          "EVPI_reference": 0.5660877563292162,
+          "R_comp_reference_vs_depth_policy": 0.0,
+          "R_total_reference": 0.5660877563292162,
+          "split_closure": 0.0,
+          "R_comp_reference_vs_B1": 2.4174869501672296,
+          "EVPI_reference_plus_Rcomp_reference": 2.9835747064964457,
+          "exact_total_regret_B1": 2.983574706496446,
+          "split_sum_error": -4.440892098500626e-16
+        }
+      ]
+    }
+  ],
+  "wall_time_seconds": 31.264623641967773,
+  "limitations": [
+    "Development-only.",
+    "Quadrature order 32 is numerically converged against order 64 to the previously recorded 1e-4 scale, not an analytic certificate.",
+    "Depth-d expectimax references are policy baselines, not independently tuned large-instance reference planners. This ladder isolates how an undershooting feasible policy shifts EVPI/R_comp split."
+  ]
+}

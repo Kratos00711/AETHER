@@ -1,0 +1,1330 @@
+{
+  "active_src_rng_seed_callsites": [
+    {
+      "line": 76,
+      "path": "current/v6.2/src/aether_v6/aether_bmps_adapter_v919.py",
+      "text": "children = np.random.SeedSequence(int(seed)).spawn(1 + 2 * len(a))"
+    },
+    {
+      "line": 77,
+      "path": "current/v6.2/src/aether_v6/aether_bmps_adapter_v919.py",
+      "text": "current_rng = np.random.default_rng(children[0])"
+    },
+    {
+      "line": 87,
+      "path": "current/v6.2/src/aether_v6/aether_bmps_adapter_v919.py",
+      "text": "rng1 = np.random.default_rng(children[1 + 2 * i])"
+    },
+    {
+      "line": 88,
+      "path": "current/v6.2/src/aether_v6/aether_bmps_adapter_v919.py",
+      "text": "rng0 = np.random.default_rng(children[2 + 2 * i])"
+    },
+    {
+      "line": 121,
+      "path": "current/v6.2/src/aether_v6/uct_rollout_sampler.py",
+      "text": "self.seed = seed"
+    },
+    {
+      "line": 122,
+      "path": "current/v6.2/src/aether_v6/uct_rollout_sampler.py",
+      "text": "self.rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 139,
+      "path": "current/v6.2/src/aether_v6/uct_rollout_sampler.py",
+      "text": "seed = self.seed + int(successor or \"0\", 2) + 104729 * (remaining + 1)"
+    },
+    {
+      "line": 141,
+      "path": "current/v6.2/src/aether_v6/uct_rollout_sampler.py",
+      "text": "self.mdp, exploration=self.exploration, gamma=1.0, seed=seed)"
+    },
+    {
+      "line": 22,
+      "path": "current/v6.2/src/aether_v6/evaluation.py",
+      "text": "rng = np.random.default_rng(_derive_seed(root_seed, 'true-world'))"
+    },
+    {
+      "line": 35,
+      "path": "current/v6.2/src/aether_v6/evaluation.py",
+      "text": "seed=_derive_seed(root_seed, 'planner-bamcp', t), exploration=exploration)"
+    },
+    {
+      "line": 11,
+      "path": "current/v6.2/src/aether_v6/bandit_experiment.py",
+      "text": "root=np.random.default_rng(seed); theta=root.beta(prior[0],prior[1],size=arms)"
+    },
+    {
+      "line": 13,
+      "path": "current/v6.2/src/aether_v6/bandit_experiment.py",
+      "text": "policy_rng=np.random.default_rng(seed^0xBADC0DE); regret=0.; reward=0.; choices=[]"
+    },
+    {
+      "line": 15,
+      "path": "current/v6.2/src/aether_v6/bandit_experiment.py",
+      "text": "a=select_action(method,alpha,beta,rng=policy_rng,ids_samples=ids_samples,seed=(seed+t*104729)&0xffffffff)"
+    },
+    {
+      "line": 92,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+      "text": "mdp_seed = protocol.mdp_seed_base + i"
+    },
+    {
+      "line": 93,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+      "text": "trajectory_seed = protocol.trajectory_seed_base + i"
+    },
+    {
+      "line": 114,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+      "text": "action = agent.plan(state, seed=trajectory_seed * 1009 + step)"
+    },
+    {
+      "line": 61,
+      "path": "current/v6.2/src/aether_v6/frozen_policy.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 92,
+      "path": "current/v6.2/src/aether_v6/frozen_policy.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 25,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "root=np.random.SeedSequence(int(seed))"
+    },
+    {
+      "line": 27,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "theta=np.random.default_rng(world_ss).beta(1.,1.,size=int(arms))"
+    },
+    {
+      "line": 30,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "potential_rng=np.random.default_rng(potential_ss)"
+    },
+    {
+      "line": 37,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "decision_rng=np.random.default_rng(ss)"
+    },
+    {
+      "line": 39,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "decision_seed=int(decision_rng.integers(0,2**32,dtype=np.uint32))"
+    },
+    {
+      "line": 42,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "mc_samples=int(mc_samples),seed=decision_seed,horizon=int(horizon))"
+    },
+    {
+      "line": 45,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "text": "int(horizon)-1-n,mc_samples=int(aether_mc_samples),seed=decision_seed)"
+    },
+    {
+      "line": 111,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "root = np.random.SeedSequence(int(seed))"
+    },
+    {
+      "line": 113,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "proposal_rng = np.random.default_rng(proposal_ss)"
+    },
+    {
+      "line": 114,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "train_rng = np.random.default_rng(train_ss)"
+    },
+    {
+      "line": 115,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "select_rng = np.random.default_rng(select_ss)"
+    },
+    {
+      "line": 116,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "test_rng = np.random.default_rng(test_ss)"
+    },
+    {
+      "line": 143,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "normalize_y=True, random_state=int(seed) + iteration,"
+    },
+    {
+      "line": 193,
+      "path": "current/v6.2/src/aether_v6/bmps_protocol.py",
+      "text": "\"proposal_rng\": \"numpy_default_rng_from_seedsequence_child_stream\","
+    },
+    {
+      "line": 165,
+      "path": "current/v6.2/src/aether_v6/bamcp.py",
+      "text": "simulations=simulations, seed=seed, exploration=exploration"
+    },
+    {
+      "line": 26,
+      "path": "current/v6.2/src/aether_v6/advanced_baseline_pipeline_v692_v693.py",
+      "text": "raw = json.dumps({\"generator\": \"numpy.default_rng\", \"seed\": int(seed),"
+    },
+    {
+      "line": 121,
+      "path": "current/v6.2/src/aether_v6/advanced_baseline_pipeline_v692_v693.py",
+      "text": "state[\"test\"] = agent.evaluate(cost=cost, episodes=test_episodes, seed=evaluation_seed)"
+    },
+    {
+      "line": 31,
+      "path": "current/v6.2/src/aether_v6/bmps_execution_preflight_v666.py",
+      "text": "seed_policy: str = \"SeedSequence_child_streams; GP random_state=root_seed+iteration\""
+    },
+    {
+      "line": 207,
+      "path": "current/v6.2/src/aether_v6/v649_analysis_schema_v655.py",
+      "text": "seed=seed + cell_index * 10007,"
+    },
+    {
+      "line": 82,
+      "path": "current/v6.2/src/aether_v6/search_pipeline_v687_v688.py",
+      "text": "algorithm_seed=seed,"
+    },
+    {
+      "line": 178,
+      "path": "current/v6.2/src/aether_v6/search_pipeline_v687_v688.py",
+      "text": "seed=seed, method_id=\"bamcp_root_sampled_uct\","
+    },
+    {
+      "line": 197,
+      "path": "current/v6.2/src/aether_v6/search_pipeline_v687_v688.py",
+      "text": "simulations=simulations, seed=seed, exploration=exploration,"
+    },
+    {
+      "line": 205,
+      "path": "current/v6.2/src/aether_v6/search_pipeline_v687_v688.py",
+      "text": "simulations=simulations, seed=seed, exploration=exploration,"
+    },
+    {
+      "line": 239,
+      "path": "current/v6.2/src/aether_v6/search_pipeline_v687_v688.py",
+      "text": "seed=seed, method_id=\"finite_horizon_uct\","
+    },
+    {
+      "line": 254,
+      "path": "current/v6.2/src/aether_v6/search_pipeline_v687_v688.py",
+      "text": "exploration=exploration, gamma=gamma, seed=seed,"
+    },
+    {
+      "line": 65,
+      "path": "current/v6.2/src/aether_v6/bbrl_protocol_v901.py",
+      "text": "ordered=make_condition_order(conditions,order_seed=order_seed)"
+    },
+    {
+      "line": 66,
+      "path": "current/v6.2/src/aether_v6/bbrl_protocol_v901.py",
+      "text": "ledger=make_seed_ledger(ordered,master_seed=master_seed)"
+    },
+    {
+      "line": 6,
+      "path": "current/v6.2/src/aether_v6/uct_policy_extraction.py",
+      "text": "def extract_uct_policy(sampler, leaf_key, *, fallback='left', seed=0):"
+    },
+    {
+      "line": 40,
+      "path": "current/v6.2/src/aether_v6/uct_policy_extraction.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 11,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "def posterior_samples(alpha, beta, n=50000, seed=0):"
+    },
+    {
+      "line": 12,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "rng=np.random.default_rng(seed)"
+    },
+    {
+      "line": 19,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "def ids_statistics(alpha,beta,*,n_samples=50000,seed=0):"
+    },
+    {
+      "line": 135,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "def ids_distribution(alpha,beta,*,n_samples=50000,seed=0,variance=False):"
+    },
+    {
+      "line": 136,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "d,g,v,_=ids_statistics(alpha,beta,n_samples=n_samples,seed=seed)"
+    },
+    {
+      "line": 167,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "def select_action(method,alpha,beta,*,rng=None,ids_samples=50000,seed=0):"
+    },
+    {
+      "line": 168,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "rng=np.random.default_rng(seed) if rng is None else rng"
+    },
+    {
+      "line": 174,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "p,_=ids_distribution(a,b,n_samples=ids_samples,seed=seed,variance=False)"
+    },
+    {
+      "line": 177,
+      "path": "current/v6.2/src/aether_v6/bandit_baselines.py",
+      "text": "p,_=ids_distribution(a,b,n_samples=ids_samples,seed=seed,variance=True)"
+    },
+    {
+      "line": 143,
+      "path": "current/v6.2/src/aether_v6/uct_mcts.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 241,
+      "path": "current/v6.2/src/aether_v6/uct_mcts.py",
+      "text": "self.rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 59,
+      "path": "current/v6.2/src/aether_v6/repeatability_audit_v726.py",
+      "text": "seed = row[\"algorithm_seed\"]"
+    },
+    {
+      "line": 74,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+      "text": "mdp_seed = protocol.mdp_seed_base + i"
+    },
+    {
+      "line": 75,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+      "text": "trajectory_seed = protocol.trajectory_seed_base + i"
+    },
+    {
+      "line": 91,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+      "text": "action = agent.plan(state, seed=trajectory_seed * 1009 + step)"
+    },
+    {
+      "line": 31,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "decision_rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 37,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "decision_seed = int(decision_rng.integers(0, 2**32, dtype=np.uint32))"
+    },
+    {
+      "line": 40,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "mc_samples=candidate_mc_samples, seed=decision_seed)"
+    },
+    {
+      "line": 61,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "seed=92300, candidate_mc_samples=1024):"
+    },
+    {
+      "line": 82,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "root = np.random.SeedSequence(seed)"
+    },
+    {
+      "line": 88,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "theta = np.random.default_rng(world_ss).beta(1.0, 1.0, size=arms)"
+    },
+    {
+      "line": 89,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "potential_rng = np.random.default_rng(potential_ss)"
+    },
+    {
+      "line": 91,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "exact_seed = int(np.random.default_rng(exact_decision_ss).integers(0, 2**32, dtype=np.uint32))"
+    },
+    {
+      "line": 92,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "candidate_seed = int(np.random.default_rng(candidate_decision_ss).integers(0, 2**32, dtype=np.uint32))"
+    },
+    {
+      "line": 94,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "policy=\"exact_bayes_adaptive\", seed=exact_seed,"
+    },
+    {
+      "line": 97,
+      "path": "current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "text": "policy=\"aether_one_step_evpi_candidate\", seed=candidate_seed,"
+    },
+    {
+      "line": 216,
+      "path": "current/v6.2/src/aether_v6/bandit_tree.py",
+      "text": "return StochasticBanditTree.sample_instance(config, np.random.default_rng(seed))"
+    },
+    {
+      "line": 58,
+      "path": "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "text": "seed=seed,"
+    },
+    {
+      "line": 121,
+      "path": "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "text": "n_outer_splits=n_outer_splits, n_inner_splits=n_inner_splits, seed=seed)"
+    },
+    {
+      "line": 123,
+      "path": "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "text": "n_outer_splits=n_outer_splits, n_inner_splits=n_inner_splits, seed=seed)"
+    },
+    {
+      "line": 125,
+      "path": "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 151,
+      "path": "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "text": "seed=seed + len(deltas) + 1, bootstrap_draw_ids=boot_draw_ids,"
+    },
+    {
+      "line": 156,
+      "path": "current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "text": "seed=seed + len(deltas) + 1, bootstrap_draw_ids=boot_draw_ids,"
+    },
+    {
+      "line": 28,
+      "path": "current/v6.2/src/aether_v6/evaluation_chain.py",
+      "text": "seed=_derive_seed(root_seed, \"chain-bamcp\", t),"
+    },
+    {
+      "line": 110,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "rng=np.random.default_rng(seed); theta=float(rng.beta(*prior)); a,b=prior; spent=0.; n=0"
+    },
+    {
+      "line": 119,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "def tune_bmps_bo(dev_seeds,*,horizon=30,cost=.01,iterations=30,seed=0):"
+    },
+    {
+      "line": 121,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "rng=np.random.default_rng(seed); X=[]; y=[]"
+    },
+    {
+      "line": 130,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "normalize_y=True,random_state=seed,n_restarts_optimizer=1)"
+    },
+    {
+      "line": 142,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "def bmps_multi_features(alpha,beta,cost:float,*,mc_samples=20000,seed=0):"
+    },
+    {
+      "line": 153,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "rng=np.random.default_rng(seed); draws=rng.beta(a,b,size=(mc_samples,k))"
+    },
+    {
+      "line": 168,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "def bmps_multi_feature_diagnostics(alpha,beta,cost:float,*,mc_samples=20000,seed=0):"
+    },
+    {
+      "line": 183,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "draws=np.random.default_rng(seed).beta(a,b,size=(mc_samples,k))"
+    },
+    {
+      "line": 199,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "def bmps_multi_voc(alpha,beta,cost:float,weights,*,mc_samples=20000,seed=0,horizon=25):"
+    },
+    {
+      "line": 202,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "voi,vpi_all,vpi_sub=bmps_multi_features(alpha,beta,cost,mc_samples=mc_samples,seed=seed)"
+    },
+    {
+      "line": 205,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "def bmps_multi_action(alpha,beta,cost,weights,*,mc_samples=20000,seed=0,horizon=25):"
+    },
+    {
+      "line": 206,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "scores=bmps_multi_voc(alpha,beta,cost,weights,mc_samples=mc_samples,seed=seed,horizon=horizon)"
+    },
+    {
+      "line": 288,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "world_ss, outcome_ss, feature_ss = np.random.SeedSequence(int(seed)).spawn(3)"
+    },
+    {
+      "line": 289,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "world_rng=np.random.default_rng(world_ss)"
+    },
+    {
+      "line": 290,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "outcome_rng=np.random.default_rng(outcome_ss)"
+    },
+    {
+      "line": 291,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "feature_rng=np.random.default_rng(feature_ss)"
+    },
+    {
+      "line": 296,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "feature_seed=int(feature_rng.integers(0, 2**32, dtype=np.uint32))"
+    },
+    {
+      "line": 298,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "seed=feature_seed,horizon=horizon)"
+    },
+    {
+      "line": 305,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "def tune_bmps_multi_bo(dev_seeds,*,arms=3,horizon=25,cost=.02,iterations=30,seed=0,mc_samples=3000):"
+    },
+    {
+      "line": 307,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "rng=np.random.default_rng(seed); X=[]; scores=[]"
+    },
+    {
+      "line": 319,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "normalize_y=True,random_state=seed,n_restarts_optimizer=1)"
+    },
+    {
+      "line": 364,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "rng=np.random.default_rng(seed); theta=rng.beta(1.,1.,size=arms)"
+    },
+    {
+      "line": 371,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "seed=(seed+n*7919)&0xffffffff,horizon=horizon)"
+    },
+    {
+      "line": 373,
+      "path": "current/v6.2/src/aether_v6/bmps.py",
+      "text": "voi,_,_=bmps_multi_features(alpha,beta,cost,mc_samples=mc_samples,seed=seed+n)"
+    },
+    {
+      "line": 133,
+      "path": "current/v6.2/src/aether_v6/bbrl_robustness_v909.py",
+      "text": "\"bootstrap_mean_ci\": paired_bootstrap_mean_ci(vals, zeros, seed=seed),"
+    },
+    {
+      "line": 235,
+      "path": "current/v6.2/src/aether_v6/isolated_resource_harness_v669.py",
+      "text": "algorithm_seed=context.algorithm_seed,"
+    },
+    {
+      "line": 30,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def dynamic_root_values(self,*,samples=12000,seed=0):"
+    },
+    {
+      "line": 31,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "rng=np.random.default_rng(seed); vals=[]"
+    },
+    {
+      "line": 36,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def voc(self, leaf, kind='static', *, samples=12000, seed=0):"
+    },
+    {
+      "line": 52,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "outer_rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 56,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "else self.dynamic_root_values(samples=samples, seed=seed ^ 0xD1A6)"
+    },
+    {
+      "line": 85,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "inner_rng = np.random.default_rng(seed ^ 0x51A71C)"
+    },
+    {
+      "line": 114,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def choose_computation(self,kind='static',*,samples=12000,seed=0):"
+    },
+    {
+      "line": 115,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "scores=[self.voc(i,kind,samples=samples,seed=seed+i*7919) for i in range(len(self.mu))]"
+    },
+    {
+      "line": 117,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def voc_diagnostics(self,leaf,kind='static',*,samples=12000,replicates=8,seed=0):"
+    },
+    {
+      "line": 126,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "self.voc(leaf,kind,samples=samples,seed=seed+r*104729)"
+    },
+    {
+      "line": 134,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def run(self,budget,kind='static',*,samples=12000,seed=0,"
+    },
+    {
+      "line": 160,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "rng=np.random.default_rng(seed); selected=[]; stopped=False; stop_score=None"
+    },
+    {
+      "line": 170,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "leaf,scores=self.choose_computation(kind,samples=samples,seed=seed+t*104729)"
+    },
+    {
+      "line": 186,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "'dynamic_root_values':self.dynamic_root_values(samples=max(20000, samples), seed=seed ^ 0xD1A6).tolist(),"
+    },
+    {
+      "line": 189,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def run_hierarchical_ucb(tree:GaussianBanditTree,budget:int,*,exploration=1.4,seed=0):"
+    },
+    {
+      "line": 197,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "rng=np.random.default_rng(seed); group_n=np.zeros(len(tree.groups),int); group_sum=np.zeros(len(tree.groups)); leaf_n=np.zeros(len(tree.mu),int); selected=[]"
+    },
+    {
+      "line": 215,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "def run_uct(tree: GaussianBanditTree, budget: int, *, exploration=1.4, seed=0):"
+    },
+    {
+      "line": 224,
+      "path": "current/v6.2/src/aether_v6/voc.py",
+      "text": "return run_hierarchical_ucb(tree, budget, exploration=exploration, seed=seed)"
+    },
+    {
+      "line": 325,
+      "path": "current/v6.2/src/aether_v6/pipeline_assembly_v678.py",
+      "text": "algorithm_seed=self.context.algorithm_seed,"
+    },
+    {
+      "line": 118,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+      "text": "mdp_seed = protocol.mdp_seed_base + i"
+    },
+    {
+      "line": 119,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+      "text": "trajectory_seed = protocol.trajectory_seed_base + i"
+    },
+    {
+      "line": 140,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+      "text": "action = agent.plan(state, seed=trajectory_seed * 1009 + step)"
+    },
+    {
+      "line": 127,
+      "path": "current/v6.2/src/aether_v6/partial_search_graph.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 170,
+      "path": "current/v6.2/src/aether_v6/partial_search_graph.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 31,
+      "path": "current/v6.2/src/aether_v6/study_protocol_v652.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 55,
+      "path": "current/v6.2/src/aether_v6/study_protocol_v652.py",
+      "text": "folds = deterministic_group_folds(source_world_ids, n_splits=n_splits, seed=seed)"
+    },
+    {
+      "line": 80,
+      "path": "current/v6.2/src/aether_v6/study_protocol_v652.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 108,
+      "path": "current/v6.2/src/aether_v6/study_protocol_v652.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 42,
+      "path": "current/v6.2/src/aether_v6/bmps_horizon_aware_reference_v925.py",
+      "text": "candidate_seed=92500, max_states=250000):"
+    },
+    {
+      "line": 71,
+      "path": "current/v6.2/src/aether_v6/bmps_horizon_aware_reference_v925.py",
+      "text": "seed=candidate_seed + si * 10000 + ci * 100 + horizon)"
+    },
+    {
+      "line": 46,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+      "text": "mdp_seed = protocol.mdp_seed_base + i"
+    },
+    {
+      "line": 47,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+      "text": "trajectory_seed = protocol.trajectory_seed_base + i"
+    },
+    {
+      "line": 60,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+      "text": "action = agent.plan(state, seed=trajectory_seed * 1009 + step)"
+    },
+    {
+      "line": 166,
+      "path": "current/v6.2/src/aether_v6/comparator_pipeline_v680.py",
+      "text": "algorithm_seed=context.algorithm_seed,"
+    },
+    {
+      "line": 12,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_bbrl_reproducibility_v800.py",
+      "text": "method=c.get(\"method\"); seed=c.get(\"seed\"); cid=c.get(\"case_id\"); budget=c.get(\"budget\")"
+    },
+    {
+      "line": 50,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "if seed is None: seed=context.algorithm_seed"
+    },
+    {
+      "line": 68,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "iterations=iterations,seed=int(seed),mc_samples=mc_samples)"
+    },
+    {
+      "line": 89,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "algorithm_seed=int(seed),"
+    },
+    {
+      "line": 109,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "seed=protocol_kwargs[\"seed\"]"
+    },
+    {
+      "line": 159,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "root=np.random.SeedSequence(int(seed))"
+    },
+    {
+      "line": 160,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "test_rng=np.random.default_rng(root.spawn(4)[3])"
+    },
+    {
+      "line": 194,
+      "path": "current/v6.2/src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "text": "algorithm_seed=context.algorithm_seed,"
+    },
+    {
+      "line": 20,
+      "path": "current/v6.2/src/aether_v6/bmps_pipeline_v691.py",
+      "text": "root = np.random.SeedSequence(int(seed))"
+    },
+    {
+      "line": 21,
+      "path": "current/v6.2/src/aether_v6/bmps_pipeline_v691.py",
+      "text": "test_rng = np.random.default_rng(root.spawn(4)[3])"
+    },
+    {
+      "line": 42,
+      "path": "current/v6.2/src/aether_v6/bmps_pipeline_v691.py",
+      "text": "seed = kwargs[\"seed\"]"
+    },
+    {
+      "line": 208,
+      "path": "current/v6.2/src/aether_v6/stochastic_pst.py",
+      "text": "z = np.random.default_rng(seed).standard_normal(samples)"
+    },
+    {
+      "line": 231,
+      "path": "current/v6.2/src/aether_v6/stochastic_pst.py",
+      "text": "z = np.random.default_rng(seed).standard_normal(samples)"
+    },
+    {
+      "line": 244,
+      "path": "current/v6.2/src/aether_v6/stochastic_pst.py",
+      "text": "estimates = self.all_candidate_voc_phi(noise_variance, samples=samples, seed=seed)"
+    },
+    {
+      "line": 103,
+      "path": "current/v6.2/src/aether_v6/baseline_instrumentation_v668.py",
+      "text": "algorithm_seed=context.algorithm_seed,"
+    },
+    {
+      "line": 139,
+      "path": "current/v6.2/src/aether_v6/baseline_instrumentation_v668.py",
+      "text": "seed=context.algorithm_seed),"
+    },
+    {
+      "line": 157,
+      "path": "current/v6.2/src/aether_v6/baseline_instrumentation_v668.py",
+      "text": "seed=context.algorithm_seed,horizon=horizon),"
+    },
+    {
+      "line": 229,
+      "path": "current/v6.2/src/aether_v6/baseline_instrumentation_v668.py",
+      "text": "lambda: agent.evaluate(cost=cost,episodes=episodes,seed=seed),"
+    },
+    {
+      "line": 45,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+      "text": "mdp_seed = protocol.mdp_seed_base + i"
+    },
+    {
+      "line": 46,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+      "text": "trajectory_seed = protocol.trajectory_seed_base + i"
+    },
+    {
+      "line": 59,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+      "text": "action = agent.plan(state, seed=trajectory_seed * 1009 + step)"
+    },
+    {
+      "line": 57,
+      "path": "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "text": "realized_theta = np.random.default_rng(seed).beta("
+    },
+    {
+      "line": 83,
+      "path": "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "text": "algorithm_seed=seed,"
+    },
+    {
+      "line": 108,
+      "path": "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "text": "seed=seed, arms=arms, horizon=horizon, prior=prior"
+    },
+    {
+      "line": 137,
+      "path": "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "text": "root = np.random.default_rng(seed)"
+    },
+    {
+      "line": 141,
+      "path": "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "text": "state[\"policy_rng\"] = np.random.default_rng(seed ^ 0xBADC0DE)"
+    },
+    {
+      "line": 154,
+      "path": "current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "text": "seed=(seed + t * 104729) & 0xffffffff,"
+    },
+    {
+      "line": 9,
+      "path": "current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+      "text": "replicates=32, seed=92400):"
+    },
+    {
+      "line": 34,
+      "path": "current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+      "text": "root = np.random.SeedSequence(seed)"
+    },
+    {
+      "line": 50,
+      "path": "current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+      "text": "call_seed = int(np.random.default_rng(s).integers(0, 2**32, dtype=np.uint32))"
+    },
+    {
+      "line": 52,
+      "path": "current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+      "text": "mc_samples=int(n), seed=call_seed)"
+    },
+    {
+      "line": 137,
+      "path": "current/v6.2/src/aether_v6/bamcp_chain.py",
+      "text": "seed=seed, exploration=exploration"
+    },
+    {
+      "line": 23,
+      "path": "current/v6.2/src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "text": "algorithm_seed=context.algorithm_seed, notes=notes)"
+    },
+    {
+      "line": 27,
+      "path": "current/v6.2/src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "text": "samples=12000, seed=None, stop_rule=\"fixed\", score_backend=\"mc\"):"
+    },
+    {
+      "line": 29,
+      "path": "current/v6.2/src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "text": "if seed is None: seed=context.algorithm_seed"
+    },
+    {
+      "line": 31,
+      "path": "current/v6.2/src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "text": "result=tree.run(budget,kind=kind,samples=samples,seed=seed,"
+    },
+    {
+      "line": 49,
+      "path": "current/v6.2/src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "text": "seed=context.algorithm_seed,exploration=exploration)"
+    },
+    {
+      "line": 65,
+      "path": "current/v6.2/src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "text": "exploration=exploration,gamma=gamma,seed=context.algorithm_seed)"
+    },
+    {
+      "line": 84,
+      "path": "current/v6.2/src/aether_v6/rollout_decomposition.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 88,
+      "path": "current/v6.2/src/aether_v6/rollout_decomposition.py",
+      "text": "noisy_rng = np.random.default_rng(seed + 1)"
+    },
+    {
+      "line": 58,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "root = np.random.SeedSequence(int(seed))"
+    },
+    {
+      "line": 60,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "theta = np.random.default_rng(world_ss).beta(1.0, 1.0, size=int(arms))"
+    },
+    {
+      "line": 61,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "potential = np.random.default_rng(potential_ss).random((int(arms), int(horizon))) < theta[:, None]"
+    },
+    {
+      "line": 87,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "decision_rng = np.random.default_rng(bmps_ss if method == \"bmps\" else aether_ss)"
+    },
+    {
+      "line": 89,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "decision_seed = int(decision_rng.integers(0, 2**32, dtype=np.uint32))"
+    },
+    {
+      "line": 94,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "mc_samples=int(mc_samples), seed=decision_seed, horizon=int(horizon),"
+    },
+    {
+      "line": 99,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "mc_samples=int(aether_mc_samples), seed=decision_seed,"
+    },
+    {
+      "line": 159,
+      "path": "current/v6.2/src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "text": "algorithm_seed=int(seed),"
+    },
+    {
+      "line": 170,
+      "path": "current/v6.2/src/aether_v6/bamcp_double_loop_planner_v766.py",
+      "text": "sim_seed = seed_rng.getrandbits(64)"
+    },
+    {
+      "line": 172,
+      "path": "current/v6.2/src/aether_v6/bamcp_double_loop_planner_v766.py",
+      "text": "model = LazyRootSampledModel(self.transition_counts, seed=sim_seed)"
+    },
+    {
+      "line": 50,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+      "text": "mdp_seed = protocol.mdp_seed_base + i"
+    },
+    {
+      "line": 51,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+      "text": "trajectory_seed = protocol.trajectory_seed_base + i"
+    },
+    {
+      "line": 64,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+      "text": "action = agent.plan(state, seed=trajectory_seed * 1009 + step)"
+    },
+    {
+      "line": 32,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_reference_adapter_v805.py",
+      "text": "seed=case.get(\"seed\")"
+    },
+    {
+      "line": 48,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_reference_adapter_v805.py",
+      "text": "else: action=agent.plan(state,seed=seed)"
+    },
+    {
+      "line": 125,
+      "path": "current/v6.2/src/aether_v6/nested_grouped_cv_v654.py",
+      "text": "groups, n_splits=n_outer_splits, seed=seed"
+    },
+    {
+      "line": 149,
+      "path": "current/v6.2/src/aether_v6/nested_grouped_cv_v654.py",
+      "text": "train_groups, n_splits=n_inner_splits, seed=seed + 1009 * (outer_id + 1)"
+    },
+    {
+      "line": 21,
+      "path": "current/v6.2/src/aether_v6/voc_experiment.py",
+      "text": "truth_rng = np.random.default_rng(int(seed) ^ 0xA17E2)"
+    },
+    {
+      "line": 56,
+      "path": "current/v6.2/src/aether_v6/voc_experiment.py",
+      "text": "seed = int(seed)"
+    },
+    {
+      "line": 68,
+      "path": "current/v6.2/src/aether_v6/voc_experiment.py",
+      "text": "observation_rng = np.random.default_rng(seed ^ 0x0B5E7)"
+    },
+    {
+      "line": 72,
+      "path": "current/v6.2/src/aether_v6/voc_experiment.py",
+      "text": "method, samples=samples, seed=(seed ^ 0x1234) + t * 104729"
+    },
+    {
+      "line": 116,
+      "path": "current/v6.2/src/aether_v6/voc_experiment.py",
+      "text": "random_rng = np.random.default_rng(seed ^ 0x9ABC)"
+    },
+    {
+      "line": 76,
+      "path": "current/v6.2/src/aether_v6/budgeted_frozen_policy.py",
+      "text": "rng = np.random.default_rng(seed)"
+    },
+    {
+      "line": 59,
+      "path": "current/v6.2/src/aether_v6/dqn_spawn_worker_v709.py",
+      "text": "agent = BernoulliMetaDQN(config, seed=spec.agent_seed, device=\"cpu\")"
+    },
+    {
+      "line": 63,
+      "path": "current/v6.2/src/aether_v6/dqn_spawn_worker_v709.py",
+      "text": "evaluation_seed=spec.evaluation_seed,"
+    },
+    {
+      "line": 121,
+      "path": "current/v6.2/src/aether_v6/gaussian_kg_policy_v760.py",
+      "text": "seed = int(seed)"
+    },
+    {
+      "line": 122,
+      "path": "current/v6.2/src/aether_v6/gaussian_kg_policy_v760.py",
+      "text": "world_rng = np.random.default_rng(np.random.SeedSequence([seed, 760, 1]))"
+    },
+    {
+      "line": 129,
+      "path": "current/v6.2/src/aether_v6/gaussian_kg_policy_v760.py",
+      "text": "policy_rng = np.random.default_rng(np.random.SeedSequence([seed, 760, 2]))"
+    },
+    {
+      "line": 38,
+      "path": "current/v6.2/src/aether_v6/bbrl_native_smoke_v903.py",
+      "text": "offline=protocol.build_offline_argv(dds_binary,seed=offline_seed,agent=\"BFS3Agent\",params=params,distribution=distribution,output=agent_file)"
+    },
+    {
+      "line": 40,
+      "path": "current/v6.2/src/aether_v6/bbrl_native_smoke_v903.py",
+      "text": "run=protocol.build_experiment_argv(dds_binary,seed=run_seed,experiment_file=experiment,agent=\"BFS3Agent\",agent_file=agent_file,params=params,output=result_file,threads=threads)"
+    },
+    {
+      "line": 25,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_paired_panel_v807.py",
+      "text": "interval=paired_bootstrap_interval(paired,resamples=resamples,confidence=confidence,seed=seed+index)"
+    },
+    {
+      "line": 79,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_bbrl_statistical_guardrails_v829.py",
+      "text": "def paired_bootstrap_ci(differences, *, confidence=0.95, n_resamples=10000, seed=20261205):"
+    },
+    {
+      "line": 94,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_bbrl_statistical_guardrails_v829.py",
+      "text": "def paired_sign_flip_test(differences, *, alternative=\"greater\", n_mc=100000, seed=20261205):"
+    },
+    {
+      "line": 191,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_bbrl_statistical_guardrails_v829.py",
+      "text": "def build_guardrail_report(records, *, algorithm_a, algorithm_b, expected_mdp_ids, alpha=0.05, seed=20261205):"
+    },
+    {
+      "line": 198,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_bbrl_statistical_guardrails_v829.py",
+      "text": "boot = paired_bootstrap_ci(paired[\"differences\"], seed=seed)"
+    },
+    {
+      "line": 199,
+      "path": "current/v6.2/src/aether_v6/bayes_rl_bbrl_statistical_guardrails_v829.py",
+      "text": "sign = paired_sign_flip_test(paired[\"differences\"], alternative=\"greater\", seed=seed)"
+    },
+    {
+      "line": 53,
+      "path": "current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py",
+      "text": "algorithm_seed=seed,"
+    },
+    {
+      "line": 108,
+      "path": "current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py",
+      "text": "seed=seed, groups=work.groups, means=work.mu, variances=work.var,"
+    },
+    {
+      "line": 134,
+      "path": "current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py",
+      "text": "lambda: state.update(rng=np.random.default_rng(seed)),"
+    },
+    {
+      "line": 156,
+      "path": "current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py",
+      "text": "kind, samples=int(samples), seed=seed + t * 104729"
+    },
+    {
+      "line": 217,
+      "path": "current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py",
+      "text": "samples=max(20000, int(samples)), seed=seed ^ 0xD1A6"
+    },
+    {
+      "line": 127,
+      "path": "current/v6.2/src/aether_v6/bmps_dqn_v663.py",
+      "text": "self.seed = int(seed)"
+    },
+    {
+      "line": 128,
+      "path": "current/v6.2/src/aether_v6/bmps_dqn_v663.py",
+      "text": "self.rng = np.random.default_rng(self.seed)"
+    },
+    {
+      "line": 144,
+      "path": "current/v6.2/src/aether_v6/bmps_dqn_v663.py",
+      "text": "torch.manual_seed(self.seed)"
+    },
+    {
+      "line": 288,
+      "path": "current/v6.2/src/aether_v6/bmps_dqn_v663.py",
+      "text": "rng = np.random.default_rng(int(seed))"
+    },
+    {
+      "line": 490,
+      "path": "current/v6.2/src/aether_v6/bmps_dqn_v663.py",
+      "text": "agent = BernoulliMetaDQN(cfg, seed=seed, device=device)"
+    }
+  ],
+  "archive_path_count": 13,
+  "archive_text_members_matching_lines": 120950,
+  "archive_text_members_with_seed_rng_hits": 1619,
+  "archives": [
+    {
+      "duplicate_of": null,
+      "path": "external_evidence/BBRL/BBRL-master.zip",
+      "sha256": "88b0365eb6fe6e49bf8070a107eea03dc663bc62778a2725d9ad8b3fbe5016af",
+      "size": 577399,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/phase0/TRIAGE_Phase0_Final.zip",
+      "sha256": "7e0217612d406cf8414fcb9a9d2b80cb0bb5b2cde999dde9542293ba84fe79ae",
+      "size": 68477,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/TrackA_v3/archive/original_trackA_v1/files.zip",
+      "sha256": "37fb35e39d5c6b9a204b916b4951d5fde35e2996aa959e34ed408454dc77eb3b",
+      "size": 251145,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project_P0-P11_TrackA_v3_2026-11-30.zip",
+      "sha256": "79e310cc791c984ef557b8962cd25c27a97483af5cf702514310e1b63374a0eb",
+      "size": 14263020,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "historical/TrackB_release_v4/frozen/AETHER_TrackB_Redesign_v4_G1_G6_Frozen_2026-11-30.zip",
+      "sha256": "135488dd68aa16ab351778214bc1a14c03e4c42233c1a52101ec2d8dbe9e2413",
+      "size": 157571,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/phase0/TRIAGE_Phase0_Final.zip",
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/phase0/TRIAGE_Phase0_Final.zip",
+      "sha256": "7e0217612d406cf8414fcb9a9d2b80cb0bb5b2cde999dde9542293ba84fe79ae",
+      "size": 68477,
+      "unique_content": false
+    },
+    {
+      "duplicate_of": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/TrackA_v3/archive/original_trackA_v1/files.zip",
+      "path": "historical/main_P0-P11_TrackA/TrackA_v3/archive/original_trackA_v1/files.zip",
+      "sha256": "37fb35e39d5c6b9a204b916b4951d5fde35e2996aa959e34ed408454dc77eb3b",
+      "size": 251145,
+      "unique_content": false
+    },
+    {
+      "duplicate_of": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project_P0-P11_TrackA_v3_2026-11-30.zip",
+      "path": "source_archives/AETHER_Complete_Research_Project_P0-P11_TrackA_v3_2026-11-30(1).zip",
+      "sha256": "79e310cc791c984ef557b8962cd25c27a97483af5cf702514310e1b63374a0eb",
+      "size": 14263020,
+      "unique_content": false
+    },
+    {
+      "duplicate_of": null,
+      "path": "source_archives/AETHER_TrackB_G1_G4_Integrated_2026-11-30(1).zip",
+      "sha256": "6c3a3c5308f19578517779aa6c82bd79472ebc8e9834667925c6f51228939422",
+      "size": 21716573,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "source_archives/AETHER_trackA+trackB.zip",
+      "sha256": "c58983f9736882d1e85f5dc4f4698fab29d8c6b1b5974df63b5cc9abda26676b",
+      "size": 1519920,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "source_archives/AETHER_v6_1_Research_Cycle_Repaired_2026-12-01.zip",
+      "sha256": "f255304e7cc9353a1b528e65c84db1af3387b5b3a75363c553777960bd389626",
+      "size": 110025,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "source_archives/AETHER_v6_2_Development_Repair_2026-12-01.zip",
+      "sha256": "354d825691e9cfb25090598087148b5d2fd7fa12035ccd3011d81cb2fc2149fd",
+      "size": 128412,
+      "unique_content": true
+    },
+    {
+      "duplicate_of": null,
+      "path": "source_archives/AETHER_v6_Research_Cycle_Development_2026-12-01(1).zip",
+      "sha256": "c33045b8cc427d6a1c36d8c2d5380c92b3a691a8422f4f0c9a6e940d0370cdba",
+      "size": 72939,
+      "unique_content": true
+    }
+  ],
+  "decision": "BLOCKED_ARCHIVE_CONTENT_RECONCILED_BUT_GLOBAL_STREAM_DISJOINTNESS_NOT_ESTABLISHED",
+  "duplicate_archive_paths": 3,
+  "limitations": [
+    "Archive text scan is keyword-based and does not parse every file format.",
+    "Nested archives expanded only to depth five; encrypted, malformed, or oversized members may remain unread.",
+    "Exact integer intersections across selected manifests do not prove disjoint RNG streams.",
+    "The v9_17 manifest asserts disjointness from archived seed integers and pilot, but this audit does not independently reproduce its full archive-scan algorithm or verify every possible seed derivation.",
+    "Active source callsites are static references; dynamic call graphs, imported dependencies, runtime RNG state, and external launchers are not fully traced.",
+    "No confirmatory seed generation and no experiments were run."
+  ],
+  "manifest_pairwise_integer_intersections": [
+    {
+      "a": "current/v6.2/publication/v9_13_independent_scientific_audit/V9_13_REPLICATION_SEED_MANIFEST.json",
+      "b": "current/v6.2/publication/v9_13_independent_scientific_audit/G4_CORRECTED_SEED_MANIFEST.json",
+      "exact_integer_intersection_count": 0,
+      "sample_intersection": []
+    },
+    {
+      "a": "current/v6.2/publication/v9_13_independent_scientific_audit/V9_13_REPLICATION_SEED_MANIFEST.json",
+      "b": "current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/CONFIRMATORY_SEED_MANIFEST.json",
+      "exact_integer_intersection_count": 0,
+      "sample_intersection": []
+    },
+    {
+      "a": "current/v6.2/publication/v9_13_independent_scientific_audit/G4_CORRECTED_SEED_MANIFEST.json",
+      "b": "current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/CONFIRMATORY_SEED_MANIFEST.json",
+      "exact_integer_intersection_count": 0,
+      "sample_intersection": []
+    }
+  ],
+  "manifest_summaries": [
+    {
+      "classification": "prospective_corrected_independent_replication_seed_manifest",
+      "distinct_integer_candidates": 0,
+      "integer_candidates": 0,
+      "max": null,
+      "min": null,
+      "path": "current/v6.2/publication/v9_13_independent_scientific_audit/V9_13_REPLICATION_SEED_MANIFEST.json",
+      "sha256": "1d3d38913dd9728ee34e0889fe7681f7db5215bd275cbe02d255cc7f82acce77",
+      "top_level_keys": [
+        "all_seed_values_unique",
+        "classification",
+        "counts",
+        "created_utc",
+        "entropy",
+        "groups",
+        "overlap_between_groups",
+        "protocol_sha256"
+      ]
+    },
+    {
+      "classification": "prospective_corrected_G4_development_seed_manifest",
+      "distinct_integer_candidates": 32,
+      "integer_candidates": 32,
+      "max": 8932163895311931022,
+      "min": 34806116819670393,
+      "path": "current/v6.2/publication/v9_13_independent_scientific_audit/G4_CORRECTED_SEED_MANIFEST.json",
+      "sha256": "011a55711d2a4b27f74b928f6e11dff28dd99f79306bf329325613273da55839",
+      "top_level_keys": [
+        "classification",
+        "created_utc",
+        "addendum_sha256",
+        "tuning_seeds",
+        "heldout_seeds",
+        "disjoint"
+      ]
+    },
+    {
+      "classification": "fresh_trackB_pair_aware_confirmatory_seed_manifest",
+      "distinct_integer_candidates": 207,
+      "integer_candidates": 207,
+      "max": 9180202426558367940,
+      "min": 51531,
+      "path": "current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/CONFIRMATORY_SEED_MANIFEST.json",
+      "sha256": "def6c4a531f787127756c4436e221cb48f7bd00621d6cec9383480ff355aee59",
+      "top_level_keys": [
+        "archive_scan_json_files",
+        "archive_seed_integer_count",
+        "classification",
+        "created_utc",
+        "disjoint_archived_seed_integers",
+        "disjoint_pilot",
+        "entropy",
+        "n_roots",
+        "pilot_sha256",
+        "protocol_sha256",
+        "seeds",
+        "unique"
+      ]
+    }
+  ],
+  "nested_archive_members_expanded_recursively": 8,
+  "schema": "aether.v936.nested_archive_rng_reconciliation.v1",
+  "skipped_or_unreadable": [],
+  "unique_archive_sha256_count": 10
+}

@@ -1,0 +1,112 @@
+{
+  "version": "v6.66",
+  "classification": "source_fact_restatement_plus_non_executing_protocol_preflight",
+  "source": {
+    "title": "Learning to Select Computations",
+    "authors": [
+      "Frederick Callaway",
+      "Sayan Gul",
+      "Paul M. Krueger",
+      "Thomas L. Griffiths",
+      "Falk Lieder"
+    ],
+    "year": 2018,
+    "venue": "UAI",
+    "section": "4.2.1-4.2.3",
+    "url": "https://cocosci.princeton.edu/papers/callawayLearningToSelect.pdf"
+  },
+  "source_reported": {
+    "arms": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "total_metalevel_actions": 25,
+    "max_computations": 24,
+    "computation_cost_range": [
+      0.0001,
+      0.1
+    ],
+    "exact_discrete_cost_vector_in_main_text": false,
+    "bmps_bo_iterations": 10,
+    "bmps_episodes_per_iteration": 1000,
+    "bmps_shortlisted_weight_vectors": 5,
+    "bmps_additional_selection_episodes_reported": 5000,
+    "bmps_selection_episode_interpretation": "ambiguous_per_candidate_vs_pooled_total",
+    "test_episodes_per_condition": 2000,
+    "dqn_training_steps": 5000000,
+    "dqn_network_optimizer_replay_and_exploration_details_in_main_text": false,
+    "author_code_verified_for_this_exact_benchmark": false
+  },
+  "declared_aether_bo_variant": {
+    "name": "aether_declared_gp_ei_v1",
+    "gp_kernel": "ConstantKernel(1.0)*Matern(nu=2.5)+WhiteKernel(1e-5)",
+    "normalize_y": true,
+    "optimizer_restarts": 1,
+    "acquisition": "expected_improvement",
+    "ei_xi": 0.001,
+    "candidate_pool_size": 512,
+    "initial_random_points": 3,
+    "initial_design": "uniform_unit_cube",
+    "simplex_map": "stick_breaking",
+    "feature_mc_draws": 3000,
+    "classification": "implementation_variant_not_author_settings"
+  },
+  "shortlist_sensitivity": {
+    "per_candidate": {
+      "episodes_per_candidate": 5000,
+      "total_candidate_episode_evaluations": 25000
+    },
+    "pooled_total_equal_allocation": {
+      "episodes_per_candidate": 1000,
+      "total_candidate_episode_evaluations": 5000
+    },
+    "interpretation": "both retained; neither source-resolved"
+  },
+  "proposed_cost_grid": {
+    "values": [
+      0.0001,
+      0.00031622776601683794,
+      0.001,
+      0.0031622776601683794,
+      0.01,
+      0.03162277660168379,
+      0.1
+    ],
+    "status": "proposed_log_grid_not_source_exact"
+  },
+  "resource_parity": {
+    "same_test_seed_manifest_sha256_required": true,
+    "same_evaluation_world_manifest_sha256_required": true,
+    "same_test_episode_count_required": true,
+    "same_hardware_software_fingerprints_required": true,
+    "comparison_views": [
+      "equal_simulation",
+      "equal_wallclock",
+      "joint_cap"
+    ],
+    "synthetic_contract_tests_only": true
+  },
+  "workload_bracket_over_28_conditions": {
+    "per_candidate_interpretation_total_episodes": 1036000,
+    "pooled_total_interpretation_total_episodes": 476000
+  },
+  "execution": {
+    "paper_scale_experiments": false,
+    "dqn_5m_training": false,
+    "h25_exact_dp_sweep": false,
+    "matched_resource_runs": false,
+    "confirmatory_seed_generation": false,
+    "confirmatory_runs": false
+  },
+  "gates": {
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN_INCOMPLETE",
+    "G3": "OPEN_NOT_DEMONSTRATED",
+    "G4": "OPEN_NOT_PASSED",
+    "G5": "OPEN_INCOMPLETE",
+    "G6": "NOT_FROZEN"
+  }
+}

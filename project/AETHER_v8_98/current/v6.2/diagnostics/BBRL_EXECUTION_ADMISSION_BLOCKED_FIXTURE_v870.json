@@ -1,0 +1,109 @@
+{
+  "comparison_mode": "historical_bbrl",
+  "configuration": {
+    "configuration_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "confirmatory_outcomes_accessed": false,
+    "freeze_timestamp_utc": "2026-12-05T12:00:00Z",
+    "frozen": true,
+    "panel_split_sha256": "32eed57264a0787b2bbd3fe825fffe1cbde0dc3304dfee089d0bca6df016b2a5",
+    "selection_panel": "tuning"
+  },
+  "fixture_only": true,
+  "native_build": null,
+  "panel": {
+    "confirmatory_mdp_ids": [
+      "confirm-001",
+      "confirm-002"
+    ],
+    "tuning_mdp_ids": [
+      "tune-001",
+      "tune-002"
+    ]
+  },
+  "resource_records": [
+    {
+      "agent_side_budget_enforced": false,
+      "offline_seconds": 0.0,
+      "online_seconds": 0.0,
+      "peak_rss_bytes": 0
+    },
+    {
+      "agent_side_budget_enforced": false,
+      "offline_seconds": 0.0,
+      "online_seconds": 0.0,
+      "peak_rss_bytes": 0
+    },
+    {
+      "agent_side_budget_enforced": false,
+      "offline_seconds": 0.0,
+      "online_seconds": 0.0,
+      "peak_rss_bytes": 0
+    },
+    {
+      "agent_side_budget_enforced": false,
+      "offline_seconds": 0.0,
+      "online_seconds": 0.0,
+      "peak_rss_bytes": 0
+    }
+  ],
+  "run_records": [
+    {
+      "mdp_id": "confirm-001",
+      "method": "BAMCP",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-002",
+      "method": "BAMCP",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-001",
+      "method": "BEB-BBRL",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-002",
+      "method": "BEB-BBRL",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-001",
+      "method": "SBOSS",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-002",
+      "method": "SBOSS",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-001",
+      "method": "BFS3/FSSS",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    },
+    {
+      "mdp_id": "confirm-002",
+      "method": "BFS3/FSSS",
+      "return": 0.0,
+      "trajectory_id": "trajectory-000"
+    }
+  ],
+  "source_record": {
+    "archive_ref": "unresolved",
+    "archive_sha256": "unavailable",
+    "branch_only": false,
+    "commit_sha": "unresolved",
+    "license": "GPL-2.0",
+    "license_file_sha256": "unavailable",
+    "repository": "https://github.com/mcastron/BBRL"
+  },
+  "supplement_records": []
+}

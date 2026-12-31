@@ -1,0 +1,146 @@
+{
+  "external_reviewer_contacted": false,
+  "external_reviewer_obtained": false,
+  "limitations": [
+    "No external reviewer has been obtained or contacted.",
+    "Source hashes prove artifact identity, not correctness.",
+    "This packet contains no confirmatory data or experiment outputs.",
+    "No canonical empirical paper benchmark reproduction is claimed for BMPS, BAMCP or Dynamic VOC.",
+    "G4 remains OPEN_NOT_PASSED."
+  ],
+  "packet_id": "v7.58",
+  "primary_references": [
+    {
+      "citation": "Callaway et al. (2018), Learning to select computations, UAI",
+      "id": "BMPS-UAI-2018",
+      "review_focus": "Sec. 4.2 Bernoulli metalevel probability model; separate learned BMPS policy claims from exact model DP.",
+      "url": "https://www.auai.org/uai2018/proceedings/papers/269.pdf"
+    },
+    {
+      "citation": "Russo & Van Roy (2018), Learning to Optimize via Information-Directed Sampling, Operations Research 66(1), 230\u2013252",
+      "id": "IDS-OR-2018",
+      "review_focus": "Expected regret and mutual information between optimal action and next observation.",
+      "url": "https://doi.org/10.1287/opre.2017.1663"
+    },
+    {
+      "citation": "Frazier, Powell & Dayanik (2008), A Knowledge-Gradient Policy for Sequential Information Collection",
+      "id": "KG-SIAM-2008",
+      "review_focus": "One-period lookahead KG definition; distinguish independent Beta-Bernoulli variant from Gaussian formulations.",
+      "url": "https://doi.org/10.1137/070693424"
+    },
+    {
+      "citation": "Guez, Silver & Dayan (2012), Efficient Bayes-Adaptive Reinforcement Learning using Sample-Based Search",
+      "id": "BAMCP-NEURIPS-2012",
+      "review_focus": "Root-sampled model search; distinguish tiny Arena oracle tests from original benchmark reproduction.",
+      "url": "https://arxiv.org/abs/1205.3109"
+    }
+  ],
+  "purpose": "Independent source-fidelity and mathematical-reference review of comparator implementations",
+  "required_reviewer_declaration": {
+    "affiliation": null,
+    "expertise": null,
+    "independence_and_conflicts": null,
+    "name_or_persistent_reviewer_id": null,
+    "review_date": null,
+    "signature_or_verifiable_attestation": null
+  },
+  "review_findings": null,
+  "review_questions": [
+    "Does the BMPS Section 4.2 oracle implement the paper model, including terminal STOP and h-1 computations?",
+    "Does the IDS analytic case implement the expected-regret and mutual-information definitions correctly?",
+    "Is the Beta-Bernoulli KG production comparator correctly scoped as exact one-step only?",
+    "Does the Gaussian KG companion formula match the classical independent-normal equation without being conflated with production KG?",
+    "Are Dynamic VOC claims properly limited to the stated AETHER Gaussian-tree quadrature model?",
+    "Is the tiny Arena BAMCP exact oracle independent and are the original paper benchmark limitations clear?",
+    "Which missing cases or source deviations should block G4?",
+    "Are the evidence artifacts sufficient for a reproducible independent review?"
+  ],
+  "review_status": "PENDING_NOT_OBTAINED",
+  "review_test_paths": [
+    "tests/test_canonical_reference_cases_v754_v758.py"
+  ],
+  "schema": "aether.external-comparator-review-packet.v2",
+  "source_files": [
+    {
+      "bytes": 6520,
+      "path": "src/aether_v6/bamcp.py",
+      "sha256": "da7a2447e5beac41e3be8194cd1f284f1d4aebbefa8cb31ca29b7f1120dcd91d"
+    },
+    {
+      "bytes": 12116,
+      "path": "src/aether_v6/arena.py",
+      "sha256": "13e1ff85473288c1aa8d5387b13cb4d476be4080828c606dd6193972fc05d690"
+    },
+    {
+      "bytes": 3315,
+      "path": "src/aether_v6/bamcp_exact_reference_v749.py",
+      "sha256": "b22944093c10911d0ba5f1f16d48ce59b873c7ce2555b398fdaf41c82bf23c6f"
+    },
+    {
+      "bytes": 3534,
+      "path": "src/aether_v6/comparator_toy_validation_v744.py",
+      "sha256": "086d9eca13e5da91c8b8711b6325fbccd1beff143d42d1e4d3429bd04b6c7f9c"
+    },
+    {
+      "bytes": 8515,
+      "path": "src/aether_v6/comparator_fidelity_v741.py",
+      "sha256": "527ed45f274d0b6bab771d6f89dbababc70a8ab82af647d59c5a91e498774fc2"
+    },
+    {
+      "bytes": 21049,
+      "path": "src/aether_v6/bmps.py",
+      "sha256": "b121b286cb31cbde2533886cd409eb7ece021254660b8316f7d804331b5fc0ec"
+    },
+    {
+      "bytes": 1975,
+      "path": "src/aether_v6/bmps_paper_reference_v755.py",
+      "sha256": "7bc9225c55fd477b863639bf2f3011f50f6aca16f81fa961bef5cefb5471cc17"
+    },
+    {
+      "bytes": 7522,
+      "path": "src/aether_v6/bandit_baselines.py",
+      "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+    },
+    {
+      "bytes": 5085,
+      "path": "src/aether_v6/ids_quadrature.py",
+      "sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b"
+    },
+    {
+      "bytes": 5092,
+      "path": "src/aether_v6/ids_high_precision_reference.py",
+      "sha256": "47ee0f4bf4c98ef551193e42ec69b5a6dc676009955228a32b9527b0c99e63eb"
+    },
+    {
+      "bytes": 12252,
+      "path": "src/aether_v6/voc.py",
+      "sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243"
+    },
+    {
+      "bytes": 5985,
+      "path": "src/aether_v6/voc_reference.py",
+      "sha256": "6f33fdf1770c18db7ce806d22a27338f3e57624798673960becf3e859e2a28e2"
+    },
+    {
+      "bytes": 1560,
+      "path": "src/aether_v6/gaussian_kg_reference_v756.py",
+      "sha256": "d17905c7d103ba76e0ae3ea30d37873a6b8358abeedd5663d471537ca0010735"
+    },
+    {
+      "bytes": 3904,
+      "path": "src/aether_v6/canonical_reference_registry_v754.py",
+      "sha256": "fea9e6daa347953537cd5acc7d976d6ccb81ebd38490c5f2b2681319ca6dff99"
+    },
+    {
+      "bytes": 1931,
+      "path": "src/aether_v6/matched_comparison_contract_v751.py",
+      "sha256": "9c427a1e874aec0d431fbcc3f36426d94c6ecd9af261bdf3ff308b77b6380ff6"
+    },
+    {
+      "bytes": 6489,
+      "path": "docs/AETHER_v7_54_to_v7_58_Canonical_Reference_Expansion.md",
+      "sha256": "c847456fb62c5f027376a56ce8b3038166999e3adb07f2d9776d11efed1d5b34"
+    }
+  ],
+  "source_manifest_sha256": "18393ec8f37cf8ebabca92174310a807037491a7599fa476d43b4089529c8e44"
+}

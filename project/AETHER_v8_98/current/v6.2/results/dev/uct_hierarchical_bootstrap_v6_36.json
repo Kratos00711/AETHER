@@ -1,0 +1,351 @@
+{
+  "experiment": "uct_hierarchical_bootstrap_audit_v6_36",
+  "classification": "development uncertainty analysis of v6.35 data; not confirmatory; no retuning",
+  "source": "results/dev/uct_variance_decomposition_v6_35.json",
+  "bootstrap": {
+    "replicates": 2000,
+    "seed": 636035,
+    "resampling": "sample 24 worlds with replacement; within each sampled world sample 4 search replicates with replacement; aggregate equal-weight world-replicate observations"
+  },
+  "limitations": [
+    "Only 24 worlds and 4 search replicates per world are available; bootstrap intervals do not create new independent evidence.",
+    "Percentile intervals may be unstable with few clusters.",
+    "Four candidate state-actions were averaged before resampling; no pseudoreplication across candidates.",
+    "The association between world mean regret and within-world replicate SD is descriptive and not causal.",
+    "v6.35 data are development data; this analysis is not preregistered or confirmatory."
+  ],
+  "conditions": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.04638468415832272,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.03283649130458114,
+            0.061675764666892674
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.04037337452830367,
+          "world_mean_vs_within_sd_correlation": 0.6078909220377958,
+          "correlation_bootstrap_95pct_ci": [
+            0.1984653842993797,
+            0.8394716175381707
+          ]
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.032117319781689885,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.02293188206827215,
+            0.042212438052566664
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.03502561134684106,
+          "world_mean_vs_within_sd_correlation": 0.7226165516017707,
+          "correlation_bootstrap_95pct_ci": [
+            0.313796986149788,
+            0.9023042009110989
+          ]
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.02848150243618937,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.02070464211910327,
+            0.037861863790630855
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.028194513235066967,
+          "world_mean_vs_within_sd_correlation": 0.8305098937231811,
+          "correlation_bootstrap_95pct_ci": [
+            0.278358186391426,
+            0.8899331852337106
+          ]
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_difference": 0.01426736437663284,
+          "hierarchical_bootstrap_95pct_ci": [
+            -5.4255187002616146e-05,
+            0.029519564427909126
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_difference": 0.017903181722133354,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.002156188757469115,
+            0.03398144469917625
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_difference": 0.003635817345500513,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0087884815670682,
+            0.015122576555475343
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.005600501919936114,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.004487333306933019,
+            0.006804067700264377
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.0031430622209914043,
+          "world_mean_vs_within_sd_correlation": 0.6307791492588256,
+          "correlation_bootstrap_95pct_ci": [
+            0.0828768522876497,
+            0.7395782623188555
+          ]
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.005888375065596134,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.004734873395541749,
+            0.00717097889639146
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.003238361125145221,
+          "world_mean_vs_within_sd_correlation": 0.6540008109031578,
+          "correlation_bootstrap_95pct_ci": [
+            0.022963517832741892,
+            0.7687255719510904
+          ]
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.005352117922278944,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.004302074781874784,
+            0.006547568706262064
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.002924414052966304,
+          "world_mean_vs_within_sd_correlation": 0.29134826401412206,
+          "correlation_bootstrap_95pct_ci": [
+            -0.11699569859243407,
+            0.7463370978424441
+          ]
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_difference": -0.0002878731456600206,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0013951796591889186,
+            0.0008019391510713938
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_difference": 0.0002483839976571694,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0009206488003067341,
+            0.0014373729582315847
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_difference": 0.0005362571433171901,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0009274594955524265,
+            0.001825523735118057
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.09752102464006356,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.07943216416479261,
+            0.12112112901445557
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.05641016074227536,
+          "world_mean_vs_within_sd_correlation": 0.8267566819102262,
+          "correlation_bootstrap_95pct_ci": [
+            0.1111167212505302,
+            0.8775142437636781
+          ]
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.06161252990708529,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.049429984518321736,
+            0.07540176738390976
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.039471640316331456,
+          "world_mean_vs_within_sd_correlation": 0.7251604930268039,
+          "correlation_bootstrap_95pct_ci": [
+            0.2226162112085416,
+            0.8851729013228691
+          ]
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.051871975179032616,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.03831835543512902,
+            0.06919358440314373
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.03346085333447734,
+          "world_mean_vs_within_sd_correlation": 0.7506090224547953,
+          "correlation_bootstrap_95pct_ci": [
+            0.1479862882772747,
+            0.9081722720329205
+          ]
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_difference": 0.03590849473297825,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.017317596204942217,
+            0.05802791048054131
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_difference": 0.045649049461030926,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.027861270948634664,
+            0.06536754902012588
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_difference": 0.009740554728052667,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.008795938327040849,
+            0.02780344226563972
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        }
+      ]
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "coefficient_summaries": [
+        {
+          "exploration": 0.5,
+          "mean_regret": 0.010193746166890448,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.009014031110839031,
+            0.011500581478421576
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.0034806269729917906,
+          "world_mean_vs_within_sd_correlation": 0.25044036017932136,
+          "correlation_bootstrap_95pct_ci": [
+            -0.22530174567962674,
+            0.5641992912596274
+          ]
+        },
+        {
+          "exploration": 1.4142135623730951,
+          "mean_regret": 0.009645430910049576,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.008636344101349929,
+            0.010782177554404861
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.0034684956452072074,
+          "world_mean_vs_within_sd_correlation": 0.5615052894744569,
+          "correlation_bootstrap_95pct_ci": [
+            -0.12191695395336302,
+            0.776173156577368
+          ]
+        },
+        {
+          "exploration": 2.0,
+          "mean_regret": 0.010639600565144838,
+          "hierarchical_bootstrap_95pct_ci": [
+            0.009417844586012513,
+            0.011997661423072728
+          ],
+          "worlds": 24,
+          "replicates_per_world": 4,
+          "within_world_sd_mean": 0.0038843873092116684,
+          "world_mean_vs_within_sd_correlation": 0.555466833267435,
+          "correlation_bootstrap_95pct_ci": [
+            -0.013106472748403335,
+            0.6991052648038746
+          ]
+        }
+      ],
+      "paired_world_contrasts": [
+        {
+          "contrast": "0.5 minus 1.41421",
+          "mean_paired_difference": 0.0005483152568408737,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0004965726125712884,
+            0.001633497856724158
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "0.5 minus 2",
+          "mean_paired_difference": -0.00044585439825438794,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0018319591448307641,
+            0.0009734304870482261
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        },
+        {
+          "contrast": "1.41421 minus 2",
+          "mean_paired_difference": -0.0009941696550952617,
+          "hierarchical_bootstrap_95pct_ci": [
+            -0.0022746673201881253,
+            0.00029865157645206255
+          ],
+          "interpretation": "positive means first coefficient has higher regret"
+        }
+      ]
+    }
+  ]
+}

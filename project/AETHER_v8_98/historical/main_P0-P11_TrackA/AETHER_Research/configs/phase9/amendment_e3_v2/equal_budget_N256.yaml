@@ -1,0 +1,20 @@
+experiment: P9_E3_amendment2_equal_simulation_budget_N256
+seed_role: confirmatory_test
+agent_counts:
+- 256
+n_seeds: 40
+ticks: 30
+seed_base: 3248659109
+batch_size: 4
+tick_budget_per_agent: 8
+posterior_models: 256
+kg_mc_samples: 32
+mode: budget_constrained
+lambda_c: 0.0
+equal_wallclock_seconds: 0.5
+policy_library:
+- test_sparse_counter
+- test_guarded_reactive
+- test_switchback
+- test_state_aware
+version: 1

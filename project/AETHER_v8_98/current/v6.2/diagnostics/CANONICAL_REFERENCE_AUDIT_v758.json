@@ -1,0 +1,135 @@
+{
+  "active_branch": "current/v6.2",
+  "canonical_reference_cases": [
+    {
+      "case": "Bernoulli metalevel probability model: independent Beta(1,1) priors, Bernoulli posterior updates, computation cost lambda, terminal best posterior mean, h-1 computations and mandatory STOP",
+      "method": "BMPS",
+      "not_claimed": "BMPS learned policy reproduction or the paper's aggregate experimental result",
+      "source": "Callaway et al. (2018), UAI, Sec. 4.2",
+      "source_url": "https://www.auai.org/uai2018/proceedings/papers/269.pdf",
+      "status": "EXACT_SMALL_INSTANCE_MODEL_REPRODUCTION"
+    },
+    {
+      "case": "Two-arm independent Beta(1,1) posterior: optimal-arm probabilities, expected regret gaps, mutual information I(A*;Y_a), and variance proxy",
+      "method": "IDS",
+      "not_claimed": "full paper simulation reproduction or general model-class coverage",
+      "source": "Russo & Van Roy (2017/2018), Operations Research",
+      "source_url": "https://doi.org/10.1287/opre.2017.1663",
+      "status": "ANALYTIC_TWO_ARM_REFERENCE"
+    },
+    {
+      "case": "Independent Beta-Bernoulli one-observation KG computed by enumerating the two predictive outcomes",
+      "companion_source_case": "Independent-normal KG closed form is separately checked as a source-formula reference; it is not the production Beta-Bernoulli comparator.",
+      "method": "KG",
+      "not_claimed": "correlated-normal KG implementation or finite-horizon Bayes-optimality",
+      "source": "Frazier, Powell & Dayanik (2008/2009), KG policy papers",
+      "source_url": "https://doi.org/10.1137/070693424",
+      "status": "EXACT_RESTRICTED_BETA_BERNOULLI_REFERENCE"
+    },
+    {
+      "case": "Independent Gaussian leaves, fixed root partition, noisy observation, deterministic quadrature of the declared dynamic root value",
+      "method": "Dynamic VOC",
+      "not_claimed": "canonical Dynamic VOC paper reproduction or general metalevel planning",
+      "source": "AETHER restricted Gaussian-tree formulation; no one-to-one canonical published algorithm identified",
+      "source_url": "https://www.auai.org/uai2018/proceedings/papers/269.pdf",
+      "status": "INDEPENDENT_MODEL_SPECIFIC_NUMERICAL_REFERENCE_ONLY"
+    },
+    {
+      "case": "Exact Bayes-adaptive finite-horizon recursion on tiny AETHER Beta-Bernoulli Arena instances; compare root Q values with root-sampled search",
+      "method": "BAMCP",
+      "not_claimed": "paper benchmark reproduction (Double-loop, Grid5, Grid10, Dearden maze) or full BAMCP implementation parity",
+      "source": "Guez, Silver & Dayan (2012/2013), NeurIPS / JAIR",
+      "source_url": "https://arxiv.org/abs/1205.3109",
+      "status": "MULTI_CASE_RESTRICTED_EXACT_ORACLE_CROSSCHECK"
+    }
+  ],
+  "checkpoint": "v7.58",
+  "classification": "development_only",
+  "confirmatory_data_used": false,
+  "confirmatory_experiments_run": false,
+  "external_review_status": "PENDING_NOT_OBTAINED",
+  "g4_status": "OPEN_NOT_PASSED",
+  "gate_promotion": false,
+  "known_limitations": [
+    "BMPS exact model recurrence is not the learned BMPS policy or paper empirical benchmark reproduction.",
+    "IDS reference is a two-arm analytic Beta(1,1) case; broader model/domain coverage is not established.",
+    "Production KG is independent Beta-Bernoulli one-step KG; Gaussian KG companion reference is a separate model.",
+    "Dynamic VOC has no one-to-one canonical published implementation identified; only restricted AETHER Gaussian-tree quadrature is checked.",
+    "BAMCP oracle comparisons are tiny Arena cases, not the paper Double-loop, Grid5, Grid10 or Dearden maze benchmarks.",
+    "No external reviewer has completed or signed the review handoff.",
+    "The full 790-test suite was collected but not completed in one uninterrupted pass."
+  ],
+  "schema": "aether.canonical-reference-audit.v1",
+  "scientific_gates": {
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN_INCOMPLETE",
+    "G3": "OPEN_NOT_DEMONSTRATED",
+    "G4": "OPEN_NOT_PASSED",
+    "G5": "OPEN_INCOMPLETE",
+    "G6": "NOT_FROZEN"
+  },
+  "source_bound_artifacts": [
+    {
+      "path": "src/aether_v6/canonical_reference_registry_v754.py",
+      "sha256": "fea9e6daa347953537cd5acc7d976d6ccb81ebd38490c5f2b2681319ca6dff99",
+      "size_bytes": 3904
+    },
+    {
+      "path": "src/aether_v6/bmps_paper_reference_v755.py",
+      "sha256": "7bc9225c55fd477b863639bf2f3011f50f6aca16f81fa961bef5cefb5471cc17",
+      "size_bytes": 1975
+    },
+    {
+      "path": "src/aether_v6/gaussian_kg_reference_v756.py",
+      "sha256": "d17905c7d103ba76e0ae3ea30d37873a6b8358abeedd5663d471537ca0010735",
+      "size_bytes": 1560
+    },
+    {
+      "path": "src/aether_v6/bamcp_exact_reference_v749.py",
+      "sha256": "b22944093c10911d0ba5f1f16d48ce59b873c7ce2555b398fdaf41c82bf23c6f",
+      "size_bytes": 3315
+    },
+    {
+      "path": "src/aether_v6/voc_reference.py",
+      "sha256": "6f33fdf1770c18db7ce806d22a27338f3e57624798673960becf3e859e2a28e2",
+      "size_bytes": 5985
+    },
+    {
+      "path": "tests/test_canonical_reference_cases_v754_v758.py",
+      "sha256": "fa4ec988bf5d7f5311ddd3f83715dcccef5acc25b578366cebb402656abdfc9c",
+      "size_bytes": 6010
+    },
+    {
+      "path": "docs/AETHER_v7_54_to_v7_58_Canonical_Reference_Expansion.md",
+      "sha256": "c847456fb62c5f027376a56ce8b3038166999e3adb07f2d9776d11efed1d5b34",
+      "size_bytes": 6489
+    },
+    {
+      "path": "prereg/EXTERNAL_COMPARATOR_REVIEW_HANDOFF_v758.md",
+      "sha256": "f8021e12e203dbebfee91f6621fc57a2b19dc01b99e0a6363fd3346267cd0a01",
+      "size_bytes": 2858
+    },
+    {
+      "path": "diagnostics/TEST_VALIDATION_v7_58.md",
+      "sha256": "b040baadfc7caf2e39076ba1f3390a88b5e5c7b6a2af4692a72e500afbf8dc39",
+      "size_bytes": 1117
+    },
+    {
+      "path": "diagnostics/EXTERNAL_COMPARATOR_REVIEW_PACKET_v758.json",
+      "sha256": "ad5cdda81a28b1f79ed966ffd6513ff8a00bea2710e7cbc73a0b5ae40c6fbbfa",
+      "size_bytes": 6147
+    },
+    {
+      "path": "diagnostics/G4_COMPARATOR_ELIGIBILITY_v758.json",
+      "sha256": "6c2f6ab977a2371878e0c0d6c907134627a5cc447af01e3a440fdba40828affa",
+      "size_bytes": 2562
+    },
+    {
+      "path": "pytest.ini",
+      "sha256": "ec7f59088588ae1c2fa2d966ff884487e5921362e9278f01f4b889aaff6865b5",
+      "size_bytes": 34
+    }
+  ],
+  "test_report": "diagnostics/TEST_VALIDATION_v7_58.md"
+}

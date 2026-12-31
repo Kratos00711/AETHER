@@ -1,0 +1,125 @@
+{
+  "calibration_id": "v7.46-local-2026-12-05",
+  "calibration_manifest_sha256": "026954e48f25e3a14156d107469de25e1ae89a63e9ef57a4b3d9dfbd4106fda7",
+  "conversion_factors_seconds_per_native_unit": {
+    "bamcp_root_simulations": 2.6062275e-05,
+    "bmps_posterior_arm_draws": 7.347526041666666e-08,
+    "exact_dp_memoized_states": 2.66172e-06,
+    "voc_leaf_computations": 7.86404e-05
+  },
+  "hardware": {
+    "cpu_count": 5,
+    "machine": "x86_64",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "processor": "",
+    "python": "3.13.5"
+  },
+  "hardware_fingerprint": "c3870ecc65697686abc8dedd446b0ceeaf22737be20045dedbb409fade39c502",
+  "limitations": [
+    "local diagnostic only",
+    "not a cross-hardware calibration",
+    "not a universal algorithm-work equivalence",
+    "native units retain distinct semantics",
+    "no confirmatory or benchmark evaluation was run"
+  ],
+  "measurements": {
+    "bamcp_root_simulations": {
+      "calls_per_replicate": 5,
+      "native_count_per_call": 40,
+      "raw_seconds_per_native_unit": [
+        2.7754549999999997e-05,
+        2.7057e-05,
+        2.7602574999999997e-05,
+        2.4022200000000002e-05,
+        2.6062275e-05,
+        3.170875e-05,
+        2.5778074999999998e-05,
+        2.7034225e-05,
+        2.552295e-05,
+        2.5625849999999998e-05,
+        2.341075e-05
+      ],
+      "replicates": 11,
+      "seconds_per_native_unit_mad": 9.947249999999975e-07,
+      "seconds_per_native_unit_median": 2.6062275e-05,
+      "workload": "bamcp_search(simulations=8,remaining=3)"
+    },
+    "bmps_posterior_arm_draws": {
+      "calls_per_replicate": 5,
+      "native_count_per_call": 3840,
+      "raw_seconds_per_native_unit": [
+        7.347526041666666e-08,
+        7.606510416666667e-08,
+        6.417734375000001e-08,
+        6.247421875e-08,
+        8.103619791666668e-08,
+        9.977526041666666e-08,
+        6.2565625e-08,
+        8.761901041666667e-08,
+        7.380130208333334e-08,
+        6.178828125e-08,
+        6.193697916666667e-08
+      ],
+      "replicates": 11,
+      "seconds_per_native_unit_mad": 1.090963541666666e-08,
+      "seconds_per_native_unit_median": 7.347526041666666e-08,
+      "workload": "posterior_samples(n=256,k=3)"
+    },
+    "exact_dp_memoized_states": {
+      "calls_per_replicate": 5,
+      "native_count_per_call": 175,
+      "raw_seconds_per_native_unit": [
+        2.667902857142857e-06,
+        2.9821485714285715e-06,
+        2.4389314285714285e-06,
+        3.951668571428571e-06,
+        1.8539371428571427e-06,
+        2.350914285714286e-06,
+        1.83728e-06,
+        2.2005714285714286e-06,
+        2.66172e-06,
+        2.817102857142857e-06,
+        3.18216e-06
+      ],
+      "replicates": 11,
+      "seconds_per_native_unit_mad": 3.204285714285715e-07,
+      "seconds_per_native_unit_median": 2.66172e-06,
+      "workload": "exact_meta_dp(k=2,horizon=4)"
+    },
+    "voc_leaf_computations": {
+      "calls_per_replicate": 5,
+      "native_count_per_call": 5,
+      "raw_seconds_per_native_unit": [
+        0.0001034438,
+        7.1015e-05,
+        7.75488e-05,
+        6.73676e-05,
+        0.00012454759999999999,
+        7.26294e-05,
+        7.86404e-05,
+        9.39416e-05,
+        9.868259999999999e-05,
+        8.00486e-05,
+        6.69728e-05
+      ],
+      "replicates": 11,
+      "seconds_per_native_unit_mad": 1.1272799999999998e-05,
+      "seconds_per_native_unit_median": 7.86404e-05,
+      "workload": "GaussianBanditTree.voc(static,samples=512)"
+    }
+  },
+  "reference_unit": "seconds",
+  "schema": "aether.local-native-work-calibration.v1",
+  "workload": {
+    "repeats": 11,
+    "scope": "fixed microbenchmarks; one process; no concurrent load guarantee",
+    "units": {
+      "bamcp_root_simulations": "bamcp_search(simulations=8,remaining=3)",
+      "bmps_posterior_arm_draws": "posterior_samples(n=256,k=3)",
+      "exact_dp_memoized_states": "exact_meta_dp(k=2,horizon=4)",
+      "voc_leaf_computations": "GaussianBanditTree.voc(static,samples=512)"
+    }
+  },
+  "workload_fingerprint": "84bf76d9333bc212fa72a2510732fcadb6bd9ff80e890ade028de693dbe59bf0"
+}

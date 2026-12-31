@@ -1,0 +1,29 @@
+{
+  "alpha": 0.05,
+  "decision": "reject_equal_means_in_favor_of_A_greater",
+  "differences_A_minus_B": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+  ],
+  "dispersion_interpretation": "conventional_sample_sd",
+  "mean_difference": 2.0,
+  "n_pairs": 4,
+  "one_sided_critical_value": 1.6448536269514715,
+  "population_variance": 0.0,
+  "sample_variance": 0.0,
+  "schema": "aether.bbrl.paired_z.v822",
+  "scope": "paired MDP-level scores on the same sampled MDPs; not independent unpaired samples",
+  "sigma_used_in_statistic": 0.0,
+  "significant_A_greater_than_B": true,
+  "source": "https://doi.org/10.1371/journal.pone.0157088",
+  "source_caveats": [
+    "Appendix C labels s_bar_d as a standard-deviation estimate but prints the mean squared deviation (variance) formula without a square root; it then uses sigma_d in the standard-error denominator. The supplement and manuscript are not silently reconciled here.",
+    "The paper defines H0: mu_d=0 and H_alpha: mu_d>0, so this is a directional one-sided test; reverse the paired order to test B>A.",
+    "The paper says accept H0 when Z is below threshold. This implementation reports fail-to-reject, not acceptance, to avoid treating non-significance as proof of equality."
+  ],
+  "source_location": "Appendix C, Steps 1-4 (author manuscript pp. 34-35)",
+  "sum_squared_deviation": 0.0,
+  "z_statistic": Infinity
+}

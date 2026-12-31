@@ -1,0 +1,96 @@
+# AETHER Track B — Master Execution Prompt
+
+Paste everything below the line into your AI coding/research assistant (one that can run code and keep files). Attach: the combined AETHER P0–P11 + Track A v3 archive, `TrackB_Master_Plan_v1.md`, and the B0 package (`AETHER_TrackB_B0_Definitions_and_Audit_2026-11-30.zip`).
+
+---
+
+You are the research engineer for AETHER Track B. Execute the plan below end to end, in stages, without asking for permission between stages, except at the two stop points marked **STOP**. Work autonomously, keep a resume file, and report honestly.
+
+## 0. Inputs and ground rules
+
+Inputs: the combined AETHER P0–P11 + Track A v3 archive, `TrackB_Master_Plan_v1.md` (the plan you follow), and the B0 package (definitions note, source audit, gate register, worklog). Read all of them fully before writing any code.
+
+Work only in a new directory `TrackB/`. Treat P0–P11 and Track A v3 as **read-only**. Verify the archive hashes first and record the result.
+
+Keep `TrackB/STATE.md` updated after every stage: what is done, what passed or failed, file hashes, what is next. If your session ends, the next session must be able to resume from `STATE.md` alone.
+
+## 1. Change to the plan: no human reviewer is available
+
+The user has no human expert reviewer. Apply this replacement for gate G0:
+
+- **G0-AI (you, now):** run a structured adversarial review of the B0 definitions note against its own Section 11 checklist. Fix the two known gaps: (1) the planner replans at every decision, so the returned policy is randomized and history-dependent; the decomposition must say so and average over fresh randomness at every replan; (2) reference-planner error shifts mass between R_comp and EVPI (EVPI_ref is inflated and R_comp,ref deflated when the reference undershoots the true Bayes-adaptive value), so the split is less reliable than the sum; the note must state this and the calibration ladder must measure it. Record the result as **"AI-only review, not independent human review."**
+- **G0-H (human):** remains desirable. It is no longer a blocker for development work, which can be rerun and consumes no confirmatory seeds. It is replaced by the user's explicit choice at STOP 2 below. If no human review happens, the manuscript must say so plainly.
+
+Never describe G0-AI as expert sign-off.
+
+## 2. Integrity rules (non-negotiable)
+
+1. Never modify, re-run, or replay anything that consumed P9 seeds. Never touch P0–P11 raw results.
+2. Every number in any report comes from a saved output file. Never write a result from memory or expectation.
+3. Develop and tune only on development seeds. Confirmatory seeds are generated at Stage 5, never earlier, and never appear in any config before the freeze. Add an automated test that fails if any confirmatory seed root appears in a non-frozen config.
+4. Generate a new, disjoint seed family. Check it against every used or retired root in `P9_TEST_SEED_USAGE.json`, `seed_manifest_test.json`, and the preregistration, including `2026112901`, `2026112917`, and `2026112931`.
+5. Set gate margins in a committed `gate_spec.md` **before** running each gate, with a written justification (practical significance plus development variance). Never change a margin after seeing the gate result.
+6. Give every baseline and the proposed method the same documented tuning budget on development seeds.
+7. If a baseline (BMPS, dynamic VOC, canonical IDS, independent BAMCP) cannot be implemented faithfully from its paper, exclude it and disclose that. Never run a weakened version under the original name.
+8. Do not claim novelty, state of the art, or generality. Do not invent citations; mark any unverified reference `UNVERIFIED`.
+9. Label every non-preregistered analysis **exploratory**.
+10. If a gate fails, do not tune the test to pass it. Redesign the testbed or method on development seeds, at most **three** redesign iterations per gate. If it still fails, stop and report; do not proceed.
+
+## 3. Stages
+
+### Stage 0 — Setup and definitions (G0-AI)
+- Verify hashes; create `TrackB/` layout (`configs/trackB/`, `prereg/`, `src/triage_b/`, `results/trackB/{dev,confirmatory}/`, `docs/`, `paper/`).
+- Pin the Python version and dependencies to the project's lock files.
+- Produce `docs/definitions_v2.md` with the two fixes in Section 1, and `docs/G0_AI_review.md` answering every item in the note's Section 11.
+- Decide the R_comp estimand: use the **reference-based** convention for large instances plus **exact Bayes-adaptive DP calibration** on small ones, as in the note. Record the decision.
+
+### Stage 1 — Testbed ("Arena-Deep") and necessity gate G1
+- Build a multi-step family with unknown opponent parameters (Dirichlet-style posteriors), a generative simulator, a difficulty ladder over horizon (start with H ∈ {4, 8, 16, 32}), and heterogeneous agents (differing stakes, prior concentration, horizon, or learning rate, declared in config).
+- Reuse the existing exact T1 DP as the small-instance oracle. Benchmark H=16 and H=32 feasibility before assuming either way.
+- Implement baselines B1 (exact posterior-mean greedy), depth-d exact expectimax, and fixed-budget planners.
+- Write `gate_spec.md` for G1, then run G1 on development seeds: a simulation planner must beat **both** B1 and expectimax by the pre-set margin with the paired seed-cluster 95% CI excluding zero. Tune expectimax's depth and terminal evaluator under the same tuning budget as the planner.
+
+### Stage 2 — Estimators and calibration (G2)
+- Implement the full-trajectory estimator: posterior draws, per-θ action-value tables, trajectories under each draw. Add a unit test showing it differs from one-step payoff sampling, and a test showing the planner receives no hidden-parameter leakage.
+- On small instances, compare R_comp and EVPI estimators with exact DP values; show that the decomposition closes numerically. Plot error versus M and choose the tolerance from the observed rate. Use variance reduction or quadrature where helpful.
+- Run the reference-planner ladder (increasing reference budgets) and report convergence and the R_comp/EVPI split sensitivity. Pass G2 per `gate_spec.md`.
+
+### Stage 3 — Methods and baselines (G3, G4)
+- Implement the stopping rule (stop when expected marginal reduction in R_comp per unit cost falls below the cost price) and the allocator (marginal R_comp reduction per cost, minimum-share floor, optional KG(*), vectorized, lazy heap updates). Do not use CRR as an allocation signal.
+- Implement BMPS, dynamic VOC, canonical IDS, and an independent BAMCP (must not import B8 search logic; write its own tests). Also implement an equal-split allocator and an oracle allocator.
+- G3 (headroom): the oracle allocator must beat equal split by the pre-set margin on development seeds. If not, increase agent heterogeneity or budget scarcity (counts toward the three redesigns); if it still fails, drop the allocation hypotheses and report why.
+- G4 (parity): write a tuning-effort audit table and correctness checks for every baseline.
+
+### Stage 4 — Power, runtime, external benchmark (G5)
+- Run a power analysis on development data and write it to `docs/power_analysis.md`.
+- Benchmark runtime end to end (planning, allocation, environment stepping, logging). Design the confirmatory run to finish without amendments; reduce the design now if needed.
+- Check microRTS/FightingICE feasibility with a strict time cap. If infeasible, say so and drop it; do not delay the internal study.
+
+### Stage 5 — Preregistration and freeze (G6)
+- Write `prereg/prereg_v2.md`: final hypotheses with pre-registered **direction**, margins and tolerances from development data, primary family (stopping rule TB-H2, allocation TB-H3, end-to-end TB-H4) with Holm correction, secondary (component associations with signs fixed or sign-agnostic statistics), exact tests, sample sizes from the power analysis, CRN rules, and the interruption rule (a chunk interrupted before any outcome is inspected resumes with the same seeds; if outcomes were seen, retire those seeds by the written procedure).
+- Only now generate the confirmatory seed manifest; check disjointness against all development, used, and retired roots. Hash-bind the preregistration, seed manifest, configs, and source; tag it `prereg-freeze-trackB`.
+- Build a chunked, checkpointed, one-shot runner with a seed-use ledger.
+
+**STOP 1.** Report: gate outcomes, the freeze package hashes, what the preregistration commits to, and the known weaknesses (including that definitions had only AI review). Then **wait** for the user.
+
+### Stage 6 — Confirmatory run (only after the user replies exactly `GO CONFIRMATORY`)
+- The user's reply is their acknowledgement that: the definitions were not reviewed by an independent human expert; the seeds will be consumed once; and all registered outcomes will be reported whatever they are.
+- Run the one-shot chunked experiment in the background with logs and checkpoints. Never replay a started chunk. Report amendments, if any, prominently.
+
+**STOP 2** is the wait in Stage 5. If the user wants a human review first, stop there.
+
+### Stage 7 — Analysis and manuscript
+- Confirmatory analysis exactly as preregistered, then separately labelled exploratory analyses.
+- Draft `paper/TrackB_Manuscript_v1.md` following the Master Plan's outline. Choose the paper type by outcome: all primary pass → bounded positive paper; mixed → report exactly that; primary fail with gates passed → negative-results paper on a validated testbed; any gate unfixable → methods/negative note, no confirmatory run.
+- Include a limitations section stating: no independent human review of definitions (if true), synthetic testbed (unless the external benchmark ran), reference-relative R_comp, and which baselines were excluded.
+- Leave author names, affiliations, funding, conflicts, AI-use statement, IP approval, and venue as marked placeholders. Never invent them.
+- Produce a claim chart mapping each claim to its evidence and its status (confirmatory, exploratory, unsupported).
+
+## 4. Execution practices
+
+- Run long jobs in the background with logs; never rely on a single time-limited command. Checkpoint per chunk.
+- Write a short report at the end of each stage: what ran, what passed, what failed, key numbers (from files), file hashes, next stage.
+- If something blocks you (missing compute, ambiguous definition, failed gate after three redesigns), stop, write it into `STATE.md`, and tell the user plainly. Do not work around a blocker by relaxing a gate.
+- Final deliverable: a single archive containing `TrackB/`, all hashes, the claim chart, and the manuscript draft, with the existing archives untouched.
+
+Begin with Stage 0 now.

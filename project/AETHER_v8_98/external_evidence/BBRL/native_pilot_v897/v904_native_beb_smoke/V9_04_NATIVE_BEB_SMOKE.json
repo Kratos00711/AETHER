@@ -1,0 +1,191 @@
+{
+  "schema": "aether.bbrl_native_beb_smoke.v904",
+  "classification": "NATIVE_SINGLE_CONDITION_PLUMBING_SMOKE_ONLY",
+  "agent": "BEBAgent",
+  "parameters": {
+    "agent": "BEBAgent",
+    "beta": 1.0
+  },
+  "stage_exit_codes": {
+    "offline": 0,
+    "agent_decompression": 0,
+    "experiment": 0,
+    "result_decompression": 0
+  },
+  "stages_ok": true,
+  "structural_checks": {
+    "mdp_count": true,
+    "reward_vector_count": true,
+    "next_mdp": true,
+    "reward_lengths": true,
+    "gamma": true,
+    "horizon": true,
+    "safe_simulations": true,
+    "trailing_bytes": true
+  },
+  "artifacts": {
+    "BBRL-DDS binary": {
+      "exists": true,
+      "bytes": 20403736,
+      "sha256": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb"
+    },
+    "BBRL-zlib binary": {
+      "exists": true,
+      "bytes": 2627168,
+      "sha256": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39"
+    },
+    "GC distribution": {
+      "exists": true,
+      "bytes": 425,
+      "sha256": "740310a3a16a6229aaeef66d909751763e523021b0afacb3b044b7a8ce5eeee4"
+    },
+    "experiment input": {
+      "exists": true,
+      "bytes": 8982,
+      "sha256": "c0a542f61dd360b15968397e5cf0a6cfa94dfeaf2e814e2b0989fc1a07d9a958"
+    },
+    "compressed agent": {
+      "exists": true,
+      "bytes": 106,
+      "sha256": "fe27a01c97da92baf08d4f955f8ed34f058eaa982b7a41c2b353eeebd45f3e01"
+    },
+    "decompressed agent": {
+      "exists": true,
+      "bytes": 398,
+      "sha256": "1dfdc7f846571b98c5410cc1ccc6d0b1007bab4ae1d8f2857def8155b68b7fe0"
+    },
+    "compressed result": {
+      "exists": true,
+      "bytes": 10629,
+      "sha256": "7c4a9ec911f7c2a883d799d5b80ca41ce4b058a104c7d7eb911ae68ba4474962"
+    },
+    "decompressed result": {
+      "exists": true,
+      "bytes": 42695,
+      "sha256": "2c2518c066d8e0d7ba2222a158f6c410d49797e35a7b3a9740964e27084e5223"
+    }
+  },
+  "artifacts_ok": true,
+  "admitted": true,
+  "interpretation": "plumbing validation only; not comparative or paper-level evidence",
+  "version": "v9.04",
+  "run_id": "AETHER-v904-native-BEB-GC-beta1",
+  "benchmark": "GC",
+  "seeds": {
+    "offline": 904001,
+    "run": 904002
+  },
+  "threads": 1,
+  "parsed_result": {
+    "serial_version": 0,
+    "name": "v895-GC-30mdp-safe",
+    "mdp_count": 30,
+    "simulations_per_mdp": 1,
+    "elapsed_seconds": 115.7109375,
+    "save_trajectories": false,
+    "sim_record_count": 0,
+    "rlist_count": 30,
+    "reward_lengths": [
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250
+    ],
+    "next_mdp": 30,
+    "gamma": 0.95,
+    "horizon": 250,
+    "safe_simulations": true,
+    "trailing_bytes": 0
+  },
+  "commands": {
+    "offline": [
+      "./bin/BBRL-DDS",
+      "--offline_learning",
+      "--seed",
+      "904001",
+      "--agent",
+      "BEBAgent",
+      "--beta",
+      "1.0",
+      "--mdp_distribution",
+      "DirMultiDistribution",
+      "--mdp_distribution_file",
+      "data/distributions/GC-distrib.dat",
+      "--compress_output",
+      "--output",
+      "data/agents/v904-beb-GC-beta1.dat"
+    ],
+    "agent_decompression": [
+      "./bin/BBRL-zlib",
+      "--decompress",
+      "data/agents/v904-beb-GC-beta1.dat.zz"
+    ],
+    "experiment": [
+      "./bin/BBRL-DDS",
+      "--run_experiment",
+      "--seed",
+      "904002",
+      "--experiment",
+      "--experiment_file",
+      "data/experiments/v895-GC-30mdp-safe.dat.zz",
+      "--agent",
+      "BEBAgent",
+      "--agent_file",
+      "data/agents/v904-beb-GC-beta1.dat",
+      "--beta",
+      "1.0",
+      "--n_threads",
+      "1",
+      "--compress_output",
+      "--safe_simulations",
+      "--refresh_frequency",
+      "60",
+      "--backup_frequency",
+      "900",
+      "--output",
+      "data/results/v904-beb-GC-beta1.dat"
+    ],
+    "result_decompression": [
+      "./bin/BBRL-zlib",
+      "--decompress",
+      "data/results/v904-beb-GC-beta1.dat.zz"
+    ]
+  },
+  "stdout_stderr_bytes": {
+    "decompress_agent.stderr": 0,
+    "decompress_agent.stdout": 127,
+    "decompress_result.stderr": 0,
+    "decompress_result.stdout": 127,
+    "offline.stderr": 0,
+    "offline.stdout": 90,
+    "run.stderr": 0,
+    "run.stdout": 224
+  },
+  "elapsed_seconds_reported_by_native": 115.7109375
+}

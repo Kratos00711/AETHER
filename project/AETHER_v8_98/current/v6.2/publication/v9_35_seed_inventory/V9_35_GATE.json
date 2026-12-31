@@ -1,0 +1,32 @@
+{
+  "version": "v9.35",
+  "status": "BLOCKED",
+  "source_workspace": "AETHER_v8_98 (v9.34 integrated workspace)",
+  "candidate_files": 3264,
+  "candidate_lines": 121297,
+  "explicit_seed_literal_occurrences_pattern_matched": 100694,
+  "rng_api_occurrences": 943,
+  "distinct_literal_values_pattern_matched": 48760,
+  "repeated_literal_values_across_sources": 9917,
+  "primary_large_ledger": [
+    {
+      "source": "./current/v6.2/results/dev/uct_v6_44_seed_ledger.json",
+      "sha256": "f20a19b2ec5a412650b86808357e68cfe1125c5718e179c9239ab6a9a944d299",
+      "bytes": 8991130,
+      "matching_lines": 36865,
+      "classification": "development"
+    }
+  ],
+  "confirmatory_named_candidate_files": 44,
+  "confirmatory_seed_generation_performed": false,
+  "experiments_executed": false,
+  "disjointness_certified": false,
+  "blockers": [
+    "13 nested ZIP archives not expanded",
+    "binary/compressed payloads and oversized artifacts not fully parsed",
+    "pattern matches include false positives requiring semantic review",
+    "historical/prospective manifests and development ledgers require ownership and stream-domain reconciliation",
+    "RNG derivation and runtime shared-state behavior not proven disjoint"
+  ],
+  "decision": "STAGE_2_SEED_INVENTORY_PARTIAL_BLOCKED"
+}

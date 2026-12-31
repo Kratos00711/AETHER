@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=80,<83"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aether-research"
+version = "1.6.0"
+description = "AETHER research project implementing the TRIAGE compute- and information-aware decision framework"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "numpy>=2.3,<3",
+  "scipy>=1.17,<2",
+  "numba>=0.65,<1",
+  "pandas>=2.2,<3",
+  "matplotlib>=3.10,<4",
+  "PyYAML>=6,<7",
+  "pydantic>=2.13,<3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=9,<10"]
+parquet = ["pyarrow>=22,<30"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"

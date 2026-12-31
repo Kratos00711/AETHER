@@ -1,0 +1,52 @@
+TRIAGE PHASE 0 — PYTHON 3.13.5 VALIDATION RECORD
+Audit date: 27 November 2026
+
+Runtime and dependency environment
+  CPython: 3.13.5
+  pytest: 9.0.2
+  NumPy: 2.3.5
+  SciPy: 1.17.0
+  Numba: 0.65.1
+  pandas: 2.2.3
+  Matplotlib: 3.10.8
+  PyYAML: 6.0.3
+  Pydantic: 2.13.5
+  setuptools: 82.0.1
+  Exact-pinned distributions: 28
+
+Validation procedure
+  1. Compared all 28 locked distribution versions to the active CPython 3.13.5 environment.
+  2. Created a clean CPython 3.13.5 virtual environment with no system-site-packages.
+  3. Projected only the 28 locked distributions and their metadata into that isolated environment
+     from the already installed, version-matched package files. This avoided the container's
+     unavailable PyPI network and excluded unrelated preinstalled packages.
+  4. Ran pip check inside the isolated environment.
+  5. Built and installed triage-research 0.2.0 in editable mode in that isolated environment.
+  6. Ran the full test suite, Phase 0 integrity checker, runtime/lock checker and compileall.
+  7. Parsed the OPML feed file as XML and verified the project checksum manifest.
+  8. The final ZIP is extracted into a clean directory and all project tests/checkers are run again.
+
+Final validation results
+  python -m pip check                         No broken requirements found.
+  python -m pip install --no-build-isolation --no-deps -e .
+                                               Successfully built and installed triage-research 0.2.0.
+  python -m pytest -q                          32 passed.
+  python scripts/check_phase0.py               PHASE0 CHECK PASSED; 31 required documents present.
+  python scripts/check_runtime_lock.py         RUNTIME/LOCK CHECK PASSED; 28 exact pins verified.
+  python -m compileall -q src tests scripts    Exit code 0.
+  XML OPML parse                              Valid; 8 RSS feeds.
+  SHA256 manifest                             All listed entries match.
+  ZIP archive                                 Integrity and extracted-copy tests passed.
+
+Interpretation and limits
+  - The isolated environment uses the exact distributions already available locally, verified
+    against the pinned lock. A fresh download/install from PyPI could not be exercised because
+    this container's DNS/network could not reach pypi.org. CI is configured to perform that install
+    on a clean GitHub-hosted runner.
+  - A non-isolated `pip check` against the shared build container reports an unrelated conflict:
+    moviepy 2.2.1 requires pillow<12 but the build image has pillow 12.3.0. `moviepy` is not in
+    the TRIAGE lock; it is excluded from the clean validation virtual environment, where pip check
+    passes. No global package was uninstalled or modified to hide that conflict.
+  - These are Phase 0 artefact, dependency, packaging and mathematical-contract tests. They do not
+    test TRIAGE algorithms; none have been implemented and no empirical results exist.
+  - CI is configured but no remote GitHub Actions run is claimed by this local report.

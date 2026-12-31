@@ -1,0 +1,62 @@
+{
+  "assessment_id": "v7.58",
+  "blocking_reasons": [
+    "external independent review not completed",
+    "canonical empirical paper benchmarks not reproduced",
+    "matched-budget empirical parity not demonstrated on a frozen benchmark",
+    "cross-domain generalization not demonstrated"
+  ],
+  "canonical_reference_audit": "diagnostics/CANONICAL_REFERENCE_AUDIT_v758.json",
+  "confirmatory_data_used": false,
+  "confirmatory_experiments_run": false,
+  "eligibility_decision": "ALL_METHODS_DEVELOPMENT_ONLY_NOT_ELIGIBLE_FOR_CONFIRMATORY_COMPARATOR_CLAIMS",
+  "external_review_status": "PENDING_NOT_OBTAINED",
+  "external_reviewer_obtained": false,
+  "gate": "G4",
+  "gate_promotion": false,
+  "gate_status": "OPEN_NOT_PASSED",
+  "global_requirements": {
+    "canonical_empirical_paper_benchmarks_reproduced": false,
+    "cross_domain_generalization_demonstrated": false,
+    "external_independent_review_completed": false,
+    "matched_budget_empirical_parity_demonstrated": false,
+    "restricted_mathematical_reference_cases_added": true
+  },
+  "methods": {
+    "BAMCP": {
+      "limitation": "original Double-loop, Grid5, Grid10 and Dearden maze benchmarks not reproduced",
+      "reference_case": "three tiny Arena exact Bayes-adaptive oracle cases",
+      "status": "DEVELOPMENT_ONLY"
+    },
+    "BMPS": {
+      "limitation": "does not reproduce learned feature-linear BMPS training or paper aggregate benchmark",
+      "reference_case": "exact Bernoulli metalevel probability model recursion",
+      "status": "DEVELOPMENT_ONLY"
+    },
+    "Dynamic VOC": {
+      "limitation": "no one-to-one canonical published algorithm identified; no generic metalevel planner claim",
+      "reference_case": "AETHER fixed-partition independent-Gaussian quadrature",
+      "status": "DEVELOPMENT_ONLY"
+    },
+    "IDS/V-IDS": {
+      "limitation": "does not establish broad model-class or simulation benchmark parity",
+      "reference_case": "two-arm Beta(1,1) analytic statistics",
+      "status": "DEVELOPMENT_ONLY"
+    },
+    "KG": {
+      "limitation": "production comparator is not correlated-normal KG or finite-horizon optimal KG",
+      "reference_case": "exact independent Beta-Bernoulli one-step index; separate Gaussian equation reference",
+      "status": "DEVELOPMENT_ONLY"
+    }
+  },
+  "schema": "aether.g4-comparator-eligibility.v2",
+  "scientific_gates": {
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN_INCOMPLETE",
+    "G3": "OPEN_NOT_DEMONSTRATED",
+    "G4": "OPEN_NOT_PASSED",
+    "G5": "OPEN_INCOMPLETE",
+    "G6": "NOT_FROZEN"
+  }
+}

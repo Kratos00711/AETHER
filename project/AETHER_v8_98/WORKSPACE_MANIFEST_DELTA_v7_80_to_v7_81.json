@@ -1,0 +1,38 @@
+{
+  "schema": "aether.workspace_manifest_delta.v781",
+  "parent_archive": "AETHER_Full_Integrated_Workspace_v7_80_Parallel_FDM_2026-12-05.zip",
+  "new_archive": "AETHER_Full_Integrated_Workspace_v7_81_Paired_Protocol_2026-12-05.zip",
+  "active_branch": "current/v6.2",
+  "checkpoint": "v7.81",
+  "baseline_files": 4044,
+  "current_files_before_manifests": 4056,
+  "new_files": 12,
+  "modified_previous_files": 0,
+  "missing_previous_files": 0,
+  "historical_or_source_archive_modified_files": 0,
+  "new_files_list": [
+    "aether_v687_v688_batch/current/v6.2/CURRENT_STATUS_v7_81.md",
+    "aether_v687_v688_batch/current/v6.2/STATE_v7_81_CONTINUATION.md",
+    "aether_v687_v688_batch/current/v6.2/diagnostics/algorithm_conformance_v781.json",
+    "aether_v687_v688_batch/current/v6.2/diagnostics/bbrl_protocol_conformance_v781.json",
+    "aether_v687_v688_batch/current/v6.2/docs/AETHER_v7_81_Parallel_Protocol_and_BEB_Audit.md",
+    "aether_v687_v688_batch/current/v6.2/results/dev/fdm_parallel_smoke_v781.json",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_algorithm_registry_v781.py",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_bbrl_beb_semantics_v781.py",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+    "aether_v687_v688_batch/current/v6.2/tests/test_bayes_rl_bbrl_beb_semantics_v781.py",
+    "aether_v687_v688_batch/current/v6.2/tests/test_bayes_rl_fdm_protocol_v781.py",
+    "aether_v687_v688_batch/current/v6.2/tools/run_fdm_parallel_smoke_v781.py"
+  ],
+  "modified_previous_files_list": [],
+  "missing_previous_files_list": [],
+  "validation": {
+    "focused_pytest": "31 passed across v7.79-v7.81 FDM, protocol, BEB semantics and comparator tests",
+    "python_compileall": "passed",
+    "python_ast": "305 files, 0 errors",
+    "json": "1328 files, 0 errors before final workspace manifests",
+    "paired_development_smoke": "6 suites; 3 agents x 2 MDPs per suite; 36 trajectories; test-MDP SHA-256 pairing verified; not confirmatory",
+    "full_integrated_suite": "not run to completion; no claim"
+  },
+  "gate_states": "unchanged: G0 OPEN; G1 NOT PASSED; G2 OPEN/INCOMPLETE; G3 OPEN/NOT DEMONSTRATED; G4 OPEN/NOT PASSED; G5 OPEN/INCOMPLETE; G6 NOT FROZEN"
+}

@@ -1,0 +1,60 @@
+{
+  "algorithm_parity_established": false,
+  "ast_errors": 0,
+  "ast_files_checked": 13,
+  "batch": "v8.01-v8.04",
+  "cli_help_checks": [
+    {
+      "exit": 0,
+      "tool": "build_bbrl_protocol_request_v801.py"
+    },
+    {
+      "exit": 0,
+      "tool": "validate_bbrl_extended_record_v802.py"
+    },
+    {
+      "exit": 0,
+      "tool": "analyze_bbrl_paired_records_v803.py"
+    },
+    {
+      "exit": 0,
+      "tool": "build_bbrl_evidence_ledger_v804.py"
+    }
+  ],
+  "confirmatory_experiments_run": false,
+  "focused_bbrl_test_exit": 0,
+  "focused_bbrl_test_output": "115 passed in 3.03s",
+  "json_errors": 0,
+  "json_files_checked": 2,
+  "native_binary_executed": false,
+  "native_source_acquired": false,
+  "new_batch_tests": "29 passed",
+  "new_file_count": 19,
+  "new_files": [
+    "current/v6.2/CURRENT_STATUS_v8_04.md",
+    "current/v6.2/STATE_v8_04_CONTINUATION.md",
+    "current/v6.2/WORKSPACE_MANIFEST_DELTA_v8_00_to_v8_04.json",
+    "current/v6.2/WORKSPACE_SHA256_MANIFEST_v8_04.txt",
+    "current/v6.2/diagnostics/bbrl_expanded_batch_v801_v804.json",
+    "current/v6.2/docs/AETHER_v8_01_v8_04_Expanded_BBRL_Batch.md",
+    "current/v6.2/src/aether_v6/bayes_rl_bbrl_evidence_ledger_v804.py",
+    "current/v6.2/src/aether_v6/bayes_rl_bbrl_paired_analysis_v803.py",
+    "current/v6.2/src/aether_v6/bayes_rl_bbrl_protocol_v801.py",
+    "current/v6.2/src/aether_v6/bayes_rl_bbrl_semantic_contract_v802.py",
+    "current/v6.2/tests/test_bayes_rl_bbrl_evidence_ledger_v804.py",
+    "current/v6.2/tests/test_bayes_rl_bbrl_paired_analysis_v803.py",
+    "current/v6.2/tests/test_bayes_rl_bbrl_pipeline_v804.py",
+    "current/v6.2/tests/test_bayes_rl_bbrl_protocol_v801.py",
+    "current/v6.2/tests/test_bayes_rl_bbrl_semantic_contract_v802.py",
+    "current/v6.2/tools/analyze_bbrl_paired_records_v803.py",
+    "current/v6.2/tools/build_bbrl_evidence_ledger_v804.py",
+    "current/v6.2/tools/build_bbrl_protocol_request_v801.py",
+    "current/v6.2/tools/validate_bbrl_extended_record_v802.py"
+  ],
+  "new_json_files": 2,
+  "new_python_files": 13,
+  "parent_archive_files": 4210,
+  "parent_files_missing": 0,
+  "parent_files_modified": 0,
+  "research_gate_promotion": false
+}

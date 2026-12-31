@@ -1,0 +1,329 @@
+{
+  "classification": "development-only; corrected tree expansion and batch-probe observation model; no confirmatory inference",
+  "benchmark": "Stateful Arena-Deep H8 K4",
+  "probe_batch_size": 3,
+  "bamcp_simulations": 1024,
+  "bamcp_exploration": 1.4,
+  "expectimax_depth": 2,
+  "seeds": [
+    83001,
+    83002,
+    83003,
+    83004,
+    83005,
+    83006,
+    83007,
+    83008,
+    83009,
+    83010,
+    83011,
+    83012,
+    83013,
+    83014,
+    83015,
+    83016,
+    83017,
+    83018,
+    83019,
+    83020,
+    83021,
+    83022,
+    83023,
+    83024,
+    83025,
+    83026,
+    83027,
+    83028,
+    83029,
+    83030,
+    83031,
+    83032
+  ],
+  "summary": {
+    "b1": {
+      "n": 32,
+      "mean": 1.0125,
+      "sd": 0.34430856378657526
+    },
+    "expectimax_d2": {
+      "n": 32,
+      "mean": 4.06875,
+      "sd": 2.1277638572590867
+    },
+    "bamcp_s1024": {
+      "n": 32,
+      "mean": 3.8175,
+      "sd": 1.8309437016767276
+    },
+    "bamcp_minus_expectimax": {
+      "mean": -0.2512500000000001,
+      "bootstrap_95_percentile_ci": [
+        -0.931875,
+        0.44499999999999995
+      ],
+      "positive": 8,
+      "ties": 12,
+      "negative": 12
+    },
+    "bamcp_minus_b1": {
+      "mean": 2.8049999999999997,
+      "bootstrap_95_percentile_ci": [
+        2.18375,
+        3.40625
+      ],
+      "positive": 29
+    }
+  },
+  "raw_rows": [
+    {
+      "seed": 83001,
+      "b1": 0.6000000000000001,
+      "expectimax_d2": -0.2,
+      "bamcp_s1024": 1.8
+    },
+    {
+      "seed": 83002,
+      "b1": 0.4,
+      "expectimax_d2": 3.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83003,
+      "b1": 1.2,
+      "expectimax_d2": 4.9,
+      "bamcp_s1024": 5.9
+    },
+    {
+      "seed": 83004,
+      "b1": 1.0,
+      "expectimax_d2": 3.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83005,
+      "b1": 1.0,
+      "expectimax_d2": 2.8,
+      "bamcp_s1024": 2.9
+    },
+    {
+      "seed": 83006,
+      "b1": 1.5999999999999999,
+      "expectimax_d2": 6.9,
+      "bamcp_s1024": 6.9
+    },
+    {
+      "seed": 83007,
+      "b1": 0.6000000000000001,
+      "expectimax_d2": 4.9,
+      "bamcp_s1024": 4.9
+    },
+    {
+      "seed": 83008,
+      "b1": 1.4,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 5.9
+    },
+    {
+      "seed": 83009,
+      "b1": 1.4,
+      "expectimax_d2": 0.9,
+      "bamcp_s1024": 0.9
+    },
+    {
+      "seed": 83010,
+      "b1": 1.0,
+      "expectimax_d2": 0.9,
+      "bamcp_s1024": 0.9
+    },
+    {
+      "seed": 83011,
+      "b1": 1.4,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 4.9
+    },
+    {
+      "seed": 83012,
+      "b1": 1.0,
+      "expectimax_d2": 3.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83013,
+      "b1": 0.8,
+      "expectimax_d2": 0.8,
+      "bamcp_s1024": 4.9
+    },
+    {
+      "seed": 83014,
+      "b1": 0.8,
+      "expectimax_d2": 1.9,
+      "bamcp_s1024": 5.9
+    },
+    {
+      "seed": 83015,
+      "b1": 1.4,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 1.9
+    },
+    {
+      "seed": 83016,
+      "b1": 1.0,
+      "expectimax_d2": 3.9,
+      "bamcp_s1024": 2.8
+    },
+    {
+      "seed": 83017,
+      "b1": 0.8,
+      "expectimax_d2": 1.8,
+      "bamcp_s1024": 2.9
+    },
+    {
+      "seed": 83018,
+      "b1": 1.4,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 0.9
+    },
+    {
+      "seed": 83019,
+      "b1": 1.0,
+      "expectimax_d2": 3.9,
+      "bamcp_s1024": 4.9
+    },
+    {
+      "seed": 83020,
+      "b1": 0.6000000000000001,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83021,
+      "b1": 0.6000000000000001,
+      "expectimax_d2": 2.9,
+      "bamcp_s1024": 0.8
+    },
+    {
+      "seed": 83022,
+      "b1": 1.5999999999999999,
+      "expectimax_d2": 6.9,
+      "bamcp_s1024": 5.9
+    },
+    {
+      "seed": 83023,
+      "b1": 0.6000000000000001,
+      "expectimax_d2": 0.8,
+      "bamcp_s1024": 0.8
+    },
+    {
+      "seed": 83024,
+      "b1": 1.0,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83025,
+      "b1": 0.8,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 5.9
+    },
+    {
+      "seed": 83026,
+      "b1": 1.0,
+      "expectimax_d2": 3.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83027,
+      "b1": 0.8,
+      "expectimax_d2": 0.8,
+      "bamcp_s1024": 4.88
+    },
+    {
+      "seed": 83028,
+      "b1": 1.5999999999999999,
+      "expectimax_d2": 6.9,
+      "bamcp_s1024": 5.88
+    },
+    {
+      "seed": 83029,
+      "b1": 1.2,
+      "expectimax_d2": 4.9,
+      "bamcp_s1024": 3.9
+    },
+    {
+      "seed": 83030,
+      "b1": 1.4,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 3.8
+    },
+    {
+      "seed": 83031,
+      "b1": 0.6000000000000001,
+      "expectimax_d2": 5.9,
+      "bamcp_s1024": 5.9
+    },
+    {
+      "seed": 83032,
+      "b1": 0.8,
+      "expectimax_d2": 4.9,
+      "bamcp_s1024": 1.8
+    }
+  ],
+  "high_budget_followup": {
+    "classification": "development-only high-budget diagnostic; n=8; not a confirmatory comparison",
+    "simulations": 4096,
+    "exploration": 2.0,
+    "seeds": [
+      84001,
+      84002,
+      84003,
+      84004,
+      84005,
+      84006,
+      84007,
+      84008
+    ],
+    "raw_rows": [
+      {
+        "seed": 84001,
+        "expectimax_d2": 4.9,
+        "bamcp_s4096_c2": 3.9
+      },
+      {
+        "seed": 84002,
+        "expectimax_d2": 6.9,
+        "bamcp_s4096_c2": 0.9
+      },
+      {
+        "seed": 84003,
+        "expectimax_d2": 1.8,
+        "bamcp_s4096_c2": 0.9
+      },
+      {
+        "seed": 84004,
+        "expectimax_d2": 3.8,
+        "bamcp_s4096_c2": 0.9
+      },
+      {
+        "seed": 84005,
+        "expectimax_d2": 2.8,
+        "bamcp_s4096_c2": 3.9
+      },
+      {
+        "seed": 84006,
+        "expectimax_d2": 3.9,
+        "bamcp_s4096_c2": 3.9
+      },
+      {
+        "seed": 84007,
+        "expectimax_d2": 0.9,
+        "bamcp_s4096_c2": 1.9
+      },
+      {
+        "seed": 84008,
+        "expectimax_d2": 2.9,
+        "bamcp_s4096_c2": 2.9
+      }
+    ],
+    "mean_bamcp_minus_expectimax": -1.0875000000000001
+  }
+}

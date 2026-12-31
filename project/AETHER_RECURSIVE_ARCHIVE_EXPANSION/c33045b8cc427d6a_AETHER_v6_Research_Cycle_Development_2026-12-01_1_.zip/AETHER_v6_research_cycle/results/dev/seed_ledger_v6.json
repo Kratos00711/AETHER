@@ -1,0 +1,93 @@
+{
+  "classification": "development-only seed ledger; no v6 confirmatory seed manifest exists",
+  "confirmatory_seed_generation_authorized": false,
+  "development_roots": [
+    {
+      "purpose": "Arena-Deep initial H6-K2 comparison",
+      "seeds": "10001-10064",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H8-K3, H10-K3, H8-K4 design pilots",
+      "seeds": "20001-20048",
+      "status": "used-development-across-configurations"
+    },
+    {
+      "purpose": "Arena-Deep high-budget experiment interrupted by execution timeout",
+      "seeds": "30001-30032",
+      "status": "retired-possibly-started-do-not-reuse"
+    },
+    {
+      "purpose": "Arena-Deep H10-K5 pilot",
+      "seeds": "40001-40016",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H10-K5 depth-1 pilot",
+      "seeds": "50001-50012",
+      "status": "used-development"
+    },
+    {
+      "purpose": "IDS-VIDS-KG five-arm Bernoulli pilot",
+      "seeds": "61001-61020",
+      "status": "used-development"
+    },
+    {
+      "purpose": "One-parameter BMPS tuning pilot",
+      "seeds": "62001-62020",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Gaussian bandit-tree VOC pilot",
+      "seeds": "63001-63008",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option initial tuning",
+      "seeds": "64001-64008",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option initial evaluation",
+      "seeds": "64021-64040",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option second tuning",
+      "seeds": "64101-64132",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option second evaluation",
+      "seeds": "64201-64232",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H8-K4 G1 pilot",
+      "seeds": "71001-71032",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H10-K5 G1 pilot",
+      "seeds": "72001-72016",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Independent BAMCP Arena-Deep pilot",
+      "seeds": "73001-73024",
+      "status": "used-development"
+    },
+    {
+      "purpose": "One-parameter BMPS preliminary tuning pilot",
+      "seeds": "101-110",
+      "status": "used-development"
+    }
+  ],
+  "notes": [
+    "Unit-test seeds are not research roots and are not listed here.",
+    "Development roots are not confirmatory evidence and may not be presented as such.",
+    "The v6 confirmatory family has not been generated.",
+    "Before freeze, compare every proposed confirmatory root against the full historical P9/v4/v5 used-and-retired seed corpus, not only the known root families.",
+    "Historical confirmatory outputs and seeds are not modified or replayed."
+  ]
+}

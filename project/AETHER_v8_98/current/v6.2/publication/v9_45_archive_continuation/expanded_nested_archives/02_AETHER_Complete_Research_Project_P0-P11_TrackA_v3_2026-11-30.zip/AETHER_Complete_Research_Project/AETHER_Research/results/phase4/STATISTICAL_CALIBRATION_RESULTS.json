@@ -1,0 +1,187 @@
+{
+  "study": "AETHER T1 prior-predictive statistical calibration",
+  "seed": 20261127,
+  "episodes": 12000,
+  "horizon": 6,
+  "forecast_observations": 72000,
+  "prior": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "data_generating_assumption": "Stationary contextual categorical opponent; each episode theta rows independently drawn from the same Dirichlet prior used by the Bayesian forecaster; actions randomized uniformly.",
+  "predictive_metrics": {
+    "multiclass_brier": 0.6367222376149535,
+    "log_loss": 1.055954637672369,
+    "top_label_ece_10bin": 0.00538587962962969,
+    "mean_classwise_ece_10bin": 0.005056900352733691
+  },
+  "episode_cluster_bootstrap_95pct_ci": {
+    "multiclass_brier": [
+      0.6352453987051998,
+      0.6382008342811084
+    ],
+    "log_loss": [
+      1.0538394657519516,
+      1.0580487900169049
+    ],
+    "top_label_ece_10bin": [
+      0.0026179976851852266,
+      0.008856798941798959
+    ],
+    "mean_classwise_ece_10bin": [
+      0.0036280205577601506,
+      0.007240921516754859
+    ]
+  },
+  "configuration_path": "configs/phase4/statistical_calibration.yaml",
+  "top_label_reliability_bins": [
+    {
+      "bin": 0,
+      "n": 0,
+      "mean_confidence": null,
+      "accuracy": null,
+      "absolute_gap": null
+    },
+    {
+      "bin": 1,
+      "n": 0,
+      "mean_confidence": null,
+      "accuracy": null,
+      "absolute_gap": null
+    },
+    {
+      "bin": 2,
+      "n": 0,
+      "mean_confidence": null,
+      "accuracy": null,
+      "absolute_gap": null
+    },
+    {
+      "bin": 3,
+      "n": 33288,
+      "mean_confidence": 0.3333420952495393,
+      "accuracy": 0.33813987022350395,
+      "absolute_gap": 0.004797774973964664
+    },
+    {
+      "bin": 4,
+      "n": 5905,
+      "mean_confidence": 0.4012338212168864,
+      "accuracy": 0.397121083827265,
+      "absolute_gap": 0.004112737389621368
+    },
+    {
+      "bin": 5,
+      "n": 31527,
+      "mean_confidence": 0.5191473068435671,
+      "accuracy": 0.5249468709360231,
+      "absolute_gap": 0.005799564092455967
+    },
+    {
+      "bin": 6,
+      "n": 1145,
+      "mean_confidence": 0.6660480349344978,
+      "accuracy": 0.6489082969432315,
+      "absolute_gap": 0.017139737991266335
+    },
+    {
+      "bin": 7,
+      "n": 135,
+      "mean_confidence": 0.7161375661375663,
+      "accuracy": 0.725925925925926,
+      "absolute_gap": 0.00978835978835968
+    },
+    {
+      "bin": 8,
+      "n": 0,
+      "mean_confidence": null,
+      "accuracy": null,
+      "absolute_gap": null
+    },
+    {
+      "bin": 9,
+      "n": 0,
+      "mean_confidence": null,
+      "accuracy": null,
+      "absolute_gap": null
+    }
+  ],
+  "dirichlet_credible_interval_coverage": {
+    "0.9": {
+      "empirical_coverage": 0.8991944444444444,
+      "episode_cluster_bootstrap_95pct_ci": [
+        0.8971403935185187,
+        0.9014931712962964
+      ],
+      "nominal_coverage": 0.9,
+      "n_intervals": 216000,
+      "absolute_error": 0.0008055555555556149
+    },
+    "0.95": {
+      "empirical_coverage": 0.9494953703703704,
+      "episode_cluster_bootstrap_95pct_ci": [
+        0.9480454861111113,
+        0.9508929398148149
+      ],
+      "nominal_coverage": 0.95,
+      "n_intervals": 216000,
+      "absolute_error": 0.0005046296296296049
+    }
+  },
+  "evpi_mc_interval_coverage": {
+    "nominal_coverage": 0.95,
+    "empirical_coverage": 0.953125,
+    "posterior_state_cluster_bootstrap_95pct_ci": [
+      0.9379947916666665,
+      0.9692968750000001
+    ],
+    "n_intervals": 960,
+    "mean_absolute_error_vs_high_draw_reference": 0.008644514288777527,
+    "reference_draws_per_state": 120000,
+    "replicates_per_state": 80,
+    "posterior_states": 12,
+    "reference_note": "High-draw numerical reference, not analytic ground truth; reference MC error is nonzero."
+  },
+  "p3_multistep_heldout_interval_coverage": {
+    "target": "fixed posterior-predictive-greedy continuation after a forced root action; conditional on sampled stationary theta",
+    "nominal_level": 0.95,
+    "predictive_return_interval_coverage": 0.9827067057291666,
+    "predictive_return_test_count": 122880,
+    "posterior_model_cluster_bootstrap_95pct_ci_predictive": [
+      0.9811301676432292,
+      0.9840987141927083
+    ],
+    "conditional_mean_t_interval_coverage": 0.9510416666666667,
+    "conditional_mean_interval_count": 960,
+    "posterior_model_cluster_bootstrap_95pct_ci_mean": [
+      0.9375,
+      0.9651302083333333
+    ],
+    "design": [
+      {
+        "horizon": 2,
+        "models": 160,
+        "root_actions": 3,
+        "training_rollouts_per_model_action": 128,
+        "heldout_rollouts_per_model_action": 128
+      },
+      {
+        "horizon": 3,
+        "models": 160,
+        "root_actions": 3,
+        "training_rollouts_per_model_action": 128,
+        "heldout_rollouts_per_model_action": 128
+      }
+    ],
+    "note": "Training and test rollout replicates are disjoint halves of the same independent rollout table. Coverage is conditional on sampled theta and the fixed continuation policy; it is not Bayes-optimal episode-regret calibration."
+  },
+  "limitations": [
+    "Calibration is assessed under the correctly specified stationary prior-predictive T1 model, not under arbitrary or adversarial opponent misspecification.",
+    "Top-label and classwise ECE depend on fixed 10-bin choices; Brier score and log loss are reported alongside them.",
+    "Repeated posterior intervals within an episode are dependent; coverage is a prior-predictive marginal coverage estimate, not an independent-binomial test.",
+    "EVPI coverage uses a high-draw Monte Carlo reference, not an analytic integral; it assesses MC standard-error intervals conditional on sampled posterior states.",
+    "P3 coverage is conditional on the sampled stationary theta and fixed continuation policy; it does not establish calibration under model misspecification or Bayes-optimal continuation.",
+    "No P0 novelty claim or THINK/PROBE/ACT controller calibration is implied; these phases do not yet implement that full controller."
+  ]
+}

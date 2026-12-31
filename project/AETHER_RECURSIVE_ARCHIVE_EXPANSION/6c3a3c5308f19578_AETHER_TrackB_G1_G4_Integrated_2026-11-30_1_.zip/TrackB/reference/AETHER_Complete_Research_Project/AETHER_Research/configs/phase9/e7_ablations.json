@@ -1,0 +1,28 @@
+{
+  "run_id": "AETHER-P9-E7-ABLATIONS-2026-11-29-001",
+  "seed_role": "confirmatory_test",
+  "master_plan_sha256": "c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6",
+  "seed_root": 611575278,
+  "heldout_test_policies": [
+    "test_switchback",
+    "test_state_aware"
+  ],
+  "replicates_per_policy": 30,
+  "posterior_models": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "pilot_samples_per_context": 16,
+  "simulation_budget": 48,
+  "batch_size": 2,
+  "kg_mc_samples": 64,
+  "source_files": [
+    "scripts/run_phase9_e7_ablations.py",
+    "src/triage/planners/triage_policy.py",
+    "src/triage/models/dirichlet_model.py",
+    "src/triage/envs/arena_n.py"
+  ]
+}

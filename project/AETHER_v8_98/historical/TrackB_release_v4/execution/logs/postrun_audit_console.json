@@ -1,0 +1,71 @@
+{
+  "classification": "post_confirmatory_integrity_audit",
+  "checks": {
+    "all_registered_primary_roots_have_results": true,
+    "all_primary_roots_consumed": true,
+    "all_consumed_run_ids_match": true,
+    "all_reserves_unused": true,
+    "no_retired_roots": true,
+    "consumed_count_matches": true,
+    "manifest_hash_bound": true,
+    "frozen_seed_ledger_unchanged": true,
+    "confirmatory_groups_valid": true,
+    "frozen_package_verification_still_passes": true
+  },
+  "group_checks": {
+    "G1": {
+      "expected_rows": 64,
+      "actual_rows": 64,
+      "root_ids_exact_match": true,
+      "seed_values_match_manifest": true,
+      "no_duplicate_root_ids": true,
+      "pass": true
+    },
+    "G2": {
+      "expected_rows": 100,
+      "actual_rows": 100,
+      "root_ids_exact_match": true,
+      "seed_values_match_manifest": true,
+      "no_duplicate_root_ids": true,
+      "pass": true
+    },
+    "G3": {
+      "expected_rows": 64,
+      "actual_rows": 64,
+      "root_ids_exact_match": true,
+      "seed_values_match_manifest": true,
+      "no_duplicate_root_ids": true,
+      "pass": true
+    },
+    "G5_H2": {
+      "expected_rows": 64,
+      "actual_rows": 64,
+      "root_ids_exact_match": true,
+      "seed_values_match_manifest": true,
+      "no_duplicate_root_ids": true,
+      "pass": true
+    },
+    "G5_H3_H4": {
+      "expected_rows": 64,
+      "actual_rows": 64,
+      "root_ids_exact_match": true,
+      "seed_values_match_manifest": true,
+      "no_duplicate_root_ids": true,
+      "pass": true
+    }
+  },
+  "registered_roots": 395,
+  "consumed_primary_roots": 356,
+  "unused_reserves": 39,
+  "retired_roots": 0,
+  "raw_result_hashes": {
+    "G1": "e1adf940efdcc1082a32c561881cdf35e5fbf7949429a765e2a377ef420a97df",
+    "G2": "1f31c4c843169685efbec69982e1f2aae1f461f1acbca8f7400b1a37fdcbd7b0",
+    "G3": "34004af61f52e7e37a74a4cc15a7952f2238f7e1eeac80b6f00290ed414b53aa",
+    "G5_H2": "ddd4c54ce8e5a405fcc46487c613ac39b0625eaef0357ec30cf940b92ac48a1a",
+    "G5_H3_H4": "d9568359a6b19b9af5acb9f53271be723d494995c8b464ffb59d3b9c0679c1d1"
+  },
+  "execution_ledger_sha256": "8c4c4d783da556a7279354cab82d15c656bd36bd694496012b7fc7d6230bf89e",
+  "frozen_integrity_verification_stdout": "{\n  \"verification\": \"AETHER Track B v4 freeze\",\n  \"pass\": true,\n  \"checks\": {\n    \"file_set_exact\": true,\n    \"all_sha256_match\": true,\n    \"file_count_matches\": true,\n    \"G1_G5_pass\": true,\n    \"confirmatory_seed_audit_pass\": true,\n    \"dry_run_pass\": true,\n    \"confirmatory_outcomes_not_run\": true,\n    \"ledger_all_unused\": true,\n    \"ledger_consumed_count_zero\": true,\n    \"confirmatory_root_count_matches\": true\n  },\n  \"missing_paths\": [],\n  \"unexpected_paths\": [],\n  \"hash_mismatches\": [],\n  \"file_count\": 45,\n  \"confirmatory_roots\": 395,\n  \"confirmatory_consumed_count\": 0\n}\n",
+  "pass": true
+}

@@ -1,0 +1,20 @@
+{
+  "schema": "aether.bmps-full-lifecycle-resource-probe-failed-attempt.v1",
+  "classification": "development_only_failed_attempt_preserved",
+  "confirmatory_authorization": false,
+  "observed_date": "2026-12-07",
+  "case": {
+    "replicate": 0,
+    "arms": 2,
+    "cost": 0.0001,
+    "seed_root": 9640000101
+  },
+  "failure": {
+    "phase": "Gaussian-process fitting in BO tuning after initial random design",
+    "exception": "sklearn.utils._param_validation.InvalidParameterError",
+    "message": "GaussianProcessRegressor random_state must be an int in [0, 4294967295]; legacy root_seed + iteration yielded 9640000103",
+    "resource_record_created": false,
+    "outcomes_saved": false
+  },
+  "disposition": "Preserved. Corrected only the synthetic development root to stay within the documented sklearn uint32 range; no analysis method, panel outcomes or confirmatory seed was touched."
+}

@@ -1,0 +1,76 @@
+{
+  "checkpoint": "v8.93",
+  "date": "2026-12-05",
+  "active_branch": "current/v6.2",
+  "parent_checkpoint": "v8.92",
+  "repository": "https://github.com/mcastron/BBRL",
+  "commit_sha": "5bc9913f022973dee8b5890fbae15edb900fdb0f",
+  "commit_url": "https://github.com/mcastron/BBRL/commit/5bc9913f022973dee8b5890fbae15edb900fdb0f",
+  "commit_page_observation": "Public commit page identifies this commit as an update to README.md adding the 2.0 changelog section.",
+  "archive_zip_comment": "5bc9913f022973dee8b5890fbae15edb900fdb0f",
+  "archive_comment_matches_commit": true,
+  "archive_integrity_test": "PASS",
+  "archive_entry_count": 349,
+  "source_archive_bytes": 577399,
+  "source_archive_sha256": "88b0365eb6fe6e49bf8070a107eea03dc663bc62778a2725d9ad8b3fbe5016af",
+  "source_tree_file_count": 298,
+  "release_feature_presence": {
+    "ANNAgent": {
+      "file_count": 13,
+      "sample_paths": [
+        "README.md",
+        "doc/command-line manual (BBRL-DDS).txt",
+        "doc/command-line manual (BBRL-export).txt",
+        "src/DDS/DDSLib.h",
+        "src/DDS/src/dds.cpp",
+        "src/DDS/src/dds.h",
+        "src/DDS/src/Agent/Agent.cpp",
+        "src/DDS/src/AgentFactory/AgentFactory.cpp"
+      ]
+    },
+    "EAgent": {
+      "file_count": 11,
+      "sample_paths": [
+        "README.md",
+        "doc/command-line manual (BBRL-DDS).txt",
+        "doc/command-line manual (BBRL-export).txt",
+        "src/DDS/DDSLib.h",
+        "src/DDS/src/dds.cpp",
+        "src/DDS/src/dds.h",
+        "src/DDS/src/Agent/Agent.cpp",
+        "src/DDS/src/Agent/EAgent.h"
+      ]
+    },
+    "sl_samples_generation": {
+      "file_count": 3,
+      "sample_paths": [
+        "README.md",
+        "src/main.cpp",
+        "doc/command-line manual (BBRL-DDS).txt"
+      ]
+    },
+    "new_agent_factory": {
+      "file_count": 3,
+      "sample_paths": [
+        "README.md",
+        "src/main.cpp",
+        "doc/command-line manual (BBRL-DDS).txt"
+      ]
+    },
+    "fann": {
+      "file_count": 27,
+      "sample_paths": [
+        "README.md",
+        "src/Utils/ExternalLibs.h",
+        "src/Utils/CMakeLists.txt",
+        "src/DDS/src/Agent/SLAgent/ANNAgent.cpp",
+        "src/DDS/src/Agent/SLAgent/ANNAgent.h",
+        "src/Utils/src/fann/fixedfann.c",
+        "src/Utils/src/fann/fann_cascade.h",
+        "src/Utils/src/fann/fann_cascade.c"
+      ]
+    }
+  },
+  "interpretation": "The uploaded ZIP carries the exact full commit SHA in its ZIP comment, matching the public GitHub commit page. The source tree also contains the README-announced 2.0 feature families. This establishes archive-to-commit metadata linkage and strong content consistency. It does not establish a signed tag/release attestation; the public commit page is a commit, not itself proof of a signed release tag.",
+  "remaining": "Signed tag verification and protocol-matched native benchmark reproduction remain separate gates."
+}

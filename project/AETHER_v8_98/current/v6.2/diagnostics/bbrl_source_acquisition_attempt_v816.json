@@ -1,0 +1,27 @@
+{
+  "archive_download_attempted": false,
+  "archive_sha256": null,
+  "command": "python tools/acquire_bbrl_source_v809.py <destination> --timeout 2 --retries 0",
+  "commit_resolution_attempts": [
+    {
+      "endpoint": "github_rest_commit",
+      "error": "Temporary failure in name resolution",
+      "status": "failed"
+    },
+    {
+      "endpoint": "github_atom_commit_feed",
+      "error": "Temporary failure in name resolution",
+      "status": "failed"
+    }
+  ],
+  "commit_sha": null,
+  "exit_code": 2,
+  "interpretation": "observed network/DNS failure in this runtime; not evidence the upstream repository is unavailable globally",
+  "native_build_performed": false,
+  "native_execution_performed": false,
+  "native_parity_established": false,
+  "reason_archive_not_attempted": "A full immutable commit SHA could not be resolved; mutable branch archives are prohibited by the acquisition policy.",
+  "repository": "https://github.com/mcastron/BBRL",
+  "schema": "aether.bbrl.source_acquisition_attempt.v816",
+  "source_acquired": false
+}

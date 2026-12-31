@@ -1,0 +1,30 @@
+{
+  "classification": "development_exact_dp_feasibility_benchmark",
+  "instance": "2-context stateful Arena-Deep v2, Beta priors (1,1),(.8,1.2)",
+  "results": [
+    {
+      "horizon": 4,
+      "value": 1.4,
+      "states": 155,
+      "runtime_seconds": 0.0009713060007925378
+    },
+    {
+      "horizon": 8,
+      "value": 3.400138888888889,
+      "states": 1365,
+      "runtime_seconds": 0.008295018998978776
+    },
+    {
+      "horizon": 16,
+      "value": 7.427109643555599,
+      "states": 15657,
+      "runtime_seconds": 0.16054472500036354
+    },
+    {
+      "horizon": 32,
+      "value": 15.517966729340056,
+      "states": 210001,
+      "runtime_seconds": 1.8985273240014067
+    }
+  ]
+}

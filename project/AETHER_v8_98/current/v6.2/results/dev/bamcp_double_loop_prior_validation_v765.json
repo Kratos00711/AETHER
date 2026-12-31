@@ -1,0 +1,70 @@
+{
+  "analytic_dirichlet_reference": {
+    "component_mean": 0.1111111111111111,
+    "component_variance": 0.04938271604938271
+  },
+  "classification": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY_NOT_PAPER_REPRODUCTION",
+  "draws_per_row": 50000,
+  "lazy_sampling": {
+    "fresh_model_required_per_simulation": true,
+    "one_row_drawn_on_first_visit": true,
+    "same_row_cached_within_model": true
+  },
+  "limitations": [
+    "This validates the prior row sampler, not the complete BAMCP planner.",
+    "Reward function for sampled non-true transitions is an explicit zero-default operationalization.",
+    "No paper-scale 1000-step online benchmark or 0.25-second planning sweep was run.",
+    "No reported BAMCP mean-return reproduction is claimed."
+  ],
+  "monte_carlo": {
+    "component_means": [
+      0.11169592572006623,
+      0.11172524194449278,
+      0.11127891822482872,
+      0.1120659560677596,
+      0.11096255040783139,
+      0.11062954346016247,
+      0.11063493878777843,
+      0.11006451869680557,
+      0.1109424066902682
+    ],
+    "component_variances": [
+      0.049737696877983406,
+      0.04966668597352211,
+      0.049539392974756236,
+      0.04977564315368174,
+      0.04971792278312742,
+      0.048933617273450115,
+      0.04887157726361253,
+      0.04884458210478957,
+      0.04945645021508481
+    ],
+    "max_abs_mean_error": 0.0010465924143055333,
+    "max_abs_variance_error": 0.000538133944593143,
+    "mean_tolerance": 0.0045,
+    "variance_tolerance": 0.003
+  },
+  "schema": "aether.bamcp-double-loop-prior-validation.v1",
+  "seed": 76405,
+  "source_domain": {
+    "action_count": 2,
+    "classification": "DEVELOPMENT_DOMAIN_AND_PRIOR_VALIDATION_ONLY",
+    "discount": 0.95,
+    "environment_steps": 1000,
+    "left_loop_reward_per_5_steps": 2.0,
+    "prior_component_alpha": 0.1111111111111111,
+    "prior_total_concentration_per_row": 1.0,
+    "reward_operationalization": "known state-action reward R(s,a): 1 at state 4, 2 at state 8, otherwise 0",
+    "right_loop_reward_per_5_steps": 1.0,
+    "source_graph_checks": "PASS",
+    "start_state": 0,
+    "state_count": 9
+  },
+  "spec": {
+    "environment_steps": 1000,
+    "gamma": 0.95,
+    "prior_component_alpha": 0.1111111111111111,
+    "prior_total_concentration": 1.0
+  },
+  "status": "PASS"
+}

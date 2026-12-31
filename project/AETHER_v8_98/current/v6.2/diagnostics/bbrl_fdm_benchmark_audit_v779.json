@@ -1,0 +1,62 @@
+{
+  "classification": "DEVELOPMENT_BENCHMARK_DEFINITION_ONLY",
+  "limitations": [
+    "Formal Appendix B tensors implemented; independent cross-check against author supplementary distribution files or source remains pending.",
+    "No BBRL offline-training or full N=500 evaluation protocol is implemented in this increment.",
+    "No author C++ source commit or binary parity is established.",
+    "BBRL FDM protocol remains separate from Guez fixed BAMCP benchmark domains."
+  ],
+  "prior_cases": {
+    "accurate": "prior distribution equals structured test distribution",
+    "inaccurate": "uniform FDM prior with every transition concentration equal to one; structured test distribution retained"
+  },
+  "schema": "aether.bbrl_fdm_benchmark_audit.v779",
+  "source": {
+    "appendix_pdf_url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+    "article_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+    "citation": "Castronovo, Ernst, Cou\u00ebtoux & Fonteneau (2016), Benchmarking for Bayesian Reinforcement Learning, PLOS ONE 11(6):e0157088",
+    "doi": "10.1371/journal.pone.0157088",
+    "repository_license": "GPL-2.0",
+    "repository_url": "https://github.com/mcastron/BBRL",
+    "source_checkout": "NOT_AVAILABLE_DNS_FAILURE",
+    "source_code_copied": false
+  },
+  "tasks": {
+    "GENERALIZED_CHAIN": {
+      "initial_state_zero_based": 0,
+      "n_actions": 3,
+      "n_states": 5
+    },
+    "GENERALIZED_DOUBLE_LOOP": {
+      "initial_state_zero_based": 0,
+      "n_actions": 2,
+      "n_states": 9
+    },
+    "GRID_5X5": {
+      "action_order": [
+        "up",
+        "down",
+        "left",
+        "right"
+      ],
+      "goal_reachable": false,
+      "goal_state_zero_based": 24,
+      "initial_state_zero_based": 0,
+      "n_actions": 4,
+      "n_states": 25
+    }
+  },
+  "validation": {
+    "benchmark_experiments_run": false,
+    "combined_regression_tests_passed": 21,
+    "combined_v778_v779_tests_passed": 19,
+    "confirmatory_seeds_generated": false,
+    "fdm_tests_passed": 10,
+    "full_suite": "TIMED_OUT_AFTER_300_SECONDS_AT_APPROXIMATELY_56_PERCENT; NO_FULL_SUITE_PASS_CLAIM",
+    "json_errors": 0,
+    "json_files_checked": 1322,
+    "launch_path_audit_tests_passed": 2,
+    "python_ast_errors": 0,
+    "python_files_ast_checked": 292
+  }
+}

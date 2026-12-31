@@ -1,0 +1,73 @@
+{
+  "schema": "aether.bmps-aggregate-power-development-sensitivity.v1",
+  "classification": "development_variance_only_planning_not_confirmatory",
+  "source_result_sha256": "3477168a1bc57b37d78368d84304046c83f3a7f06aae0dd8439f1ee6016de919",
+  "source_manifest_sha256": "bb1c3b987766804a478a95357b53fa9ac73e5e8b886045a8c8b4717191295ffb",
+  "source_pilot_pairs_per_cell": 32,
+  "arms": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "costs": [
+    0.0001,
+    0.00031622776601683794,
+    0.001,
+    0.0031622776601683794,
+    0.01,
+    0.0316227766016838,
+    0.1
+  ],
+  "primary_estimand": "within each arm count, equal-weight mean over seven cost-specific paired mean differences in posterior-expected net reward (depth2 minus BMPS)",
+  "mde_absolute_utility": 0.01,
+  "mde_basis": "owner-delegated local planning choice; one-hundredth absolute utility unit, carried forward from existing v9.17 project design but not independently validated as a BMPS domain threshold",
+  "test_alpha": "two-sided family-wise .05, conservative Bonferroni alpha .0125 for power across four arm-count primary tests; final analysis uses Holm across the four tests",
+  "variance_upper_bound": "one-sided family-wise 95% chi-square upper variance bound per each of 28 arm-count × cost cells using Bonferroni .05/28, propagated to the equal-weight cost aggregate",
+  "power_target": 0.8,
+  "method": "noncentral-t approximation using aggregate variance upper bound and Satterthwaite degrees of freedom; independent development worlds across cost cells",
+  "minimum_n_by_arms": [
+    {
+      "arms": 2,
+      "paired_sd_aggregate_upper": 0.08508067128258795,
+      "satterthwaite_df": 185.65137579221116,
+      "minimum_n_per_cost_for_80pct": 821,
+      "power_at_n_2000": 0.9966783954160342
+    },
+    {
+      "arms": 3,
+      "paired_sd_aggregate_upper": 0.06836868315991157,
+      "satterthwaite_df": 189.66955673607697,
+      "minimum_n_per_cost_for_80pct": 530,
+      "power_at_n_2000": 0.9999668582556799
+    },
+    {
+      "arms": 4,
+      "paired_sd_aggregate_upper": 0.08218103904701228,
+      "satterthwaite_df": 138.46291896694234,
+      "minimum_n_per_cost_for_80pct": 771,
+      "power_at_n_2000": 0.9980259946997894
+    },
+    {
+      "arms": 5,
+      "paired_sd_aggregate_upper": 0.05835135315589789,
+      "satterthwaite_df": 163.47699969018856,
+      "minimum_n_per_cost_for_80pct": 388,
+      "power_at_n_2000": 0.9999998232097715
+    }
+  ],
+  "planned_n_per_arm_cost_cell": 2000,
+  "planned_total_paired_worlds": 56000,
+  "planned_power_at_n_2000": {
+    "2": 0.9966783954160342,
+    "3": 0.9999668582556799,
+    "4": 0.9980259946997894,
+    "5": 0.9999998232097715
+  },
+  "notes": [
+    "No pilot mean or superiority result was inspected for this calculation.",
+    "Cost-specific contrasts are secondary/descriptive; primary inference is the equal-weight cost aggregate within each arm count.",
+    "N=2000 retains the source-reported per-condition test budget as a floor and exceeds the computed sensitivity requirement for all four arm counts.",
+    "Power remains model-dependent and does not resolve source fidelity, missingness, resource parity, seed disjointness, or execution authorization."
+  ]
+}

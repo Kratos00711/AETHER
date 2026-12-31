@@ -1,0 +1,418 @@
+{
+  "experiment": "uct_disagreement_incremental_predictive_value_v6_48",
+  "classification": "secondary grouped cross-validation reanalysis of verified v6.44 development data; no new search runs or seeds",
+  "source_checkpoint_manifest_sha256": "6af8a7830ed5dc47bd336288cd9b2cc2f776429dd81f7b2b2b9ef080dca5ec50",
+  "design": {
+    "worlds_per_condition": 96,
+    "runs_per_world_coefficient": 8,
+    "conditions": 12,
+    "grouped_cv_folds": 5,
+    "fold_assignment": "deterministic world-level split; all runs from a world remain in one fold",
+    "bootstrap_draws": 2000,
+    "bootstrap_unit": "world cluster",
+    "outcome": "visited-state oracle action mismatch fraction",
+    "baseline_predictors": [
+      "tree_nodes_total",
+      "search_wall_seconds",
+      "mean_visited_state_fraction"
+    ],
+    "incremental_predictor": "mean_peer_disagreement",
+    "model": "OLS with training-fold standardization; intercept; no clipping",
+    "exploration_grid_frozen": [
+      0.5,
+      1.4142135623730951,
+      2.0
+    ]
+  },
+  "validation": {
+    "checkpoint_units": 1152,
+    "checkpoint_hashes_verified": true,
+    "candidate_records": 36864,
+    "policy_maps": 36864,
+    "run_level_records": 9216,
+    "max_bellman_identity_error": 8.326672684688674e-16,
+    "all_cv_predictions_out_of_world": true
+  },
+  "condition_results": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.14699324931353783,
+      "heldout_rmse_plus_disagreement": 0.09213927563987558,
+      "heldout_mae_baseline": 0.11958097603695494,
+      "heldout_mae_plus_disagreement": 0.07082841527270684,
+      "heldout_r2_baseline": -0.007319300292621955,
+      "heldout_r2_plus_disagreement": 0.6042126018478116,
+      "rmse_improvement_baseline_minus_extended": 0.05485397367366225,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.04789721882919972,
+        0.06177103368672532
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.1391147397778985,
+      "heldout_rmse_plus_disagreement": 0.08676902428111265,
+      "heldout_mae_baseline": 0.11452547839128042,
+      "heldout_mae_plus_disagreement": 0.06658330815408066,
+      "heldout_r2_baseline": -0.0068981735152886525,
+      "heldout_r2_plus_disagreement": 0.608286368332094,
+      "rmse_improvement_baseline_minus_extended": 0.05234571549678586,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.044532258374498146,
+        0.05987446560101355
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.13509967725861816,
+      "heldout_rmse_plus_disagreement": 0.07797702198602581,
+      "heldout_mae_baseline": 0.11119436709534641,
+      "heldout_mae_plus_disagreement": 0.06179176932655784,
+      "heldout_r2_baseline": -0.007080413152348308,
+      "heldout_r2_plus_disagreement": 0.6645028645158617,
+      "rmse_improvement_baseline_minus_extended": 0.057122655272592346,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.0514285683361086,
+        0.06295653095309481
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.1792207025206647,
+      "heldout_rmse_plus_disagreement": 0.1570289081920382,
+      "heldout_mae_baseline": 0.1416287103033946,
+      "heldout_mae_plus_disagreement": 0.12482892208615709,
+      "heldout_r2_baseline": -0.007672218179706647,
+      "heldout_r2_plus_disagreement": 0.22642547995381102,
+      "rmse_improvement_baseline_minus_extended": 0.022191794328626474,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.01404611420521568,
+        0.03157262519208287
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.16567122910453072,
+      "heldout_rmse_plus_disagreement": 0.15137489519603028,
+      "heldout_mae_baseline": 0.13275219406567568,
+      "heldout_mae_plus_disagreement": 0.12285743550176997,
+      "heldout_r2_baseline": -0.009316783458930944,
+      "heldout_r2_plus_disagreement": 0.1573620445702183,
+      "rmse_improvement_baseline_minus_extended": 0.014296333908500436,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.0063957600642089805,
+        0.021458595611760806
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.16581166633943728,
+      "heldout_rmse_plus_disagreement": 0.15211040321367159,
+      "heldout_mae_baseline": 0.1342231746127541,
+      "heldout_mae_plus_disagreement": 0.12158837478144723,
+      "heldout_r2_baseline": -0.008294117420012626,
+      "heldout_r2_plus_disagreement": 0.151454956616078,
+      "rmse_improvement_baseline_minus_extended": 0.013701263125765695,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.008438253838491828,
+        0.018933168077937473
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.0912981581567105,
+      "heldout_rmse_plus_disagreement": 0.05874090671448957,
+      "heldout_mae_baseline": 0.07408014622397899,
+      "heldout_mae_plus_disagreement": 0.0469778677495471,
+      "heldout_r2_baseline": -0.01576107126376769,
+      "heldout_r2_plus_disagreement": 0.5795166301562203,
+      "rmse_improvement_baseline_minus_extended": 0.03255725144222093,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.027724097354301463,
+        0.03764861069935781
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.08786750398713804,
+      "heldout_rmse_plus_disagreement": 0.0551277628920458,
+      "heldout_mae_baseline": 0.0715736775142614,
+      "heldout_mae_plus_disagreement": 0.0431571865390061,
+      "heldout_r2_baseline": -0.0245934043174183,
+      "heldout_r2_plus_disagreement": 0.5966930423832313,
+      "rmse_improvement_baseline_minus_extended": 0.032739741095092235,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.027711186723362955,
+        0.0375757034930789
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.08009532943239563,
+      "heldout_rmse_plus_disagreement": 0.04918179066448694,
+      "heldout_mae_baseline": 0.0641076397914433,
+      "heldout_mae_plus_disagreement": 0.03854997933878345,
+      "heldout_r2_baseline": -0.009297270872294705,
+      "heldout_r2_plus_disagreement": 0.6194485431348642,
+      "rmse_improvement_baseline_minus_extended": 0.030913538767908685,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.02652547698295415,
+        0.03519435921247642
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.10063402197142543,
+      "heldout_rmse_plus_disagreement": 0.09315178135856107,
+      "heldout_mae_baseline": 0.079564655269178,
+      "heldout_mae_plus_disagreement": 0.07428910396019989,
+      "heldout_r2_baseline": -0.0037159920193128304,
+      "heldout_r2_plus_disagreement": 0.13998997817819936,
+      "rmse_improvement_baseline_minus_extended": 0.007482240612864358,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.004348701962047912,
+        0.0102739647337999
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.10040408430294952,
+      "heldout_rmse_plus_disagreement": 0.09252764474719616,
+      "heldout_mae_baseline": 0.0816234414751091,
+      "heldout_mae_plus_disagreement": 0.07508772303527277,
+      "heldout_r2_baseline": -0.010218441059063998,
+      "heldout_r2_plus_disagreement": 0.1420627039851763,
+      "rmse_improvement_baseline_minus_extended": 0.007876439555753359,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.004881790578815007,
+        0.010872913308111297
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "n_worlds": 96,
+      "n_runs": 768,
+      "folds": 5,
+      "baseline_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction"
+      ],
+      "extended_features": [
+        "tree_nodes_total",
+        "search_wall_seconds",
+        "mean_visited_state_fraction",
+        "mean_peer_disagreement"
+      ],
+      "heldout_rmse_baseline": 0.09902018566728163,
+      "heldout_rmse_plus_disagreement": 0.09177508708281923,
+      "heldout_mae_baseline": 0.07871937956118367,
+      "heldout_mae_plus_disagreement": 0.07251942447983918,
+      "heldout_r2_baseline": -0.0018802959187316226,
+      "heldout_r2_plus_disagreement": 0.13936704225812102,
+      "rmse_improvement_baseline_minus_extended": 0.0072450985844624005,
+      "rmse_improvement_cluster_bootstrap_95_interval": [
+        0.005047190128968011,
+        0.009518631680044926
+      ],
+      "interpretation": "positive RMSE improvement means peer disagreement improves held-out prediction beyond tree-node count, sampling time, and visited-state coverage"
+    }
+  ],
+  "limitations": [
+    "This is not an independent replication; it reuses v6.44 worlds and policy maps.",
+    "The outcome uses privileged latent-world oracle labels.",
+    "Action-value gaps were not logged consistently and are excluded, not imputed.",
+    "Only linear OLS predictive comparison is tested; no model selection on held-out folds.",
+    "Bootstrap intervals are exploratory across 12 cells and are not multiplicity-adjusted.",
+    "Predictive association does not establish causality or utility of an intervention."
+  ]
+}

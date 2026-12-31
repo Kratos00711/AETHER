@@ -1,0 +1,267 @@
+{
+  "classification": "development_only_G1_stateful_v2_corrected_expected_value_evaluation",
+  "design": "Each development root defines a latent theta world drawn once from the declared prior. For each method, repeated independent environment outcome streams estimate conditional expected policy return in that world. Root-level paired differences are bootstrapped; no single realized episode is mislabeled as expected regret.",
+  "testbed": "Beta-Bernoulli contexts; probe cost+observation; invest cost+persistent investment state; harvest observation+state-dependent reward.",
+  "agents": [
+    {
+      "agent_id": "stateful-low",
+      "horizon": 4,
+      "priors": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "stake": 0.75,
+      "probe_cost": 0.02,
+      "invest_cost": 0.1,
+      "uninvested_success_reward": 0.2,
+      "invested_success_reward": 1.0,
+      "learning_rate": 1.0
+    },
+    {
+      "agent_id": "stateful-mid",
+      "horizon": 6,
+      "priors": [
+        [
+          0.7,
+          0.9
+        ],
+        [
+          1.2,
+          0.8
+        ]
+      ],
+      "stake": 1.0,
+      "probe_cost": 0.025,
+      "invest_cost": 0.12,
+      "uninvested_success_reward": 0.2,
+      "invested_success_reward": 1.1,
+      "learning_rate": 0.8
+    },
+    {
+      "agent_id": "stateful-high",
+      "horizon": 8,
+      "priors": [
+        [
+          1.5,
+          1.0
+        ],
+        [
+          0.8,
+          1.4
+        ]
+      ],
+      "stake": 1.3,
+      "probe_cost": 0.03,
+      "invest_cost": 0.14,
+      "uninvested_success_reward": 0.18,
+      "invested_success_reward": 1.15,
+      "learning_rate": 0.6
+    }
+  ],
+  "seed_partition": {
+    "tuning_roots": [
+      14364491686297522498,
+      13660453441268421287,
+      17762998355564562918,
+      4450072919360232501,
+      5119819572075627224,
+      16365487502901210856,
+      9715773133554168547,
+      9676603262605295350,
+      10101358254690665460,
+      6197515383914207417,
+      4606145559458064457,
+      10711758989269817258,
+      152257354106538366,
+      16030638762199472617,
+      8073939212646493144,
+      13474012548971112942,
+      15811674960446188977,
+      12243959415149678012,
+      4117537436408848219,
+      3860315900969563336,
+      373850036545279348,
+      7119141791130714177,
+      8978090531634822775,
+      14482272116499044666,
+      5301192834504336926,
+      15607294804322132531,
+      7092464644737466303,
+      11529011196329164689,
+      6782562671321566230,
+      11804372304264519651,
+      17959637384857342720,
+      7823796359670285520
+    ],
+    "heldout_development_roots": [
+      6996473452848660378,
+      791538648199685348,
+      3954055755758582892,
+      11448470396166550997,
+      6567203049052490188,
+      5337578283057620701,
+      17061164220189775784,
+      14566913173655360958,
+      13979320863037822544,
+      11940518338662827197,
+      567162162927150752,
+      576983474150080537,
+      579827641111076555,
+      4860960930552424596,
+      10303697882863183559,
+      18198039945647087685,
+      13268588200993097386,
+      2383075210213021284,
+      17163881775083884266,
+      13137317757140705142,
+      12927328712574167274,
+      9610126206900385669,
+      2246716402158567756,
+      471380112386672824,
+      5815839626138939194,
+      18195660399569681357,
+      14417695062743460956,
+      15219843744613220944,
+      1423257614746470667,
+      3278976925941384101,
+      9746106164483244878,
+      3939008562582276288
+    ]
+  },
+  "tuning": {
+    "candidate_configs": {
+      "expectimax_depths": [
+        1,
+        2
+      ],
+      "posterior_trajectories_per_action": [
+        16,
+        32
+      ],
+      "tuning_roots": 32,
+      "heldout_roots": 32,
+      "replications_per_root_agent_method_config": 4
+    },
+    "mean_normalized_return": {
+      "expectimax_d1": 2.990869791666667,
+      "expectimax_d2": 2.990869791666667,
+      "posterior_M16": 0.316678301463212,
+      "posterior_M32": 0.3568633122530586
+    },
+    "selected_expectimax_depth": 1,
+    "selected_posterior_trajectories_per_action": 32,
+    "replications_per_root_agent_config": 4
+  },
+  "evaluation": {
+    "replications_per_root_agent_method": 8,
+    "paired_seed_cluster_bootstrap_replicates": 10000,
+    "ci": "two-sided percentile 95%",
+    "one_sided_test": "paired cluster sign-flip randomization test, alpha=.05"
+  },
+  "gate_margin_delta_nec": 0.02,
+  "gate_summaries": {
+    "B1": {
+      "mean_improvement": 0.3203567557003508,
+      "paired_seed_cluster_bootstrap_95_ci": [
+        0.2861974228891806,
+        0.35379532945014386
+      ],
+      "one_sided_signflip_p": 9.999000099990002e-05,
+      "positive_root_clusters": 32,
+      "n_root_clusters": 32,
+      "paired_cluster_improvements": [
+        0.3054391850260131,
+        0.32945628126480203,
+        0.2735300127658591,
+        0.24082760747004933,
+        0.08632918250364875,
+        0.4547300588808404,
+        0.3354536958413722,
+        0.47424937999899874,
+        0.3198380223315888,
+        0.3203053697478021,
+        0.22760306553911205,
+        0.36488063777307966,
+        0.4406287666986295,
+        0.43040747495927634,
+        0.4176935433249768,
+        0.345759166676294,
+        0.22881851781251325,
+        0.4716590827258479,
+        0.30465828702580516,
+        0.31292342265583784,
+        0.44057316878275704,
+        0.21715649393284733,
+        0.2448025576004036,
+        0.2354848523357864,
+        0.2532419481702269,
+        0.24178005271933978,
+        0.4703250335994332,
+        0.3990346661429391,
+        0.11262579329320654,
+        0.33501011593248536,
+        0.33302742445422584,
+        0.28316331442522824
+      ]
+    },
+    "expectimax": {
+      "mean_improvement": -0.014319011198888433,
+      "paired_seed_cluster_bootstrap_95_ci": [
+        -0.033114026932978276,
+        0.005535986473099269
+      ],
+      "one_sided_signflip_p": 0.9163083691630837,
+      "positive_root_clusters": 10,
+      "n_root_clusters": 32,
+      "paired_cluster_improvements": [
+        0.0,
+        -0.04561496108627257,
+        0.0845442126179831,
+        -0.009417949991720494,
+        -0.039405684754521976,
+        -0.006537027249236586,
+        -0.03515900281888651,
+        -0.033433902983321606,
+        -0.013992382844841852,
+        -0.03588135452889551,
+        -0.09416915052160954,
+        0.15668678059666433,
+        -0.025476421188630475,
+        -0.007707892882311514,
+        0.010603858350951364,
+        0.07618797823834995,
+        -0.03765747929158148,
+        -0.021888971684053682,
+        0.013731060606060608,
+        0.05375337679116745,
+        -0.13300008279516473,
+        -0.15029031258062903,
+        -0.024712972750763455,
+        0.008786636860407338,
+        0.0049763744960084995,
+        -0.05596297275076346,
+        -0.009446952367749164,
+        -0.026672979797979824,
+        4.368407675690855e-05,
+        -0.052637206510395614,
+        -0.035353535353535366,
+        0.026896875734085047
+      ]
+    }
+  },
+  "G1_pass": false,
+  "wall_time_seconds": 1201.4529497623444,
+  "limitations": [
+    "Finite synthetic two-context Beta-Bernoulli family; not Arena-N asynchronous allocation.",
+    "Posterior-sampled planner uses a posterior-root-sampled latent world and fresh private posterior draws at every simulated replan; each private draw is solved by exact known-theta finite-horizon DP.",
+    "Monte Carlo policy values use eight independent observation replications per root; uncertainty from this inner evaluation is not separately nested in the root bootstrap.",
+    "Learning rate is explicit and applied as fractional conjugate pseudo-count update; it is fixed per agent and not tuned."
+  ]
+}
+OUTPUT=/mnt/data/TrackB/results/trackB/dev/g1_stateful_corrected.json

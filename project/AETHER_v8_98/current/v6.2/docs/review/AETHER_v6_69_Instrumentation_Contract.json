@@ -1,0 +1,59 @@
+{
+  "increment": "v6.69",
+  "date": "2026-12-03",
+  "active_line": "current/v6.2",
+  "base": "v6.68",
+  "isolated_process": {
+    "worker": "fresh Python worker with one direct command child",
+    "shell": false,
+    "wall_time": "parent-observed elapsed time including worker startup",
+    "cpu_time": "direct child user plus system CPU from POSIX RUSAGE_CHILDREN",
+    "peak_rss": "direct child ru_maxrss; Linux/BSD KiB converted to bytes; macOS bytes",
+    "stdout_stderr": "retained files",
+    "timeout": "explicit timed_out flag; caller must inspect succeeded",
+    "gpu_memory": null,
+    "limitations": [
+      "detached descendants are not guaranteed to be included",
+      "not container-wide memory accounting",
+      "platforms without resource report CPU/RSS as missing",
+      "GPU memory requires a separate supported sampler"
+    ]
+  },
+  "bmps_bo_tuning": {
+    "gp_objective_evaluations": "number of evaluated weight vectors returned by trials",
+    "candidate_validation_episodes": "objective evaluations multiplied by development seed count, checked against observed episode calls",
+    "posterior_mc_draws": "observed computation plus STOP decisions multiplied by mc_samples and arm count",
+    "time": "whole tuning call in tuning_seconds",
+    "test_episodes": null
+  },
+  "bmps_budget_protocol": {
+    "stage_order": ["BO training evaluations", "shortlist validation evaluations", "held-out test evaluation"],
+    "gp_objective_evaluations": "BO iteration count",
+    "training_episodes": "bo_iterations times train_episodes",
+    "candidate_validation_episodes": "selection_top_k times declared per-candidate selection episode count",
+    "test_episodes": "declared held-out test episode count",
+    "tuning_seconds": "end-to-end wall time minus measured episode-evaluation phase durations; residual includes GP and orchestration overhead",
+    "shortlist_interpretation": "caller-selected per_candidate or pooled_total; source ambiguity unresolved"
+  },
+  "concurrency": "instrumented BMPS calls use module-global temporary wrappers; do not run concurrently with other BMPS calls in threads within the same process",
+  "validation": {
+    "targeted_tests_passed": 43,
+    "full_integrated_suite": "NOT_RUN_NOT_VERIFIED"
+  },
+  "not_performed": [
+    "paper-scale BMPS grid",
+    "DQN 5,000,000-step training",
+    "h=25 exact-DP sweep",
+    "matched-resource benchmark",
+    "confirmatory seeds or experiments"
+  ],
+  "gate_state": {
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN_INCOMPLETE",
+    "G3": "OPEN_NOT_DEMONSTRATED",
+    "G4": "OPEN_NOT_PASSED",
+    "G5": "OPEN_INCOMPLETE",
+    "G6": "NOT_FROZEN"
+  }
+}

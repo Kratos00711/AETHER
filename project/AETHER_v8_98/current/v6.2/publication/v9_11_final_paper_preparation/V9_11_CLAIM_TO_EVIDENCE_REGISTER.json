@@ -1,0 +1,50 @@
+{
+  "study_identity": "Track B v4 frozen synthetic study; not pooled with v1-v3 or Track A",
+  "confirmatory_result_source": "historical/TrackB_release_v4/execution/results/confirmatory_summary_v4.json and confirmatory_analysis_v4.json",
+  "freeze_source": "historical/TrackB_release_v4/frozen_source/AETHER_TrackB_Redesign_v4/prereg/freeze_integrity_v4.json",
+  "manuscript_source": "current/v6.2/publication/faculty_draft_2026-12-04/TrackB_v4_Faculty_Manuscript_Draft.md",
+  "claims": [
+    {
+      "claim": "G1 full-horizon gain 0.22520; 95% interval [0.16520,0.28520]",
+      "evidence": "confirmatory_analysis_v4.json:G1",
+      "qualification": "designed parity chain only"
+    },
+    {
+      "claim": "G2 four estimator RMSE upper bounds below 0.025",
+      "evidence": "confirmatory_analysis_v4.json:G2",
+      "qualification": "exact small-instance targets only"
+    },
+    {
+      "claim": "G3 oracle gap 0.09809",
+      "evidence": "confirmatory_analysis_v4.json:G3",
+      "qualification": "privileged diagnostic, not deployable"
+    },
+    {
+      "claim": "H2 net utility difference 0.02897; mean 2.03125 query units",
+      "evidence": "confirmatory_analysis_v4.json:G5.H2 and confirmatory_summary_v4.json:G5.H2",
+      "qualification": "registered cost 0.03; fixed policy cannot skip screen"
+    },
+    {
+      "claim": "H3 allocator gain 0.11791",
+      "evidence": "confirmatory_analysis_v4.json:G5.H3",
+      "qualification": "versus preregistered equal split; synthetic setting"
+    },
+    {
+      "claim": "H4 p95 latency 0.04517 ms dynamic, 0.03269 ms equal split",
+      "evidence": "confirmatory_summary_v4.json:G5.H4",
+      "qualification": "same outcome estimand as H3 plus timing gate; not independent replication"
+    },
+    {
+      "claim": "No superiority over BMPS, dynamic VOC, canonical IDS, independent BAMCP",
+      "evidence": "manuscript Sections 4.4, 8.4, 9",
+      "qualification": "these comparators excluded"
+    }
+  ],
+  "excluded_or_prohibited_claims": [
+    "real-world generalization",
+    "superiority over excluded literature methods",
+    "Track A hypothesis success",
+    "BBRL pilot or infrastructure smoke as confirmatory evidence",
+    "H3 and H4 as independent reward replications"
+  ]
+}

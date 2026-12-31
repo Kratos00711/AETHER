@@ -1,0 +1,275 @@
+{
+  "version": "v9.02",
+  "run_id": "AETHER-v902-native-random-GC-single-condition-smoke",
+  "classification": "NATIVE_SINGLE_CONDITION_PLUMBING_SMOKE_ONLY",
+  "benchmark": "GC",
+  "agent": "RandomAgent",
+  "seed_offline": 902001,
+  "seed_run": 902002,
+  "n_threads": 1,
+  "commands": [
+    {
+      "stage": "offline_agent_creation",
+      "argv": [
+        "./bin/BBRL-DDS",
+        "--offline_learning",
+        "--seed",
+        "902001",
+        "--agent",
+        "RandomAgent",
+        "--mdp_distribution",
+        "DirMultiDistribution",
+        "--mdp_distribution_file",
+        "data/distributions/GC-distrib.dat",
+        "--compress_output",
+        "--output",
+        "data/agents/v902-random-agent.dat"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "e7d38bad157f0f1e04d7cb86e96c48a20c684be53e09664e1cb20b4aee015299",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 80,
+      "stderr_bytes": 0,
+      "binary_sha256": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb",
+      "input_hashes": {
+        "./bin/BBRL-DDS": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb",
+        "data/distributions/GC-distrib.dat": "740310a3a16a6229aaeef66d909751763e523021b0afacb3b044b7a8ce5eeee4",
+        "data/agents/v902-random-agent.dat": "a804de048f07f3fb85ec17cc74bf4fc79c31bc504dce6ec6a14f7c626ac3112b"
+      }
+    },
+    {
+      "stage": "agent_decompression",
+      "argv": [
+        "./bin/BBRL-zlib",
+        "--decompress",
+        "data/agents/v902-random-agent.dat.zz"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "2a2d51af3eed1349f18dac4375ee40580d8d997dd43e5198e1452fbd597becc0",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 127,
+      "stderr_bytes": 0,
+      "binary_sha256": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39",
+      "input_hashes": {
+        "./bin/BBRL-zlib": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39",
+        "data/agents/v902-random-agent.dat.zz": "c1a9cc78eac26b8c167b7e78113d50e92e55ff1e06a870c939189d32141912ef"
+      }
+    },
+    {
+      "stage": "experiment_execution",
+      "argv": [
+        "./bin/BBRL-DDS",
+        "--run_experiment",
+        "--seed",
+        "902002",
+        "--experiment",
+        "--experiment_file",
+        "data/experiments/v895-GC-30mdp-safe.dat.zz",
+        "--agent",
+        "RandomAgent",
+        "--agent_file",
+        "data/agents/v902-random-agent.dat",
+        "--n_threads",
+        "1",
+        "--compress_output",
+        "--output",
+        "data/results/v902-random-GC.dat",
+        "--refresh_frequency",
+        "60",
+        "--backup_frequency",
+        "900"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "af0738eb20bb134b4474a451cf403d1a7262f8fe70a9d862e7ae2d3982baabaa",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 215,
+      "stderr_bytes": 0,
+      "binary_sha256": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb",
+      "input_hashes": {
+        "./bin/BBRL-DDS": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb",
+        "data/experiments/v895-GC-30mdp-safe.dat.zz": "c0a542f61dd360b15968397e5cf0a6cfa94dfeaf2e814e2b0989fc1a07d9a958",
+        "data/agents/v902-random-agent.dat": "a804de048f07f3fb85ec17cc74bf4fc79c31bc504dce6ec6a14f7c626ac3112b",
+        "data/results/v902-random-GC.dat": "676a1c5a2463e5a28ab6e3d8f754f8ee4f4d3078c2cbcf4e8cb4bc1a11d8471b"
+      }
+    },
+    {
+      "stage": "result_decompression",
+      "argv": [
+        "./bin/BBRL-zlib",
+        "--decompress",
+        "data/results/v902-random-GC.dat.zz"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "stdout_sha256": "b61d32668b9a8244076928469b038f60ee0d66cc32bff9332b7a5c0b9978523b",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 127,
+      "stderr_bytes": 0,
+      "binary_sha256": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39",
+      "input_hashes": {
+        "./bin/BBRL-zlib": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39",
+        "data/results/v902-random-GC.dat.zz": "a374d327de903ff5050b0726915f20a25f59c6a4278cfd4ced4e586d354fe815"
+      }
+    }
+  ],
+  "parsed_result": {
+    "serial_version": 0,
+    "name": "v895-GC-30mdp-safe",
+    "mdp_count": 30,
+    "simulations_per_mdp": 1,
+    "elapsed_seconds": 0.501953125,
+    "save_trajectories": false,
+    "sim_record_count": 0,
+    "rlist_count": 30,
+    "reward_lengths": [
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250,
+      250
+    ],
+    "next_mdp": 30,
+    "gamma": 0.95,
+    "horizon": 250,
+    "safe_simulations": true,
+    "trailing_bytes": 0
+  },
+  "admission": {
+    "checks": {
+      "mdp_count": true,
+      "rlist_count": true,
+      "next_mdp": true,
+      "horizon": true,
+      "safe_simulations": true,
+      "trailing_bytes": true,
+      "gamma": true,
+      "reward_lengths": true,
+      "reward_vectors": true,
+      "four_stages_recorded": true,
+      "all_exit_zero": true,
+      "artifact_manifest_present": true
+    },
+    "admitted": true,
+    "classification": "NATIVE_SINGLE_CONDITION_PLUMBING_SMOKE_ONLY"
+  },
+  "artifact_manifest": {
+    "root": "/mnt/data/aether_v898_work/AETHER_v8_98/external_evidence/BBRL/native_pilot_v897/v902_native_smoke",
+    "artifacts": [
+      {
+        "path": "bin/BBRL-DDS",
+        "bytes": 20403736,
+        "sha256": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb"
+      },
+      {
+        "path": "bin/BBRL-zlib",
+        "bytes": 2627168,
+        "sha256": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39"
+      },
+      {
+        "path": "data/distributions/GC-distrib.dat",
+        "bytes": 425,
+        "sha256": "740310a3a16a6229aaeef66d909751763e523021b0afacb3b044b7a8ce5eeee4"
+      },
+      {
+        "path": "data/experiments/v895-GC-30mdp-safe.dat.zz",
+        "bytes": 8982,
+        "sha256": "c0a542f61dd360b15968397e5cf0a6cfa94dfeaf2e814e2b0989fc1a07d9a958"
+      },
+      {
+        "path": "data/agents/v902-random-agent.dat.zz",
+        "bytes": 47,
+        "sha256": "c1a9cc78eac26b8c167b7e78113d50e92e55ff1e06a870c939189d32141912ef"
+      },
+      {
+        "path": "data/agents/v902-random-agent.dat",
+        "bytes": 55,
+        "sha256": "a804de048f07f3fb85ec17cc74bf4fc79c31bc504dce6ec6a14f7c626ac3112b"
+      },
+      {
+        "path": "data/results/v902-random-GC.dat.zz",
+        "bytes": 10925,
+        "sha256": "a374d327de903ff5050b0726915f20a25f59c6a4278cfd4ced4e586d354fe815"
+      },
+      {
+        "path": "data/results/v902-random-GC.dat",
+        "bytes": 40900,
+        "sha256": "676a1c5a2463e5a28ab6e3d8f754f8ee4f4d3078c2cbcf4e8cb4bc1a11d8471b"
+      },
+      {
+        "path": "logs/offline.stdout",
+        "bytes": 80,
+        "sha256": "e7d38bad157f0f1e04d7cb86e96c48a20c684be53e09664e1cb20b4aee015299"
+      },
+      {
+        "path": "logs/offline.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "logs/decompress_agent.stdout",
+        "bytes": 127,
+        "sha256": "2a2d51af3eed1349f18dac4375ee40580d8d997dd43e5198e1452fbd597becc0"
+      },
+      {
+        "path": "logs/decompress_agent.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "logs/run.stdout",
+        "bytes": 215,
+        "sha256": "af0738eb20bb134b4474a451cf403d1a7262f8fe70a9d862e7ae2d3982baabaa"
+      },
+      {
+        "path": "logs/run.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "logs/decompress_result.stdout",
+        "bytes": 127,
+        "sha256": "b61d32668b9a8244076928469b038f60ee0d66cc32bff9332b7a5c0b9978523b"
+      },
+      {
+        "path": "logs/decompress_result.stderr",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "all_present": true
+  },
+  "result_sha256": "676a1c5a2463e5a28ab6e3d8f754f8ee4f4d3078c2cbcf4e8cb4bc1a11d8471b",
+  "notes": [
+    "Native binaries executed in an isolated directory; upstream binaries/source and historical v8.95-v8.97 evidence were not modified.",
+    "The supplied experiment file is the existing v8.95 safe experiment; result parser confirms safe_simulations=true.",
+    "This smoke validates CLI/data/decompression/parser plumbing only; it is not a candidate-agent comparison, statistical experiment, or paper reproduction."
+  ]
+}

@@ -1,0 +1,35 @@
+# Unresolved T1 configuration skeleton. DO NOT IMPLEMENT AS A FROZEN SPEC.
+project: triage_working_name
+experiment: T1_repeated_game
+python: "3.13.5"
+status: pending_owner_approval
+
+stage_game:
+  agent_actions: 3
+  opponent_actions: 3
+  payoff_matrix: PENDING_APPROVAL
+
+horizon:
+  candidate_values: [4, 6, 8]
+  frozen: false
+
+opponent_model:
+  representation: UNRESOLVED
+  candidate_primary: contextual_dirichlet_response_rows
+  alternative_extension: latent_discrete_opponent_types
+  context_definition: PENDING_APPROVAL
+  dirichlet_prior: PENDING_APPROVAL
+  latent_type_count: [4, 6]
+
+observations:
+  opponent_response_observed: true
+  response_likelihood_conditioned_on_own_action: PENDING_APPROVAL
+
+randomness:
+  root_seed: PENDING
+  seed_streams: [environment, posterior_parameters, rollout_noise]
+  development_and_test_seeds_disjoint: true
+
+status_notes:
+  - This file deliberately contains unresolved values.
+  - See t1_proposal.yaml for a candidate model, not an approved spec.

@@ -1,0 +1,766 @@
+{
+  "version": "v6.19",
+  "classification": "development_smoke_test_not_confirmatory",
+  "purpose": "Verify that new pilot output uses explicit noncanonical comparator label",
+  "seeds": [
+    61901,
+    61902,
+    61903
+  ],
+  "budget": 3,
+  "samples": 128,
+  "methods": [
+    "dynamic",
+    "hierarchical_ucb",
+    "random",
+    "static"
+  ],
+  "row_count": 12,
+  "rows": [
+    {
+      "seed": 61901,
+      "method": "static",
+      "simple_regret": 0.07093026488806156,
+      "selected_root": 0,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.0320809306432152,
+        0.0
+      ],
+      "common_bayes_selected_root": 0,
+      "common_bayes_simple_regret": 0.07093026488806156,
+      "common_bayes_terminal_values": [
+        0.1557318710708533,
+        0.15440630595059499
+      ],
+      "static_plugin_selected_root": 0,
+      "static_plugin_simple_regret": 0.07093026488806156,
+      "leaf_visits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        0.22930337199947612,
+        0.0016156428317483415,
+        0.003794149031604573,
+        -0.08629447986290867,
+        0.3002336368875377,
+        -0.12354053430395698,
+        0.15088892406100105,
+        -0.14421445494884122
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61901,
+      "method": "dynamic",
+      "simple_regret": 0.07093026488806156,
+      "selected_root": 0,
+      "terminal_decision_rule": "dynamic_psi_posterior_expected_max",
+      "terminal_values": [
+        0.16089537116091934,
+        0.14540403902931168
+      ],
+      "common_bayes_selected_root": 0,
+      "common_bayes_simple_regret": 0.07093026488806156,
+      "common_bayes_terminal_values": [
+        0.16089537116091934,
+        0.14540403902931168
+      ],
+      "static_plugin_selected_root": 0,
+      "static_plugin_simple_regret": 0.07093026488806156,
+      "leaf_visits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        0.22930337199947612,
+        0.0016156428317483415,
+        0.003794149031604573,
+        -0.08629447986290867,
+        0.3002336368875377,
+        -0.12354053430395698,
+        0.15088892406100105,
+        -0.14421445494884122
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61901,
+      "method": "hierarchical_ucb",
+      "simple_regret": 0.0,
+      "selected_root": 1,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.0,
+        0.03925365405886187
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.1468624310546429,
+        0.16581570620144062
+      ],
+      "static_plugin_selected_root": 1,
+      "static_plugin_simple_regret": 0.0,
+      "leaf_visits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        0.22930337199947612,
+        0.0016156428317483415,
+        0.003794149031604573,
+        -0.08629447986290867,
+        0.3002336368875377,
+        -0.12354053430395698,
+        0.15088892406100105,
+        -0.14421445494884122
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61901,
+      "method": "random",
+      "simple_regret": 0.07093026488806156,
+      "selected_root": 0,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.0320809306432152,
+        0.0
+      ],
+      "common_bayes_selected_root": 0,
+      "common_bayes_simple_regret": 0.07093026488806156,
+      "common_bayes_terminal_values": [
+        0.16706806741520508,
+        0.14063977335411304
+      ],
+      "static_plugin_selected_root": 0,
+      "static_plugin_simple_regret": 0.07093026488806156,
+      "leaf_visits": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        0.22930337199947612,
+        0.0016156428317483415,
+        0.003794149031604573,
+        -0.08629447986290867,
+        0.3002336368875377,
+        -0.12354053430395698,
+        0.15088892406100105,
+        -0.14421445494884122
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61902,
+      "method": "static",
+      "simple_regret": 0.0,
+      "selected_root": 0,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.12110210586394833,
+        0.023470081357356384
+      ],
+      "common_bayes_selected_root": 0,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.18758073696493532,
+        0.15862811635280247
+      ],
+      "static_plugin_selected_root": 0,
+      "static_plugin_simple_regret": 0.0,
+      "leaf_visits": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        -0.1479281890018442,
+        -0.18360343052252603,
+        0.024776075158384737,
+        0.1539788903333447,
+        -0.08816725898592427,
+        -0.2789196225588505,
+        -0.12152804019826233,
+        -0.16928058254701853
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61902,
+      "method": "dynamic",
+      "simple_regret": 0.24214614931926898,
+      "selected_root": 1,
+      "terminal_decision_rule": "dynamic_psi_posterior_expected_max",
+      "terminal_values": [
+        0.15595983639163177,
+        0.1699084426484843
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.24214614931926898,
+      "common_bayes_terminal_values": [
+        0.15595983639163177,
+        0.1699084426484843
+      ],
+      "static_plugin_selected_root": 1,
+      "static_plugin_simple_regret": 0.24214614931926898,
+      "leaf_visits": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        -0.1479281890018442,
+        -0.18360343052252603,
+        0.024776075158384737,
+        0.1539788903333447,
+        -0.08816725898592427,
+        -0.2789196225588505,
+        -0.12152804019826233,
+        -0.16928058254701853
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61902,
+      "method": "hierarchical_ucb",
+      "simple_regret": 0.24214614931926898,
+      "selected_root": 1,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.017426841243386948,
+        0.10968086982688335
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.24214614931926898,
+      "common_bayes_terminal_values": [
+        0.15693694025921612,
+        0.17806345894292164
+      ],
+      "static_plugin_selected_root": 1,
+      "static_plugin_simple_regret": 0.24214614931926898,
+      "leaf_visits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        -0.1479281890018442,
+        -0.18360343052252603,
+        0.024776075158384737,
+        0.1539788903333447,
+        -0.08816725898592427,
+        -0.2789196225588505,
+        -0.12152804019826233,
+        -0.16928058254701853
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61902,
+      "method": "random",
+      "simple_regret": 0.0,
+      "selected_root": 0,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.13416755908388808,
+        0.0
+      ],
+      "common_bayes_selected_root": 0,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.19749268055528127,
+        0.15440630595059499
+      ],
+      "static_plugin_selected_root": 0,
+      "static_plugin_simple_regret": 0.0,
+      "leaf_visits": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        -0.1479281890018442,
+        -0.18360343052252603,
+        0.024776075158384737,
+        0.1539788903333447,
+        -0.08816725898592427,
+        -0.2789196225588505,
+        -0.12152804019826233,
+        -0.16928058254701853
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61903,
+      "method": "static",
+      "simple_regret": 0.07352545997887784,
+      "selected_root": 0,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.0,
+        0.0
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.14062261612752025,
+        0.14944020722217544
+      ],
+      "static_plugin_selected_root": 0,
+      "static_plugin_simple_regret": 0.07352545997887784,
+      "leaf_visits": [
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "latent_leaf_values": [
+        0.011475591412046971,
+        0.11088081728355902,
+        -0.22044804821350453,
+        0.11661071959170528,
+        0.10965401041479617,
+        0.19013617957058312,
+        0.11085714733609002,
+        0.031879204953387946
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61903,
+      "method": "dynamic",
+      "simple_regret": 0.0,
+      "selected_root": 1,
+      "terminal_decision_rule": "dynamic_psi_posterior_expected_max",
+      "terminal_values": [
+        0.14553285945714597,
+        0.1544988558551057
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.14553285945714597,
+        0.1544988558551057
+      ],
+      "static_plugin_selected_root": 1,
+      "static_plugin_simple_regret": 0.0,
+      "leaf_visits": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        0.011475591412046971,
+        0.11088081728355902,
+        -0.22044804821350453,
+        0.11661071959170528,
+        0.10965401041479617,
+        0.19013617957058312,
+        0.11085714733609002,
+        0.031879204953387946
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61903,
+      "method": "hierarchical_ucb",
+      "simple_regret": 0.0,
+      "selected_root": 1,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.0,
+        0.013095684210813797
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.14553285945714597,
+        0.15266208213732807
+      ],
+      "static_plugin_selected_root": 1,
+      "static_plugin_simple_regret": 0.0,
+      "leaf_visits": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "latent_leaf_values": [
+        0.011475591412046971,
+        0.11088081728355902,
+        -0.22044804821350453,
+        0.11661071959170528,
+        0.10965401041479617,
+        0.19013617957058312,
+        0.11085714733609002,
+        0.031879204953387946
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    },
+    {
+      "seed": 61903,
+      "method": "random",
+      "simple_regret": 0.0,
+      "selected_root": 1,
+      "terminal_decision_rule": "static_phi_max_posterior_mean",
+      "terminal_values": [
+        0.0,
+        0.005230816242806224
+      ],
+      "common_bayes_selected_root": 1,
+      "common_bayes_simple_regret": 0.0,
+      "common_bayes_terminal_values": [
+        0.1414710463304869,
+        0.1487378736408213
+      ],
+      "static_plugin_selected_root": 1,
+      "static_plugin_simple_regret": 0.0,
+      "leaf_visits": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "latent_leaf_values": [
+        0.011475591412046971,
+        0.11088081728355902,
+        -0.22044804821350453,
+        0.11661071959170528,
+        0.10965401041479617,
+        0.19013617957058312,
+        0.11085714733609002,
+        0.031879204953387946
+      ],
+      "prior_means": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "prior_variances": [
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225,
+        0.0225
+      ],
+      "observation_variance": 0.2,
+      "budget": 3,
+      "mc_samples": 128
+    }
+  ],
+  "interpretation": "Wiring/label validation only; no performance inference and no canonical UCT claim."
+}

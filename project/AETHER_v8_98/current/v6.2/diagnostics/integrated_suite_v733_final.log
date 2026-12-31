@@ -1,0 +1,39 @@
+........................................................................ [  9%]
+........................................................................ [ 19%]
+........................................................................ [ 29%]
+........................................................................ [ 39%]
+........................................................................ [ 49%]
+........................................................................ [ 59%]
+........................................................................ [ 69%]
+........................................................................ [ 79%]
+........................................................................ [ 89%]
+........................................................................ [ 99%]
+..                                                                       [100%]
+=============================== warnings summary ===============================
+tests/test_bmps_protocol_v616.py::test_protocol_uses_disjoint_train_selection_test_partitions
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/gaussian_process/kernels.py:440: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+============================= slowest 20 durations =============================
+15.96s call     tests/test_ids_high_precision_v611.py::test_high_precision_reference_matches_scipy_logit_reference[a3-b3]
+8.85s call     tests/test_partial_search_graph_v623.py::test_expected_post_computation_static_values_obey_paper_bounds
+8.55s call     tests/test_voc_quadrature_reference_v617.py::test_dynamic_voc_quadrature_agrees_with_nested_mc_within_mc_uncertainty
+6.06s call     tests/test_repeatability_all_families_v718.py::test_dqn_cpu_spawn_worker_lifecycle_is_repeatable
+4.96s call     tests/test_repeatability_all_families_v718.py::test_voc_static_and_dynamic_spawn_runs_are_repeatable
+4.45s call     tests/test_isolated_lifecycle_v700.py::test_isolated_lifecycle_measures_each_phase_and_whole_pipeline
+3.33s call     tests/test_repeatability_all_families_v718.py::test_bmps_full_protocol_spawn_runs_are_repeatable
+3.19s call     tests/test_spawn_family_parity_v709.py::test_dqn_spawn_worker_matches_direct_cpu_lifecycle
+2.96s call     tests/test_repeatability_eligibility_envelope_v712_v714.py::test_exact_dp_repeated_spawn_runs_are_deterministic
+2.85s call     tests/test_gaussian_metareasoning_v622.py::test_uct_optimizes_one_step_continuous_gaussian_computation
+2.77s call     tests/test_isolated_lifecycle_v700.py::test_isolated_lifecycle_failure_after_success_keeps_diagnostic_phase_outputs
+2.75s call     tests/test_spawn_family_parity_v709.py::test_dqn_spawn_worker_checkpoint_io_is_counted_in_setup_and_logging
+2.19s call     tests/test_isolated_resource_harness_v669.py::test_timeout_terminates_spawned_descendant_process_group
+1.95s call     tests/test_repeatability_all_families_v718.py::test_uct_spawn_runs_are_repeatable
+1.93s call     tests/test_ids_high_precision_v611.py::test_high_precision_reference_matches_scipy_logit_reference[a2-b2]
+1.63s call     tests/test_spawn_family_parity_v709.py::test_bmps_spawn_matches_direct_output_and_native_count
+1.59s call     tests/test_spawn_isolated_family_v706.py::test_exact_dp_spawn_isolation_preserves_decision_and_state_count
+1.57s call     tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_preserves_output_native_units_and_phase_counters
+1.56s call     tests/test_repeatability_all_families_v718.py::test_bamcp_chain_spawn_runs_are_repeatable
+1.55s call     tests/test_isolated_resource_harness_v669.py::test_measurement_provenance_distinguishes_not_requested_gpu
+722 passed, 1 warning in 132.00s (0:02:11)

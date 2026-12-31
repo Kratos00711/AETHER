@@ -1,0 +1,95 @@
+{
+  "schema": "aether.bmps-optimizer-manifest-migration.v945",
+  "active_branch": "current/v6.2",
+  "classification": "synthetic_development_only",
+  "legacy_root_seed_plus_iteration_path_removed": false,
+  "confirmatory_seeds_generated": false,
+  "confirmatory_experiments_run": false,
+  "stage2_status": "OPEN_NOT_FROZEN",
+  "stage3_authorized": false,
+  "validation": {
+    "tests_passed": 31,
+    "tests_failed": 0,
+    "warning_count": 8,
+    "scope": "synthetic development manifest service and end-to-end BMPS protocol plus fail-closed legacy guard, preflight, v9.44 bindings and SQLite registry"
+  },
+  "limitations": [
+    "development labels and hashes do not constitute authorization or signatures",
+    "SQLite uniqueness is limited to one shared database/manifest scope",
+    "global disjointness, launcher enforcement, runtime reachability and independent review remain open",
+    "historical compatibility remains callable by explicit option through some adapters; this is not global launcher enforcement"
+  ],
+  "sources": [
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/development_rng_manifest_v945.py",
+      "bytes": 8041,
+      "sha256": "7afa7910db6c48eca5256a176ff6f47a0bb5b45665275401029782a2cbb6bf26"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_execution_preflight_v666.py",
+      "bytes": 8350,
+      "sha256": "70cd2f1925cedff5e171e4c3cdf5b722c0a142782fba6f8959209c90af43880d"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_protocol.py",
+      "bytes": 16367,
+      "sha256": "5af78633d564ef1dd6422548826fef6de35a1270a933f5d0517f65ca48a6c95f"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_manifest_bindings_v944.py",
+      "bytes": 4760,
+      "sha256": "e31d7ec39bbd767c966f1182bdc0d46c9a6d8846f658b3860b8c8993f626e05d"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_handoff_registry_v944.py",
+      "bytes": 8317,
+      "sha256": "9fcaf639c97bda7cba1105e80c7a1d3c1723d749b77dc717d05aa70e4b154653"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_development_rng_manifest_v945.py",
+      "bytes": 3395,
+      "sha256": "967b87d05a2a758bc7c5622770d25a2cfa6196d1bf755aa1aa4a9c107a8f7de7"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_development_manifest_rng_v945.py",
+      "bytes": 2991,
+      "sha256": "0f2d7430a007f271bd782153a1458810c36e579238212dad6b2f75fda4a8e382"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_execution_preflight_v666.py",
+      "bytes": 3870,
+      "sha256": "3e668c6d0d9e9e44fa798b6444fcf66a43bcdeded8db4b21aef30e973be29357"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_protocol_v616.py",
+      "bytes": 8755,
+      "sha256": "80103c9e99559a1a23ae2fbb7268e915769652c1fba0bfbe5d8cc0fb0aa6d0e6"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+      "bytes": 8232,
+      "sha256": "b25bf6f2a3d9e522b97ae40a0b0699e3b31a338cbf1ec4759e9375f22f694200"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_v944_rng_handoff_registry.py",
+      "bytes": 4686,
+      "sha256": "406712204c2d7d203af66d9494d3e2ca087691a7df7d0b78c1ac5c0bd86d4b2a"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/AETHER_BMPS_OPTIMIZER_MANIFEST_MIGRATION.md",
+      "bytes": 3402,
+      "sha256": "ab44abe558abb558ddbb3f58dc2b57e7f1ef40e7d10da7e225eaff8eae43702e"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_pipeline_v691.py",
+      "bytes": 3818,
+      "sha256": "b5d04b474d0b4e01a87a2062df04ea990f2bb7900d7e25a47425d20cf8ee0be0"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_shortlist_budget_variants_v932.py",
+      "bytes": 2186,
+      "sha256": "8ade9221604f972d29c53e691cf3c215411735c6f32a71707f73c209921d3c59"
+    }
+  ],
+  "legacy_default_behavior": "blocked unless legacy_rng_mode=historical_compatibility is explicitly supplied"
+}

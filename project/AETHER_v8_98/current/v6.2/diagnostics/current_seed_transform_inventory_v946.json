@@ -1,0 +1,3052 @@
+{
+  "classification": "static_source_transform_candidates_not_runtime_lineage_or_disjointness",
+  "files": [
+    {
+      "file_sha256": "4fb8c2d0f5a9c4f251d014b74a722684f3e5fe58fd26abac946b028d0fd684c0",
+      "path": "experiments/bandit_tree_environment_v6_24.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "0e676f4700b8892b0c3522ae16d40bd57a355bfe9f7f50aecc281d9ecfa3ff0f",
+      "path": "experiments/budget_matched_policy_uct_v631.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 82,
+          "context": "other_assignment",
+          "expression": "uct_seed+3000000",
+          "line": 90,
+          "normalized_expression": "uct_seed + 3000000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "uct_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 36,
+          "context": "other_seed_related_arithmetic",
+          "expression": "uct_seed+3000000",
+          "line": 95,
+          "normalized_expression": "uct_seed + 3000000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "uct_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "path": "experiments/frozen_policy_transfer_v629.py",
+      "transform_candidate_count": 4,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 87,
+          "context": "other_assignment",
+          "expression": "seed + 100000 + offset",
+          "line": 45,
+          "normalized_expression": "seed + 100000 + offset",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 93,
+          "context": "other_assignment",
+          "expression": "seed + 110000 + offset",
+          "line": 46,
+          "normalized_expression": "seed + 110000 + offset",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 93,
+          "context": "other_assignment",
+          "expression": "seed + 120000 + offset",
+          "line": 47,
+          "normalized_expression": "seed + 120000 + offset",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 90,
+          "context": "keyword_handoff:seed",
+          "expression": "seed + 130000 + offset",
+          "line": 48,
+          "normalized_expression": "seed + 130000 + offset",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "f17f1c37f8dca9d042ec2890742ae6e0b8674f5184fd369d95e140b28d55eac9",
+      "path": "experiments/g2_plugin_estimator_calibration.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb",
+      "path": "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 38,
+          "context": "other_assignment",
+          "expression": "seed+ci*10000+n",
+          "line": 26,
+          "normalized_expression": "seed + ci * 10000 + n",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "e7b5801bda79fb91ec47c577bcca3287bc359a2105a4f9a0e40b2ad105b0aec5",
+      "path": "experiments/gaussian_kg_policy_development_v761.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c40acbd618516b666b22e7f84950bddc023090369104bb1f52cd806ce02d2e21",
+      "path": "experiments/ids_extreme_scaling_v69.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c191a6005cadf16408219cd7ecf5fe3481184e430991a754fcdb3bc51c93a551",
+      "path": "experiments/ids_high_precision_crosscheck_v611.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4084b38a63d53a9b4face42c1e51ff73817e45c3032c68f452cb057fd118c4b9",
+      "path": "experiments/ids_quadrature_validation_v68.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ca376ae01fbef8b6f00b1397225e8f3133397afd43b480d2d1ddb25d37962d6b",
+      "path": "experiments/ids_vids_mc_convergence.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4bb51005674c0552bf21ea5caf3c283ce7f851b8c10b5e82470e131d7cf45678",
+      "path": "experiments/run_bamcp_double_loop_development_v767.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 20,
+          "context": "seed_variable_assignment:rng_state",
+          "expression": "(6364136223846793005 * rng_state + 1442695040888963407) % (2**64)",
+          "line": 33,
+          "normalized_expression": "(6364136223846793005 * rng_state + 1442695040888963407) % 2 ** 64",
+          "operators": [
+            "Add",
+            "Mod",
+            "Mult",
+            "Pow"
+          ],
+          "seed_identifiers": [
+            "rng_state"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "45ca29d4e3e44c57940e410dacf7fc50eb091a2bf8faaa95f8bde5565298cd1b",
+      "path": "experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 41,
+          "context": "keyword_handoff:seed",
+          "expression": "seed + t",
+          "line": 29,
+          "normalized_expression": "seed + t",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "7e9698e2fd47adaf83540832b370c8926a305def07e6369320cd176f3ce4ffb1",
+      "path": "experiments/run_bayes_rl_baseline_smoke_v778.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 82,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+t",
+          "line": 22,
+          "normalized_expression": "seed + t",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 43,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+t",
+          "line": 24,
+          "normalized_expression": "seed + t",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4",
+      "path": "experiments/same_world_frozen_policy_v630.py",
+      "transform_candidate_count": 3,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 81,
+          "context": "other_assignment",
+          "expression": "eval_seed+1000000",
+          "line": 41,
+          "normalized_expression": "eval_seed + 1000000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "eval_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 88,
+          "context": "other_assignment",
+          "expression": "eval_seed+2000000",
+          "line": 42,
+          "normalized_expression": "eval_seed + 2000000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "eval_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 74,
+          "context": "keyword_handoff:seed",
+          "expression": "eval_seed+3000000",
+          "line": 43,
+          "normalized_expression": "eval_seed + 3000000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "eval_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "3db1923b1ef7e562216aeca342c6459796559ba3165db13ec570573ac3642573",
+      "path": "experiments/uct_checkpointed_replication_v644.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 84,
+          "context": "keyword_handoff:seed",
+          "expression": "seed + 19",
+          "line": 204,
+          "normalized_expression": "seed + 19",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "4266bd0a96c3e55a2ab144bb25003458351fe374d31eb11a2f8abb82e4958fe5",
+      "path": "experiments/uct_coverage_multiplicity_sensitivity_v645.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e170cf53d0810e8efc122c91bc9183b5c2f8a57d9d864e15fb214bd0aa5e428d",
+      "path": "experiments/uct_coverage_robust_association_audit_v639.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "path": "experiments/uct_disagreement_predictive_value_v648.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 34,
+          "context": "other_assignment",
+          "expression": "RNG_SEED+ci",
+          "line": 40,
+          "normalized_expression": "RNG_SEED + ci",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "RNG_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 35,
+          "context": "other_assignment",
+          "expression": "RNG_SEED+1000+ci",
+          "line": 61,
+          "normalized_expression": "RNG_SEED + 1000 + ci",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "RNG_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb",
+      "path": "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 51,
+          "context": "other_assignment",
+          "expression": "BOOT_SEED+i*1009",
+          "line": 158,
+          "normalized_expression": "BOOT_SEED + i * 1009",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "BOOT_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "d19e375bf635fd4573be3ae2dc32b78e72d9793d870be023f7cfdac30e552cf1",
+      "path": "experiments/uct_frozen_parameter_replication_v634.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 80,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+19",
+          "line": 50,
+          "normalized_expression": "seed + 19",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "02c3e2e58cb9a299b1aef2752a49e33802a9285b351b482721f4ece0671635df",
+      "path": "experiments/uct_heldout_hyperparameter_audit_v633.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 11,
+          "context": "seed_variable_assignment:seed",
+          "expression": "seed_base + depth*100000 + mi*10000 + wi*1000 + ei*100 + candidates().index(key)",
+          "line": 41,
+          "normalized_expression": "seed_base + depth * 100000 + mi * 10000 + wi * 1000 + ei * 100 + candidates().index(key)",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed_base"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 76,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+17",
+          "line": 47,
+          "normalized_expression": "seed + 17",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "d547ab4878accc83c48aeb50336ecc5cd25af02309202c66ac4da892a93b3ce1",
+      "path": "experiments/uct_hierarchical_bootstrap_v636.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3",
+      "path": "experiments/uct_metric_inference_review_v646.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 48,
+          "context": "other_assignment",
+          "expression": "BOOT_SEED + i * 10000 + j * 1000 + k * 100",
+          "line": 182,
+          "normalized_expression": "BOOT_SEED + i * 10000 + j * 1000 + k * 100",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "BOOT_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "f2e0e4a6754013c87e6a360f931c5b7632fbd70564cb13cdc6f849d83e5a6158",
+      "path": "experiments/uct_nested_precision_audit_v637.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 82,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+19",
+          "line": 47,
+          "normalized_expression": "seed + 19",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "46b3155cd4810168d4d0e7d487eea8f6d3328ccbb828c8daada1a5aabe207828",
+      "path": "experiments/uct_nested_precision_inference_v637.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "65661b7c5c72fe8fedc9ef4da2ff080c9fdabcbd9a15801a520b47149570c42a",
+      "path": "experiments/uct_oracle_action_quality_audit_v647.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "409af90fff963574ec21278417e8b0c5e85250e8ed178840c59812faf6c19cf6",
+      "path": "experiments/uct_policy_extraction_audit_v632.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "path": "experiments/uct_policy_observability_audit_v638.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 77,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+19",
+          "line": 58,
+          "normalized_expression": "seed + 19",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 60,
+          "context": "other_seed_related_arithmetic",
+          "expression": "seed+1",
+          "line": 99,
+          "normalized_expression": "seed + 1",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "path": "experiments/uct_policy_visitation_instrumentation_v640.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 77,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+19",
+          "line": 58,
+          "normalized_expression": "seed + 19",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 60,
+          "context": "other_seed_related_arithmetic",
+          "expression": "seed+1",
+          "line": 122,
+          "normalized_expression": "seed + 1",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "path": "experiments/uct_precision_plan_v643.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 32,
+          "context": "other_assignment",
+          "expression": "seed + target_worlds",
+          "line": 43,
+          "normalized_expression": "seed + target_worlds",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 71,
+          "context": "keyword_handoff:seed",
+          "expression": "SEED + i * 1000",
+          "line": 77,
+          "normalized_expression": "SEED + i * 1000",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "transform_candidate_count": 5,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 37,
+          "context": "other_assignment",
+          "expression": "seed + 100_000",
+          "line": 133,
+          "normalized_expression": "seed + 100000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 63,
+          "context": "other_assignment",
+          "expression": "RNG_SEED + i",
+          "line": 323,
+          "normalized_expression": "RNG_SEED + i",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "RNG_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 63,
+          "context": "other_assignment",
+          "expression": "RNG_SEED + i",
+          "line": 324,
+          "normalized_expression": "RNG_SEED + i",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "RNG_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 49,
+          "context": "other_assignment",
+          "expression": "RNG_SEED + 200_000 + i",
+          "line": 325,
+          "normalized_expression": "RNG_SEED + 200000 + i",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "RNG_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 38,
+          "context": "other_assignment",
+          "expression": "RNG_SEED + 900_000",
+          "line": 357,
+          "normalized_expression": "RNG_SEED + 900000",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "RNG_SEED"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "043a1840b40dcea6a57a9168e7ec93e3b278453d0ec8dc2b6e109309c90528f5",
+      "path": "experiments/uct_rollout_dependence_audit_v627.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d45179eea56bdc06ef996cc13f70b2259037870dde687cfb7abee3eb67e6450f",
+      "path": "experiments/uct_rollout_error_decomposition_v628.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "23fc0f060eb8089df61e52d43c19cfb1ee87f9ba3a0dd2e9e038490d55f9aeb1",
+      "path": "experiments/uct_variance_decomposition_v635.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 82,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+19",
+          "line": 48,
+          "normalized_expression": "seed + 19",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "79ed2d2a6486aebe56f5b07dd2cc46a4c85ab8669f364917b84df533e316ea63",
+      "path": "experiments/uct_within_world_runlevel_audit_v641.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8b5563ddabfe1e0330c979f2d20998405513f111b05e4e57e2e599afd3a1ad21",
+      "path": "experiments/validate_bamcp_double_loop_v765.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "66822cdd00899f4deb379e6e00e4b3f36d96f41d7bb0f00e6f7d20cb0c7bac74",
+      "path": "experiments/voc_terminal_policy_audit_v6_18.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26",
+      "path": "experiments/voc_uct_rollout_calibration_v626.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 45,
+          "context": "keyword_handoff:seed",
+          "expression": "100 + seed",
+          "line": 21,
+          "normalized_expression": "100 + seed",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 20,
+          "context": "other_seed_related_arithmetic",
+          "expression": "100 + seed",
+          "line": 24,
+          "normalized_expression": "100 + seed",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "af05812fb1465da15c4d9949518fea14048dccb08ff3f033491eac09422418fd",
+      "path": "src/aether_v6/advanced_baseline_pipeline_v692_v693.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7a0d6d812c9261d06eb31c40c816db0d45c924b16e2dade65989df8715b8f0b7",
+      "path": "src/aether_v6/aether_bmps_adapter_v919.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3aaaf67eb3856e75ed8b33234e078a9b59fb3a790103782b737a8fa04117311b",
+      "path": "src/aether_v6/allocator.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "13e1ff85473288c1aa8d5387b13cb4d476be4080828c606dd6193972fc05d690",
+      "path": "src/aether_v6/arena.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "98a25af8661424502843cba0056e2b73ff76a7d50571af5773088b4076f8761b",
+      "path": "src/aether_v6/arena_chain.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "463d48b3223a38a7574da854e490f78518a9183441d93ca039adae558e176cb0",
+      "path": "src/aether_v6/artifact_manifest_v737.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "da7a2447e5beac41e3be8194cd1f284f1d4aebbefa8cb31ca29b7f1120dcd91d",
+      "path": "src/aether_v6/bamcp.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "cc9d0a42ddb7022b1303bff0bf89ca6686d77d11e786f4d2db68a423ce05e6a0",
+      "path": "src/aether_v6/bamcp_benchmark_protocol_v773.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "bfb271dcc58c083ee27cfc5a773fcc3d2f2a9a08f931ced86a692b88eca01452",
+      "path": "src/aether_v6/bamcp_chain.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d8777f634073450be24be02ca5afad140fb855ce161b06f4a25f0fc3e7cadfc0",
+      "path": "src/aether_v6/bamcp_double_loop_paper_protocol_v769.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8e7835edeb92afa6bdb11689a4f6c3e7a452fa5e767110fb59a8f33a2b384548",
+      "path": "src/aether_v6/bamcp_double_loop_planner_v766.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 36,
+          "context": "other_assignment",
+          "expression": "sim_seed ^ 0x9E3779B97F4A7C15",
+          "line": 171,
+          "normalized_expression": "sim_seed ^ 11400714819323198485",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "sim_seed"
+          ],
+          "transform_family": "xor"
+        }
+      ]
+    },
+    {
+      "file_sha256": "46363844dc15eeb8c8783dd0ffe9d5d6637760670c382976c1cd8eb8b1af464d",
+      "path": "src/aether_v6/bamcp_double_loop_v764.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b22944093c10911d0ba5f1f16d48ce59b873c7ce2555b398fdaf41c82bf23c6f",
+      "path": "src/aether_v6/bamcp_exact_reference_v749.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e0f0362bd33f212e93f6417602b2feef55a0cbfa61c6855fb13918300f8d1a04",
+      "path": "src/aether_v6/bamcp_grid_domains_v770.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f",
+      "path": "src/aether_v6/bandit_baselines.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "673e64ed0ed92377227c0ea93694c0a73dd34bc71f2c4b22cf6271a64653da82",
+      "path": "src/aether_v6/bandit_experiment.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 37,
+          "context": "other_assignment",
+          "expression": "seed^0xBADC0DE",
+          "line": 13,
+          "normalized_expression": "seed ^ 195936478",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 86,
+          "context": "keyword_handoff:seed",
+          "expression": "(seed+t*104729)&0xffffffff",
+          "line": 15,
+          "normalized_expression": "seed + t * 104729 & 4294967295",
+          "operators": [
+            "Add",
+            "BitAnd",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "d7151dd94b9530a552f74e9f3a6c6bffb62337393ec5f065c3fa231671c42452",
+      "path": "src/aether_v6/bandit_pipeline_v681_v682.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 52,
+          "context": "other_assignment",
+          "expression": "seed ^ 0xBADC0DE",
+          "line": 141,
+          "normalized_expression": "seed ^ 195936478",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 21,
+          "context": "keyword_handoff:seed",
+          "expression": "(seed + t * 104729) & 0xffffffff",
+          "line": 154,
+          "normalized_expression": "seed + t * 104729 & 4294967295",
+          "operators": [
+            "Add",
+            "BitAnd",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "e685c42db448392edcfd6c2944a4f61383fab244d4bc48c1381196e0d496f74a",
+      "path": "src/aether_v6/bandit_tree.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "043e549987c099627c34042b4320bce73ceee3dd531631949f98eccbc09974aa",
+      "path": "src/aether_v6/baseline_instrumentation_v668.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b65aaa3b442ce8f50364bbfe627d20278045ce670bfe81d2570740a6c840a101",
+      "path": "src/aether_v6/baseline_workload_instrumentation_v670.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "6cebdceb7f2154598df0b9f19af7ff8131c5cb949090059180f75b663a7abb0d",
+      "path": "src/aether_v6/bayes_rl_algorithm_registry_v780.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5ed13ccad6da420f8529423a1d45afedda13d393bbf69fba2bcb6b5b6b0e987b",
+      "path": "src/aether_v6/bayes_rl_algorithm_registry_v781.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "eebde853c2c8e5f039b4a73976451d16ec3bdee0e5801612ff14aa4a17cac765",
+      "path": "src/aether_v6/bayes_rl_bbrl_acquire_v787.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b20b00cc83f56432c8aee2bee7cd3bdccc9d332f03297855d6698ef19aee510a",
+      "path": "src/aether_v6/bayes_rl_bbrl_acquire_v792.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "6857c837a38b89ac5bf8a8890d9c4021c5f29027bb730fec843b5c85ff857363",
+      "path": "src/aether_v6/bayes_rl_bbrl_acquire_v809.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "817480fe25b637cd3e4eed27c6dfefd9f804c7b4366632e24b571497f5b79b2f",
+      "path": "src/aether_v6/bayes_rl_bbrl_admission_v861.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1350f58080a41a65c39e6cd03bf89e356864bfe7dc7d30bb4f86e94f16b29e73",
+      "path": "src/aether_v6/bayes_rl_bbrl_analysis_v782.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "da869513e6d40f1ba1772939479c7402e92e00e89376b3a16ea459a7bfe8f3da",
+      "path": "src/aether_v6/bayes_rl_bbrl_appendix_audit_v823.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8c2246a125b7831b94ed12ccaf8333377ada4ced168d89c4f43105e74a0dc766",
+      "path": "src/aether_v6/bayes_rl_bbrl_appendix_b_v821.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7ba6c2e5ff96628eec7d5a65c4df7bc7aee56d8de378bbbf2f8aae2aad7c940e",
+      "path": "src/aether_v6/bayes_rl_bbrl_beb_semantics_v781.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3aded7dda98516f9d1701cf65327572d928ec222e9b95b7362a14b1babae3fd7",
+      "path": "src/aether_v6/bayes_rl_bbrl_build_admission_v816.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8c4eccfd1bb6a088bab461e199ebfd1e3771f1b145fdc4eec735c9ebbe187ff1",
+      "path": "src/aether_v6/bayes_rl_bbrl_build_recon_v789.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "050ec658afcaf20476f54bf9925ab65e95bf46c204b059632752a22ba644696c",
+      "path": "src/aether_v6/bayes_rl_bbrl_confidence_interval_v825.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "51d137319c3d253d73cc66f95c74952bc23a1e799a1092d80f146a23ba724cde",
+      "path": "src/aether_v6/bayes_rl_bbrl_cpp_conformance_v796.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "08a46b2678c31b73206246d1bcb67c41b0ab028a4eaafe971c1af35a8a5cabb7",
+      "path": "src/aether_v6/bayes_rl_bbrl_differential_fixtures_v812.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a7e47a043cd40fa529d4b38b9b05dc13357907610a4557b0c91d66bdb8568d80",
+      "path": "src/aether_v6/bayes_rl_bbrl_differential_v797.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b72cee9dd2fef1621daf4981bc3a0a08e41c4c85eef3854b8cf68df41f07f34d",
+      "path": "src/aether_v6/bayes_rl_bbrl_documentation_evidence_v813.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a9e20095daa6a8f659a8937ebf4b97fda50ff8fd317f05fe34708ca0a65e090a",
+      "path": "src/aether_v6/bayes_rl_bbrl_endpoint_policy_v795.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "bfecf1514b84b080c4e85e275864a7916469af75c12b47417595ac7af458bb5d",
+      "path": "src/aether_v6/bayes_rl_bbrl_estimator_protocol_v818.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "aadde8083a67d91845a1bdad4f402a4d51a46190d21e477bc950b66f4a373027",
+      "path": "src/aether_v6/bayes_rl_bbrl_evidence_bundle_v793.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "fc110b479832deaf81c99fa4805f424570a2bb54960c07c1d7cde38d0725473f",
+      "path": "src/aether_v6/bayes_rl_bbrl_evidence_ledger_v804.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4746b66d2b0582182d6a8fa752311312a455e427255dd5189f4e6a5811075df2",
+      "path": "src/aether_v6/bayes_rl_bbrl_fdm_sampling_audit_v890.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "301268b91275529eaa99b1bfe3c39a993cac401c901eda6082320bff15be66cf",
+      "path": "src/aether_v6/bayes_rl_bbrl_gchain_fixture_v815.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7ddfe4a93174c9af27ac09953ff07d152ae49b4b99b12c352d16d934032951a5",
+      "path": "src/aether_v6/bayes_rl_bbrl_historical_z_v889.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "85deea978af948030b81b4848932b2f2f0b9fadce09ee87e15d1d9c222ae74ac",
+      "path": "src/aether_v6/bayes_rl_bbrl_local_conformance_v881.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "09ada3e6c0573a7e7b2252786f9a7b9121265a21891bfa86b622fde9e5d0a01d",
+      "path": "src/aether_v6/bayes_rl_bbrl_manuscript_reaudit_v889.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4ea003d9a887ab607f229d0692737b4795ef162524ca69af8c4d59ebdbab3d1f",
+      "path": "src/aether_v6/bayes_rl_bbrl_native_admission_v791.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "14ed66b6a079dd80e0a326253a8cdb1ef74c4491d8015e94a6edfc831905aa61",
+      "path": "src/aether_v6/bayes_rl_bbrl_native_conformance_v811.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b63376b76a2973c72544d4b72eb130b4754c0efefedf61d35d990ccdefa80bde",
+      "path": "src/aether_v6/bayes_rl_bbrl_native_exec_v798.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e338d5819d3ceec36016656b532989a554e2740191e40436399617be22505745",
+      "path": "src/aether_v6/bayes_rl_bbrl_native_runner_v794.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "250bce7c65af854d44e98bae0a25eaf307aca7c00fa8780678a8e3c0b3d3ea98",
+      "path": "src/aether_v6/bayes_rl_bbrl_paired_analysis_v803.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "dc129db53cfb1da1c92d882e963055319520aa892c2a4d3ca90bad01d2ba16f4",
+      "path": "src/aether_v6/bayes_rl_bbrl_paired_z_v822.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "698e658414ecd99cf401e14aebe85d5ea5ea0f0653653e9dd1436012baf02869",
+      "path": "src/aether_v6/bayes_rl_bbrl_paper_model_v817.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "90525eb38550a6296b81e1ba871b2634b4d2dece868b8a5df196324ff17f1a61",
+      "path": "src/aether_v6/bayes_rl_bbrl_paper_protocol_evidence_v886.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "15432a8023c640f6de7eb747b06f95e06dc8e8d6813ad989fe1514881379d996",
+      "path": "src/aether_v6/bayes_rl_bbrl_protocol_audit_v820.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7e77f257b49f17296db7e864f96ffbb8d185bfcbfc82361e2613c959a8a0722f",
+      "path": "src/aether_v6/bayes_rl_bbrl_protocol_audit_v827.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8c842ba5061ddcb9b6b888207183241e63b4d9838dbfc727933a95e34957c5a2",
+      "path": "src/aether_v6/bayes_rl_bbrl_protocol_audit_v851.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e3e7907a8cdbbd2dec972e6a3d94e32bccad3857cdeb46a2e35b8485064f7df1",
+      "path": "src/aether_v6/bayes_rl_bbrl_protocol_v801.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "53fd45bd45cb91053ad999bbb506ae89992ec21be50859ce0058351cf23e11f6",
+      "path": "src/aether_v6/bayes_rl_bbrl_public_evidence_v883.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1fac99f2efe49e53df2697f87c5aa33c550955a47eb27eaf097f2dba5f49d725",
+      "path": "src/aether_v6/bayes_rl_bbrl_public_release_evidence_v887.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a008be7a7c405ae38dd0535df9bbd276c5acb4e0d81fa2a3433ea3d2359772b2",
+      "path": "src/aether_v6/bayes_rl_bbrl_release_evidence_v884.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ea018f60129dbcbc95fe8408c6223b35f6366b5ea3241364d3696691227cfb86",
+      "path": "src/aether_v6/bayes_rl_bbrl_release_pin_v888.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2c2afc55b694d326b7e1e80cdb90c46f76fa61e7d49216a583e0a78c3255610b",
+      "path": "src/aether_v6/bayes_rl_bbrl_release_protocol_audit_v885.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8df9f297f39d62f043e612b445b8f5e3ccc16dea5b4b715ed887d744218bacd9",
+      "path": "src/aether_v6/bayes_rl_bbrl_reproducibility_v800.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "40d9c42be3a9a4d9bb043fd76dda3226645bd3eb4984d2d59986a6596ff17c22",
+      "path": "src/aether_v6/bayes_rl_bbrl_semantic_contract_v799.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "369e5a4d67656f3ec0b2c43e55aba77e661a7e8e5de7fe4f3ff6180477cabbd0",
+      "path": "src/aether_v6/bayes_rl_bbrl_semantic_contract_v802.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4ce65b8b75e88b1f2346180a6d824c25a75cd20151d80c11d992ad30cea6bbae",
+      "path": "src/aether_v6/bayes_rl_bbrl_source_audit_v788.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2d01ac4f9af1db1733d1a4ffbb8be227960ba48816b315c3380e1031bc1a360f",
+      "path": "src/aether_v6/bayes_rl_bbrl_source_conformance_v826.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "aa010b3c5d5e61318521070affe5cd6c7a413ae531efdbee773b0ffbd2519847",
+      "path": "src/aether_v6/bayes_rl_bbrl_source_ingest_v786.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c5164812dad8dd2b14c1ed2ddb6e3cca20a2109f937e15a77a9305e7c0397b34",
+      "path": "src/aether_v6/bayes_rl_bbrl_source_intake_v871.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5c09c3fb6460256c987d7aa68999917837dc4721b89c24ed0cc7cb31b9365915",
+      "path": "src/aether_v6/bayes_rl_bbrl_source_license_audit_v810.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "640b82e4718cea0ed705009f8a7a85699450259bfd86f215b860cc0d0900c5df",
+      "path": "src/aether_v6/bayes_rl_bbrl_statistical_guardrails_v829.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8861323860b65ff8525aace13f7c461c33f72c64e07b77e26d8406607ae30bd1",
+      "path": "src/aether_v6/bayes_rl_bbrl_timing_semantics_v819.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "49910e6b2d620b4a0cda6e4924dec117f2503219785222b43b03b84995570243",
+      "path": "src/aether_v6/bayes_rl_bbrl_toolchain_preflight_v790.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b3b38715f6bf27867368d65bd99bff9cfe0cbf7ca502f2dcaa0474b47870050e",
+      "path": "src/aether_v6/bayes_rl_bbrl_workflow_contract_v814.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "abff0daed0a3d7c0be77d5b2839f9123f5d6e54453142ffd9b67c7f13d452137",
+      "path": "src/aether_v6/bayes_rl_benchmark_registry_v778.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ee7b675479c43d8d18b54e72f9d6aaf87253c08930e975409f007abaa7f306a7",
+      "path": "src/aether_v6/bayes_rl_bfs3_conformance_v783.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 39,
+          "context": "other_assignment",
+          "expression": "seed + 7919",
+          "line": 173,
+          "normalized_expression": "seed + 7919",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "ed81206dec3148ab3998369db5fdedb961664a094ee73143d9220f79f47f8246",
+      "path": "src/aether_v6/bayes_rl_bfs3_conformance_v784.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 39,
+          "context": "other_assignment",
+          "expression": "seed + 7919",
+          "line": 173,
+          "normalized_expression": "seed + 7919",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "1461619a505647284eec000bf980b66078449bfef447d1f4773faab215ed3921",
+      "path": "src/aether_v6/bayes_rl_bfs3_conformance_v785.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 39,
+          "context": "other_assignment",
+          "expression": "seed + 7919",
+          "line": 133,
+          "normalized_expression": "seed + 7919",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "588af768348aa0829daf24e0f9c87a21b333cde8b451e1a8200f0dc3fa3bba12",
+      "path": "src/aether_v6/bayes_rl_double_loop_adapter_v775.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "bda5f85db20360d78fa38954679d3b8231448ecd1b89486aca41de1174733990",
+      "path": "src/aether_v6/bayes_rl_fdm_benchmarks_v779.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f16af22a91a28b31cdd12e01f682bbf679bdbbfd6363909dcf60849f570d4aef",
+      "path": "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 44,
+          "context": "keyword_handoff:seed",
+          "expression": "trajectory_seed * 1009 + step",
+          "line": 59,
+          "normalized_expression": "trajectory_seed * 1009 + step",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "trajectory_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "aa3275d6853f71edd20e3f1693307517e6ad69dd11ff854810ef84649a2fdde9",
+      "path": "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 44,
+          "context": "keyword_handoff:seed",
+          "expression": "trajectory_seed * 1009 + step",
+          "line": 60,
+          "normalized_expression": "trajectory_seed * 1009 + step",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "trajectory_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "37ffe7c55a985486f96be25d5f768324a6408c5150632ec249e2aa418c23bd67",
+      "path": "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 44,
+          "context": "keyword_handoff:seed",
+          "expression": "trajectory_seed * 1009 + step",
+          "line": 64,
+          "normalized_expression": "trajectory_seed * 1009 + step",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "trajectory_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "17affd4cc33619c4398a962a8a0af1c36c4bf839beff016e6b1551605569c4fc",
+      "path": "src/aether_v6/bayes_rl_fdm_posterior_v780.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a175ca33c3f5af707d7a93c1e08d520876bb0e306329c9f08954201322d2606d",
+      "path": "src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 48,
+          "context": "keyword_handoff:seed",
+          "expression": "trajectory_seed * 1009 + step",
+          "line": 91,
+          "normalized_expression": "trajectory_seed * 1009 + step",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "trajectory_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "3c8fb2786a736a5e22a9988f8bfeafd50e1c7dc52e469962e919248ca724c4e8",
+      "path": "src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 48,
+          "context": "keyword_handoff:seed",
+          "expression": "trajectory_seed * 1009 + step",
+          "line": 114,
+          "normalized_expression": "trajectory_seed * 1009 + step",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "trajectory_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "330a21a5eb72a198ffde2cdf1e851063ee3d7f64281465543d324d697ef35272",
+      "path": "src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 48,
+          "context": "keyword_handoff:seed",
+          "expression": "trajectory_seed * 1009 + step",
+          "line": 140,
+          "normalized_expression": "trajectory_seed * 1009 + step",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "trajectory_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "d7357c48c1ea7f8f6ab22d5993dddde1517736cb9598e4b1c2a02b68e323b587",
+      "path": "src/aether_v6/bayes_rl_offline_artifact_v784.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "79574781d61eb7f1f2eed868371e3448a1865fb5dbe2320bb9cdc1fe4c65b784",
+      "path": "src/aether_v6/bayes_rl_paired_panel_v807.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 97,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+index",
+          "line": 25,
+          "normalized_expression": "seed + index",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "21d0fa05d9bbba9e60a65e3aade468c6e98acf751ae253570b8d7f5d1407316c",
+      "path": "src/aether_v6/bayes_rl_reference_adapter_v805.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ec692fdd3d7ee06ead60de714fd0046ec2b769fd55e6992d865eb27b5d42bc95",
+      "path": "src/aether_v6/bayes_rl_reference_baselines_v774.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 31,
+          "context": "other_assignment",
+          "expression": "seed + 7919",
+          "line": 252,
+          "normalized_expression": "seed + 7919",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "d2532e528a47fbcdee52686f8e076a0c7fcb23c3cc1d7fc4baf79eac399e501d",
+      "path": "src/aether_v6/bayes_rl_reproduction_package_v808.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "207f47751ca38588a795414490f4633798c6f142bc85d28e2b101312a505026b",
+      "path": "src/aether_v6/bayes_rl_resource_accounting_v806.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a9195b648115424790b3e504ec17807f8d81ef20d6c9e4d96381d96fb388cde6",
+      "path": "src/aether_v6/bayes_rl_sboss_cli_regression_v787.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c16ae9c1e332957fa00b29526cbd444388902ccabf91897f9c620a47abcc273d",
+      "path": "src/aether_v6/bbrl_budget_pipeline_v900.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ae2a617fa49ae25a98fe3fabe83421cbf523c04c525ae860a7ecdcfd178d2e13",
+      "path": "src/aether_v6/bbrl_compute_accounting_v906.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9013869316a9f00b25a3e44a431f5cc1032683cefa36639f91d5f074e4a3c771",
+      "path": "src/aether_v6/bbrl_confirmatory_protocol_v907.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9a9832aedf22fb7344e34142a336f9f55472a8c934dd541f5bd0ab23f20022b5",
+      "path": "src/aether_v6/bbrl_experiment_matrix_v905.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4380f98b170bec2edadd6690199a20e9a52673512e7e5176aceb906a19215f07",
+      "path": "src/aether_v6/bbrl_native_beb_v904.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "fc48f023dff13d43f4ed938ec3a42fd03157ac841ab50cd001a8199d0cde6113",
+      "path": "src/aether_v6/bbrl_native_smoke_v902.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "52343e6f1a54ec6e11c9e06c4980597779e09e0ab4f2c89e7515eaa478acb154",
+      "path": "src/aether_v6/bbrl_native_smoke_v903.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b5aa291d1d8a5bf2184b67aeff650932e36492b5572c1fe2b604f9e54ad22511",
+      "path": "src/aether_v6/bbrl_protocol_v901.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d9f1d313dcbf682930631199e2e75255f0f4fabb81cd609fec99883205ead6f1",
+      "path": "src/aether_v6/bbrl_robustness_v909.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f6efff531b338a476d1d769ce21437c031959b7e5582d9bae98c613b2b6db90a",
+      "path": "src/aether_v6/bbrl_statistics_v908.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4",
+      "path": "src/aether_v6/bmps.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 44,
+          "context": "keyword_handoff:seed",
+          "expression": "(seed+n*7919)&0xffffffff",
+          "line": 371,
+          "normalized_expression": "seed + n * 7919 & 4294967295",
+          "operators": [
+            "Add",
+            "BitAnd",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 83,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+n",
+          "line": 373,
+          "normalized_expression": "seed + n",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "0885bdc135983f5dc5b255c34e0baca67804cc584e5346cf88979daf27375e46",
+      "path": "src/aether_v6/bmps_bounded_lookahead_v926.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b690564846bb599552b21de59dbdb9bed486da295641a5f5514e32fdeda857ba",
+      "path": "src/aether_v6/bmps_decision_stability_v924.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ae05a934b78bbc9aa62e4c0075708203aae5c58d69e4a090b9a770d7ac925885",
+      "path": "src/aether_v6/bmps_dp_horizon25_feasibility_v667.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9065d2dc37bd16101b05c1c19adced1c1dbac1af84d168a9b787ba076e585cad",
+      "path": "src/aether_v6/bmps_dp_resource_probe_v663.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "43b8eb3859ffb295a60f7af65cc90a58f20f2afa6944f7f03d992937621609d7",
+      "path": "src/aether_v6/bmps_dqn_v663.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "95b45fb1855f3cf35e4ce6eb6ca80e8bd50aff5fddd1e6689e89336009c41596",
+      "path": "src/aether_v6/bmps_execution_preflight_v666.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3c9f533cefa981c1e6921938fa8d9496fffebc29bb9f16fd3d19d49663c65f4a",
+      "path": "src/aether_v6/bmps_grid_preflight_v662.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f59794c7874586cebcc36bcd780d1e31578ebc9e6e9588f142ffdf692d1c1c75",
+      "path": "src/aether_v6/bmps_horizon_aware_reference_v925.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 25,
+          "context": "keyword_handoff:seed",
+          "expression": "candidate_seed + si * 10000 + ci * 100 + horizon",
+          "line": 71,
+          "normalized_expression": "candidate_seed + si * 10000 + ci * 100 + horizon",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "candidate_seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "584d1eebd19c48b8c5a0395f676b2bcd3d7346088835d855e29d359a64cd1710",
+      "path": "src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ec0019348fa548653cb719b325637b4b80f08086ab6223fb43a82ca5f8997a66",
+      "path": "src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7ce40bea8ffbf0ea971fe9d716c942c21ee57b048be0a5d89f48680ffae730b1",
+      "path": "src/aether_v6/bmps_paired_resource_runner_v941.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "dca014c7d365b9a23468e09bd8481a6481052abc3502a58ebc8bd4031ea27573",
+      "path": "src/aether_v6/bmps_paired_resource_runner_v943.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7bc9225c55fd477b863639bf2f3011f50f6aca16f81fa961bef5cefb5471cc17",
+      "path": "src/aether_v6/bmps_paper_reference_v755.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b9140a951b5452819999578508ededaf0a0fb80e9370f57db27f022bbd9c7640",
+      "path": "src/aether_v6/bmps_pipeline_v691.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5af78633d564ef1dd6422548826fef6de35a1270a933f5d0517f65ca48a6c95f",
+      "path": "src/aether_v6/bmps_protocol.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 28,
+          "context": "other_assignment",
+          "expression": "int(seed) + i",
+          "line": 171,
+          "normalized_expression": "int(seed) + i",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "863a92c7d9cae155a0df94699f91fcd317356f7ebd5208755baa80ba4b6de5a0",
+      "path": "src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "0592e65e5988336c041dfd0aeab5274c832ec3eab84175a874af2eb0903ef649",
+      "path": "src/aether_v6/bmps_resource_accounting_v664.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2a009028db22ac3d1a1cb09fe6b939770447ed578f690fb5d9c9555e1a373d36",
+      "path": "src/aether_v6/bmps_tuning_instrumentation_v669.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "63e2eb27303585ccc5a41177f76776b322a418fe66095271f48707de82357aa7",
+      "path": "src/aether_v6/budget_objective_contract_v742.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "ba52d1356ca6aadf6678e05a9db398ac9cd42d6ec65a97a91c9708f4f19e5a24",
+      "path": "src/aether_v6/budgeted_frozen_policy.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "94cb9f733423a5155bb7b4fc0c375d9054c4ccc3f2857dd4e28c8df6a517e8e8",
+      "path": "src/aether_v6/budgeted_subprocess_v899.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "fea9e6daa347953537cd5acc7d976d6ccb81ebd38490c5f2b2681319ca6dff99",
+      "path": "src/aether_v6/canonical_reference_registry_v754.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "babe8cd9fbacaf009b029ddaf51802f0dd152abf8f3f2ec1226f6dd29ecd8aa3",
+      "path": "src/aether_v6/canonical_reproduction_registry_v759.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "fc37735d102017ca1a480515c70fe71057f808b4aac2faed77b7ae37d1537599",
+      "path": "src/aether_v6/comparator_eligibility_v714.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "527ed45f274d0b6bab771d6f89dbababc70a8ab82af647d59c5a91e498774fc2",
+      "path": "src/aether_v6/comparator_fidelity_v741.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "df7182325ac1a91fa310b64b52af8944f4ab19f2c2f23bbf3d1ca5e7cc4399bb",
+      "path": "src/aether_v6/comparator_panel_audit_v727.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "70e78b32b83cb9c10ca74298a6bdd4b5066191967d205af3ca70eee80b8b6a2a",
+      "path": "src/aether_v6/comparator_pipeline_v680.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "086d9eca13e5da91c8b8711b6325fbccd1beff143d42d1e4d3429bd04b6c7f9c",
+      "path": "src/aether_v6/comparator_toy_validation_v744.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "59f928676753ca108c9a33b342c234ab3030d026cb4dae0c66f55f3abd373ecb",
+      "path": "src/aether_v6/confirmatory_manifest_guard_v938.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "433798704bfefeb237dadec992f3d03d0a469923db28833549cd439a6ee0408e",
+      "path": "src/aether_v6/cost_model_review_v720.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5edd2f17d8d136199b9093b2a70794260924b0d0e5a050706c8dcefba8d761d2",
+      "path": "src/aether_v6/deadline.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "87edd69bab97c8921590a4c560cf483191ed24504e8e613756285259c02967e3",
+      "path": "src/aether_v6/deardens_maze_v772.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1cd9422366d561df8a088d49384ce5de21cc6f353d869efb2e79c116073447da",
+      "path": "src/aether_v6/decomposition.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7afa7910db6c48eca5256a176ff6f47a0bb5b45665275401029782a2cbb6bf26",
+      "path": "src/aether_v6/development_rng_manifest_v945.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "233d6afac9b4a7cb1600ca5a98f1f16b73ae9715f15de3bbf208b2e5f9f8ba35",
+      "path": "src/aether_v6/direct_pipeline_validation_v725.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e45c990a0823701a21b9f2a67cfd68aef6732f3564fb05877cb8a87b90110081",
+      "path": "src/aether_v6/dqn_spawn_worker_v709.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e40ccdfd9dc8ec666c87654849f85615b913569ec95bb499d31bb27c5ae9d612",
+      "path": "src/aether_v6/estimators.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "bf32cd9e7bef18e0b829bb59c3f3cc086404cf636f2db41b3f687a0188ea2bca",
+      "path": "src/aether_v6/evaluation.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3824659d743ee25a8e74c59e532eb940ef92c3edebd76df0d294e3d8ce82745d",
+      "path": "src/aether_v6/evaluation_chain.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7c11011cb01a344c7885ebb4c0ee9159af8227edb9afd10d97f759c9b992dbdf",
+      "path": "src/aether_v6/evaluation_contract_v719.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3d72e48670fad86c24219404db3b104de212cdeb8f885255590686aa75a1f507",
+      "path": "src/aether_v6/evaluation_entrypoint_guard_v721.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e9512f25ee07cb8a5d5fd0284be81d2af565318bbfe4ded61ac890222c6632cc",
+      "path": "src/aether_v6/evaluation_preflight_v720.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "935930ace06bd2b8ba4a3593bfed7a3aa2f77579bfe8f955db858ee90329ee9c",
+      "path": "src/aether_v6/evidence_closure_v910.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f5ff5a203794f7ff65bc4de84eb4d727a88b932bcff93c5d7660b84312e59eaf",
+      "path": "src/aether_v6/frozen_policy.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9",
+      "path": "src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 24,
+          "context": "seed_variable_assignment:fold_seed",
+          "expression": "seed + len(deltas) + 1",
+          "line": 201,
+          "normalized_expression": "seed + len(deltas) + 1",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "7e0a22b897a390e274dae3aeacc05d4ba19ff3f630552ecf7337c5d14a93bbae",
+      "path": "src/aether_v6/g2_intervals.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c6adf7679e1e5572f3a4c5d614f69c0999492de3e18eddda4cd020092abe191b",
+      "path": "src/aether_v6/gaussian_kg_policy_v760.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d17905c7d103ba76e0ae3ea30d37873a6b8358abeedd5663d471537ca0010735",
+      "path": "src/aether_v6/gaussian_kg_reference_v756.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "50d93795fb6b5624255d2467cb5c9581b276ca986a41caa0ca18e681cba29d3e",
+      "path": "src/aether_v6/gaussian_metareasoning.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "63cd251201223f37c991ffba42f0e0ad408ff41fa198b935df46187b75af671e",
+      "path": "src/aether_v6/gaussian_posterior.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "47ee0f4bf4c98ef551193e42ec69b5a6dc676009955228a32b9527b0c99e63eb",
+      "path": "src/aether_v6/ids_high_precision_reference.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b",
+      "path": "src/aether_v6/ids_quadrature.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "967ea86f58f3ee3249cdcd7840f4ced494019c1beceee831be6b7bd0b7f75d0a",
+      "path": "src/aether_v6/instrumentation_overhead_v740.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "0c2c8c42f57cf53ea0a9d1139b68ddbc993433b069ff2891dbd5bee4fafffa80",
+      "path": "src/aether_v6/isolated_family_runner_v706.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "de38499de3a90cacfb1d4a77e2ebbb2de361534308bee8245abc2bbf828213c8",
+      "path": "src/aether_v6/isolated_lifecycle_v700.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "19e0bd25b673e2729eb00f4ec5b8f4d383208a218dfd584ac35e51ead482fb2a",
+      "path": "src/aether_v6/isolated_resource_harness_v669.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d93c9f36dd749755de2ee06532a39abdacd9453805398d4b84f4ae1daa463814",
+      "path": "src/aether_v6/local_calibration_loader_v748.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9c427a1e874aec0d431fbcc3f36426d94c6ecd9af261bdf3ff308b77b6380ff6",
+      "path": "src/aether_v6/matched_comparison_contract_v751.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9a5ab949e6c30ed09de74e9f5f4c1b45a03cdf5c1745f10a162a2d960d03c071",
+      "path": "src/aether_v6/nested_grouped_cv_v654.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 56,
+          "context": "keyword_handoff:seed",
+          "expression": "seed + 1009 * (outer_id + 1)",
+          "line": 149,
+          "normalized_expression": "seed + 1009 * (outer_id + 1)",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "4a07c1752db8d5c7694f88693559d6b482d17ae921a296deef2b996e8485ece7",
+      "path": "src/aether_v6/paper_release_audit_v911.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5eab4322136ac1aa2adc9199895ea8e7de17815270d8ffa7ac68d25ad787a52d",
+      "path": "src/aether_v6/partial_search_graph.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "34395ea2883f07ba9070a27f6c71f67b1acfbef5dfcc92f2fdbc19e9d3791e08",
+      "path": "src/aether_v6/phase_trace_archive_v739.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "061b1b0ea7e763d85de2bc72367dcc4d3965f5aa0d81b13e75e82b0797bb1af4",
+      "path": "src/aether_v6/pipeline_assembly_v678.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "469283350478911859267a972711d59dfcc6a136ff606903d086a3d914019684",
+      "path": "src/aether_v6/policy.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "197ffff265dbec116f04514fc15da1c54da6f3438c2f45ed27557c130b6e04a5",
+      "path": "src/aether_v6/raw_episode_capture_v656.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f4910f72b508f5cc9ae31e9c1c1a8fe42ccb6cc2eea7db2965a61cbfb34499e7",
+      "path": "src/aether_v6/repeatability_audit_v726.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c2ecc42a4d0d960b111eaa6fb984cb389ca5b5a52caf242386667effb90e93d7",
+      "path": "src/aether_v6/reproducibility_package_audit_v743.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "50770ddbfaa23040f4464ad7a4226bc2d4facc7aef3596c6b2dc35e4f90015f2",
+      "path": "src/aether_v6/resource_parity_panel_v945.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1e6c12ad0cd34e7abe267a3980af82c0011dd64c7021ab6035c641190dd3b40c",
+      "path": "src/aether_v6/resource_sampling_v670.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9fcaf639c97bda7cba1105e80c7a1d3c1723d749b77dc717d05aa70e4b154653",
+      "path": "src/aether_v6/rng_handoff_registry_v944.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "002d0f29a8c319102e82601d6e39abfa9bafd20d8c4b4721d6aaf3c59facc0a7",
+      "path": "src/aether_v6/rng_lineage_v941.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e31d7ec39bbd767c966f1182bdc0d46c9a6d8846f658b3860b8c8993f626e05d",
+      "path": "src/aether_v6/rng_manifest_bindings_v944.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "119df1cfa0dae871eed4c9ca7d8d5db8d1bbb72bdf9a2832589d9100200a023f",
+      "path": "src/aether_v6/rng_manifest_integration_v943.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "fb348e8ceb231ff09f7ba920501510bb1749056b0069f1a2373ce55064d87ef3",
+      "path": "src/aether_v6/rng_manifest_service_v942.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3574b95502ce2d3302fd56579f1e36ebba92e598dbfd861036e15cc717f47b70",
+      "path": "src/aether_v6/rollout_decomposition.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 38,
+          "context": "other_assignment",
+          "expression": "seed + 1",
+          "line": 88,
+          "normalized_expression": "seed + 1",
+          "operators": [
+            "Add"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "8d1654a897a1ff6c0d655b207672509bc906b830fde0ba50b3504e235501d3e5",
+      "path": "src/aether_v6/rollout_diagnostics.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "bb1b29790c1020b7f42cf76dd8f0955316bd125f72190db444fb739f9d4d9757",
+      "path": "src/aether_v6/rollout_sequence_diagnostics_v661.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "063cfffe342c784d9e1f9e061b9c308eec8aeea6286d24b0564b795699f43918",
+      "path": "src/aether_v6/search_pipeline_v687_v688.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "6d4709c91ce4fd08c532c2a41393eed51ba0cb69a00fb31f1072418ce9674092",
+      "path": "src/aether_v6/sparse_dirichlet_prior_v771.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 22,
+          "context": "other_assignment",
+          "expression": "seed ^ 0x5A17",
+          "line": 112,
+          "normalized_expression": "seed ^ 23063",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        }
+      ]
+    },
+    {
+      "file_sha256": "104417972689915d656098ca68a3e0ab720c8912b0710448c7e36e83d5b8819d",
+      "path": "src/aether_v6/stochastic_pst.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e5906891ede6b7c0047054937da942fe532d48f41f8f99f34ad26beba9332ef6",
+      "path": "src/aether_v6/study_protocol_v652.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3addf19a9fe168ed60ad2578e9783e7ee677b55439125af9f2ca15b7335111f5",
+      "path": "src/aether_v6/uct_mcts.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4ab4e3432d5e06e2d6acafe14be7f5b3db96363c5aa688e07be717cec3697e60",
+      "path": "src/aether_v6/uct_policy_evaluation.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8ba06747882473ac88d56d7a7aa3e24034c616b771771374145b9a3a46c64fe6",
+      "path": "src/aether_v6/uct_policy_extraction.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2b8781b9afa77f91974bbafa9bd7d3be5ac6dd26bb6f0437d4b291473ede847b",
+      "path": "src/aether_v6/uct_rollout_sampler.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b3b219a7e953f3ed99e32e2d2ad8382a40bfa2e735034886dbad53dd2d283391",
+      "path": "src/aether_v6/v649_analysis_schema_v655.py",
+      "transform_candidate_count": 1,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 17,
+          "context": "keyword_handoff:seed",
+          "expression": "seed + cell_index * 10007",
+          "line": 207,
+          "normalized_expression": "seed + cell_index * 10007",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        }
+      ]
+    },
+    {
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "path": "src/aether_v6/voc.py",
+      "transform_candidate_count": 6,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 64,
+          "context": "keyword_handoff:seed",
+          "expression": "seed ^ 0xD1A6",
+          "line": 56,
+          "normalized_expression": "seed ^ 53670",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 46,
+          "context": "other_assignment",
+          "expression": "seed ^ 0x51A71C",
+          "line": 85,
+          "normalized_expression": "seed ^ 5351196",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 53,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+i*7919",
+          "line": 115,
+          "normalized_expression": "seed + i * 7919",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 52,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+r*104729",
+          "line": 126,
+          "normalized_expression": "seed + r * 104729",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 78,
+          "context": "keyword_handoff:seed",
+          "expression": "seed+t*104729",
+          "line": 170,
+          "normalized_expression": "seed + t * 104729",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 97,
+          "context": "keyword_handoff:seed",
+          "expression": "seed ^ 0xD1A6",
+          "line": 186,
+          "normalized_expression": "seed ^ 53670",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        }
+      ]
+    },
+    {
+      "file_sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84",
+      "path": "src/aether_v6/voc_experiment.py",
+      "transform_candidate_count": 4,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 38,
+          "context": "other_assignment",
+          "expression": "int(seed) ^ 0xA17E2",
+          "line": 21,
+          "normalized_expression": "int(seed) ^ 661474",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 52,
+          "context": "other_assignment",
+          "expression": "seed ^ 0x0B5E7",
+          "line": 68,
+          "normalized_expression": "seed ^ 46567",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 54,
+          "context": "keyword_handoff:seed",
+          "expression": "(seed ^ 0x1234) + t * 104729",
+          "line": 72,
+          "normalized_expression": "(seed ^ 4660) + t * 104729",
+          "operators": [
+            "Add",
+            "BitXor",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "mixed"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 51,
+          "context": "other_assignment",
+          "expression": "seed ^ 0x9ABC",
+          "line": 116,
+          "normalized_expression": "seed ^ 39612",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        }
+      ]
+    },
+    {
+      "file_sha256": "e4c85e11814238d9804460e22b6d58011e2cf05eae97f509c0035a138a304537",
+      "path": "src/aether_v6/voc_pipeline_v683_v684.py",
+      "transform_candidate_count": 2,
+      "transform_candidates": [
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 53,
+          "context": "keyword_handoff:seed",
+          "expression": "seed + t * 104729",
+          "line": 156,
+          "normalized_expression": "seed + t * 104729",
+          "operators": [
+            "Add",
+            "Mult"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "arithmetic_or_bitwise"
+        },
+        {
+          "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+          "column": 55,
+          "context": "keyword_handoff:seed",
+          "expression": "seed ^ 0xD1A6",
+          "line": 217,
+          "normalized_expression": "seed ^ 53670",
+          "operators": [
+            "BitXor"
+          ],
+          "seed_identifiers": [
+            "seed"
+          ],
+          "transform_family": "xor"
+        }
+      ]
+    },
+    {
+      "file_sha256": "6f33fdf1770c18db7ce806d22a27338f3e57624798673960becf3e859e2a28e2",
+      "path": "src/aether_v6/voc_reference.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "09c960181313468fbb83969f9bfcd19557d7b640eafab5a5d26a251aa6d9c11f",
+      "path": "tools/acquire_bbrl_source_bundle_v880.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2207a5689938f956a19d238e5fa319a9ad8a6ef258cf800671d5aca5b8431291",
+      "path": "tools/acquire_bbrl_source_retry_policy_v792.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "71dde288dec8dd9f325a76dd340f3e7ed62f8827f6a05987855c1321205a54df",
+      "path": "tools/acquire_bbrl_source_v787.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b23319b38b4943ec168be88d1c26e368f5c72f7024e769358e42f4c5a0b5f04a",
+      "path": "tools/acquire_bbrl_source_v809.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1d2a0c49b6063a2a24569d378cf43891b6fcde72db5fbf415e459c034b704d82",
+      "path": "tools/admit_bbrl_native_build_v791.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "988cdf77b89208f8044c89589cd1736261fba5b0e01148f2857c24b9cf2a46e4",
+      "path": "tools/analyze_bbrl_paired_panel_v807.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "45bf313cba4141b9a67dfc0c3e3e82d935c08f0a4e211781d6e2b09af9a96b77",
+      "path": "tools/analyze_bbrl_paired_records_v803.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a2b03cec62483e0121025c3891496bcab9ee8e007c3727ded01bfef638069c6c",
+      "path": "tools/assess_bbrl_build_admission_v816.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "0c701f0cacac8779b198325794c4ef536704fada95e34e22742d80e38057454c",
+      "path": "tools/assess_bbrl_resource_budget_v806.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e971e4f2ff8f3d70d5966d8219def4fecd6e03911fdbae51e2f6dea333be8b26",
+      "path": "tools/audit_bamcp_canonical_domains_v773.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "82b279462f9c065933b42213c55f4c4febb927e1d48306b2ed8040f1455d5433",
+      "path": "tools/audit_bamcp_double_loop_v768.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2816ee4a106fc59752165993e6e21fb5f7946a6b79d74de03e90d40b85b3178c",
+      "path": "tools/audit_bbrl_confidence_interval_v825.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e8068c8520f34e006884ebd4ae0135bd4789d6aa4197ded07fb71c3051ce2031",
+      "path": "tools/audit_bbrl_execution_admission_v870.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "71f1329638ebc98c218463509153d82ac88fe5a9f1ef745b0550987263b8dc29",
+      "path": "tools/audit_bbrl_local_bundle_v881.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d1bb43293865b51bd89892039618d9a08a00edd7e164c5893284a60cdc056e71",
+      "path": "tools/audit_bbrl_manuscript_reaudit_v889.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "43a85c4f188cd05939829d4a6467d61bc4266d724e65468d6ac2d6b0dc2eef42",
+      "path": "tools/audit_bbrl_paired_z_v822.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "874404375cc9133c7b5a5e36339b9f3b0bc5c292a086bc8d6e404f31d7bfff86",
+      "path": "tools/audit_bbrl_protocol_manifest_v851.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2e6eca1a785b83278081eea277ed3f7cf84bf011e1325fc23452dc49bd85b0f8",
+      "path": "tools/audit_bbrl_release_pin_v888.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "24fa504b2c87e51ea854c6b8cf7d8a82db85e2af66527b4f33940a444bb5f7ef",
+      "path": "tools/audit_bbrl_source_v788.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d3ec13cdc86faadb5c3fc70cae6dbce006b01785bf6701ac3c00ba2ebcb3d56e",
+      "path": "tools/audit_bbrl_source_v810.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4e9bb6057993683b8b80c7bd9d0822ca8ca9c18152c2a98ad47ebecea2911438",
+      "path": "tools/audit_bbrl_statistical_guardrails_v850.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b2eb809d44108b0c6178cea4d61620956fa61a24771f2cd800b76aa3406a1888",
+      "path": "tools/audit_experiment_launch_paths_v731.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f64e73b29855cabe057eabca13a26b622a93bb1db324560d8c0ecf55c8c121b1",
+      "path": "tools/audit_experiment_launchers_v724.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5c7f900ba86d57b18f7dcaebda8c4c32b8b1ff95512f23a7ec907bb6f3a131e9",
+      "path": "tools/audit_experiment_launchers_v728.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a6c5c5c35166d49563d955dfe278b2083e5fb6ed94d9e1aed7fe4ba9a18593c6",
+      "path": "tools/audit_lifecycle_source_phases_v732.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "5477c22950326bfb573f0bf9617139d60c768d7fdb307bb407c3ee6065dec2d5",
+      "path": "tools/audit_nonpython_launch_surfaces_v736.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1d3f6dcf51ef7d8645ddff95068f5c9460f1cf75f4c83fa8d411c0ff4cc76bd8",
+      "path": "tools/audit_rng_experiment_sources_v729.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3a3ef1f3a12a8a1a5ba76184d100d655241d846dbf5573489a52e528352cda3d",
+      "path": "tools/audit_rng_experiment_sources_v730.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "8ac2199f7ea27dc59c54213ba1600da80ee4a0dff93de7037479325e72e760a8",
+      "path": "tools/audit_seed_transform_lineage_v946.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "385ec02ffe728bbdaff5788d697ee62f6db2606f8fbbccef3d24824ef7ac2e1a",
+      "path": "tools/build_artifact_manifest_v737.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "6accdddf1e0d24a121a2f7e8438ec70531a7399c3335cd965425f83322466b68",
+      "path": "tools/build_bbrl_appendix_audit_v823.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "04a2c9c1052289026e650cefa6a2f47b678e159065a0e6a4968df489c1cbc4fa",
+      "path": "tools/build_bbrl_appendix_b_v821.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3ad06470f0141e170930abd9b7b51d31685dabd165422d2b8b25c0b6e07a3e6b",
+      "path": "tools/build_bbrl_differential_fixture_pack_v812.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "fc7e4eb03f8dfea97c5148ea07600eae65734033ff12da0d70cfead0673fc377",
+      "path": "tools/build_bbrl_documentation_evidence_v813.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b052d5b74f578787752aa54ff2b68fbfb92a7f9a9425acd74b770631122017e6",
+      "path": "tools/build_bbrl_evidence_ledger_v804.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f7de0d6829366a229a04b1f76eff1ed9e5e04e8af27500d2b3cc9c4b9d1ba2d5",
+      "path": "tools/build_bbrl_gchain_faq_fixture_v815.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f1d8f9dcd1b316921b96e0ad3d33dcf0e26b52cecfde52b03b51bd1727d2b750",
+      "path": "tools/build_bbrl_native_conformance_plan_v811.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "a2a84e8c55667215381019f43290d6fdbb7bf76f879e1d602f39f4931dba53b4",
+      "path": "tools/build_bbrl_protocol_audit_v820.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "81843a3a3e183c1dcd288b58701a8c337363d0cbf623f017ebf0be1ff409f627",
+      "path": "tools/build_bbrl_protocol_audit_v827.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1ff2e1a74e5dababfc267bafc6c81f85830cb98c50ca2faf3a709a08df8da8e3",
+      "path": "tools/build_bbrl_protocol_request_v801.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "6679009112fd47f0c1cb93c5f4e6d636f0f07db09babf427e9f65fb0d7ec14d8",
+      "path": "tools/build_bbrl_reproduction_manifest_v808.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "524f21d769ba57a79545586350da0097909087f93098bfc65e3bbadd51d23515",
+      "path": "tools/build_bbrl_source_conformance_v826.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4acf5555d102b2acd062d5b5e69940ed11da1ffaeb303811ca7b1a320e361351",
+      "path": "tools/build_bbrl_workflow_contract_v814.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4df5e58e7c5a87779428a896837aae4e442f9bbe50b5d74c943494e08206610f",
+      "path": "tools/build_comparator_review_v747.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e766ade0d7d0cc20fa83edf76ac2b4bc91d0693b141755a78d793047a54b6881",
+      "path": "tools/build_external_comparator_review_packet_v752.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "429cc1a856a39c47ddc9d3433e636e6970c0a7e4ab9e6eb683387d71d156892c",
+      "path": "tools/build_g4_eligibility_v753.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "0b892057d798d7ee233755cb84b47478019d1372cc55fea0789d929eb9a15fd5",
+      "path": "tools/build_reproducibility_audit_v743.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e1f1339b09745b9ab586acd7e662c44bd4f585620ae5814a6c7e9688b3ec1b02",
+      "path": "tools/build_rng_domain_audit_v940.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "afd8cd3ca576c590ded2fc74728edd1716eaaea8260ef3b2f869562e452e2147",
+      "path": "tools/build_seed_inventory_v935.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "bda564626bdbb8d3b3ab2804ad5c9fa5d73ac7879d3668ecb340124c92925552",
+      "path": "tools/create_bbrl_repro_manifest_v800.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7ff87af249ce769f8a951c6b15e70303002d573b5f3d09fba9b73eb91ee9bd7c",
+      "path": "tools/ingest_bbrl_source_v786.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "82a68e04804e8f4599da6c755784a02168c5885c5c1c2d75d3162c9f9f1c5b75",
+      "path": "tools/inspect_bbrl_cpp_conformance_v796.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "b8aad676138b495bebc2532785bf08b690dbc1dfc86c0926ff700f2d6cb43c4f",
+      "path": "tools/parse_bbrl_result_v894.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "1d18c73ceb80df551d954538381bda0451ec2d05080c04cb8d2ea977b38638bd",
+      "path": "tools/plan_bbrl_endpoints_v795.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "f856d13f1099b6296a5a2480b47c9bc460b592b622de2f59eb088864c186423f",
+      "path": "tools/preflight_bbrl_toolchain_v790.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e0cfc23097c3dc5564310882bcccf1c191dac16d70e2f9151f6bdcf9fd4d5f2c",
+      "path": "tools/pytest_progress_plugin_v728.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e72bed4e137557dac4a6d57e927da6eb2623c6ac6f130d2b398a64ec3afaa014",
+      "path": "tools/recon_bbrl_build_v789.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "c84b5528a0f21c89644b8ad3b8169e1aa12818568ca3913db9351b0e7af3530e",
+      "path": "tools/run_bbrl_differential_fixture_v797.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "dc8a6c0c170b8108c19c1592ee97f1e991b52c36d74301bbc1308ba19e514593",
+      "path": "tools/run_bbrl_native_pipeline_v794.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4b5fe7a6fbc6d06eafbae882f2f28583d6d1492fded0b565dacf98eceaa8ff03",
+      "path": "tools/run_bbrl_reference_request_v805.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "e826f92f0fd29834e076a2796b17e391048a1f777655c5282bd1121914b7c72f",
+      "path": "tools/run_bfs3_parallel_smoke_v783.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "7522028470b85820082a574caeec1d9b4ab2e3876978648c80f21c8ac8ea18b4",
+      "path": "tools/run_bfs3_parallel_smoke_v784.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "abc68b70b44afb0f04f786252bf02f4a4e59acb4e8070fdb55bcf897bd63e377",
+      "path": "tools/run_bfs3_parallel_smoke_v785.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "3bccc21de97bd9176dfffc41e349285d0c1e24204ef038896b91dcefcf20f873",
+      "path": "tools/run_bmps_depth2_oracle_development_v944.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "4ef13ed410d240d8ec9cd27c94fab99a489c3bf789732c65600d70678ed9d96a",
+      "path": "tools/run_budget_calibration_v746.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "6f7dcaeaf49b858f4e20fb69cc9f6f31311d91a03f2d9f996568211a2705968b",
+      "path": "tools/run_fdm_parallel_smoke_v781.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "9bf8a044ea9f6b2279faeb209ab5ec872dfc1838ff364007137ede984152e7bb",
+      "path": "tools/run_fdm_parallel_smoke_v782.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "948291cf21657e8b5d42fed8f3f3cb3f560d72a1d3b9b8517763e2753a1e88cc",
+      "path": "tools/run_integrated_suite_v728.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "67740e2bd8e13bf49c20b2964f9b3e60d4754c1f3442c25af2863d1dcb0e3511",
+      "path": "tools/run_tests_bounded_v722.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "2ee995a693b961233c6c5c32247d5db4ce9697b6ce6c988fe140385629ce0d61",
+      "path": "tools/run_tests_bounded_v723.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "d40ce9f5a66f414c21de51ce6e06a9826902d47207007f28e92a324e2fd7598d",
+      "path": "tools/validate_bbrl_evidence_bundle_v793.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "997ed8a9259d34792915ef610d46b2a1ede3ae2a7a8d635fc5b5d3279fd7e7d9",
+      "path": "tools/validate_bbrl_extended_record_v802.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    },
+    {
+      "file_sha256": "22e5426d171d6bb5d55356689c70b1abd78cc4d88c51540795a7914f4140ca9a",
+      "path": "tools/validate_bbrl_semantic_record_v799.py",
+      "transform_candidate_count": 0,
+      "transform_candidates": []
+    }
+  ],
+  "files_with_transform_candidates": 45,
+  "limitations": [
+    "AST expressions do not prove runtime reachability or that the expression is used as a seed.",
+    "Dynamic transformations, positional seed flow, native code and notebooks may be missed.",
+    "Different expressions may produce equal values; this inventory computes no collisions or disjointness.",
+    "Historical ownership and authorization status require source/result/manifest review."
+  ],
+  "parse_errors": [],
+  "python_files_scanned": 307,
+  "schema": "aether.active-seed-transform-inventory.v946",
+  "scope": [
+    "src/aether_v6",
+    "experiments",
+    "tools"
+  ],
+  "transform_candidate_count": 74,
+  "transform_family_counts": {
+    "arithmetic_or_bitwise": 62,
+    "mixed": 1,
+    "xor": 11
+  }
+}

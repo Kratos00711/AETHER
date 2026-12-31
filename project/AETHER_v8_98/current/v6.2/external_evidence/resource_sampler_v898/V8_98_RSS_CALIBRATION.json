@@ -1,0 +1,14 @@
+{
+  "allocation_mib": 128,
+  "hold_seconds": 1.5,
+  "poll_interval_seconds": 0.025,
+  "return_code": 0,
+  "elapsed_seconds": 2.5886641669999904,
+  "samples": 100,
+  "peak_sampled_process_tree_rss_bytes": 232116224,
+  "peak_sampled_process_tree_rss_mib": 221.36328125,
+  "peak_sampled_process_tree_cpu_seconds": 1.48,
+  "rss_method": "psutil_sampled_process_tree_sum",
+  "cpu_method": "psutil_sampled_process_tree_cpu",
+  "interpretation": "Controlled child allocation calibration; sampled peak, not OS high-water mark. Parent/child RSS is summed and may double-count shared pages."
+}

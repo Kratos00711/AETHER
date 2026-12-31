@@ -1,0 +1,130 @@
+{
+ "added_since_v730": [
+  "experiments/gaussian_kg_policy_development_v761.py",
+  "experiments/run_bamcp_double_loop_development_v767.py",
+  "experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+  "experiments/run_bayes_rl_baseline_smoke_v778.py",
+  "experiments/validate_bamcp_double_loop_v765.py"
+ ],
+ "automated_seed_token_scan_of_no_static_rng_scripts": {
+  "experiments/bandit_tree_environment_v6_24.py": [
+   "seed ="
+  ],
+  "experiments/budget_matched_policy_uct_v631.py": [
+   "seed="
+  ],
+  "experiments/frozen_policy_transfer_v629.py": [
+   "seed =",
+   "seed="
+  ],
+  "experiments/ids_extreme_scaling_v69.py": [
+   "seed="
+  ],
+  "experiments/ids_quadrature_validation_v68.py": [
+   "seed="
+  ],
+  "experiments/ids_vids_mc_convergence.py": [
+   "seed="
+  ],
+  "experiments/run_bamcp_double_loop_development_v767.py": [
+   "seed="
+  ],
+  "experiments/run_bamcp_double_loop_protocol_sweep_v769.py": [
+   "--seed",
+   "seed="
+  ],
+  "experiments/run_bayes_rl_baseline_smoke_v778.py": [
+   "--seed",
+   "seed="
+  ],
+  "experiments/same_world_frozen_policy_v630.py": [
+   "seed="
+  ],
+  "experiments/uct_checkpointed_replication_v644.py": [
+   "seed =",
+   "seed="
+  ],
+  "experiments/uct_frozen_parameter_replication_v634.py": [
+   "seed="
+  ],
+  "experiments/uct_heldout_hyperparameter_audit_v633.py": [
+   "seed =",
+   "seed="
+  ],
+  "experiments/uct_nested_precision_audit_v637.py": [
+   "seed="
+  ],
+  "experiments/uct_policy_extraction_audit_v632.py": [
+   "seed="
+  ],
+  "experiments/uct_rollout_dependence_audit_v627.py": [
+   "seed="
+  ],
+  "experiments/uct_rollout_error_decomposition_v628.py": [
+   "seed="
+  ],
+  "experiments/uct_variance_decomposition_v635.py": [
+   "seed="
+  ],
+  "experiments/validate_bamcp_double_loop_v765.py": [
+   "getrandbits",
+   "random.Random",
+   "seed="
+  ],
+  "experiments/voc_uct_rollout_calibration_v626.py": [
+   "seed="
+  ]
+ },
+ "confirmatory_authorization": false,
+ "interpretation": "The scanner label 'no_static_rng_api_detected' means no listed direct RNG API call was found; it does not mean the script is deterministic. The 5 scripts added since v7.30 were reviewed by hand. The other seed-bearing scripts in the automated list were NOT re-reviewed by hand in v9.14.",
+ "manual_reviews": {
+  "experiments/gaussian_kg_policy_development_v761.py": {
+   "confirmatory": "Docstring states no confirmatory seed manifests are created or consumed",
+   "manual_classification": "development_diagnostic_fixed_seed_range_with_bootstrap",
+   "notes": "Fixed in-source seeds; resampling uses explicit seeds.",
+   "rng_sources": [
+    "episode seeds range(761000,761256) passed to run_gaussian_kg_episode",
+    "np.random.default_rng(seed) for bootstrap CIs with seeds 761000+arms and 762000+arms"
+   ],
+   "scanner_class": "rng_bearing_unclassified"
+  },
+  "experiments/run_bamcp_double_loop_development_v767.py": {
+   "confirmatory": "No confirmatory language found",
+   "manual_classification": "development_diagnostic_seed_passed_to_planner",
+   "notes": "Scanner label means no direct RNG API call; randomness enters through planner seed arguments.",
+   "rng_sources": [
+    "seed=76705 default; derived seeds passed to DoubleLoopBAMCPPlanner"
+   ],
+   "scanner_class": "no_static_rng_api_detected"
+  },
+  "experiments/run_bamcp_double_loop_protocol_sweep_v769.py": {
+   "confirmatory": "Docstring states it does not run confirmatory seeds",
+   "manual_classification": "development_opt_in_sweep_seed_passed_to_planner",
+   "notes": "Default seed 20261205 must be checked for disjointness from any future confirmatory family.",
+   "rng_sources": [
+    "CLI --seed default 20261205; seed+t passed to planner"
+   ],
+   "scanner_class": "no_static_rng_api_detected"
+  },
+  "experiments/run_bayes_rl_baseline_smoke_v778.py": {
+   "confirmatory": "Output classification field is DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+   "manual_classification": "development_only_smoke_seed_passed_to_agents",
+   "notes": "Same default seed as v769.",
+   "rng_sources": [
+    "CLI --seed default 20261205; seed+t passed to BAMCP/BEB/SBOSS/BFS3 agents"
+   ],
+   "scanner_class": "no_static_rng_api_detected"
+  },
+  "experiments/validate_bamcp_double_loop_v765.py": {
+   "confirmatory": "No confirmatory language found",
+   "manual_classification": "validation_script_python_random_with_fixed_seed",
+   "notes": "Uses the standard-library random module, which the AST scanner's listed APIs did not flag.",
+   "rng_sources": [
+    "random.Random(76405); getrandbits(64) seeds LazyRootSampledModel"
+   ],
+   "scanner_class": "no_static_rng_api_detected"
+  }
+ },
+ "reviewed_scripts_total": 38,
+ "schema": "aether.rng-review-record.v914"
+}

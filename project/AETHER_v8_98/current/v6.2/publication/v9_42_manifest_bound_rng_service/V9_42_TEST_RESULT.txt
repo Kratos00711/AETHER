@@ -1,0 +1,5 @@
+Focused validation command:
+PYTHONPATH=src pytest -q tests/test_v942_manifest_bound_rng_service.py tests/test_v941_rng_lineage_safe_runner.py tests/test_confirmatory_manifest_guard_v938.py tests/test_v940_rng_domain_audit.py tests/test_v937_active_runner_rng_lineage.py tests/test_v939_exact_parent_forensics.py
+
+Result: 34 passed in 1.14s
+No experiments executed. No confirmatory roots generated.

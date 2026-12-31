@@ -1,0 +1,72 @@
+{
+  "schema": "aether.synthetic-development-rng-manifest.v1",
+  "classification": "development_synthetic_only",
+  "execution_stage": "development",
+  "manifest_id": "aether-v950-bmps-depth2-resource-only",
+  "protocol_sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+  "confirmatory_authorization": false,
+  "seed_source": "caller_supplied_fixed_synthetic_values",
+  "roots": [
+    {
+      "root_id": "v950-rep0-env",
+      "rng_role": "environment",
+      "seed": 9600000000
+    },
+    {
+      "root_id": "v950-rep0-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9600000001
+    },
+    {
+      "root_id": "v950-rep0-policy",
+      "rng_role": "policy",
+      "seed": 9600000002
+    },
+    {
+      "root_id": "v950-rep1-env",
+      "rng_role": "environment",
+      "seed": 9600000003
+    },
+    {
+      "root_id": "v950-rep1-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9600000004
+    },
+    {
+      "root_id": "v950-rep1-policy",
+      "rng_role": "policy",
+      "seed": 9600000005
+    },
+    {
+      "root_id": "v950-rep2-env",
+      "rng_role": "environment",
+      "seed": 9600000006
+    },
+    {
+      "root_id": "v950-rep2-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9600000007
+    },
+    {
+      "root_id": "v950-rep2-policy",
+      "rng_role": "policy",
+      "seed": 9600000008
+    },
+    {
+      "root_id": "v950-rep3-env",
+      "rng_role": "environment",
+      "seed": 9600000009
+    },
+    {
+      "root_id": "v950-rep3-pot",
+      "rng_role": "potential_outcomes",
+      "seed": 9600000010
+    },
+    {
+      "root_id": "v950-rep3-policy",
+      "rng_role": "policy",
+      "seed": 9600000011
+    }
+  ],
+  "manifest_sha256": "3bee3fcda5c3d9f152c30f4d243645dcb3b7989e67a5aa1caf9840dacecac4fc"
+}

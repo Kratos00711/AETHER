@@ -1,0 +1,46 @@
+{
+  "checks": {
+    "GC": {
+      "accurate_prior_is_test_identity": true,
+      "inaccurate_prior_is_uniform_all_successors": true,
+      "inaccurate_test_distribution_preserves_structured_task": true,
+      "n_actions": 3,
+      "n_states": 5,
+      "sampled_row_count": 15,
+      "sampled_row_sum_max_abs_error": 1.1102230246251565e-16,
+      "seed": 20261205,
+      "zero_concentration_support_violations": 0
+    },
+    "GDL": {
+      "accurate_prior_is_test_identity": true,
+      "inaccurate_prior_is_uniform_all_successors": true,
+      "inaccurate_test_distribution_preserves_structured_task": true,
+      "n_actions": 2,
+      "n_states": 9,
+      "sampled_row_count": 18,
+      "sampled_row_sum_max_abs_error": 1.1102230246251565e-16,
+      "seed": 20261205,
+      "zero_concentration_support_violations": 0
+    },
+    "Grid": {
+      "accurate_prior_is_test_identity": true,
+      "inaccurate_prior_is_uniform_all_successors": true,
+      "inaccurate_test_distribution_preserves_structured_task": true,
+      "n_actions": 4,
+      "n_states": 25,
+      "sampled_row_count": 100,
+      "sampled_row_sum_max_abs_error": 2.220446049250313e-16,
+      "seed": 20261205,
+      "zero_concentration_support_violations": 0
+    }
+  },
+  "overall_pass": true,
+  "schema": "aether.bbrl.fdm_sampling_audit.v890",
+  "scope": "implementation-level FDM prior and sampler invariants",
+  "source_basis": {
+    "benchmark_definition": "BBRL Appendix B as transcribed in v8.89",
+    "empirical_bbrl_result_claimed": false,
+    "native_source_admission": "BLOCKED",
+    "sampler_semantics": "Dirichlet sampling implied by FDM concentration rows"
+  }
+}

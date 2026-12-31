@@ -1,0 +1,3064 @@
+{
+  "schema": "aether.trackb-development-variance-pilot.v947",
+  "classification": "development_only_variance_pilot_not_confirmatory",
+  "source_path": "publication/v9_13_independent_scientific_audit/run_corrected_g4.py",
+  "source_sha256": "d7fb0cff1cf9f6e7e9ec0e6cfa2789495aba80cb0fed5415ae526fa9a58319eb",
+  "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+  "inventory_sha256": "c8dd4812d13c26fdb46ed45d2483f6fd3808acc661c9092790b1e51b553aa3f4",
+  "inventory_exact_literal_overlap": 0,
+  "n_pairs": 64,
+  "dynamic_weight_fixed_from_prior_tuning": 0.5,
+  "primary_outcome": "per-root parity reward; dynamic minus pair-aware fixed prior",
+  "paired_sd": 0.051080903045238546,
+  "one_sided_95pct_upper_sd_bound": 0.059947934575686125,
+  "sensitivities": [
+    {
+      "alpha": 0.05,
+      "delta_sensitivity_only": 0.01,
+      "n_for_power": {
+        "0.8": 284,
+        "0.9": 380
+      }
+    },
+    {
+      "alpha": 0.05,
+      "delta_sensitivity_only": 0.02,
+      "n_for_power": {
+        "0.8": 73,
+        "0.9": 97
+      }
+    },
+    {
+      "alpha": 0.05,
+      "delta_sensitivity_only": 0.03,
+      "n_for_power": {
+        "0.8": 34,
+        "0.9": 44
+      }
+    },
+    {
+      "alpha": 0.05,
+      "delta_sensitivity_only": 0.05,
+      "n_for_power": {
+        "0.8": 14,
+        "0.9": 18
+      }
+    },
+    {
+      "alpha": 0.0125,
+      "delta_sensitivity_only": 0.01,
+      "n_for_power": {
+        "0.8": 404,
+        "0.9": 517
+      }
+    },
+    {
+      "alpha": 0.0125,
+      "delta_sensitivity_only": 0.02,
+      "n_for_power": {
+        "0.8": 104,
+        "0.9": 132
+      }
+    },
+    {
+      "alpha": 0.0125,
+      "delta_sensitivity_only": 0.03,
+      "n_for_power": {
+        "0.8": 48,
+        "0.9": 61
+      }
+    },
+    {
+      "alpha": 0.0125,
+      "delta_sensitivity_only": 0.05,
+      "n_for_power": {
+        "0.8": 20,
+        "0.9": 24
+      }
+    }
+  ],
+  "outcome_rows": [
+    {
+      "replicate": 0,
+      "root_id": "trackb-v947-dev-root-000",
+      "handoff_sha256": "df0315c609cbe707f861f2b5f804808fcd7b7666bf847954b86e797225055335",
+      "dynamic_reward": 0.7515857142857143,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 1,
+      "root_id": "trackb-v947-dev-root-001",
+      "handoff_sha256": "1ba528c18137f43fd8ebd9b43459907e02c43eb56203b755b6d69030279e8f8d",
+      "dynamic_reward": 0.6258714285714285,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 2,
+      "root_id": "trackb-v947-dev-root-002",
+      "handoff_sha256": "e119472bb4298343b41eda82c2152943da34f98517f23fcfcd53bbba71abaf1e",
+      "dynamic_reward": 0.6144428571428571,
+      "pair_aware_fixed_prior_reward": 0.6144428571428571,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 3,
+      "root_id": "trackb-v947-dev-root-003",
+      "handoff_sha256": "905b5f1ea51e91224af483a8ce1a1ecb2fcebe221631f5459018bc10490747ea",
+      "dynamic_reward": 0.6258714285714285,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 4,
+      "root_id": "trackb-v947-dev-root-004",
+      "handoff_sha256": "b0b3052ffdfaa21f8679b8a4eab3f9c771dbcb1a41ae7e081b56d4bb52956149",
+      "dynamic_reward": 0.8544333333333333,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761897
+    },
+    {
+      "replicate": 5,
+      "root_id": "trackb-v947-dev-root-005",
+      "handoff_sha256": "13883c2b80dc29bb63fbd0218936f72c5c9e9b48cd62a72dd6a4e558f4e1809a",
+      "dynamic_reward": 0.843,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.10284285714285712
+    },
+    {
+      "replicate": 6,
+      "root_id": "trackb-v947-dev-root-006",
+      "handoff_sha256": "c53dfb74ad39f3e0b9c3d5b482173d2ae269213f5318c370c8d2bec103e2622a",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 7,
+      "root_id": "trackb-v947-dev-root-007",
+      "handoff_sha256": "4b23b57ef9a9197e7ff6e14ffb2946ba679542daeeef32bf90f425feb69cd0af",
+      "dynamic_reward": 0.6030095238095238,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 8,
+      "root_id": "trackb-v947-dev-root-008",
+      "handoff_sha256": "24637560f848691cd4e6077633fa005b4b00c7b1433518a0f453ea414aa2db05",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 9,
+      "root_id": "trackb-v947-dev-root-009",
+      "handoff_sha256": "1da3365dd9e6669f1e3d8e4bc448c15cdeab881c67158562fe06d2dc85090cb0",
+      "dynamic_reward": 0.8773,
+      "pair_aware_fixed_prior_reward": 0.8773,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 10,
+      "root_id": "trackb-v947-dev-root-010",
+      "handoff_sha256": "4acf54a79266e70bcee2d56ac270d706fd2b619787ecd24086ad7985bf792e84",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 11,
+      "root_id": "trackb-v947-dev-root-011",
+      "handoff_sha256": "52e65d159a163537d2064e8093eb11df3b16ea07b1db717f67db386d3cf3005c",
+      "dynamic_reward": 0.8658666666666666,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 12,
+      "root_id": "trackb-v947-dev-root-012",
+      "handoff_sha256": "a8180be813186741964cea884b48f36b29d006330100d69e3a5867f775fcbe86",
+      "dynamic_reward": 0.5001571428571429,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 13,
+      "root_id": "trackb-v947-dev-root-013",
+      "handoff_sha256": "c07f7d1a5a0f45835a275084df8c0312c491d551323d38c99c2860d9f68f90c6",
+      "dynamic_reward": 0.6030095238095238,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 14,
+      "root_id": "trackb-v947-dev-root-014",
+      "handoff_sha256": "124eb4a9919811a9a10fa2ace41314d3ece45a9632035cb73f1a3785b74176e4",
+      "dynamic_reward": 0.8658666666666666,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 15,
+      "root_id": "trackb-v947-dev-root-015",
+      "handoff_sha256": "45d965c4d808da48dd80838563a081aa148b7f0c105e3706fb29766afeb0cea8",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 16,
+      "root_id": "trackb-v947-dev-root-016",
+      "handoff_sha256": "d7c3a81384141e23d01229c4b08638c2889156878a9439fa3b9e18584553fa04",
+      "dynamic_reward": 0.7401523809523809,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 17,
+      "root_id": "trackb-v947-dev-root-017",
+      "handoff_sha256": "63d0ec59e6ea6c94f329a0e4708eac8f7f605d774f5ebb28fa8fd1813b3c8e0b",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 18,
+      "root_id": "trackb-v947-dev-root-018",
+      "handoff_sha256": "48f7862480d0cd46115d219093309daf039c232b986b631e01d159a2815b5df2",
+      "dynamic_reward": 0.8773,
+      "pair_aware_fixed_prior_reward": 0.8773,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 19,
+      "root_id": "trackb-v947-dev-root-019",
+      "handoff_sha256": "792001eb61ec86c24d3c7f5f5fac05a45bb0971794c79cae1406658d50d21398",
+      "dynamic_reward": 0.8658666666666666,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 20,
+      "root_id": "trackb-v947-dev-root-020",
+      "handoff_sha256": "a7d65d41c3e136e5ce1a9473da760fd8adc6e534ced4e9760a5757e15275a562",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 21,
+      "root_id": "trackb-v947-dev-root-021",
+      "handoff_sha256": "d9b81ca388c8a6e89e954adf9d234c719da78964fd6947723d435e133aed4dfb",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 22,
+      "root_id": "trackb-v947-dev-root-022",
+      "handoff_sha256": "1cc511020974eab2e219658e0d72069a784c82c6b33789bf09e137e301efe7b1",
+      "dynamic_reward": 0.7172904761904761,
+      "pair_aware_fixed_prior_reward": 0.6144428571428571,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761908
+    },
+    {
+      "replicate": 23,
+      "root_id": "trackb-v947-dev-root-023",
+      "handoff_sha256": "ab2b6f41ecb35653cde27e1390cecf9efbd78f19792b600955b46f80548e7c27",
+      "dynamic_reward": 0.5001571428571429,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 24,
+      "root_id": "trackb-v947-dev-root-024",
+      "handoff_sha256": "3a47215da10d1f475fbb31f4d09add859fb1c82df79c0b9016198ad6cb73f9f5",
+      "dynamic_reward": 0.8658666666666666,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 25,
+      "root_id": "trackb-v947-dev-root-025",
+      "handoff_sha256": "494bdcc5746e56ce7ddec3aa95b1f1d6bc2bc71ab88189fccd70582bfe78b77a",
+      "dynamic_reward": 0.5001571428571429,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 26,
+      "root_id": "trackb-v947-dev-root-026",
+      "handoff_sha256": "0539b0b95c5e4ebe4197ea0d975c7cdfa2cdedb483ec0d753a7a635b311a22e7",
+      "dynamic_reward": 0.7287238095238094,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 27,
+      "root_id": "trackb-v947-dev-root-027",
+      "handoff_sha256": "32911b6b37944ea703b0b7e939c7c33b84621a860ef799985332d1745df8a1a0",
+      "dynamic_reward": 0.7515857142857143,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 28,
+      "root_id": "trackb-v947-dev-root-028",
+      "handoff_sha256": "2eac74666814367d9fd68f04dddac28520c6a42f430cbc7714802a1af904b932",
+      "dynamic_reward": 0.8544333333333333,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761897
+    },
+    {
+      "replicate": 29,
+      "root_id": "trackb-v947-dev-root-029",
+      "handoff_sha256": "7a34a5a8f2ae4df37de6b712254e8ae1ed648777c8c2004290fb9688f1e57693",
+      "dynamic_reward": 0.6030095238095238,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 30,
+      "root_id": "trackb-v947-dev-root-030",
+      "handoff_sha256": "c441f0123474ca7b338b51dad90136dd04b5814ccf01bc592c7466a99a85e8e9",
+      "dynamic_reward": 0.8658666666666666,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 31,
+      "root_id": "trackb-v947-dev-root-031",
+      "handoff_sha256": "1d685552b5ded07f27bc5d798b1e4ed2dab7546ea45c9623b4aa0e729113c623",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 32,
+      "root_id": "trackb-v947-dev-root-032",
+      "handoff_sha256": "623bf9509df5a4ff0cdc001f3db79efdf3ee638ab866ed3db3654148d9902fa9",
+      "dynamic_reward": 0.7287238095238094,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 33,
+      "root_id": "trackb-v947-dev-root-033",
+      "handoff_sha256": "aaa4f887a33fb588aa4dc2266c11e6749715666c674c963e4e7f023a3aa186ca",
+      "dynamic_reward": 0.6030095238095238,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 34,
+      "root_id": "trackb-v947-dev-root-034",
+      "handoff_sha256": "8185e128d4327ce0e8d70dd532d706388c0c927f5f56c759ceb2e31640e2b43a",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 35,
+      "root_id": "trackb-v947-dev-root-035",
+      "handoff_sha256": "3d2fb4722e223255b27f856cda30528d20ec4bb4fad8a67c7639dc2c0522dcf7",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 36,
+      "root_id": "trackb-v947-dev-root-036",
+      "handoff_sha256": "d4b10565357d3ce2e7d520940165292b26a950a51db80e3f4bfd16ec0b33c167",
+      "dynamic_reward": 0.6258714285714285,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 37,
+      "root_id": "trackb-v947-dev-root-037",
+      "handoff_sha256": "84e5743f6b36d8aa3d901e00072fb3ae3e24fd223137a7ac91becbc447aacc4d",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 38,
+      "root_id": "trackb-v947-dev-root-038",
+      "handoff_sha256": "197658b35e141daf2f6b3ae278d334a302698227c69b4deddfb636d2e7a88dd4",
+      "dynamic_reward": 0.5001571428571429,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 39,
+      "root_id": "trackb-v947-dev-root-039",
+      "handoff_sha256": "5c4e1163eac93608541c4e1adaa19785aff4d1212011480866f201d6acf9fa8b",
+      "dynamic_reward": 0.8544333333333333,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761897
+    },
+    {
+      "replicate": 40,
+      "root_id": "trackb-v947-dev-root-040",
+      "handoff_sha256": "4119a6a8d7baed54e28809bfde61e6e7d5cc3a27abb0b37cbd28d0cd0bab6e1c",
+      "dynamic_reward": 0.6030095238095238,
+      "pair_aware_fixed_prior_reward": 0.5001571428571429,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 41,
+      "root_id": "trackb-v947-dev-root-041",
+      "handoff_sha256": "6e12988d6132aaf20767c7ebd10e3fffd399923dd0d35a46287f81c8f02892df",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 42,
+      "root_id": "trackb-v947-dev-root-042",
+      "handoff_sha256": "281b1e16b34b1446ee1194c7ae3aac623694a6adb6792d7ac95a51065c76eb80",
+      "dynamic_reward": 0.7172904761904761,
+      "pair_aware_fixed_prior_reward": 0.6144428571428571,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761908
+    },
+    {
+      "replicate": 43,
+      "root_id": "trackb-v947-dev-root-043",
+      "handoff_sha256": "26abb8fabee69e6668b14d765f69f1e20153f7b33e54b1a1dbf6a0274cdc6e5d",
+      "dynamic_reward": 0.8773,
+      "pair_aware_fixed_prior_reward": 0.8773,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 44,
+      "root_id": "trackb-v947-dev-root-044",
+      "handoff_sha256": "f340dcce5712f8e1738d0a173e894192dc0a41323050ee1c624544f6057abf4e",
+      "dynamic_reward": 0.7515857142857143,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 45,
+      "root_id": "trackb-v947-dev-root-045",
+      "handoff_sha256": "cfaa777ebb96c821808a98eb5f0d69307a18313bfb742a2f3dbdda38e3dff9b2",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 46,
+      "root_id": "trackb-v947-dev-root-046",
+      "handoff_sha256": "8774afe9d922037162883ba4a9828695f12ae33b7bfa2622e02e1f3da46601a9",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 47,
+      "root_id": "trackb-v947-dev-root-047",
+      "handoff_sha256": "7e14021eecc5ffc96cc7ee7806d246ee4ca37015099351d1a8386a24391b2386",
+      "dynamic_reward": 0.8544333333333333,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761897
+    },
+    {
+      "replicate": 48,
+      "root_id": "trackb-v947-dev-root-048",
+      "handoff_sha256": "e5d6ee13afdc17357e5aec1d1ed8c48461eabfd020384e0269e58aac4e1886a9",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 49,
+      "root_id": "trackb-v947-dev-root-049",
+      "handoff_sha256": "3ff54d5bd4cb4140ba8689c443dbeec509913608b87dad1c7cb936d7b8f1339f",
+      "dynamic_reward": 0.7401523809523809,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": -0.011433333333333406
+    },
+    {
+      "replicate": 50,
+      "root_id": "trackb-v947-dev-root-050",
+      "handoff_sha256": "e9465481b0828834a0780ff8b3603d4a086b9b2a7848aa4122ba91ec4d5fc609",
+      "dynamic_reward": 0.7401523809523809,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 51,
+      "root_id": "trackb-v947-dev-root-051",
+      "handoff_sha256": "ff27d5e600205f7dbb2ec163bc9a2b8fc8f5f7aae8138c056b882b92aa04fd5e",
+      "dynamic_reward": 0.8544333333333333,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761897
+    },
+    {
+      "replicate": 52,
+      "root_id": "trackb-v947-dev-root-052",
+      "handoff_sha256": "86be4a1c446d5bfd036aa5dabeb4cda377851825fdc6b40827ded954263893df",
+      "dynamic_reward": 0.6258714285714285,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 53,
+      "root_id": "trackb-v947-dev-root-053",
+      "handoff_sha256": "b7dd6a0282d7129f05e0bdce9df4a6c2e8f628cf3d34fa65b42d000dc6555548",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 54,
+      "root_id": "trackb-v947-dev-root-054",
+      "handoff_sha256": "63130802834ac4fec4b28448a4458b073a71869c28e2be4ccf7a676b2e8bcf36",
+      "dynamic_reward": 0.7515857142857143,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 55,
+      "root_id": "trackb-v947-dev-root-055",
+      "handoff_sha256": "1d93614928077de6e7936012751023ac72fc67ac892944a47366b91c8f6ed237",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 56,
+      "root_id": "trackb-v947-dev-root-056",
+      "handoff_sha256": "3d8ff60aa396e9596587e42e45f4e6c3fa9f6ae50e2a3c338893b1b8b584149e",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 57,
+      "root_id": "trackb-v947-dev-root-057",
+      "handoff_sha256": "1cd64c7fbdafd108d933d5fe8dd264e863fd3c073405d896cc9eaca5cef74ae6",
+      "dynamic_reward": 0.843,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.10284285714285712
+    },
+    {
+      "replicate": 58,
+      "root_id": "trackb-v947-dev-root-058",
+      "handoff_sha256": "70df7d0ddd86b81811784142c2af9592f623777c1b874deb027a0260c09995dd",
+      "dynamic_reward": 0.7630142857142856,
+      "pair_aware_fixed_prior_reward": 0.7630142857142856,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 59,
+      "root_id": "trackb-v947-dev-root-059",
+      "handoff_sha256": "c4aa37aa25952a07e762e4d9d5afb2acab2512717aa7b090002b882cda3362cd",
+      "dynamic_reward": 0.6373,
+      "pair_aware_fixed_prior_reward": 0.6373,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    },
+    {
+      "replicate": 60,
+      "root_id": "trackb-v947-dev-root-060",
+      "handoff_sha256": "275f1f2d35811d182702124a51416951166030e246c730b54dd222934267cf6c",
+      "dynamic_reward": 0.7287238095238094,
+      "pair_aware_fixed_prior_reward": 0.6258714285714285,
+      "paired_difference_dynamic_minus_fixed": 0.10285238095238092
+    },
+    {
+      "replicate": 61,
+      "root_id": "trackb-v947-dev-root-061",
+      "handoff_sha256": "bfbb5f938b43123b32540cdcd37b348805f42a4ea6c80c721757eac960dfe8c9",
+      "dynamic_reward": 0.8544333333333333,
+      "pair_aware_fixed_prior_reward": 0.7515857142857143,
+      "paired_difference_dynamic_minus_fixed": 0.10284761904761897
+    },
+    {
+      "replicate": 62,
+      "root_id": "trackb-v947-dev-root-062",
+      "handoff_sha256": "97c328d8dad2444b8a43cdac8db89c2266a2e16e1d8c6b63ef19a19b70898923",
+      "dynamic_reward": 0.7172857142857142,
+      "pair_aware_fixed_prior_reward": 0.6144428571428571,
+      "paired_difference_dynamic_minus_fixed": 0.10284285714285712
+    },
+    {
+      "replicate": 63,
+      "root_id": "trackb-v947-dev-root-063",
+      "handoff_sha256": "8298f8765b5b10a7911ab9e3612694c2ca70794f6015616ef4e9e0b0958ac4c6",
+      "dynamic_reward": 0.7401571428571428,
+      "pair_aware_fixed_prior_reward": 0.7401571428571428,
+      "paired_difference_dynamic_minus_fixed": 0.0
+    }
+  ],
+  "rng_audit": {
+    "service": {
+      "classification": "development_synthetic_only",
+      "execution_stage": "development",
+      "confirmatory_authorization": false,
+      "manifest_id": "aether-v947-trackb-variance-dev-only",
+      "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+      "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+      "issued_stream_count": 64,
+      "issued_streams": [
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-000",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000000,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-001",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000001,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-002",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000002,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-003",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000003,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-004",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000004,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-005",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000005,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-006",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000006,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-007",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000007,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-008",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000008,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-009",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000009,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-010",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000010,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-011",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000011,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-012",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000012,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-013",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000013,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-014",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000014,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-015",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000015,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-016",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000016,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-017",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000017,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-018",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000018,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-019",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000019,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-020",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000020,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-021",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000021,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-022",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000022,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-023",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000023,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-024",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000024,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-025",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000025,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-026",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000026,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-027",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000027,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-028",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000028,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-029",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000029,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-030",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000030,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-031",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000031,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-032",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000032,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-033",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000033,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-034",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000034,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-035",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000035,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-036",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000036,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-037",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000037,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-038",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000038,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-039",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000039,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-040",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000040,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-041",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000041,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-042",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000042,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-043",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000043,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-044",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000044,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-045",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000045,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-046",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000046,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-047",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000047,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-048",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000048,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-049",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000049,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-050",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000050,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-051",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000051,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-052",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000052,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-053",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000053,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-054",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000054,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-055",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000055,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-056",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000056,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-057",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000057,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-058",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000058,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-059",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000059,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-060",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000060,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-061",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000061,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-062",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000062,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        },
+        {
+          "classification": "development_synthetic_only",
+          "execution_stage": "development",
+          "manifest_id": "aether-v947-trackb-variance-dev-only",
+          "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+          "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+          "root_id": "trackb-v947-dev-root-063",
+          "role": "environment",
+          "purpose": "trackb-public-world",
+          "entropy": 9480000063,
+          "spawn_key": [
+            0
+          ],
+          "pool_size": 4,
+          "parent_child_index": 0,
+          "bit_generator": "numpy.random.PCG64"
+        }
+      ],
+      "spawn_counts_by_root": {
+        "trackb-v947-dev-root-000": 1,
+        "trackb-v947-dev-root-001": 1,
+        "trackb-v947-dev-root-002": 1,
+        "trackb-v947-dev-root-003": 1,
+        "trackb-v947-dev-root-004": 1,
+        "trackb-v947-dev-root-005": 1,
+        "trackb-v947-dev-root-006": 1,
+        "trackb-v947-dev-root-007": 1,
+        "trackb-v947-dev-root-008": 1,
+        "trackb-v947-dev-root-009": 1,
+        "trackb-v947-dev-root-010": 1,
+        "trackb-v947-dev-root-011": 1,
+        "trackb-v947-dev-root-012": 1,
+        "trackb-v947-dev-root-013": 1,
+        "trackb-v947-dev-root-014": 1,
+        "trackb-v947-dev-root-015": 1,
+        "trackb-v947-dev-root-016": 1,
+        "trackb-v947-dev-root-017": 1,
+        "trackb-v947-dev-root-018": 1,
+        "trackb-v947-dev-root-019": 1,
+        "trackb-v947-dev-root-020": 1,
+        "trackb-v947-dev-root-021": 1,
+        "trackb-v947-dev-root-022": 1,
+        "trackb-v947-dev-root-023": 1,
+        "trackb-v947-dev-root-024": 1,
+        "trackb-v947-dev-root-025": 1,
+        "trackb-v947-dev-root-026": 1,
+        "trackb-v947-dev-root-027": 1,
+        "trackb-v947-dev-root-028": 1,
+        "trackb-v947-dev-root-029": 1,
+        "trackb-v947-dev-root-030": 1,
+        "trackb-v947-dev-root-031": 1,
+        "trackb-v947-dev-root-032": 1,
+        "trackb-v947-dev-root-033": 1,
+        "trackb-v947-dev-root-034": 1,
+        "trackb-v947-dev-root-035": 1,
+        "trackb-v947-dev-root-036": 1,
+        "trackb-v947-dev-root-037": 1,
+        "trackb-v947-dev-root-038": 1,
+        "trackb-v947-dev-root-039": 1,
+        "trackb-v947-dev-root-040": 1,
+        "trackb-v947-dev-root-041": 1,
+        "trackb-v947-dev-root-042": 1,
+        "trackb-v947-dev-root-043": 1,
+        "trackb-v947-dev-root-044": 1,
+        "trackb-v947-dev-root-045": 1,
+        "trackb-v947-dev-root-046": 1,
+        "trackb-v947-dev-root-047": 1,
+        "trackb-v947-dev-root-048": 1,
+        "trackb-v947-dev-root-049": 1,
+        "trackb-v947-dev-root-050": 1,
+        "trackb-v947-dev-root-051": 1,
+        "trackb-v947-dev-root-052": 1,
+        "trackb-v947-dev-root-053": 1,
+        "trackb-v947-dev-root-054": 1,
+        "trackb-v947-dev-root-055": 1,
+        "trackb-v947-dev-root-056": 1,
+        "trackb-v947-dev-root-057": 1,
+        "trackb-v947-dev-root-058": 1,
+        "trackb-v947-dev-root-059": 1,
+        "trackb-v947-dev-root-060": 1,
+        "trackb-v947-dev-root-061": 1,
+        "trackb-v947-dev-root-062": 1,
+        "trackb-v947-dev-root-063": 1
+      },
+      "root_roles": {
+        "trackb-v947-dev-root-000": "environment",
+        "trackb-v947-dev-root-001": "environment",
+        "trackb-v947-dev-root-002": "environment",
+        "trackb-v947-dev-root-003": "environment",
+        "trackb-v947-dev-root-004": "environment",
+        "trackb-v947-dev-root-005": "environment",
+        "trackb-v947-dev-root-006": "environment",
+        "trackb-v947-dev-root-007": "environment",
+        "trackb-v947-dev-root-008": "environment",
+        "trackb-v947-dev-root-009": "environment",
+        "trackb-v947-dev-root-010": "environment",
+        "trackb-v947-dev-root-011": "environment",
+        "trackb-v947-dev-root-012": "environment",
+        "trackb-v947-dev-root-013": "environment",
+        "trackb-v947-dev-root-014": "environment",
+        "trackb-v947-dev-root-015": "environment",
+        "trackb-v947-dev-root-016": "environment",
+        "trackb-v947-dev-root-017": "environment",
+        "trackb-v947-dev-root-018": "environment",
+        "trackb-v947-dev-root-019": "environment",
+        "trackb-v947-dev-root-020": "environment",
+        "trackb-v947-dev-root-021": "environment",
+        "trackb-v947-dev-root-022": "environment",
+        "trackb-v947-dev-root-023": "environment",
+        "trackb-v947-dev-root-024": "environment",
+        "trackb-v947-dev-root-025": "environment",
+        "trackb-v947-dev-root-026": "environment",
+        "trackb-v947-dev-root-027": "environment",
+        "trackb-v947-dev-root-028": "environment",
+        "trackb-v947-dev-root-029": "environment",
+        "trackb-v947-dev-root-030": "environment",
+        "trackb-v947-dev-root-031": "environment",
+        "trackb-v947-dev-root-032": "environment",
+        "trackb-v947-dev-root-033": "environment",
+        "trackb-v947-dev-root-034": "environment",
+        "trackb-v947-dev-root-035": "environment",
+        "trackb-v947-dev-root-036": "environment",
+        "trackb-v947-dev-root-037": "environment",
+        "trackb-v947-dev-root-038": "environment",
+        "trackb-v947-dev-root-039": "environment",
+        "trackb-v947-dev-root-040": "environment",
+        "trackb-v947-dev-root-041": "environment",
+        "trackb-v947-dev-root-042": "environment",
+        "trackb-v947-dev-root-043": "environment",
+        "trackb-v947-dev-root-044": "environment",
+        "trackb-v947-dev-root-045": "environment",
+        "trackb-v947-dev-root-046": "environment",
+        "trackb-v947-dev-root-047": "environment",
+        "trackb-v947-dev-root-048": "environment",
+        "trackb-v947-dev-root-049": "environment",
+        "trackb-v947-dev-root-050": "environment",
+        "trackb-v947-dev-root-051": "environment",
+        "trackb-v947-dev-root-052": "environment",
+        "trackb-v947-dev-root-053": "environment",
+        "trackb-v947-dev-root-054": "environment",
+        "trackb-v947-dev-root-055": "environment",
+        "trackb-v947-dev-root-056": "environment",
+        "trackb-v947-dev-root-057": "environment",
+        "trackb-v947-dev-root-058": "environment",
+        "trackb-v947-dev-root-059": "environment",
+        "trackb-v947-dev-root-060": "environment",
+        "trackb-v947-dev-root-061": "environment",
+        "trackb-v947-dev-root-062": "environment",
+        "trackb-v947-dev-root-063": "environment"
+      }
+    },
+    "legacy_uint32_handoff_count": 64,
+    "legacy_uint32_handoffs": [
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-000",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000000,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1546561635,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-001",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000001,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 193367577,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-002",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000002,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1342370232,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-003",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000003,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 145678165,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-004",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000004,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3841288173,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-005",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000005,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2036442553,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-006",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000006,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3708223483,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-007",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000007,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2762359754,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-008",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000008,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2449887206,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-009",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000009,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3891342869,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-010",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000010,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 240324884,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-011",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000011,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 62056369,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-012",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000012,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2480312007,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-013",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000013,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2522159968,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-014",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000014,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 4254709114,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-015",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000015,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2449902739,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-016",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000016,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3429588786,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-017",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000017,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2185907273,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-018",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000018,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 4058426851,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-019",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000019,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 115004691,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-020",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000020,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 4262128660,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-021",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000021,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3328019053,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-022",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000022,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3563178891,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-023",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000023,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2261210469,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-024",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000024,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 142628047,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-025",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000025,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3668930957,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-026",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000026,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1996768234,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-027",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000027,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1613770577,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-028",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000028,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 618500109,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-029",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000029,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3309806469,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-030",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000030,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2192311760,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-031",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000031,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3174517807,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-032",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000032,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3131658674,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-033",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000033,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 533145815,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-034",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000034,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 4077332135,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-035",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000035,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1902442507,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-036",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000036,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3960711169,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-037",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000037,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 4097294499,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-038",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000038,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2975599193,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-039",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000039,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 439315189,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-040",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000040,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2599622733,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-041",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000041,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2569549037,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-042",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000042,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3501560351,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-043",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000043,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 195593945,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-044",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000044,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1748763383,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-045",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000045,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1182790580,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-046",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000046,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 4292265288,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-047",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000047,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3495741119,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-048",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000048,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2718488837,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-049",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000049,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2686532170,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-050",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000050,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1738147602,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-051",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000051,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 495280286,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-052",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000052,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3136753385,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-053",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000053,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 722721802,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-054",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000054,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1636430323,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-055",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000055,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 284256138,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-056",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000056,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 1008262682,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-057",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000057,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 2909143035,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-058",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000058,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 706311274,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-059",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000059,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 619673408,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-060",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000060,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 671373465,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-061",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000061,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 718516334,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-062",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000062,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3774868978,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      },
+      {
+        "classification": "development_synthetic_only",
+        "execution_stage": "development",
+        "manifest_id": "aether-v947-trackb-variance-dev-only",
+        "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+        "protocol_sha256": "5fa08e17f3ee139cce6cc35b3110bfc4724708e51b574ae702d819ce4fc2aff3",
+        "root_id": "trackb-v947-dev-root-063",
+        "role": "environment",
+        "purpose": "trackb-public-world",
+        "entropy": 9480000063,
+        "spawn_key": [
+          0
+        ],
+        "pool_size": 4,
+        "parent_child_index": 0,
+        "bit_generator": "numpy.random.PCG64",
+        "seed_uint32": 3795925225,
+        "handoff_scope": "shared_sqlite_manifest_registry"
+      }
+    ],
+    "bulk_uint32_handoffs": [],
+    "collision_registry": {
+      "backend": "sqlite",
+      "database_path": "D:\\Research Paper\\AETHER\\CODEX Work\\AETHER_v8_98\\current\\v6.2\\publication\\development_pilots\\v947_trackb_variance\\uint32_handoffs.sqlite",
+      "scope": "shared_database_file_and_manifest_hash",
+      "manifest_sha256": "ab140c5e9ad135bc780cdd6614df5b14be2a67ed8503371c1ff89389e4b9e709",
+      "registered_handoffs": 64
+    },
+    "collision_scope": "process_shared_for_workers_using_same_sqlite_database_and_manifest"
+  },
+  "limitations": [
+    "The source module was imported but main() and its secret-seed allocator were never called.",
+    "Prior tuned weight is held fixed; pilot does not retune it.",
+    "Fixed development roots were exact-literal screened; transformed-stream disjointness is not proven.",
+    "Effect sizes are sensitivity scenarios, not selected MDEs.",
+    "One configuration and 64 roots do not establish variance stability across all strata.",
+    "This estimates corrected-G4 dynamic vs fixed-prior, not frozen H2 fixed-three-query.",
+    "No confirmatory seed or experiment was generated or run."
+  ]
+}

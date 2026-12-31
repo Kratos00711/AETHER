@@ -1,0 +1,14 @@
+{
+  "version": "v9.32",
+  "scope": "BMPS shortlist-budget protocol variants and deterministic accounting tests",
+  "implemented": ["per_candidate_5000", "pooled_total_5000"],
+  "primary_operational_variant": "per_candidate_5000",
+  "sensitivity_variant": "pooled_total_5000",
+  "common_random_numbers_across_shortlisted_candidates": true,
+  "train_selection_test_seed_partitions_disjoint": "inherited protocol invariant; not newly re-proven by this focused test group",
+  "focused_tests": {"passed": 3, "failed": 0},
+  "confirmatory_seeds_generated": false,
+  "confirmatory_experiments_run": false,
+  "stage_2_frozen": false,
+  "remaining_gates": ["optimizer and feature Monte Carlo stability sensitivity", "matched resource accounting", "seed inventory and disjointness audit", "independent source-semantic review", "Track B baseline closure and power analysis"]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "aether.bbrl.upstream_public_changelog_audit.v883",
+  "repository": "https://github.com/mcastron/BBRL",
+  "observed_page": "https://github.com/mcastron/BBRL",
+  "observed_branch": "master",
+  "commit_pinned": false,
+  "public_page_facts": {
+    "repo_description": "BBRL is a C++ open-source library used to compare Bayesian reinforcement learning algorithms",
+    "repo_page_lists": "data/distributions, doc, scripts, src, templates, .travis.yml, CMakeLists.txt, LICENSE.md, README.md",
+    "license_label": "GPL-2.0",
+    "changelog_v1_3": "Added BFS3Agent, SBOSSAgent and BEBAgent",
+    "changelog_v1_4": "SBOSSAgent parsing was parsing --delta by using --C flag instead",
+    "changelog_v2_0": [
+      "Added modified fann library version 2.2.0",
+      "Added EAgent and ANNAgent",
+      "Added ANNAgentFactory",
+      "Updated BBRL-export for separated agent and experiment files"
+    ]
+  },
+  "scientific_implications": {
+    "sboss_delta_C_cross_wiring_is_a_real_historical_regression_class": true,
+    "existing_python_sentinel_test_is_only_a_contract_fixture": true,
+    "the_v1_4_changelog_does_not_prove_the_exact_v2_0_source_contains_the_fix": true,
+    "do_not_mark_native_parser_conformance_passed": true
+  },
+  "evidence_limits": [
+    "Mutable master landing page, not an immutable commit",
+    "No raw C++ file contents retrieved",
+    "No source archive bytes acquired",
+    "No exact LICENSE.md bytes acquired",
+    "No native binary built or executed"
+  ],
+  "source_refs": {
+    "repository": "turn969484view0",
+    "cmake_file_listing": "turn969484view0",
+    "sboss_bugfix_changelog": "turn969484view0",
+    "release_2_0_listing": "turn969484view0"
+  }
+}

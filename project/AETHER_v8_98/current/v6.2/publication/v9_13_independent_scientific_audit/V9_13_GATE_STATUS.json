@@ -1,0 +1,49 @@
+{
+  "classification": "publication_gate_status_v9_13",
+  "overall_submission_readiness": "NOT_YET_SUBMISSION_READY",
+  "gates": [
+    {
+      "gate": 1,
+      "name": "Scientific reproducibility",
+      "status": "PASS_INTERNAL_CLEAN_ROOM; EXTERNAL_LAB_REPLICATION_PENDING",
+      "evidence": "Five corrected raw result JSON files reproduce byte-for-byte in a separate clean-room directory; corrected G4 result also reproduces byte-for-byte. Fresh seed family is disjoint from 10,519 historical seed values scanned across 2,031 JSON files."
+    },
+    {
+      "gate": 2,
+      "name": "Statistical correctness",
+      "status": "PASS_COMPUTATIONAL_AUDIT; INDEPENDENT_STATISTICIAN_REVIEW_PENDING",
+      "evidence": "Paired bootstrap intervals, one-sided tests, Holm correction, G2 RMSE calibration, exact binomial sensitivity intervals for G1/H2, and secondary fixed-prior analysis recorded."
+    },
+    {
+      "gate": 3,
+      "name": "Technical correctness",
+      "status": "PASS_INTERNAL_MATHEMATICAL_AND_CODE_AUDIT; DOMAIN_EXPERT_REVIEW_PENDING",
+      "evidence": "Posterior and parity equations checked; Bellman recursion independently reimplemented; public-observation boundary tested; original G1/H2/G4 latent-information leakage identified and corrected."
+    },
+    {
+      "gate": 4,
+      "name": "Research integrity",
+      "status": "PARTIAL_AUTHOR_AND_INSTITUTIONAL_ACTION_REQUIRED",
+      "evidence": "Claim-to-evidence register, explicit invalidation of affected original estimates, limitations, preserved Track A negative evidence, and separate BBRL scope are documented. Author order, contributions, funding, conflicts, institutional approvals, IP and required declarations remain open."
+    },
+    {
+      "gate": 5,
+      "name": "Publication compliance",
+      "status": "BLOCKED_TARGET_VENUE_NOT_SELECTED",
+      "evidence": "Corrected generic manuscript and PDF proof created. Venue-specific style, page limit, checklist, anonymization and supplementary format cannot be finalized without a venue decision."
+    },
+    {
+      "gate": 6,
+      "name": "Final release",
+      "status": "PARTIAL_INTERNAL_RELEASE_READY; PUBLIC_DEPOSIT_AND_RIGHTS_APPROVAL_PENDING",
+      "evidence": "Raw results, scripts, protocol, seed manifests, environment, claim register, checksums and clean-room instructions packaged. Persistent public archive/DOI, anonymized reviewer supplement, author approval and rights clearance remain open."
+    }
+  ],
+  "nonnegotiable_limitations": [
+    "No independent unaffiliated laboratory has reproduced the study.",
+    "No external domain validation has been conducted.",
+    "BMPS, dynamic VOC, canonical IDS and independent BAMCP are not faithfully implemented comparators in this study.",
+    "H3 and H4 share the same reward estimand; H4 adds a runtime gate and is not an independent reward replication.",
+    "The full current/v6.2 test suite did not complete within the 300-second execution window; it reached approximately 63%. The focused relevant suite passed 537 tests."
+  ]
+}

@@ -1,0 +1,3 @@
+import argparse,json
+from aether_v6.bayes_rl_bbrl_build_admission_v816 import assess_build_admission
+p=argparse.ArgumentParser(); p.add_argument("--audit-json"); p.add_argument("--profile",choices=["debug","valgrind","gprof","release"],default="debug"); p.add_argument("--output",required=True); a=p.parse_args(); audit=json.load(open(a.audit_json)) if a.audit_json else None; x=assess_build_admission(source_audit=audit,profile=a.profile); open(a.output,"w",encoding="utf-8").write(json.dumps(x,indent=2)+"\n"); print(json.dumps({"status":x["status"],"blockers":x["blockers"],"build_performed":False}))

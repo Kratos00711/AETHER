@@ -1,0 +1,2356 @@
+{
+  "agents": [
+    "beb_kn",
+    "sboss_v781",
+    "sboss_v782",
+    "bfs3"
+  ],
+  "limitations": [
+    "small-N development smoke only",
+    "no author C++ parity",
+    "offline training remains unimplemented"
+  ],
+  "pairing_verified": true,
+  "prior_cases": [
+    "accurate",
+    "inaccurate"
+  ],
+  "protocol": {
+    "gamma": 0.95,
+    "horizon": 8,
+    "n_mdps": 2
+  },
+  "schema": "aether.fdm.parallel_smoke.v782",
+  "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "suite_count": 6,
+  "suites": [
+    {
+      "prior_case": "accurate",
+      "suite": {
+        "agent_order": [
+          "beb_kn",
+          "sboss_v781",
+          "sboss_v782",
+          "bfs3"
+        ],
+        "limitations": [
+          "offline prior training is not implemented; initialization timing is a proxy",
+          "SBOSS v7.82 action projection follows Appendix A modulo mapping; sample rounding/cap remain explicit deviations",
+          "fixed small-N development horizons are not the BBRL paper truncation rule unless explicitly derived",
+          "independent Python algorithm ports; no author C++ parity",
+          "paired MDPs do not make the run confirmatory"
+        ],
+        "paired_test_mdp_sha256": [
+          "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+          "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44"
+        ],
+        "prior": "GENERALIZED_CHAIN",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 8,
+          "mdp_seed_base": 61000,
+          "n_mdps": 2,
+          "trajectory_seed_base": 93000
+        },
+        "runs": {
+          "beb_kn": {
+            "agent": "beb_kn",
+            "agent_parameters": {
+              "beta": 0.5
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.043432748437498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.004013476000181981,
+                  0.0038782110000283865,
+                  0.004354199999852426,
+                  0.003866703999847232,
+                  0.0038804950004305283,
+                  0.003948077000131889,
+                  0.004071894000389875,
+                  0.003926193999632233
+                ],
+                "online_decision_seconds_total": 0.03193925100049455,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 4.6300000121846097e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 5.1751837812499994,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.003822738000053505,
+                  0.0039397639998242084,
+                  0.0037827169999218313,
+                  0.004086024999651272,
+                  0.004095819999747619,
+                  0.0039023870003802585,
+                  0.0037965290002830443,
+                  0.0038229179999689222
+                ],
+                "online_decision_seconds_total": 0.03124889799983066,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 6.039100026100641e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 6.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 6.609308264843749,
+            "mean_online_decision_seconds": 0.003949259312520326,
+            "offline_initialization_seconds": 4.345600018496043e-05,
+            "prior_distribution": "GENERALIZED_CHAIN",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 2.0281582948295913,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "bfs3": {
+            "agent": "bfs3",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.043432748437498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.00020755300010932842,
+                  0.00017606600022190833,
+                  0.0001963459999387851,
+                  0.00016498900004080497,
+                  0.00015767800005050958,
+                  0.00015830799975447007,
+                  0.000158358999669872,
+                  0.00015432300006068544
+                ],
+                "online_decision_seconds_total": 0.001373621999846364,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 4.888300009042723e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 4.844236467187499,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.00024861499969119905,
+                  0.0001603520004209713,
+                  0.00015171899985944037,
+                  0.00015631599990229006,
+                  0.0001535209999019571,
+                  0.00019643699988591834,
+                  0.0002594620000309078,
+                  0.00015901999995548977
+                ],
+                "online_decision_seconds_total": 0.0014854419996481738,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 3.790699975070311e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 6.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 6.443834607812498,
+            "mean_online_decision_seconds": 0.0001786914999684086,
+            "offline_initialization_seconds": 5.555300003834418e-05,
+            "prior_distribution": "GENERALIZED_CHAIN",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 2.2621733848186594,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "sboss_v781": {
+            "agent": "sboss_v781",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.287998967187498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.0038625880001745827,
+                  0.003912922999916191,
+                  0.004024201999982324,
+                  0.004059815999880811,
+                  0.003994567000063398,
+                  0.004006143999959022,
+                  0.003976098999828537,
+                  7.18090000191296e-05
+                ],
+                "online_decision_seconds_total": 0.027908147999823996,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 5.258000010144315e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 18.18899628125,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0040103110000018205,
+                  0.00421900600031222,
+                  0.0045463090000339434,
+                  0.004279887999928178,
+                  0.004111403000024438,
+                  0.004066876000251796,
+                  0.0041557299996384245,
+                  0.004099074999885488
+                ],
+                "online_decision_seconds_total": 0.03348859800007631,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 4.726100041807513e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 22.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 13.238497624218748,
+            "mean_online_decision_seconds": 0.003837296624993769,
+            "offline_initialization_seconds": 5.293000003803172e-05,
+            "prior_distribution": "GENERALIZED_CHAIN",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 7.0010623412833874,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "sboss_v782": {
+            "agent": "sboss_v782",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.287998967187498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.004132684999603953,
+                  0.003853023000374378,
+                  0.004159996999987925,
+                  0.004053145000398217,
+                  0.0040744879997873795,
+                  0.004968817000190029,
+                  0.0041362510000908514,
+                  5.989999999655993e-05
+                ],
+                "online_decision_seconds_total": 0.029438306000429293,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 5.1839000207110075e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 18.18899628125,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.004060395999658795,
+                  0.003949638999984018,
+                  0.004055598999912036,
+                  0.004163210999649891,
+                  0.00405503799993312,
+                  0.004089058999852568,
+                  0.004142499999943539,
+                  0.00408343099979902
+                ],
+                "online_decision_seconds_total": 0.032598872998732986,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 7.083700029397733e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 22.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 13.238497624218748,
+            "mean_online_decision_seconds": 0.0038773236874476424,
+            "offline_initialization_seconds": 5.035599997427198e-05,
+            "prior_distribution": "GENERALIZED_CHAIN",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 7.0010623412833874,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          }
+        },
+        "schema": "aether.fdm.paired_development_suite.v782",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_CHAIN"
+      },
+      "task": "gc"
+    },
+    {
+      "prior_case": "inaccurate",
+      "suite": {
+        "agent_order": [
+          "beb_kn",
+          "sboss_v781",
+          "sboss_v782",
+          "bfs3"
+        ],
+        "limitations": [
+          "offline prior training is not implemented; initialization timing is a proxy",
+          "SBOSS v7.82 action projection follows Appendix A modulo mapping; sample rounding/cap remain explicit deviations",
+          "fixed small-N development horizons are not the BBRL paper truncation rule unless explicitly derived",
+          "independent Python algorithm ports; no author C++ parity",
+          "paired MDPs do not make the run confirmatory"
+        ],
+        "paired_test_mdp_sha256": [
+          "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+          "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44"
+        ],
+        "prior": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 8,
+          "mdp_seed_base": 61000,
+          "n_mdps": 2,
+          "trajectory_seed_base": 93000
+        },
+        "runs": {
+          "beb_kn": {
+            "agent": "beb_kn",
+            "agent_parameters": {
+              "beta": 0.5
+            },
+            "episodes": [
+              {
+                "discounted_return": 6.646758156249999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.003801855999881809,
+                  0.003736977999778901,
+                  0.003846804000204429,
+                  0.003989639999872452,
+                  0.003821576000063942,
+                  0.0038994129999991856,
+                  0.003921836999779771,
+                  0.003911902000254486
+                ],
+                "online_decision_seconds_total": 0.030930005999834975,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 3.449199994065566e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 8.0
+              },
+              {
+                "discounted_return": 6.5718583734374985,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.004109721000077116,
+                  0.003685731000132364,
+                  0.0036945040001228335,
+                  0.003722447000200191,
+                  0.003679451000152767,
+                  0.003836818999843672,
+                  0.003780915000334062,
+                  0.004051852999964467
+                ],
+                "online_decision_seconds_total": 0.03056144100082747,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 4.759199964610161e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 8.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 6.609308264843749,
+            "mean_online_decision_seconds": 0.003843215437541403,
+            "offline_initialization_seconds": 3.6375000036059646e-05,
+            "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.05296214433611867,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "bfs3": {
+            "agent": "bfs3",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.043432748437498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.00023430400005963747,
+                  0.0001957849999598693,
+                  0.0001883540003291273,
+                  0.0001783590000741242,
+                  0.00019235999980082852,
+                  0.00020272599977033678,
+                  0.0001733310000417987,
+                  0.0001750340002217854
+                ],
+                "online_decision_seconds_total": 0.0015402530002575077,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 3.8578999919991475e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 4.844236467187499,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0001940130000548379,
+                  0.00017405200014763977,
+                  0.00018131400020138244,
+                  0.00017794899986256496,
+                  0.00018480900007489254,
+                  0.00018289600029675057,
+                  0.00033592600038900855,
+                  0.00017607500012672972
+                ],
+                "online_decision_seconds_total": 0.0016070340011538065,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 3.50530003743188e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 6.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 6.443834607812498,
+            "mean_online_decision_seconds": 0.00019670543758820713,
+            "offline_initialization_seconds": 4.665000005843467e-05,
+            "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 2.2621733848186594,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "sboss_v781": {
+            "agent": "sboss_v781",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.287998967187498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.004193516999748681,
+                  0.004229390999626048,
+                  0.004143612000007124,
+                  0.0043950109998149856,
+                  0.004169030000412022,
+                  0.0042319149997638306,
+                  0.0041882089999489835,
+                  0.004198334999728104
+                ],
+                "online_decision_seconds_total": 0.03374901999904978,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 4.031099979329156e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 3.4475618749999994,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.004115508999802842,
+                  0.004423554000368313,
+                  0.004190291999748297,
+                  0.004534281999895029,
+                  0.004241991000071721,
+                  0.004163411999797972,
+                  0.004140407000249979,
+                  0.004139776000101847
+                ],
+                "online_decision_seconds_total": 0.033949223000036,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 5.131700027050101e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 4.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 5.867780421093749,
+            "mean_online_decision_seconds": 0.004231140187442861,
+            "offline_initialization_seconds": 4.3416000153229106e-05,
+            "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 3.422705891792674,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          },
+          "sboss_v782": {
+            "agent": "sboss_v782",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 8.287998967187498,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.004639640000277723,
+                  0.004328139999870473,
+                  0.004170392000105494,
+                  0.00421979700013253,
+                  0.004132755000227917,
+                  0.004338806999840017,
+                  0.004477035000036267,
+                  0.00437474000000293
+                ],
+                "online_decision_seconds_total": 0.03468130600049335,
+                "pair_id": "GENERALIZED_CHAIN:0:61000",
+                "posterior_reset_seconds": 5.11070002175984e-05,
+                "test_mdp_sha256": "c13835b29be62eefa0c2164bc299556e8f22254e821db5427c12acb7fe6f2d58",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 10.0
+              },
+              {
+                "discounted_return": 3.4475618749999994,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.004166927000369469,
+                  0.004216081999857124,
+                  0.00446740100005627,
+                  0.00431242700005896,
+                  0.004205715000352939,
+                  0.004258774999925663,
+                  0.004083380999873043,
+                  0.004358827000032761
+                ],
+                "online_decision_seconds_total": 0.03406953500052623,
+                "pair_id": "GENERALIZED_CHAIN:1:61001",
+                "posterior_reset_seconds": 4.921500021737302e-05,
+                "test_mdp_sha256": "8ec7be1d9b387ef05b2ff9447389634ccab7a061d028cf6f61005abc2b9eab44",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 4.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 5.867780421093749,
+            "mean_online_decision_seconds": 0.004296927562563724,
+            "offline_initialization_seconds": 4.3384999571571825e-05,
+            "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 3.422705891792674,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_CHAIN"
+          }
+        },
+        "schema": "aether.fdm.paired_development_suite.v782",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_CHAIN"
+      },
+      "task": "gc"
+    },
+    {
+      "prior_case": "accurate",
+      "suite": {
+        "agent_order": [
+          "beb_kn",
+          "sboss_v781",
+          "sboss_v782",
+          "bfs3"
+        ],
+        "limitations": [
+          "offline prior training is not implemented; initialization timing is a proxy",
+          "SBOSS v7.82 action projection follows Appendix A modulo mapping; sample rounding/cap remain explicit deviations",
+          "fixed small-N development horizons are not the BBRL paper truncation rule unless explicitly derived",
+          "independent Python algorithm ports; no author C++ parity",
+          "paired MDPs do not make the run confirmatory"
+        ],
+        "paired_test_mdp_sha256": [
+          "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+          "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473"
+        ],
+        "prior": "GENERALIZED_DOUBLE_LOOP",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 8,
+          "mdp_seed_base": 61000,
+          "n_mdps": 2,
+          "trajectory_seed_base": 93000
+        },
+        "runs": {
+          "beb_kn": {
+            "agent": "beb_kn",
+            "agent_parameters": {
+              "beta": 0.5
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.005888904999665101,
+                  0.00585182899976644,
+                  0.00599416300019584,
+                  0.005851658999745268,
+                  0.005823947000408225,
+                  0.00601668699982838,
+                  0.005738328000006732,
+                  0.005867042000318179
+                ],
+                "online_decision_seconds_total": 0.047032559999934165,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.208899983699666e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.00583900999981779,
+                  0.005967523999970581,
+                  0.005889466000098764,
+                  0.005701701999896613,
+                  0.005656655000166211,
+                  0.0057888139999704435,
+                  0.005918759999985923,
+                  0.005751818000135245
+                ],
+                "online_decision_seconds_total": 0.04651374900004157,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 6.913399965924327e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.40725312499999994,
+            "mean_online_decision_seconds": 0.0058466443124984835,
+            "offline_initialization_seconds": 5.230800024946802e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.5759428926938253,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "bfs3": {
+            "agent": "bfs3",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.00017126800003097742,
+                  0.00014125300003797747,
+                  0.0001473929996791412,
+                  0.0001592700000401237,
+                  0.00014001099998495192,
+                  0.00014995599985923036,
+                  0.00014108300001680618,
+                  0.0001405319999321364
+                ],
+                "online_decision_seconds_total": 0.0011907659995813447,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.626500023936387e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.00017042699982994236,
+                  0.00015178900002865703,
+                  0.00014521899993269471,
+                  0.00014834400008112425,
+                  0.00014353699998537195,
+                  0.0001482839998061536,
+                  0.00014829399970039958,
+                  0.0001792209995983285
+                ],
+                "online_decision_seconds_total": 0.001235114998962672,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 5.474199997479445e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.40725312499999994,
+            "mean_online_decision_seconds": 0.00015161756240900104,
+            "offline_initialization_seconds": 5.770699999629869e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.5759428926938253,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "sboss_v781": {
+            "agent": "sboss_v781",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.0055701830001453345,
+                  0.0058822749997489154,
+                  0.00010339600021325168,
+                  9.519400009594392e-05,
+                  9.577500031809905e-05,
+                  9.699700012788526e-05,
+                  9.47630001064681e-05,
+                  0.00018563000003268826
+                ],
+                "online_decision_seconds_total": 0.012124213000788586,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.993100012346986e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.7350918906249998,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.00590811499978372,
+                  0.005851678999988508,
+                  0.0059472630000527715,
+                  0.0060620559997914825,
+                  0.00010226399990642676,
+                  9.481300003244542e-05,
+                  9.445300020161085e-05,
+                  0.0001266310000573867
+                ],
+                "online_decision_seconds_total": 0.02418727399981435,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 6.072099995435565e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 1.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.7747990703124998,
+            "mean_online_decision_seconds": 0.0022694679375376836,
+            "offline_initialization_seconds": 6.59890001770691e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.05615443203764803,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "sboss_v782": {
+            "agent": "sboss_v782",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.005897347999962221,
+                  0.005900643000131822,
+                  0.00010099200017066323,
+                  9.508299990557134e-05,
+                  0.00013709700033359695,
+                  9.446300009585684e-05,
+                  9.337099982076325e-05,
+                  9.366099993712851e-05
+                ],
+                "online_decision_seconds_total": 0.012412658000357624,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.705600005967426e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.7350918906249998,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.005987164000089251,
+                  0.006111912000051234,
+                  0.006062027000098169,
+                  0.005730967000090459,
+                  9.923000015987782e-05,
+                  0.00011356200002410333,
+                  9.508300036031869e-05,
+                  9.439199993721559e-05
+                ],
+                "online_decision_seconds_total": 0.02429433700081063,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 6.062100010240101e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 1.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.7747990703124998,
+            "mean_online_decision_seconds": 0.0022941871875730158,
+            "offline_initialization_seconds": 5.631499971059384e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.05615443203764803,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          }
+        },
+        "schema": "aether.fdm.paired_development_suite.v782",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_DOUBLE_LOOP"
+      },
+      "task": "gdl"
+    },
+    {
+      "prior_case": "inaccurate",
+      "suite": {
+        "agent_order": [
+          "beb_kn",
+          "sboss_v781",
+          "sboss_v782",
+          "bfs3"
+        ],
+        "limitations": [
+          "offline prior training is not implemented; initialization timing is a proxy",
+          "SBOSS v7.82 action projection follows Appendix A modulo mapping; sample rounding/cap remain explicit deviations",
+          "fixed small-N development horizons are not the BBRL paper truncation rule unless explicitly derived",
+          "independent Python algorithm ports; no author C++ parity",
+          "paired MDPs do not make the run confirmatory"
+        ],
+        "paired_test_mdp_sha256": [
+          "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+          "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473"
+        ],
+        "prior": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 8,
+          "mdp_seed_base": 61000,
+          "n_mdps": 2,
+          "trajectory_seed_base": 93000
+        },
+        "runs": {
+          "beb_kn": {
+            "agent": "beb_kn",
+            "agent_parameters": {
+              "beta": 0.5
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.005821253000249271,
+                  0.005548590999751468,
+                  0.005563865000112855,
+                  0.0058364159999655385,
+                  0.005845089000104053,
+                  0.005730344999847148,
+                  0.005728833999910421,
+                  0.005664397000145982
+                ],
+                "online_decision_seconds_total": 0.04573879000008674,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.37409996468341e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0057519179999871994,
+                  0.005614992000118946,
+                  0.0058849790002568625,
+                  0.005628521999824443,
+                  0.005681371999799012,
+                  0.005666300000029878,
+                  0.005910687999858055,
+                  0.005718017000162945
+                ],
+                "online_decision_seconds_total": 0.04585678800003734,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 7.953000022098422e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.40725312499999994,
+            "mean_online_decision_seconds": 0.005724723625007755,
+            "offline_initialization_seconds": 5.1327000164747005e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.5759428926938253,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "bfs3": {
+            "agent": "bfs3",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.00024107399985950906,
+                  0.00020267600029910682,
+                  0.00018392699985270156,
+                  0.00018580100004328415,
+                  0.00017120799975600676,
+                  0.00017280100018979283,
+                  0.00017498400029580807,
+                  0.00019636599972727709
+                ],
+                "online_decision_seconds_total": 0.0015288370000234863,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.7886999911715975e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.00018040199984170613,
+                  0.00017922100005307584,
+                  0.00017768800034900778,
+                  0.00019825900017167442,
+                  0.00018846400007532793,
+                  0.0001805120000426541,
+                  0.00024045200007094536,
+                  0.00017746799994711182
+                ],
+                "online_decision_seconds_total": 0.0015224660005515034,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 5.142700001670164e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.40725312499999994,
+            "mean_online_decision_seconds": 0.00019070643753593686,
+            "offline_initialization_seconds": 5.826799997521448e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.5759428926938253,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "sboss_v781": {
+            "agent": "sboss_v781",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.006190831000367325,
+                  0.005674911999903998,
+                  0.006231161999949109,
+                  0.005992700999740919,
+                  0.006258913999772631,
+                  0.006489160999990418,
+                  0.006073603000004368,
+                  0.006003939000038372
+                ],
+                "online_decision_seconds_total": 0.04891522299976714,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 5.888899977435358e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.7350918906249998,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0056909870004346885,
+                  0.006075046000205475,
+                  0.006099422999795934,
+                  0.005969407000065985,
+                  0.00586902499981079,
+                  0.005954464000296866,
+                  0.005891718999919249,
+                  0.006421959999897808
+                ],
+                "online_decision_seconds_total": 0.047972031000426796,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 7.108800036803586e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 1.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.7747990703124998,
+            "mean_online_decision_seconds": 0.006055453375012121,
+            "offline_initialization_seconds": 6.191300008140388e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.05615443203764803,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          },
+          "sboss_v782": {
+            "agent": "sboss_v782",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.8145062499999999,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.005870448000223405,
+                  0.005564494999816816,
+                  0.0063312219999716035,
+                  0.0058065409998562245,
+                  0.005983547999676375,
+                  0.005805167999824334,
+                  0.006057390000023588,
+                  0.006050288000096771
+                ],
+                "online_decision_seconds_total": 0.04746909999948912,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:0:61000",
+                "posterior_reset_seconds": 8.30449998829863e-05,
+                "test_mdp_sha256": "e58cb9ad1f0234736746c3a038e018405628b6b5dc2909e2c736be3e3abd212d",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 1.0
+              },
+              {
+                "discounted_return": 0.7350918906249998,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0059966879998683,
+                  0.006206904999999097,
+                  0.005965680999906908,
+                  0.006208367999988695,
+                  0.005901073000131873,
+                  0.005970237999918027,
+                  0.006005851000281837,
+                  0.006228727999769035
+                ],
+                "online_decision_seconds_total": 0.04848353199986377,
+                "pair_id": "GENERALIZED_DOUBLE_LOOP:1:61001",
+                "posterior_reset_seconds": 7.091699990269262e-05,
+                "test_mdp_sha256": "6c89f09c33056c68474c9eb601a7c5596539b63a31b6e3928ee4fe99cfe31473",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 1.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.7747990703124998,
+            "mean_online_decision_seconds": 0.0059970394999595555,
+            "offline_initialization_seconds": 5.779800039817928e-05,
+            "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.05615443203764803,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GENERALIZED_DOUBLE_LOOP"
+          }
+        },
+        "schema": "aether.fdm.paired_development_suite.v782",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GENERALIZED_DOUBLE_LOOP"
+      },
+      "task": "gdl"
+    },
+    {
+      "prior_case": "accurate",
+      "suite": {
+        "agent_order": [
+          "beb_kn",
+          "sboss_v781",
+          "sboss_v782",
+          "bfs3"
+        ],
+        "limitations": [
+          "offline prior training is not implemented; initialization timing is a proxy",
+          "SBOSS v7.82 action projection follows Appendix A modulo mapping; sample rounding/cap remain explicit deviations",
+          "fixed small-N development horizons are not the BBRL paper truncation rule unless explicitly derived",
+          "independent Python algorithm ports; no author C++ parity",
+          "paired MDPs do not make the run confirmatory"
+        ],
+        "paired_test_mdp_sha256": [
+          "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+          "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535"
+        ],
+        "prior": "GRID_5X5",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 8,
+          "mdp_seed_base": 61000,
+          "n_mdps": 2,
+          "trajectory_seed_base": 93000
+        },
+        "runs": {
+          "beb_kn": {
+            "agent": "beb_kn",
+            "agent_parameters": {
+              "beta": 0.5
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.061266177000106836,
+                  0.05909301800011235,
+                  0.06164886500027933,
+                  0.056531603999701474,
+                  0.05774579499984611,
+                  0.05784345299980487,
+                  0.05763397700002315,
+                  0.05839207000008173
+                ],
+                "online_decision_seconds_total": 0.47015495899995585,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.0004833590000998811,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0590806899999734,
+                  0.059568154999851686,
+                  0.05908286299973042,
+                  0.057734437999897636,
+                  0.057214002999899094,
+                  0.057453965000149765,
+                  0.05686137099974076,
+                  0.05611578600019129
+                ],
+                "online_decision_seconds_total": 0.46311127099943405,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0006761710001228494,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.05832913937496187,
+            "offline_initialization_seconds": 0.0004758780000884144,
+            "prior_distribution": "GRID_5X5",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "bfs3": {
+            "agent": "bfs3",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.0011118279999209335,
+                  0.0010730900003181887,
+                  0.0011488439999993716,
+                  0.0011153229997944436,
+                  0.0013594609999927343,
+                  0.041143406000173854,
+                  0.001040018999901804,
+                  0.0010710060000747035
+                ],
+                "online_decision_seconds_total": 0.049062977000176033,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.0005387229998632392,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0010515670001041144,
+                  0.001018417000068439,
+                  0.0010367939999014197,
+                  0.0009953519997907279,
+                  0.0012708780000139086,
+                  0.0010151920000680548,
+                  0.0010340099997847574,
+                  0.0010111059996233962
+                ],
+                "online_decision_seconds_total": 0.008433315999354818,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.00045438600000125007,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.003593518312470678,
+            "offline_initialization_seconds": 0.00044643299997915165,
+            "prior_distribution": "GRID_5X5",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "sboss_v781": {
+            "agent": "sboss_v781",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.05653528900029414,
+                  0.05893530000003011,
+                  0.057992376999663975,
+                  0.057325710999975854,
+                  0.058217488000082085,
+                  0.05818995499976154,
+                  0.05750590299976466,
+                  0.057208946000173455
+                ],
+                "online_decision_seconds_total": 0.4619109689997458,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.0004594829997586203,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.057198087999950076,
+                  0.05724209499976496,
+                  0.05750043500029278,
+                  0.05632081600015226,
+                  0.05821690600032525,
+                  0.05744267799991576,
+                  0.05716391799978737,
+                  0.05877771199993731
+                ],
+                "online_decision_seconds_total": 0.4598626480001258,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0005299589997775911,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.057610851062491975,
+            "offline_initialization_seconds": 0.00047264300019378425,
+            "prior_distribution": "GRID_5X5",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "sboss_v782": {
+            "agent": "sboss_v782",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.058217878000050405,
+                  0.06266098100013551,
+                  0.06126103899987356,
+                  0.05945038299978478,
+                  0.06423047499993118,
+                  0.061767428999701224,
+                  0.059481720000349014,
+                  0.059116558999903646
+                ],
+                "online_decision_seconds_total": 0.4861864639997293,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.0005733650000365742,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.059260025000185124,
+                  0.05903548600008435,
+                  0.05932852800015098,
+                  0.05729621099999349,
+                  0.05949525999994876,
+                  0.05996325599971897,
+                  0.05820064700037619,
+                  0.05904119500019078
+                ],
+                "online_decision_seconds_total": 0.47162060800064864,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0007894120003584248,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.05986294200002362,
+            "offline_initialization_seconds": 0.00043908299994654953,
+            "prior_distribution": "GRID_5X5",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          }
+        },
+        "schema": "aether.fdm.paired_development_suite.v782",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GRID_5X5"
+      },
+      "task": "grid"
+    },
+    {
+      "prior_case": "inaccurate",
+      "suite": {
+        "agent_order": [
+          "beb_kn",
+          "sboss_v781",
+          "sboss_v782",
+          "bfs3"
+        ],
+        "limitations": [
+          "offline prior training is not implemented; initialization timing is a proxy",
+          "SBOSS v7.82 action projection follows Appendix A modulo mapping; sample rounding/cap remain explicit deviations",
+          "fixed small-N development horizons are not the BBRL paper truncation rule unless explicitly derived",
+          "independent Python algorithm ports; no author C++ parity",
+          "paired MDPs do not make the run confirmatory"
+        ],
+        "paired_test_mdp_sha256": [
+          "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+          "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535"
+        ],
+        "prior": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+        "protocol": {
+          "gamma": 0.95,
+          "horizon": 8,
+          "mdp_seed_base": 61000,
+          "n_mdps": 2,
+          "trajectory_seed_base": 93000
+        },
+        "runs": {
+          "beb_kn": {
+            "agent": "beb_kn",
+            "agent_parameters": {
+              "beta": 0.5
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.051137509000000136,
+                  0.05680615299979763,
+                  0.05636866300028487,
+                  0.048570094000297104,
+                  0.04860080999969796,
+                  0.04868276399975002,
+                  0.048678437000035046,
+                  0.04957127500028946
+                ],
+                "online_decision_seconds_total": 0.40841570500015223,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.00044155600016893004,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0508857380000336,
+                  0.049568761000045924,
+                  0.050636573000247154,
+                  0.050155095999798505,
+                  0.05484092699998655,
+                  0.04903869199961264,
+                  0.049026342000161094,
+                  0.04931992599995283
+                ],
+                "online_decision_seconds_total": 0.4034720549998383,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0004971500002284301,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.05074298499999941,
+            "offline_initialization_seconds": 0.000422026999785885,
+            "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "bfs3": {
+            "agent": "bfs3",
+            "agent_parameters": {
+              "C": 2,
+              "K": 2,
+              "depth": 2,
+              "max_fsss_nodes": 100
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.0015319910003199766,
+                  0.0016602440000497154,
+                  0.0014754859998902248,
+                  0.0015742949999548728,
+                  0.001555155999994895,
+                  0.0015361679998022737,
+                  0.0015194419997897057,
+                  0.0015415249999932712
+                ],
+                "online_decision_seconds_total": 0.012394306999794935,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.0004430479998518422,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.0015121310002541577,
+                  0.001659484000356315,
+                  0.001468514999942272,
+                  0.0015040389998830506,
+                  0.0014906180003890768,
+                  0.001488103999690793,
+                  0.0015555159998257295,
+                  0.0017644919998929254
+                ],
+                "online_decision_seconds_total": 0.01244289900023432,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0007281579996742948,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.0015523253750018284,
+            "offline_initialization_seconds": 0.00044012399985149386,
+            "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "sboss_v781": {
+            "agent": "sboss_v781",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.06052347200011354,
+                  0.061801581000054284,
+                  0.06269250500008638,
+                  0.05751565299988215,
+                  0.0646494289999282,
+                  0.0622133719998601,
+                  0.06066668799985564,
+                  0.0619794180001918
+                ],
+                "online_decision_seconds_total": 0.4920421179999721,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.00043732900030590827,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.06215478300009636,
+                  0.06301851699981853,
+                  0.06153400599987435,
+                  0.0635511709997445,
+                  0.06318157200030328,
+                  0.06254714599981526,
+                  0.060994321999714884,
+                  0.06266003600012482
+                ],
+                "online_decision_seconds_total": 0.499641552999492,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0008670690003782511,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.061980229437466505,
+            "offline_initialization_seconds": 0.00043296299963913043,
+            "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          },
+          "sboss_v782": {
+            "agent": "sboss_v782",
+            "agent_parameters": {
+              "delta": 1.0,
+              "epsilon": 0.5,
+              "max_samples_per_row": 20
+            },
+            "episodes": [
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 0,
+                "mdp_seed": 61000,
+                "online_decision_seconds": [
+                  0.06205429200008439,
+                  0.06532456599961733,
+                  0.06417901900022116,
+                  0.05970982400003777,
+                  0.06621863600003053,
+                  0.06317821799984813,
+                  0.06148328900007982,
+                  0.0637693900002887
+                ],
+                "online_decision_seconds_total": 0.5059172340002078,
+                "pair_id": "GRID_5X5:0:61000",
+                "posterior_reset_seconds": 0.0004407250003168883,
+                "test_mdp_sha256": "ad074f14d4a541482e3d77562efdd026d49fbc013e406c6062f2729ddb1485bb",
+                "trajectory_length": 8,
+                "trajectory_seed": 93000,
+                "undiscounted_return": 0.0
+              },
+              {
+                "discounted_return": 0.0,
+                "mdp_index": 1,
+                "mdp_seed": 61001,
+                "online_decision_seconds": [
+                  0.06315254300034212,
+                  0.0640546749996247,
+                  0.06297340400033136,
+                  0.06495919899998626,
+                  0.06388283499973113,
+                  0.06324298000026829,
+                  0.06080275999966034,
+                  0.06297366399985549
+                ],
+                "online_decision_seconds_total": 0.5060420599997997,
+                "pair_id": "GRID_5X5:1:61001",
+                "posterior_reset_seconds": 0.0005300699999679637,
+                "test_mdp_sha256": "f8a7a9c74621ba6a4e7178fcb03c3c26e4e9847c5a974a6ecea03eebae303535",
+                "trajectory_length": 8,
+                "trajectory_seed": 93001,
+                "undiscounted_return": 0.0
+              }
+            ],
+            "limitations": [
+              "offline prior training and serialized author agent files are not implemented",
+              "offline timing measures Python agent-shell initialization only",
+              "fixed small-N development horizon is not automatically replaced by the paper truncation rule",
+              "online timings measure planning calls, not author-code trajectory wall time",
+              "independent Python algorithm ports; no author C++ parity",
+              "development-only; not confirmatory evidence"
+            ],
+            "mean_discounted_return": 0.0,
+            "mean_online_decision_seconds": 0.06324745587500047,
+            "offline_initialization_seconds": 0.000442487999862351,
+            "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+            "protocol": {
+              "gamma": 0.95,
+              "horizon": 8,
+              "mdp_seed_base": 61000,
+              "n_mdps": 2,
+              "trajectory_seed_base": 93000
+            },
+            "protocol_conformance": {
+              "author_cpp_parity": false,
+              "fresh_posterior_per_test_mdp": true,
+              "offline_time_is_initialization_proxy": true,
+              "offline_training_on_prior": false,
+              "one_initialized_agent_prototype": true,
+              "paired_test_mdp_fingerprints": true,
+              "shared_initial_state": true,
+              "shared_known_reward_tensor": true,
+              "trajectory_horizon_is_fixed_development_setting": true
+            },
+            "sample_sd_discounted_return": 0.0,
+            "schema": "aether.fdm.development_run.v782",
+            "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+            "test_distribution": "GRID_5X5"
+          }
+        },
+        "schema": "aether.fdm.paired_development_suite.v782",
+        "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+        "task": "GRID_5X5"
+      },
+      "task": "grid"
+    }
+  ],
+  "tasks": [
+    "gc",
+    "gdl",
+    "grid"
+  ],
+  "trajectory_run_count": 48
+}

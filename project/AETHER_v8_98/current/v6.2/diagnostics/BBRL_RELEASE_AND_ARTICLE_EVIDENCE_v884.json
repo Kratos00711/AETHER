@@ -1,0 +1,94 @@
+{
+  "schema": "aether.bbrl.release_and_article_evidence.v884",
+  "observed_at": "2026-12-05",
+  "upstream": {
+    "repository_url": "https://github.com/mcastron/BBRL",
+    "release_tag": "2.0",
+    "release_page_url": "https://github.com/mcastron/BBRL/releases",
+    "release_page_commit_abbreviation": "5bc9913",
+    "commit_identifier_status": "abbreviated_only_full_object_id_not_resolved",
+    "release_page_lists_assets_count": 2,
+    "release_page_asset_payload_retrieved": false,
+    "historical_release_changelog": {
+      "v1_4_sboss_parser_bugfix": "SBOSSAgent parsing had parsed '--delta' using the '--C' flag instead.",
+      "v2_0_changes": [
+        "modified FANN 2.2.0 integration",
+        "EAgent and ANNAgent added",
+        "ANNAgentFactory added",
+        "BBRL-export changes",
+        "new DDS flags for ANN sample generation and agent factory"
+      ]
+    },
+    "source_tree_downloaded": false,
+    "sboss_cpp_parser_inspected": false,
+    "cmake_graph_inspected": false,
+    "license_bytes_verified": false,
+    "native_build_performed": false,
+    "native_parser_test_performed": false
+  },
+  "paper": {
+    "doi": "10.1371/journal.pone.0157088",
+    "article_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+    "published": "2016-06-15",
+    "supporting_information": {
+      "S1": {
+        "doi": "10.1371/journal.pone.0157088.s001",
+        "purpose": "Pseudo-code of the algorithms"
+      },
+      "S2": {
+        "doi": "10.1371/journal.pone.0157088.s002",
+        "purpose": "MDP distributions in detail"
+      },
+      "S3": {
+        "doi": "10.1371/journal.pone.0157088.s003",
+        "purpose": "Paired sampled Z-test"
+      }
+    },
+    "supporting_files_downloaded": false,
+    "article_protocol_facts": {
+      "sampled_test_mdps": "N MDPs are sampled from the test distribution",
+      "trajectory_count_per_sampled_mdp": 1,
+      "paper_command_example_n_simulations_per_mdp": 1,
+      "offline_and_online_computation_time_reported_separately": true,
+      "paper_states_no_explicit_computation_budget_is_given_to_agents": true
+    }
+  },
+  "retrieval_attempts": [
+    {
+      "target": "GitHub release archive / source tree",
+      "method": "runtime HTTPS retrieval",
+      "outcome": "blocked_by_runtime_DNS_resolution_failure",
+      "source_bytes_received": 0
+    },
+    {
+      "target": "PLOS S2 and S3 DOI endpoints",
+      "method": "web navigation and runtime HTTPS retrieval",
+      "outcome": "DOI endpoint inaccessible in web navigation; runtime DNS resolution failed",
+      "source_bytes_received": 0
+    }
+  ],
+  "claim_boundaries": {
+    "release_tag_observed": true,
+    "abbreviated_release_commit_observed": true,
+    "full_commit_sha_verified": false,
+    "immutable_archive_hash_available": false,
+    "current_v2_0_parser_fix_verified": false,
+    "source_level_algorithm_conformance_established": false,
+    "native_parity_established": false,
+    "S2_or_S3_contents_inspected": false,
+    "historical_bbrl_protocol_is_not_aether_matched_budget_protocol": true
+  },
+  "next_required_inputs": [
+    "Obtain BBRL 2.0 source archive or a complete git bundle plus full commit object ID.",
+    "Inspect SBOSS option registration and parsing; test distinct sentinel values for --delta and --C in native binary.",
+    "Inspect CMakeLists.txt, dependencies, and exact license bytes from the same source snapshot.",
+    "Obtain PLOS S2 and S3 files and hash the exact bytes before inspecting their contents.",
+    "Keep historical BBRL one-trajectory-per-MDP evaluation separate from AETHER prospective matched-budget experiments."
+  ],
+  "validation": {
+    "focused_bayes_rl_test_files_passed": 332,
+    "focused_test_suite_runtime_seconds": 6.38,
+    "full_repository_test_suite_run": false,
+    "native_build_run": false
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "exact_head_commit_sha": null,
+  "gate_status_changed": false,
+  "live_acquisition_attempt": {
+    "method": "GitHub REST API /commits/master then SHA-addressed /zipball/{sha}",
+    "result": "attempted in this checkpoint; GitHub API DNS resolution failed (Temporary failure in name resolution)"
+  },
+  "local_git_checkout": false,
+  "native_build_run": false,
+  "native_semantic_parity_established": false,
+  "native_source_inspected": false,
+  "observed_release_history": {
+    "commit_count_displayed": 104,
+    "license": "GPL-2.0",
+    "v1_3_added_agents": [
+      "BFS3Agent",
+      "SBOSSAgent",
+      "BEBAgent"
+    ],
+    "v1_4_sboss_parser_fix": "--delta had been parsed using the --C flag"
+  },
+  "repository": "https://github.com/mcastron/BBRL",
+  "repository_page_observed": true,
+  "repository_page_ref": "turn417279view0",
+  "sboss_parser_regression_fixture": {
+    "based_on": "public v1.4 changelog observation",
+    "checks_delta_and_C_are_independent": true,
+    "implemented": true,
+    "native_parser_fix_verified": false,
+    "upstream_cpp_parser_inspected": false
+  },
+  "schema": "aether.bbrl.source_acquisition.v787",
+  "source_archive_downloaded": false,
+  "v787_acquisition_helper": {
+    "approved_redirect_hosts": [
+      "api.github.com",
+      "codeload.github.com"
+    ],
+    "archive_requested_by_immutable_sha": true,
+    "implemented": true,
+    "maximum_archive_bytes": 209715200,
+    "resolves_branch_to_full_sha_before_archive_request": true,
+    "tests_use_mocked_network": true,
+    "uses_v786_safe_ingestion": true,
+    "writes_archive_and_member_sha256": true
+  },
+  "validation": {
+    "all_bayesian_rl_tests": "70 passed",
+    "focused_source_ingest_and_v787_tests": "12 passed",
+    "repository_wide_ast": "329 files, 0 errors",
+    "repository_wide_compileall": "passed",
+    "repository_wide_json": "1339 files, 0 errors"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "classification": "development-only; not confirmatory",
+  "date": "2026-12-01",
+  "benchmark": "two-context Beta-Bernoulli Stateful Arena, horizon 3, exact DP root-action values",
+  "development_tuning": {
+    "seed": 44012026,
+    "instances": 24,
+    "simulation_budget": 2048,
+    "exploration_sweep": [
+      {"exploration": 0.5, "mean_root_action_regret": 0.04871031746031746, "optimal_action_fraction": 0.875, "max_regret": 0.4761904761904763},
+      {"exploration": 1.0, "mean_root_action_regret": 0.0, "optimal_action_fraction": 1.0, "max_regret": 0.0},
+      {"exploration": 1.4, "mean_root_action_regret": 0.01190476190476191, "optimal_action_fraction": 0.9166666666666666, "max_regret": 0.14285714285714302},
+      {"exploration": 2.0, "mean_root_action_regret": 0.008333333333333331, "optimal_action_fraction": 0.9583333333333334, "max_regret": 0.19999999999999996},
+      {"exploration": 3.0, "mean_root_action_regret": 0.0, "optimal_action_fraction": 1.0, "max_regret": 0.0}
+    ]
+  },
+  "independent_development_holdout": {
+    "seed": 99112026,
+    "instances": 24,
+    "simulation_budget": 2048,
+    "exploration_values_selected_for_followup": [1.0, 2.0, 3.0],
+    "results": [
+      {"exploration": 1.0, "mean_root_action_regret": 0.022619047619047625, "optimal_action_fraction": 0.875, "max_regret": 0.19999999999999996},
+      {"exploration": 2.0, "mean_root_action_regret": 9.25185853854297e-18, "optimal_action_fraction": 1.0, "max_regret": 2.220446049250313e-16},
+      {"exploration": 3.0, "mean_root_action_regret": 9.25185853854297e-18, "optimal_action_fraction": 1.0, "max_regret": 2.220446049250313e-16}
+    ]
+  },
+  "interpretation": "Exploration 2.0 and 3.0 selected exact-optimal root actions on the 24-instance development holdout at this small horizon and budget. This does not establish general BAMCP fidelity, does not resolve longer-horizon search, and does not pass G1. Do not use these tuned settings as confirmatory evidence."
+}

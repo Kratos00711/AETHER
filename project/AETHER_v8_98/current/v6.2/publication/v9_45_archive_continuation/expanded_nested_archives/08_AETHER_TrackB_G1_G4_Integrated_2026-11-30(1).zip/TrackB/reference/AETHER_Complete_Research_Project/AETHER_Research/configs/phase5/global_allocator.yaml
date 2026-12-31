@@ -1,0 +1,27 @@
+version: 1
+experiment: P5_global_allocator_sustained_development
+seed_role: development_only
+agent_counts: [4, 16, 64, 256]
+n_seeds: 30
+ticks: 30
+seed_base: 510000
+batch_size: 4
+tick_budget_per_agent: 8
+posterior_models: 256
+kg_mc_samples: 32
+mode: budget_constrained
+lambda_c: 0.0
+equal_wallclock_seconds: 1.0
+policy_library:
+  - aggressive
+  - defensive
+  - evasive
+  - mixed_stochastic
+  - random_legal
+  - pattern_non_markov
+  - cycle_non_markov
+  - reactive_counter
+  - reactive_mirror
+  - shift_aggressive_to_evasive
+  - shift_defensive_to_aggressive
+  - heldout_unseen

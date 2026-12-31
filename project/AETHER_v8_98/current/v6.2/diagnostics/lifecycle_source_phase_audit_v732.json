@@ -1,0 +1,203 @@
+{
+  "schema": "aether.lifecycle-source-phase-audit.v732",
+  "status": "static_source_crosscheck_runtime_phase_execution_unverified",
+  "families": [
+    {
+      "family": "bandit",
+      "adapter_source": "src/aether_v6/bandit_pipeline_v681_v682.py",
+      "sha256": "d7151dd94b9530a552f74e9f3a6c6bffb62337393ec5f065c3fa231671c42452",
+      "registry_required_phases": [
+        "environment",
+        "inference",
+        "scoring",
+        "setup",
+        "test"
+      ],
+      "phasecall_literal_names": [
+        "environment",
+        "inference",
+        "scoring",
+        "setup",
+        "test"
+      ],
+      "pipelineplan_required_phase_literals": [
+        "environment",
+        "inference",
+        "scoring",
+        "setup",
+        "test"
+      ],
+      "recorder_run_phase_calls": [],
+      "dynamic_phase_dispatch": false,
+      "source_check_status": "declared_required_phases_found_in_adapter_source",
+      "missing_required_phase_names_in_source": [],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    },
+    {
+      "family": "voc",
+      "adapter_source": "src/aether_v6/voc_pipeline_v683_v684.py",
+      "sha256": "e4c85e11814238d9804460e22b6d58011e2cf05eae97f509c0035a138a304537",
+      "registry_required_phases": [
+        "environment",
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "phasecall_literal_names": [
+        "environment",
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "pipelineplan_required_phase_literals": [],
+      "recorder_run_phase_calls": [],
+      "dynamic_phase_dispatch": false,
+      "source_check_status": "declared_required_phases_found_in_adapter_source",
+      "missing_required_phase_names_in_source": [],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    },
+    {
+      "family": "bmps",
+      "adapter_source": "src/aether_v6/bmps_pipeline_v691.py",
+      "sha256": "b9140a951b5452819999578508ededaf0a0fb80e9370f57db27f022bbd9c7640",
+      "registry_required_phases": [
+        "test",
+        "training",
+        "tuning",
+        "validation"
+      ],
+      "phasecall_literal_names": [],
+      "pipelineplan_required_phase_literals": [],
+      "recorder_run_phase_calls": [
+        {
+          "line": 97,
+          "phase_argument": "name"
+        },
+        {
+          "line": 80,
+          "phase_argument": "name"
+        },
+        {
+          "line": 85,
+          "phase_argument": "name"
+        },
+        {
+          "line": 90,
+          "phase_argument": "name"
+        }
+      ],
+      "dynamic_phase_dispatch": true,
+      "source_check_status": "dynamic_phase_dispatch_requires_runtime_trace",
+      "missing_required_phase_names_in_source": [
+        "test",
+        "training",
+        "tuning",
+        "validation"
+      ],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    },
+    {
+      "family": "bamcp",
+      "adapter_source": "src/aether_v6/search_pipeline_v687_v688.py",
+      "sha256": "063cfffe342c784d9e1f9e061b9c308eec8aeea6286d24b0564b795699f43918",
+      "registry_required_phases": [
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "phasecall_literal_names": [
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "pipelineplan_required_phase_literals": [
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "recorder_run_phase_calls": [],
+      "dynamic_phase_dispatch": false,
+      "source_check_status": "declared_required_phases_found_in_adapter_source",
+      "missing_required_phase_names_in_source": [],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    },
+    {
+      "family": "uct",
+      "adapter_source": "src/aether_v6/search_pipeline_v687_v688.py",
+      "sha256": "063cfffe342c784d9e1f9e061b9c308eec8aeea6286d24b0564b795699f43918",
+      "registry_required_phases": [
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "phasecall_literal_names": [
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "pipelineplan_required_phase_literals": [
+        "inference",
+        "scoring",
+        "setup"
+      ],
+      "recorder_run_phase_calls": [],
+      "dynamic_phase_dispatch": false,
+      "source_check_status": "declared_required_phases_found_in_adapter_source",
+      "missing_required_phase_names_in_source": [],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    },
+    {
+      "family": "exact_dp",
+      "adapter_source": "src/aether_v6/advanced_baseline_pipeline_v692_v693.py",
+      "sha256": "af05812fb1465da15c4d9949518fea14048dccb08ff3f033491eac09422418fd",
+      "registry_required_phases": [
+        "inference"
+      ],
+      "phasecall_literal_names": [
+        "inference",
+        "logging",
+        "setup",
+        "test",
+        "training"
+      ],
+      "pipelineplan_required_phase_literals": [
+        "inference"
+      ],
+      "recorder_run_phase_calls": [],
+      "dynamic_phase_dispatch": false,
+      "source_check_status": "declared_required_phases_found_in_adapter_source",
+      "missing_required_phase_names_in_source": [],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    },
+    {
+      "family": "dqn",
+      "adapter_source": "src/aether_v6/advanced_baseline_pipeline_v692_v693.py",
+      "sha256": "af05812fb1465da15c4d9949518fea14048dccb08ff3f033491eac09422418fd",
+      "registry_required_phases": [
+        "test",
+        "training"
+      ],
+      "phasecall_literal_names": [
+        "inference",
+        "logging",
+        "setup",
+        "test",
+        "training"
+      ],
+      "pipelineplan_required_phase_literals": [
+        "inference"
+      ],
+      "recorder_run_phase_calls": [],
+      "dynamic_phase_dispatch": false,
+      "source_check_status": "declared_required_phases_found_in_adapter_source",
+      "missing_required_phase_names_in_source": [],
+      "note": "Static source names do not prove that every phase executes or that timers enclose the correct work."
+    }
+  ],
+  "limitations": [
+    "Source declarations and literal PhaseCall names are not runtime traces.",
+    "BMPS uses a dynamic phase_runner name and therefore requires runtime phase logs for complete proof.",
+    "DQN checkpoint setup/logging are conditional on configured checkpoint paths.",
+    "No confirmatory experiments were run."
+  ]
+}

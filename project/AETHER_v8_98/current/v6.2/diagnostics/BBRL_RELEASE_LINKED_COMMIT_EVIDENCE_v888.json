@@ -1,0 +1,53 @@
+{
+  "schema": "aether.bbrl.release_linked_commit_evidence.v888",
+  "observations": {
+    "repository": {
+      "url": "https://github.com/mcastron/BBRL",
+      "release_page_url": "https://github.com/mcastron/BBRL/releases/tag/2.0",
+      "release_tag": "2.0",
+      "release_date_label": "2016-02-18",
+      "release_page_shows_commit_link": "5bc9913",
+      "commit_page_url_after_following_release_link": "https://github.com/mcastron/BBRL/commit/5bc9913f022973dee8b5890fbae15edb900fdb0f",
+      "full_sha_in_commit_permalink": "5bc9913f022973dee8b5890fbae15edb900fdb0f",
+      "release_linked_commit_prefix_matches": true,
+      "tag_ref_object_or_api_target_verified": false,
+      "commit_object_metadata_independently_verified": false
+    },
+    "source_retrieval": {
+      "commit_archive_retrieved": false,
+      "archive_sha256": null,
+      "extracted_source_tree_sha256_manifest": false,
+      "license_bytes_retrieved": false,
+      "cmake_graph_inspected": false,
+      "sboss_parser_source_inspected": false,
+      "native_build_performed": false,
+      "native_parser_sentinel_performed": false
+    },
+    "supplement_retrieval": {
+      "article_index_lists_s1_s2_s3": true,
+      "s1_pdf_bytes_retrieved": false,
+      "s2_pdf_bytes_retrieved": false,
+      "s3_pdf_bytes_retrieved": false,
+      "s1_doi_open_succeeded": false,
+      "s2_doi_open_succeeded": false,
+      "s3_doi_open_succeeded": false,
+      "pmc_alternative_open_succeeded": false,
+      "runtime_dns_for_public_hosts_succeeded": false
+    },
+    "admission": {
+      "release_linked_commit_identity_observed": true,
+      "immutable_source_snapshot_admitted": false,
+      "historical_parser_bug_fix_verified_in_v2_0": false,
+      "historical_s3_test_formula_verified": false,
+      "aether_protocol_equivalence_claimed": false
+    }
+  },
+  "non_claims": [
+    "The release-linked commit permalink resolves the abbreviated 5bc9913 link, but the Git tag object/ref target was not independently verified through Git metadata or the API.",
+    "No commit archive bytes or extracted source files were retrieved; no archive or source-tree digest exists.",
+    "The repository license label is not a substitute for the exact LICENSE.md bytes.",
+    "The release notes and public landing page do not verify the v2.0 SBOSS --delta parser behavior.",
+    "The S1/S2/S3 index links are visible in the article, but no original supplement PDF bytes were obtained or inspected.",
+    "No S3 statistical formula, variance estimator, assumptions, or equivalence rule is inferred from the article's short description."
+  ]
+}

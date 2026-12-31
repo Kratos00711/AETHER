@@ -1,0 +1,21 @@
+{
+  "version": "v9.31",
+  "parent": "v9.30",
+  "active_branch": "current/v6.2",
+  "stage": 2,
+  "gate": "PARTIAL_SOURCE_PROTOCOL_CLOSURE",
+  "source_semantics_reviewed": true,
+  "benchmark_structure_grounded": true,
+  "exact_author_cost_grid_known": false,
+  "shortlist_interpretation_canonical": false,
+  "optimizer_settings_author_specified": false,
+  "dual_shortlist_variants_implemented": false,
+  "feature_mc_sensitivity_complete": false,
+  "matched_resource_accounting_complete": false,
+  "independent_review_complete": false,
+  "confirmatory_seeds_generated": false,
+  "confirmatory_runs_authorized": false,
+  "stage_2_frozen": false,
+  "stage_3_allowed": false,
+  "tests": {"command": "PYTHONPATH=src pytest -q tests/test_bmps_source_closure_v931.py", "passed": 1, "failed": 0, "seconds": 0.08}
+}

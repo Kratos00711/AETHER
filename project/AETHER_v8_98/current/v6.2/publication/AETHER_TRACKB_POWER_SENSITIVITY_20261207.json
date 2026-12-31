@@ -1,0 +1,103 @@
+{
+  "schema": "aether.power-sensitivity.trackb.v1",
+  "classification": "exploratory_sensitivity_not_final_power_design",
+  "source_path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/results/corrected_G4_results.json",
+  "source_sha256": "24c3c047c7830f8745ac6954fe783581d44075735da589b0cd6fb39c50f569b1",
+  "source_classification": "corrected_G4_development_fidelity_and_tuning_audit",
+  "paired_unit": "saved corrected-G4 row/root",
+  "contrast": "dynamic minus pair-aware fixed_prior",
+  "n_rows": 16,
+  "observed_mean_for_variance_artifact_only": 0.04499642857142855,
+  "sample_sd": 0.0526950411954586,
+  "one_sided_95pct_upper_sd_bound_for_planning_sensitivity": 0.07573887263738376,
+  "planning_model": "two-sided paired t test, noncentral-t power, conservative upper SD bound, no missingness/timeout/resource adjustment",
+  "sensitivity": [
+    {
+      "alpha_two_sided": 0.05,
+      "delta_sensitivity_only": 0.02,
+      "n_for_power": {
+        "0.8": 115,
+        "0.9": 153
+      }
+    },
+    {
+      "alpha_two_sided": 0.05,
+      "delta_sensitivity_only": 0.03,
+      "n_for_power": {
+        "0.8": 52,
+        "0.9": 69
+      }
+    },
+    {
+      "alpha_two_sided": 0.05,
+      "delta_sensitivity_only": 0.05,
+      "n_for_power": {
+        "0.8": 21,
+        "0.9": 27
+      }
+    },
+    {
+      "alpha_two_sided": 0.05,
+      "delta_sensitivity_only": 0.075,
+      "n_for_power": {
+        "0.8": 11,
+        "0.9": 13
+      }
+    },
+    {
+      "alpha_two_sided": 0.05,
+      "delta_sensitivity_only": 0.1,
+      "n_for_power": {
+        "0.8": 7,
+        "0.9": 9
+      }
+    },
+    {
+      "alpha_two_sided": 0.0125,
+      "delta_sensitivity_only": 0.02,
+      "n_for_power": {
+        "0.8": 164,
+        "0.9": 208
+      }
+    },
+    {
+      "alpha_two_sided": 0.0125,
+      "delta_sensitivity_only": 0.03,
+      "n_for_power": {
+        "0.8": 75,
+        "0.9": 95
+      }
+    },
+    {
+      "alpha_two_sided": 0.0125,
+      "delta_sensitivity_only": 0.05,
+      "n_for_power": {
+        "0.8": 29,
+        "0.9": 36
+      }
+    },
+    {
+      "alpha_two_sided": 0.0125,
+      "delta_sensitivity_only": 0.075,
+      "n_for_power": {
+        "0.8": 15,
+        "0.9": 18
+      }
+    },
+    {
+      "alpha_two_sided": 0.0125,
+      "delta_sensitivity_only": 0.1,
+      "n_for_power": {
+        "0.8": 10,
+        "0.9": 12
+      }
+    }
+  ],
+  "limitations": [
+    "Only 16 saved exploratory rows; insufficient to certify variance stability.",
+    "The stored artifact is outcome-seen and described as a development fidelity/tuning audit; it is not a blinded variance-only sample.",
+    "Delta values are sensitivity scenarios, not selected MDEs.",
+    "No final N is approved; no confirmatory roots or outcomes used/generated here.",
+    "Does not resolve Track B preregistered contrast or multiplicity family."
+  ]
+}

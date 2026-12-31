@@ -1,0 +1,94 @@
+{
+  "schema": "aether.bbrl.protocol_conformance.v781",
+  "date": "2026-12-05",
+  "active_branch": "current/v6.2",
+  "parent_checkpoint": "v7.80",
+  "source": {
+    "paper": "Castronovo et al. (2016), Benchmarking for Bayesian Reinforcement Learning",
+    "doi": "10.1371/journal.pone.0157088",
+    "paper_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+    "author_manuscript_url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+    "repository_url": "https://github.com/mcastron/BBRL",
+    "supplementary_files": {
+      "S1_algorithm_pseudocode": "listed_on_PLOS_page_but_direct_PDF_retrieval_failed",
+      "S2_distribution_details": "listed_on_PLOS_page_but_direct_PDF_retrieval_failed"
+    }
+  },
+  "protocol_requirements": {
+    "offline_train_on_prior": {
+      "source_requirement": "paper_protocol_step_1_and_BBRL_offline_learning_command",
+      "implementation": "NOT_IMPLEMENTED",
+      "status": "NOT_CONFORMANT"
+    },
+    "sample_N_test_MDPs": {
+      "implementation": "yes; configurable n_mdps",
+      "status": "PARTIAL_DEVELOPMENT"
+    },
+    "one_trajectory_per_test_MDP": {
+      "implementation": "yes; one episode per sampled MDP",
+      "status": "CONFORMANT_FOR_DEVELOPMENT_RUNNER"
+    },
+    "known_reward_tensor_shared": {
+      "implementation": "strictly validated by v781 runner",
+      "status": "CONFORMANT"
+    },
+    "initial_state_shared": {
+      "implementation": "strictly validated by v781 runner",
+      "status": "CONFORMANT"
+    },
+    "paper_truncation_formula": {
+      "implementation": "helper computes T floor index and T+1 inclusive reward count",
+      "status": "AVAILABLE_NOT_DEFAULTED"
+    },
+    "offline_online_timing": {
+      "implementation": "offline Python agent-shell initialization proxy; online Python plan-call timing",
+      "status": "PARTIAL_NOT_AUTHOR_PARITY"
+    },
+    "trajectory_timing": {
+      "implementation": "sum of plan-call times stored per trajectory; environment simulation and posterior update not included",
+      "status": "PARTIAL_NOT_AUTHOR_PARITY"
+    },
+    "paired_test_MDPs": {
+      "implementation": "SHA-256 fingerprints checked across agents",
+      "status": "CONFORMANT_FOR_PAIRED_DEVELOPMENT_RUNS"
+    },
+    "N_500_reproduction": {
+      "implementation": "not run",
+      "status": "NOT_PERFORMED"
+    },
+    "author_Cpp_parity": {
+      "implementation": "repository landing page inspected; source checkout and compilation unavailable",
+      "status": "NOT_ESTABLISHED"
+    }
+  },
+  "beb_2016": {
+    "bonus_expression": "beta / c_<s,a,s'>^(t)",
+    "count_definition": "number of times transition <s,a,s'> has been observed at time t",
+    "prior_dirichlet_concentration_in_count": "not established by accessible source text",
+    "zero_count_semantics": "undefined",
+    "implementation": "blocked; no convention selected"
+  },
+  "smoke": {
+    "result_file": "results/dev/fdm_parallel_smoke_v781.json",
+    "paired_suites": 6,
+    "agents_per_suite": 3,
+    "mdps_per_agent": 2,
+    "trajectories": 36,
+    "fingerprint_pairing_verified": true,
+    "confirmatory": false
+  },
+  "validation": {
+    "focused_tests_passed": 31,
+    "full_integrated_suite": "NOT_VERIFIED",
+    "historical_evidence_modified": false,
+    "gate_status_changed": false
+  },
+  "references": [
+    {"claim": "offline and online timing definitions", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088", "lines": "194-206"},
+    {"claim": "offline train, N MDPs, one trajectory each, truncation formula", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "125-168"},
+    {"claim": "BBRL offline-learning command and saved agent timing", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "223-233"},
+    {"claim": "BEB Algorithm 11 transition bonus", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "1025-1042"},
+    {"claim": "S1/S2 supplement availability", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088", "lines": "567-579"},
+    {"claim": "BBRL public C++ repository", "url": "https://github.com/mcastron/BBRL", "lines": "118-126, 182-185"}
+  ]
+}

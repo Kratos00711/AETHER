@@ -1,0 +1,85 @@
+{
+  "assessment_id": "v7.53",
+  "blocking_reasons": [
+    "canonical published reference cases have not been independently reproduced",
+    "external independent reviewer has not completed review",
+    "matched-budget empirical parity has not been demonstrated on a frozen benchmark",
+    "current toy validations cover only restricted mathematical components"
+  ],
+  "confirmatory_data_used": false,
+  "confirmatory_experiments_run": false,
+  "eligibility_decision": "ALL_METHODS_DEVELOPMENT_ONLY_NOT_ELIGIBLE_FOR_CONFIRMATORY_COMPARATOR_CLAIMS",
+  "external_reviewer_obtained": false,
+  "gate": "G4",
+  "gate_promotion": false,
+  "gate_status": "OPEN_NOT_PASSED",
+  "global_requirements": {
+    "canonical_reference_case_reproduction": false,
+    "cross_domain_generalization_demonstrated": false,
+    "external_independent_review": false,
+    "matched_budget_empirical_parity_demonstrated": false
+  },
+  "methods": {
+    "BAMCP": {
+      "canonical_published_case_reproduced": false,
+      "known_limit": "does not establish complete paper reproduction, general-domain parity, or performance on larger trees",
+      "scope": "finite Beta-Bernoulli Arena; root-sampled static model; exact tiny Bayes-adaptive oracle comparison",
+      "toy_reference": true
+    },
+    "BMPS": {
+      "canonical_published_case_reproduced": false,
+      "known_limit": "does not validate learned feature-linear policy or broad domain generality",
+      "scope": "exact Beta-Bernoulli metalevel DP",
+      "toy_reference": true
+    },
+    "Dynamic VOC": {
+      "canonical_published_case_reproduced": false,
+      "known_limit": "nested dynamic computation graph and general VOC policy remain unvalidated",
+      "scope": "static two-leaf Gaussian one-step VOC",
+      "toy_reference": true
+    },
+    "IDS/V-IDS": {
+      "canonical_published_case_reproduced": false,
+      "known_limit": "Monte Carlo uncertainty and general model/domain parity remain unresolved",
+      "scope": "independent Beta-Bernoulli regret and information statistics",
+      "toy_reference": true
+    },
+    "KG": {
+      "canonical_published_case_reproduced": false,
+      "known_limit": "does not establish correlated-normal KG or multi-step finite-horizon optimality",
+      "scope": "one-step independent Beta-Bernoulli KG",
+      "toy_reference": true
+    }
+  },
+  "protocol_path": "prereg/DEVELOPMENT_ONLY_COMPARATOR_PROTOCOL_v753.json",
+  "protocol_sha256": "75e9fc8980b7590ae31f0738b426fdbabc6e9ef7440febb253126149e2ee7537",
+  "report_sha256": "cd965da679a4f56f3ab64ab4a602851d4438fa0a4c53d16707825a36fe338290",
+  "review_status": "EXTERNAL_REVIEW_PENDING",
+  "schema": "aether.g4-comparator-eligibility.v1",
+  "source_files": [
+    {
+      "path": "src/aether_v6/comparator_toy_validation_v744.py",
+      "sha256": "086d9eca13e5da91c8b8711b6325fbccd1beff143d42d1e4d3429bd04b6c7f9c"
+    },
+    {
+      "path": "src/aether_v6/bamcp_exact_reference_v749.py",
+      "sha256": "b22944093c10911d0ba5f1f16d48ce59b873c7ce2555b398fdaf41c82bf23c6f"
+    },
+    {
+      "path": "src/aether_v6/local_calibration_loader_v748.py",
+      "sha256": "d93c9f36dd749755de2ee06532a39abdacd9453805398d4b84f4ae1daa463814"
+    },
+    {
+      "path": "src/aether_v6/matched_comparison_contract_v751.py",
+      "sha256": "9c427a1e874aec0d431fbcc3f36426d94c6ecd9af261bdf3ff308b77b6380ff6"
+    },
+    {
+      "path": "diagnostics/EXTERNAL_COMPARATOR_REVIEW_PACKET_v752.json",
+      "sha256": "59c800c50c01009474a1593c0c3d5e51bb36366ebecff10ee6352236e2b1a4e3"
+    },
+    {
+      "path": "prereg/DEVELOPMENT_ONLY_COMPARATOR_PROTOCOL_v753.json",
+      "sha256": "0ad4cc5db8e7120dec7a6319abba9d49a19053521b0aac29b2aefbd6c940af74"
+    }
+  ]
+}

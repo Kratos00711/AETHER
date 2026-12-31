@@ -1,0 +1,890 @@
+{
+  "experiment": "uct_oracle_action_quality_audit_v6_47",
+  "classification": "secondary deterministic reanalysis of verified v6.44 fresh-seed development experiment; no new search runs",
+  "source_checkpoint_manifest_sha256": "6af8a7830ed5dc47bd336288cd9b2cc2f776429dd81f7b2b2b9ef080dca5ec50",
+  "design": {
+    "worlds_per_depth_reward_stratum": 96,
+    "replicates_per_world_coefficient": 8,
+    "exploration_grid_frozen": [
+      0.5,
+      1.4142135623730951,
+      2.0
+    ],
+    "candidate_records_verified": 36864,
+    "policy_maps_verified": 36864,
+    "run_level_records": 9216,
+    "oracle": "exact dynamic programming on each latent environment's arm means",
+    "primary_outcome": "fraction of UCT-visited reachable continuation states where the extracted action differs from exact oracle-optimal action",
+    "secondary_outcome": "occupancy-weighted mass of oracle-suboptimal decisions under the extracted policy; reports visited-only and all-state forms",
+    "identity_check": "occupancy-weighted local Bellman action gaps equal exact frozen-policy regret"
+  },
+  "validation": {
+    "max_abs_bellman_decomposition_error": 8.326672684688674e-16,
+    "mismatch_state_decisions_count": 44697,
+    "all_checkpoint_hashes_verified": true,
+    "checkpoint_units": 1152
+  },
+  "condition_results": [
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "mean_regret": 0.05145167064046927,
+      "mean_oracle_action_mismatch_fraction": 0.21207682291666666,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.21207682291666666,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.187744140625,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.7556062870178546,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.09253026292627592,
+          "tree_nodes_total": -0.004193839333122804,
+          "search_wall_seconds": -0.0009910341074693483
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.08412572346654422,
+            0.10002109832339645
+          ],
+          "tree_nodes_total": [
+            -0.009696667014645721,
+            0.0011683755948658323
+          ],
+          "search_wall_seconds": [
+            -0.007618876081568703,
+            0.005983003656921002
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.03141418403508437,
+          "tree_nodes_total": -0.0021239980435018677,
+          "search_wall_seconds": -0.001366636299207457
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.027005549174971916,
+            0.0364520808381542
+          ],
+          "tree_nodes_total": [
+            -0.00570328445648908,
+            0.0011288707408175112
+          ],
+          "search_wall_seconds": [
+            -0.0035426886579095055,
+            0.001200854471113431
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "mean_regret": 0.033850789434892954,
+      "mean_oracle_action_mismatch_fraction": 0.17106119791666666,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.17106119791666666,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.143310546875,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.7812646371559875,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.09150686338801442,
+          "tree_nodes_total": 0.0034611385000004684,
+          "search_wall_seconds": 0.0017504761092115729
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.08477018637104372,
+            0.097397210396796
+          ],
+          "tree_nodes_total": [
+            -0.0008819810259107569,
+            0.008191914485508954
+          ],
+          "search_wall_seconds": [
+            -0.008691654791991984,
+            0.028725423253869023
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.02433381263584159,
+          "tree_nodes_total": -0.00047019949036090675,
+          "search_wall_seconds": -0.0009027928414688829
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.02142968681985323,
+            0.027793581462347464
+          ],
+          "tree_nodes_total": [
+            -0.0026046164553894893,
+            0.0015736229961064903
+          ],
+          "search_wall_seconds": [
+            -0.015215009213734565,
+            0.0038890940799516396
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 3,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "mean_regret": 0.027177096951933766,
+      "mean_oracle_action_mismatch_fraction": 0.15999348958333334,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.15999348958333334,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.131103515625,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.8318443880991773,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.09685103153096455,
+          "tree_nodes_total": 0.002033771834636754,
+          "search_wall_seconds": 0.0029166295155623806
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.09110723597004236,
+            0.10254650040431675
+          ],
+          "tree_nodes_total": [
+            -0.003424443484862739,
+            0.007509243808924969
+          ],
+          "search_wall_seconds": [
+            -0.0013170657450213563,
+            0.007956473915429136
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.023498738795795667,
+          "tree_nodes_total": 0.0003552600097546399,
+          "search_wall_seconds": 0.0009511263172091258
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.02075312451951247,
+            0.02677014832232659
+          ],
+          "tree_nodes_total": [
+            -0.0013262118616328346,
+            0.001916406566284747
+          ],
+          "search_wall_seconds": [
+            -0.0008448077228019977,
+            0.0026294424371148266
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "mean_regret": 0.005544157424164445,
+      "mean_oracle_action_mismatch_fraction": 0.4039713541666667,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.40380859375,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.391845703125,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.4044778615779182,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.06507559461813102,
+          "tree_nodes_total": -0.0030315599188474253,
+          "search_wall_seconds": -0.008662248858285843
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.050552254268478085,
+            0.07927253884154133
+          ],
+          "tree_nodes_total": [
+            -0.013200169321934076,
+            0.007847285844459376
+          ],
+          "search_wall_seconds": [
+            -0.01609100518629181,
+            0.001474440401879386
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.002384251039188972,
+          "tree_nodes_total": 0.00012113525292476937,
+          "search_wall_seconds": 0.00022844998639228614
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.0021377017421407895,
+            0.0026243200549261724
+          ],
+          "tree_nodes_total": [
+            -7.919160933319314e-05,
+            0.0002856748514254174
+          ],
+          "search_wall_seconds": [
+            -8.460468324488633e-06,
+            0.00046135538267638173
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "mean_regret": 0.005404076540666827,
+      "mean_oracle_action_mismatch_fraction": 0.3968098958333333,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.3968098958333333,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.3818359375,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.4229793722270104,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.06476447830438771,
+          "tree_nodes_total": -0.007544741823250402,
+          "search_wall_seconds": -0.001412797073365916
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.04913302387424933,
+            0.08023350489617645
+          ],
+          "tree_nodes_total": [
+            -0.01894262714123941,
+            0.00395143182197005
+          ],
+          "search_wall_seconds": [
+            -0.01564264332658202,
+            0.010494064706635947
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.002392865023459364,
+          "tree_nodes_total": -4.622344083949894e-05,
+          "search_wall_seconds": -8.136658450089157e-05
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.002145647152706576,
+            0.0026448289537399174
+          ],
+          "tree_nodes_total": [
+            -0.00021869327655208332,
+            0.00013591317743975816
+          ],
+          "search_wall_seconds": [
+            -0.0002505470249645256,
+            5.915880899133165e-05
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 3,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "mean_regret": 0.0055965940692505045,
+      "mean_oracle_action_mismatch_fraction": 0.3987630208333333,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.3987630208333333,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.3880208333333333,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.3932177655660173,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.06112214112808452,
+          "tree_nodes_total": 0.0006398429989589796,
+          "search_wall_seconds": 0.014786135821044905
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.04904718286177939,
+            0.07333909493512271
+          ],
+          "tree_nodes_total": [
+            -0.010319258548397197,
+            0.01157675257275619
+          ],
+          "search_wall_seconds": [
+            0.001863076478036227,
+            0.027186441106209137
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.0022739031855484623,
+          "tree_nodes_total": 2.5245056735595083e-06,
+          "search_wall_seconds": -0.00010746295425674663
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.0020263344271926223,
+            0.0025032962778038627
+          ],
+          "tree_nodes_total": [
+            -0.00017702998685146477,
+            0.0001801746454115687
+          ],
+          "search_wall_seconds": [
+            -0.0003477138568775941,
+            1.7758998141872427e-05
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 0.5,
+      "mean_regret": 0.09991437141804997,
+      "mean_oracle_action_mismatch_fraction": 0.2333550347222222,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.2344292534722222,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.4111735026041667,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.7257454196746318,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.05646107758779581,
+          "tree_nodes_total": -0.0023253286035048366,
+          "search_wall_seconds": 0.003119309884411626
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.052063308237060395,
+            0.060635852896248114
+          ],
+          "tree_nodes_total": [
+            -0.006460624956613853,
+            0.001887535970326026
+          ],
+          "search_wall_seconds": [
+            -0.0024530800330388146,
+            0.008003698927121413
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.03398696832951174,
+          "tree_nodes_total": -0.0005973451099543782,
+          "search_wall_seconds": -0.0005709332610986705
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.030227611356727736,
+            0.038253909400633335
+          ],
+          "tree_nodes_total": [
+            -0.004098409381849071,
+            0.0030567038671773473
+          ],
+          "search_wall_seconds": [
+            -0.004426203150241243,
+            0.0018827836580479803
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 1.4142135623730951,
+      "mean_regret": 0.06098488706757648,
+      "mean_oracle_action_mismatch_fraction": 0.1926974826388889,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.19341362847222224,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.30926513671875,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.7544350652440011,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.05511082032074982,
+          "tree_nodes_total": 0.00048054290413384357,
+          "search_wall_seconds": 0.00065258564337531
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.051108748357536725,
+            0.05939319122616748
+          ],
+          "tree_nodes_total": [
+            -0.0029616725528595405,
+            0.0037388356022119273
+          ],
+          "search_wall_seconds": [
+            -0.002650183553081302,
+            0.004705930460650018
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.025726072884790768,
+          "tree_nodes_total": 0.0008947608433664072,
+          "search_wall_seconds": -0.0009540838255185603
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.023380787518654345,
+            0.02811915002298452
+          ],
+          "tree_nodes_total": [
+            -0.0009419666873320537,
+            0.002632796869311169
+          ],
+          "search_wall_seconds": [
+            -0.0030202927513074324,
+            0.0007502800108691455
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 4,
+      "reward_model": "correlated_gaussian",
+      "exploration": 2.0,
+      "mean_regret": 0.052862993250805936,
+      "mean_oracle_action_mismatch_fraction": 0.17957899305555558,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.17995876736111108,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.291259765625,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.753638376161134,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.04981462968102646,
+          "tree_nodes_total": -0.0015579537598814784,
+          "search_wall_seconds": 9.782570761829186e-05
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.046486288218119884,
+            0.05309347980955703
+          ],
+          "tree_nodes_total": [
+            -0.004620703501912767,
+            0.0014195610891890554
+          ],
+          "search_wall_seconds": [
+            -0.003329178807006279,
+            0.0027824893999857047
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.022868688460208824,
+          "tree_nodes_total": -0.0002752966878187686,
+          "search_wall_seconds": -0.0009098264397925886
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.02062198119741705,
+            0.0252074983542566
+          ],
+          "tree_nodes_total": [
+            -0.0024514535470251285,
+            0.001990560535089864
+          ],
+          "search_wall_seconds": [
+            -0.0030373157705276006,
+            0.0010540746632809496
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 0.5,
+      "mean_regret": 0.010172432469958187,
+      "mean_oracle_action_mismatch_fraction": 0.41600477430555555,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.416015625,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.8073933919270834,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.3456937053693006,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.03210856237700387,
+          "tree_nodes_total": 0.0008754388988834888,
+          "search_wall_seconds": -0.0011318371766812132
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.024751060450146974,
+            0.03966947912323514
+          ],
+          "tree_nodes_total": [
+            -0.00581814927259907,
+            0.007642628718178546
+          ],
+          "search_wall_seconds": [
+            -0.006989666480024336,
+            0.004735603795344593
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.0024729700849224143,
+          "tree_nodes_total": 2.3068636050896766e-05,
+          "search_wall_seconds": 1.1073003695369154e-05
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.002235144063990549,
+            0.0027097547672046414
+          ],
+          "tree_nodes_total": [
+            -0.00017171995189501835,
+            0.00023287526355704168
+          ],
+          "search_wall_seconds": [
+            -0.0001718655774274651,
+            0.0001441167426386855
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 1.4142135623730951,
+      "mean_regret": 0.009870001538630345,
+      "mean_oracle_action_mismatch_fraction": 0.4070529513888889,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.4072265625,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.7967325846354166,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.3562107918931141,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.03227127701832665,
+          "tree_nodes_total": -0.005187933592858087,
+          "search_wall_seconds": -0.0017501896592156433
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.02562023466129615,
+            0.03908832238305216
+          ],
+          "tree_nodes_total": [
+            -0.011859698460023224,
+            0.001816370950071927
+          ],
+          "search_wall_seconds": [
+            -0.008388960182323355,
+            0.02125440968180213
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.0023356467413957797,
+          "tree_nodes_total": 0.00011164155111776897,
+          "search_wall_seconds": 3.962093264161426e-05
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.0021336033598706905,
+            0.0025372940221236964
+          ],
+          "tree_nodes_total": [
+            -8.177696151891279e-05,
+            0.00032459666996716423
+          ],
+          "search_wall_seconds": [
+            -0.0005322155414980205,
+            0.0001649296281853694
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    },
+    {
+      "depth": 4,
+      "reward_model": "uncorrelated_uniform",
+      "exploration": 2.0,
+      "mean_regret": 0.010213480447913668,
+      "mean_oracle_action_mismatch_fraction": 0.41310763888888885,
+      "mean_all_reachable_oracle_mismatch_fraction": 0.4130859375,
+      "mean_occupancy_weighted_oracle_mismatch_mass": 0.7986857096354166,
+      "within_world_corr_disagreement_vs_oracle_mismatch": 0.3805377964531174,
+      "disagreement_predicting_oracle_mismatch": {
+        "standardized_coefficients": {
+          "peer_disagreement": 0.0354785345170069,
+          "tree_nodes_total": -0.0024436766010426593,
+          "search_wall_seconds": 0.0011793471891385747
+        },
+        "coefficient_intervals": {
+          "peer_disagreement": [
+            0.02967379499284615,
+            0.041857751909121624
+          ],
+          "tree_nodes_total": [
+            -0.009468322521241293,
+            0.004556347929297498
+          ],
+          "search_wall_seconds": [
+            -0.02170605725571151,
+            0.006751203922988911
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "peer_disagreement",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "oracle_mismatch_predicting_regret": {
+        "standardized_coefficients": {
+          "oracle_action_mismatch": 0.0024798778559824834,
+          "tree_nodes_total": 0.0002662669804115497,
+          "search_wall_seconds": 2.0017889356355238e-05
+        },
+        "coefficient_intervals": {
+          "oracle_action_mismatch": [
+            0.0022491256419683607,
+            0.0027162388939774035
+          ],
+          "tree_nodes_total": [
+            5.4396967279699655e-05,
+            0.0004533075510791225
+          ],
+          "search_wall_seconds": [
+            -0.0004189079301179444,
+            0.0003166998772945295
+          ]
+        },
+        "valid_bootstrap_draws": 2000,
+        "n_worlds": 96,
+        "n_runs": 768,
+        "covariate_order": [
+          "oracle_action_mismatch",
+          "tree_nodes_total",
+          "search_wall_seconds"
+        ],
+        "omitted_zero_within_world_variation": []
+      },
+      "interpretation": "oracle labels derive from latent environment arm means; association remains observational and policy-map-derived"
+    }
+  ],
+  "limitations": [
+    "reanalysis, not independent replication",
+    "oracle action labels use latent environment truth unavailable to deployable algorithms",
+    "action mismatch and regret both depend on extracted policy; this is not an independent outcome in a causal sense",
+    "run-level peer disagreement remains a function of the same policy maps",
+    "cluster bootstrap intervals exploratory and unadjusted across 12 cells",
+    "no causal or superiority claim",
+    "full integrated suite not verified"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "seed": 894200,
+  "parameters": {
+    "n_variables": 3,
+    "tokens": [
+      "ABS",
+      "LN",
+      "SQRT",
+      "INV",
+      "OPP",
+      "SUB",
+      "DIV",
+      "ADD2",
+      "MUL2",
+      "MIN2",
+      "MAX2"
+    ],
+    "n_points": 1000,
+    "points_range": [
+      -100,
+      100
+    ],
+    "reduce": true
+  },
+  "counts": {
+    "F2": {
+      "declared_count": 12,
+      "actual_formula_lines": 12,
+      "compressed_sha256": "b815aa3f1cfe6b622071acae2694f21dd19188f25a5b0c6f346709bb3b685828"
+    },
+    "F3": {
+      "declared_count": 43,
+      "actual_formula_lines": 43,
+      "compressed_sha256": "2f9b0579bca724fe65926ab6ff912dddebb84a61a9d78f0506db9c59d78004a9"
+    },
+    "F4": {
+      "declared_count": 226,
+      "actual_formula_lines": 226,
+      "compressed_sha256": "b266565e08163eb29ead84028c7bb7a4a51d7459c0dd7f7bb8a96fde267c2d3c"
+    },
+    "F5": {
+      "declared_count": 1210,
+      "actual_formula_lines": 1210,
+      "compressed_sha256": "b0a89b884861b47b71ec5734abb904aac4574786fa48d5684d8ae78c1461e279"
+    }
+  },
+  "F6": {
+    "status": "TIMEOUT",
+    "first_attempt_cap_seconds": 120,
+    "second_attempt_cap_seconds": 240,
+    "completed": false
+  }
+}

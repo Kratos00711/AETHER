@@ -1,0 +1,24 @@
+{
+  "blockers": [
+    "Exact v9.17 parent snapshot and archived seed-value export are absent; the 2047-file/51531-value historical scan cannot be exactly reproduced.",
+    "One current-archive JSON artifact is empty/malformed and excluded from parsed JSON values.",
+    "Current archive scan is a later superset: 2093 parent-like JSON files versus 2047 reported historically, and 51541 broad-key unique integer values versus 51531 reported historically.",
+    "Numeric root disjointness does not establish disjoint derived RNG streams or prove all historical seed representations were captured.",
+    "Stage 2 protocol gates remain unfrozen; the new launcher guard is a validation contract only and no frozen confirmatory manifest exists.",
+    "Independent review remains pending."
+  ],
+  "checks": {
+    "current_archive_superset_json_parse_errors": 1,
+    "current_archive_superset_rescan_performed": true,
+    "fail_closed_manifest_guard_added": true,
+    "full_seed_stream_disjointness_proven": false,
+    "numeric_disjointness_among_embedded_manifests_recomputed": true,
+    "v9_17_exact_2047_file_scan_reproduced": false,
+    "v9_17_exact_parent_snapshot_available": false
+  },
+  "confirmatory_seed_generation_authorized": false,
+  "decision": "STAGE_2_BLOCKED",
+  "experiment_execution_authorized": false,
+  "schema": "aether.v9.38.gate.v1",
+  "stage3_authorized": false
+}

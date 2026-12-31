@@ -1,0 +1,30 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "results": [
+    {
+      "N": 64,
+      "repeats": 5,
+      "median_seconds": 0.11888655999973707,
+      "mean_seconds": 0.11898066379999364,
+      "min_seconds": 0.11411618000011003,
+      "max_seconds": 0.12269524800012732,
+      "simulations_spent": 512,
+      "budget": 512,
+      "heap_pops": 64,
+      "profile_top12": "         129569 function calls in 0.165 seconds\n\n   Ordered by: cumulative time\n   List reduced from 98 to 12 due to restriction <12>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.001    0.001    0.165    0.165 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:217(allocate_global)\n      192    0.001    0.000    0.074    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:206(_index)\n      192    0.002    0.000    0.074    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:256(best_think_batch_action)\n      192    0.004    0.000    0.069    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:115(_best_kg_action)\n      192    0.001    0.000    0.067    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:161(_refresh_decomposition)\n      192    0.014    0.000    0.066    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:46(estimate_decomposition)\n     1152    0.029    0.000    0.061    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:91(_action_kg)\n      192    0.015    0.000    0.026    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/models/dirichlet_model.py:44(sample)\n       64    0.000    0.000    0.021    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:182(_new_work)\n     2688    0.001    0.000    0.019    0.000 {method 'mean' of 'numpy.ndarray' objects}\n     2880    0.007    0.000    0.019    0.000 /opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py:117(_mean)\n     8320    0.018    0.000    0.018    0.000 {method 'reduce' of 'numpy.ufunc' objects}\n\n\n"
+    },
+    {
+      "N": 256,
+      "repeats": 5,
+      "median_seconds": 0.45641787400018075,
+      "mean_seconds": 0.46540470740001183,
+      "min_seconds": 0.44430018399998517,
+      "max_seconds": 0.5053042819999973,
+      "simulations_spent": 2048,
+      "budget": 2048,
+      "heap_pops": 256,
+      "profile_top12": "         518177 function calls in 0.698 seconds\n\n   Ordered by: cumulative time\n   List reduced from 98 to 12 due to restriction <12>\n\n   ncalls  tottime  percall  cumtime  percall filename:lineno(function)\n        1    0.005    0.005    0.699    0.699 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:217(allocate_global)\n      768    0.002    0.000    0.320    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:206(_index)\n      768    0.011    0.000    0.317    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:256(best_think_batch_action)\n      768    0.014    0.000    0.298    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:115(_best_kg_action)\n      768    0.003    0.000    0.278    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:161(_refresh_decomposition)\n      768    0.061    0.000    0.274    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:46(estimate_decomposition)\n     4608    0.127    0.000    0.264    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/triage_policy.py:91(_action_kg)\n      768    0.058    0.000    0.100    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/models/dirichlet_model.py:44(sample)\n      256    0.001    0.000    0.091    0.000 /mnt/data/AETHER_P5_work/TRIAGE_Research/src/triage/planners/allocator.py:182(_new_work)\n    10752    0.005    0.000    0.083    0.000 {method 'mean' of 'numpy.ndarray' objects}\n    11520    0.032    0.000    0.083    0.000 /opt/pyvenv/lib/python3.13/site-packages/numpy/_core/_methods.py:117(_mean)\n    33280    0.077    0.000    0.077    0.000 {method 'reduce' of 'numpy.ufunc' objects}\n\n\n"
+    }
+  ]
+}

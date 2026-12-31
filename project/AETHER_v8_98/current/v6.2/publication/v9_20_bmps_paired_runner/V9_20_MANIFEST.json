@@ -1,0 +1,39 @@
+{
+  "version": "v9.20",
+  "base_archive": "AETHER_MASTER_COMPLETE_ALL_HISTORY_v9_11_PLUS_v9_13_PLUS_v9_14_PLUS_v9_15_PLUS_v9_16_PLUS_v9_17_PLUS_v9_18_PLUS_v9_19_BMPS_CANDIDATE_ADAPTER.zip",
+  "active_branch": "current/v6.2",
+  "classification": "paired development runner; one smoke episode; not confirmatory",
+  "tests": {
+    "passed": 120,
+    "failed": 0,
+    "warnings": 1,
+    "runtime_seconds": 6.7
+  },
+  "smoke": {
+    "seed": 920,
+    "arms": 2,
+    "horizon": 5,
+    "shared_world": true,
+    "shared_per_arm_potential_outcomes": true
+  },
+  "confirmatory_seeds_generated": false,
+  "performance_claim_supported": false,
+  "new_files": [
+    {
+      "path": "src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "sha256": "584d1eebd19c48b8c5a0395f676b2bcd3d7346088835d855e29d359a64cd1710"
+    },
+    {
+      "path": "tests/test_bmps_paired_candidate_runner_v920.py",
+      "sha256": "10fa4226ec4615d434b37c16fa935b3776cbe6f111c42adb27e62f4467f97ce2"
+    },
+    {
+      "path": "publication/v9_20_bmps_paired_runner/AETHER_v9_20_BMPS_PAIRED_RUNNER_REPORT.md",
+      "sha256": "ed8ddb367571a941aff44984c9e538b6eb7f01a875be0f1fe73d15d74335f120"
+    },
+    {
+      "path": "results/dev/bmps_paired_development_smoke_v920.json",
+      "sha256": "71a762471030d0c1200bd512cc3a78a1ff54856e63972dbcc93aefb20f626c12"
+    }
+  ]
+}

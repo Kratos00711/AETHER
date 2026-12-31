@@ -1,0 +1,38 @@
+{
+  "candidate_mc_samples_per_decision": 1024,
+  "candidate_mean_evaluation_reward": 0.5476555984348745,
+  "classification": "development_only_finite_horizon_candidate_gap_not_confirmatory",
+  "coupling": "shared evaluator latent worlds and pre-generated per-arm potential outcomes; independent policy decision streams",
+  "episodes": 128,
+  "estimand": "V_exact_Bayes_adaptive_H_minus_V_candidate_H",
+  "exact_initial_bellman_value": 0.5644444444444444,
+  "exact_policy_mean_evaluation_reward": 0.5708338668143679,
+  "latent_information_access_by_policies": false,
+  "limitations": [
+    "Monte Carlo evaluation uncertainty is represented by a paired t interval.",
+    "Candidate action values use finite Monte Carlo feature estimates and can be decision-unstable near its threshold.",
+    "This task-specific finite-horizon Bayes-adaptive gap is not automatically the registered general AETHER R_comp.",
+    "No EVPI + R_comp decomposition closure is asserted.",
+    "No confirmatory seeds, superiority claims, or external-validity claims are produced."
+  ],
+  "mean_candidate_computations": 1.03125,
+  "mean_exact_computations": 2.265625,
+  "paired_gap_95pct_t_interval": [
+    -0.010017965656300237,
+    0.05637450241528698
+  ],
+  "paired_gap_mean": 0.023178268379493373,
+  "paired_gap_standard_error": 0.016775776392756535,
+  "policy_information": "posterior alpha/beta, cost, remaining computation horizon",
+  "seed": 9232301,
+  "task": {
+    "arms": 2,
+    "computation_cost": 0.02,
+    "likelihood": "Bernoulli",
+    "maximum_computations": 3,
+    "net_reward": "terminal latent mean minus computation costs",
+    "prior": "independent Beta(1,1) per arm",
+    "terminal_reward": "latent mean of arm with largest posterior mean",
+    "total_metalevel_actions_including_STOP": 4
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "classification": "development_only_G1_stateful_design_v2",
+  "testbed_semantics": "Beta-Bernoulli contexts; explicit probe action (cost + observation), invest action (cost + persistent state), and harvest action (state-dependent delayed reward + observation).",
+  "agents": [
+    {
+      "agent_id": "stateful-low",
+      "horizon": 4,
+      "priors": [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "stake": 0.75,
+      "probe_cost": 0.02,
+      "invest_cost": 0.1,
+      "uninvested_success_reward": 0.2,
+      "invested_success_reward": 1.0
+    },
+    {
+      "agent_id": "stateful-mid",
+      "horizon": 6,
+      "priors": [
+        [
+          0.7,
+          0.9
+        ],
+        [
+          1.2,
+          0.8
+        ]
+      ],
+      "stake": 1.0,
+      "probe_cost": 0.025,
+      "invest_cost": 0.12,
+      "uninvested_success_reward": 0.2,
+      "invested_success_reward": 1.1
+    },
+    {
+      "agent_id": "stateful-high",
+      "horizon": 8,
+      "priors": [
+        [
+          1.5,
+          1.0
+        ],
+        [
+          0.8,
+          1.4
+        ]
+      ],
+      "stake": 1.3,
+      "probe_cost": 0.03,
+      "invest_cost": 0.14,
+      "uninvested_success_reward": 0.18,
+      "invested_success_reward": 1.15
+    }
+  ],
+  "seed_partition": {
+    "tuning_roots": [
+      14364491686297522498,
+      13660453441268421287,
+      17762998355564562918,
+      4450072919360232501,
+      5119819572075627224,
+      16365487502901210856,
+      9715773133554168547,
+      9676603262605295350,
+      10101358254690665460,
+      6197515383914207417,
+      4606145559458064457,
+      10711758989269817258,
+      152257354106538366,
+      16030638762199472617,
+      8073939212646493144,
+      13474012548971112942,
+      15811674960446188977,
+      12243959415149678012,
+      4117537436408848219,
+      3860315900969563336,
+      373850036545279348,
+      7119141791130714177,
+      8978090531634822775,
+      14482272116499044666,
+      5301192834504336926,
+      15607294804322132531,
+      7092464644737466303,
+      11529011196329164689,
+      6782562671321566230,
+      11804372304264519651,
+      17959637384857342720,
+      7823796359670285520
+    ],
+    "heldout_development_roots": [
+      6996473452848660378,
+      791538648199685348,
+      3954055755758582892,
+      11448470396166550997,
+      6567203049052490188,
+      5337578283057620701,
+      17061164220189775784,
+      14566913173655360958,
+      13979320863037822544,
+      11940518338662827197,
+      567162162927150752,
+      576983474150080537,
+      579827641111076555,
+      4860960930552424596,
+      10303697882863183559,
+      18198039945647087685,
+      13268588200993097386,
+      2383075210213021284,
+      17163881775083884266,
+      13137317757140705142,
+      12927328712574167274,
+      9610126206900385669,
+      2246716402158567756,
+      471380112386672824,
+      5815839626138939194,
+      18195660399569681357,
+      14417695062743460956,
+      15219843744613220944,
+      1423257614746470667,
+      3278976925941384101,
+      9746106164483244878,
+      3939008562582276288
+    ]
+  },
+  "tuning_configs": {
+    "expectimax_depths": [
+      1,
+      2
+    ],
+    "posterior_trajectories_per_action": [
+      16,
+      32
+    ],
+    "tuning_roots": 32,
+    "heldout_roots": 32
+  },
+  "tuning_scores_mean_reward": {
+    "expectimax_d1": 3.7934479166666666,
+    "expectimax_d2": 3.7934479166666666,
+    "posterior_M16": 2.8198854166666667,
+    "posterior_M32": 3.6183645833333333
+  },
+  "selected_expectimax_depth": 1,
+  "selected_posterior_trajectories_per_action": 32,
+  "gate_margin_delta_nec": 0.02,
+  "gate_summaries": {
+    "B1": {
+      "mean_improvement": 0.3082135150109559,
+      "ci95_paired_cluster": [
+        0.26494374501784906,
+        0.3489872604957312
+      ],
+      "positive_clusters": 32,
+      "n_clusters": 32
+    },
+    "expectimax": {
+      "mean_improvement": -0.0051931853080942865,
+      "ci95_paired_cluster": [
+        -0.02617452402407606,
+        0.016409658681746937
+      ],
+      "positive_clusters": 4,
+      "n_clusters": 32
+    }
+  },
+  "G1_pass": false,
+  "completed_task_count": 672,
+  "notes": [
+    "Agent RNG streams are stable SHA-256-derived from each root and agent ID; methods are paired within agent/root.",
+    "True theta is only stored in StatefulArena; planner APIs receive posterior counts and public state only.",
+    "Posterior-sampled planner uses posterior-root-sampled full trajectories and fresh private posterior draws at every simulated replan; continuation action is optimized by exact known-theta finite-horizon DP for that private draw.",
+    "Expectimax terminal evaluator is B1 replanning; depth tuned over {1,2}.",
+    "Development-only; not confirmatory."
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "aether_candidate": {
+    "chosen_arm": 1,
+    "computations": 1,
+    "cost_spent": 0.01,
+    "net_reward": 0.33015104700572057,
+    "phase_seconds": {
+      "environment": 3.1370000215247273e-06,
+      "inference": 0.00101662699944427,
+      "scoring": 6.205999852681998e-06
+    },
+    "posterior_alpha": [
+      1.0,
+      1.0
+    ],
+    "posterior_beta": [
+      2.0,
+      1.0
+    ],
+    "pulls_per_arm": [
+      1,
+      0
+    ]
+  },
+  "bmps": {
+    "chosen_arm": 1,
+    "computations": 4,
+    "cost_spent": 0.04,
+    "net_reward": 0.3001510470057206,
+    "phase_seconds": {
+      "environment": 1.1500001164677087e-05,
+      "inference": 0.0009677649995865067,
+      "scoring": 3.7530007830355316e-06
+    },
+    "posterior_alpha": [
+      1.0,
+      2.0
+    ],
+    "posterior_beta": [
+      3.0,
+      2.0
+    ],
+    "pulls_per_arm": [
+      2,
+      2
+    ]
+  },
+  "classification": "development_pairing_smoke_not_confirmatory",
+  "measurement_scope": "setup and per-method phase durations; pipeline wall and CPU shared across paired run",
+  "resource_records": {
+    "aether_one_step_evpi_candidate_v919": {
+      "algorithm_seed": 921,
+      "budget_mode": "equal_simulation",
+      "candidate_validation_episodes": null,
+      "condition_id": "arms2_h5_cost0.01",
+      "cpu_measurement_method": "time.process_time_current_process_shared_pair",
+      "cpu_seconds": 0.002384834999999974,
+      "dp_states_expanded": null,
+      "end_to_end_wall_seconds": 0.0023856549996708054,
+      "environment_seconds": 3.1370000215247273e-06,
+      "evaluation_world_manifest_sha256": "e9da3d86555171d21724d9fa6f9f48f7af378898cf39595a812ac52d7ff346c8",
+      "gp_objective_evaluations": null,
+      "gpu_measurement_method": null,
+      "gpu_seconds": null,
+      "hardware_fingerprint": "Linux-6.18.64-x86_64-processor-unspecified",
+      "inference_actions": null,
+      "inference_seconds": 0.00101662699944427,
+      "logging_seconds": null,
+      "method_id": "aether_one_step_evpi_candidate_v919",
+      "native_work_count": null,
+      "native_work_unit": null,
+      "notes": "Development-only paired runner; process CPU and whole-pair wall time are shared-pair measurements and are intentionally not attributed per method. RSS/GPU/native draw counts unknown. AETHER method is one-step EVPI candidate only.",
+      "peak_gpu_memory_bytes": null,
+      "peak_rss_bytes": null,
+      "phase_event_trace_json": "[{\"duration_seconds\":0.0001489509995735716,\"end_offset_seconds\":0.00015561599957436556,\"exception_type\":null,\"invocation_index\":0,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"setup\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":6.6650000007939525e-06,\"status\":\"completed\"},{\"duration_seconds\":0.0004432030000316445,\"end_offset_seconds\":0.0006573059999936959,\"exception_type\":null,\"invocation_index\":1,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0002141029999620514,\"status\":\"completed\"},{\"duration_seconds\":4.159999662078917e-06,\"end_offset_seconds\":0.0006666219996986911,\"exception_type\":null,\"invocation_index\":2,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0006624620000366122,\"status\":\"completed\"},{\"duration_seconds\":0.00021631399977195542,\"end_offset_seconds\":0.0008937779994084849,\"exception_type\":null,\"invocation_index\":3,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0006774639996365295,\"status\":\"completed\"},{\"duration_seconds\":2.99500061373692e-06,\"end_offset_seconds\":0.0008993470000859816,\"exception_type\":null,\"invocation_index\":4,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0008963519994722446,\"status\":\"completed\"},{\"duration_seconds\":0.0001662699996813899,\"end_offset_seconds\":0.0010722449997047079,\"exception_type\":null,\"invocation_index\":5,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.000905975000023318,\"status\":\"completed\"},{\"duration_seconds\":2.2580006771022454e-06,\"end_offset_seconds\":0.0010761260000435868,\"exception_type\":null,\"invocation_index\":6,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0010738679993664846,\"status\":\"completed\"},{\"duration_seconds\":0.00014197800010151695,\"end_offset_seconds\":0.0012231669998072903,\"exception_type\":null,\"invocation_index\":7,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0010811889997057733,\"status\":\"completed\"},{\"duration_seconds\":2.0870002117590047e-06,\"end_offset_seconds\":0.001226667999617348,\"exception_type\":null,\"invocation_index\":8,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.001224580999405589,\"status\":\"completed\"},{\"duration_seconds\":3.7530007830355316e-06,\"end_offset_seconds\":0.001231614000062109,\"exception_type\":null,\"invocation_index\":9,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"scoring\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0012278609992790734,\"status\":\"completed\"},{\"duration_seconds\":0.0006206489997566678,\"end_offset_seconds\":0.001876599999377504,\"exception_type\":null,\"invocation_index\":10,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0012559509996208362,\"status\":\"completed\"},{\"duration_seconds\":3.1370000215247273e-06,\"end_offset_seconds\":0.001882339000076172,\"exception_type\":null,\"invocation_index\":11,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0018792020000546472,\"status\":\"completed\"},{\"duration_seconds\":0.0003959779996876023,\"end_offset_seconds\":0.002372215999457694,\"exception_type\":null,\"invocation_index\":12,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.001976237999770092,\"status\":\"completed\"},{\"duration_seconds\":6.205999852681998e-06,\"end_offset_seconds\":0.0023802559999239747,\"exception_type\":null,\"invocation_index\":13,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"scoring\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0023740500000712927,\"status\":\"completed\"}]",
+      "phase_event_trace_sha256": "a3288163f1ea634beaff8c19e907626026d9ecccb609a36e80382fcf117ea437",
+      "posterior_mc_draws": null,
+      "rss_measurement_method": null,
+      "scoring_seconds": 6.205999852681998e-06,
+      "search_nodes_expanded": null,
+      "search_simulations": null,
+      "setup_seconds": 0.0001489509995735716,
+      "software_fingerprint": "python-3.13.5-numpy-2.3.5-scipy-1.17.0",
+      "test_episodes": null,
+      "test_seconds": null,
+      "test_seed_block": "development-seed-921",
+      "test_seed_manifest_sha256": null,
+      "training_env_steps": null,
+      "training_episodes": null,
+      "training_seconds": null,
+      "tuning_seconds": null,
+      "validation_seconds": null,
+      "wallclock_measurement_method": "time.perf_counter_current_process_pipeline"
+    },
+    "bmps_multi_episode": {
+      "algorithm_seed": 921,
+      "budget_mode": "equal_simulation",
+      "candidate_validation_episodes": null,
+      "condition_id": "arms2_h5_cost0.01",
+      "cpu_measurement_method": "time.process_time_current_process_shared_pair",
+      "cpu_seconds": 0.002384834999999974,
+      "dp_states_expanded": null,
+      "end_to_end_wall_seconds": 0.0023856549996708054,
+      "environment_seconds": 1.1500001164677087e-05,
+      "evaluation_world_manifest_sha256": "e9da3d86555171d21724d9fa6f9f48f7af378898cf39595a812ac52d7ff346c8",
+      "gp_objective_evaluations": null,
+      "gpu_measurement_method": null,
+      "gpu_seconds": null,
+      "hardware_fingerprint": "Linux-6.18.64-x86_64-processor-unspecified",
+      "inference_actions": null,
+      "inference_seconds": 0.0009677649995865067,
+      "logging_seconds": null,
+      "method_id": "bmps_multi_episode",
+      "native_work_count": null,
+      "native_work_unit": null,
+      "notes": "Development-only paired runner; process CPU and whole-pair wall time are shared-pair measurements and are intentionally not attributed per method. RSS/GPU/native draw counts unknown. AETHER method is one-step EVPI candidate only.",
+      "peak_gpu_memory_bytes": null,
+      "peak_rss_bytes": null,
+      "phase_event_trace_json": "[{\"duration_seconds\":0.0001489509995735716,\"end_offset_seconds\":0.00015561599957436556,\"exception_type\":null,\"invocation_index\":0,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"setup\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":6.6650000007939525e-06,\"status\":\"completed\"},{\"duration_seconds\":0.0004432030000316445,\"end_offset_seconds\":0.0006573059999936959,\"exception_type\":null,\"invocation_index\":1,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0002141029999620514,\"status\":\"completed\"},{\"duration_seconds\":4.159999662078917e-06,\"end_offset_seconds\":0.0006666219996986911,\"exception_type\":null,\"invocation_index\":2,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0006624620000366122,\"status\":\"completed\"},{\"duration_seconds\":0.00021631399977195542,\"end_offset_seconds\":0.0008937779994084849,\"exception_type\":null,\"invocation_index\":3,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0006774639996365295,\"status\":\"completed\"},{\"duration_seconds\":2.99500061373692e-06,\"end_offset_seconds\":0.0008993470000859816,\"exception_type\":null,\"invocation_index\":4,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0008963519994722446,\"status\":\"completed\"},{\"duration_seconds\":0.0001662699996813899,\"end_offset_seconds\":0.0010722449997047079,\"exception_type\":null,\"invocation_index\":5,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.000905975000023318,\"status\":\"completed\"},{\"duration_seconds\":2.2580006771022454e-06,\"end_offset_seconds\":0.0010761260000435868,\"exception_type\":null,\"invocation_index\":6,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0010738679993664846,\"status\":\"completed\"},{\"duration_seconds\":0.00014197800010151695,\"end_offset_seconds\":0.0012231669998072903,\"exception_type\":null,\"invocation_index\":7,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0010811889997057733,\"status\":\"completed\"},{\"duration_seconds\":2.0870002117590047e-06,\"end_offset_seconds\":0.001226667999617348,\"exception_type\":null,\"invocation_index\":8,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.001224580999405589,\"status\":\"completed\"},{\"duration_seconds\":3.7530007830355316e-06,\"end_offset_seconds\":0.001231614000062109,\"exception_type\":null,\"invocation_index\":9,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"scoring\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0012278609992790734,\"status\":\"completed\"},{\"duration_seconds\":0.0006206489997566678,\"end_offset_seconds\":0.001876599999377504,\"exception_type\":null,\"invocation_index\":10,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0012559509996208362,\"status\":\"completed\"},{\"duration_seconds\":3.1370000215247273e-06,\"end_offset_seconds\":0.001882339000076172,\"exception_type\":null,\"invocation_index\":11,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"environment\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0018792020000546472,\"status\":\"completed\"},{\"duration_seconds\":0.0003959779996876023,\"end_offset_seconds\":0.002372215999457694,\"exception_type\":null,\"invocation_index\":12,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"inference\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.001976237999770092,\"status\":\"completed\"},{\"duration_seconds\":6.205999852681998e-06,\"end_offset_seconds\":0.0023802559999239747,\"exception_type\":null,\"invocation_index\":13,\"measurement_scope\":\"current_process_phase\",\"monotonic_clock\":\"perf_counter\",\"monotonic_resolution_seconds\":1e-09,\"phase_name\":\"scoring\",\"process_cpu_seconds\":null,\"process_id\":6869,\"start_offset_seconds\":0.0023740500000712927,\"status\":\"completed\"}]",
+      "phase_event_trace_sha256": "a3288163f1ea634beaff8c19e907626026d9ecccb609a36e80382fcf117ea437",
+      "posterior_mc_draws": null,
+      "rss_measurement_method": null,
+      "scoring_seconds": 3.7530007830355316e-06,
+      "search_nodes_expanded": null,
+      "search_simulations": null,
+      "setup_seconds": 0.0001489509995735716,
+      "software_fingerprint": "python-3.13.5-numpy-2.3.5-scipy-1.17.0",
+      "test_episodes": null,
+      "test_seconds": null,
+      "test_seed_block": "development-seed-921",
+      "test_seed_manifest_sha256": null,
+      "training_env_steps": null,
+      "training_episodes": null,
+      "training_seconds": null,
+      "tuning_seconds": null,
+      "validation_seconds": null,
+      "wallclock_measurement_method": "time.perf_counter_current_process_pipeline"
+    }
+  },
+  "seed": 921,
+  "shared_per_arm_potential_outcomes": true,
+  "shared_world": true
+}

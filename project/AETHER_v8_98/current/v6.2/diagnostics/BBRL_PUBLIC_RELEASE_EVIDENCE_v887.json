@@ -1,0 +1,64 @@
+{
+  "schema": "aether.bbrl.public_release_evidence.v887",
+  "repository_url": "https://github.com/mcastron/BBRL",
+  "observations": {
+    "repository": {
+      "owner_repo": "mcastron/BBRL",
+      "default_branch_label_observed": "master",
+      "commit_count_label_observed": 104,
+      "top_level_entries_observed": [
+        "data/distributions",
+        "doc",
+        "scripts",
+        "src",
+        "templates",
+        ".travis.yml",
+        "CMakeLists.txt",
+        "LICENSE.md",
+        "README.md"
+      ],
+      "license_label_observed": "GPL-2.0",
+      "project_language_description": "C++ open-source Bayesian reinforcement-learning benchmark library"
+    },
+    "release": {
+      "version": "2.0",
+      "release_date_label": "2016-02-18",
+      "release_tag_url": "https://github.com/mcastron/BBRL/releases/tag/2.0",
+      "release_is_pinned_to_full_commit_sha": false,
+      "full_commit_sha": null,
+      "archive_bytes_retrieved": false
+    },
+    "changelog": {
+      "v1_3_added": [
+        "BFS3Agent",
+        "SBOSSAgent",
+        "BEBAgent"
+      ],
+      "v1_4_sboss_parser_bug_fix": "SBOSSAgent parsing had parsed --delta by using the --C flag instead.",
+      "v2_0_added_or_changed": [
+        "modified version of fann library from version 2.2.0 in utils",
+        "EAgent and ANNAgent",
+        "ANNAgentFactory",
+        "BBRL-export accepts agent and experiment files in two separate files",
+        "--sl_samples_generation option for BBRL-DDS",
+        "--new_agent_factory option for BBRL-DDS"
+      ],
+      "v2_0_delta_parser_correctness_verified": false
+    },
+    "supplement_access": {
+      "s1_pdf_bytes_retrieved": false,
+      "s2_pdf_bytes_retrieved": false,
+      "s3_pdf_bytes_retrieved": false,
+      "direct_doi_open_attempted": true,
+      "publisher_file_endpoint_open_attempted": true,
+      "runtime_dns_resolution": "failed for doi.org, journals.plos.org, api.github.com and github.com during this batch"
+    }
+  },
+  "non_claims": [
+    "The landing page does not identify the exact full commit SHA associated with the 2.0 release.",
+    "The release changelog does not prove that the v1.4 SBOSS --delta parser bug is fixed in the 2.0 source.",
+    "A GPL-2.0 repository label is not a substitute for inspecting and hashing the exact LICENSE.md bytes in the pinned archive.",
+    "The displayed source tree and CMakeLists.txt name do not establish the actual dependency graph or native buildability.",
+    "The three PLOS supplementary PDF files were not retrieved; no formula or detailed FDM vector is claimed from them."
+  ]
+}

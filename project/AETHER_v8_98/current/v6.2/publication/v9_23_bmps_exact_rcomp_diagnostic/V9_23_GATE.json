@@ -1,0 +1,36 @@
+{
+  "confirmatory_seeds_generated": false,
+  "decision": "TASK_SPECIFIC_DIAGNOSTIC_IMPLEMENTED__NOT_APPROVED_FOR_GENERAL_AETHER_CLAIMS_OR_CONFIRMATORY_COMPARISON",
+  "development_run": {
+    "arms": 2,
+    "candidate_mc_samples_per_decision": 1024,
+    "cost": 0.02,
+    "episodes": 128,
+    "paired_gap_95pct_t_interval": [
+      -0.010017965656300237,
+      0.05637450241528698
+    ],
+    "paired_gap_mean": 0.023178268379493373,
+    "paired_gap_se": 0.016775776392756535,
+    "seed": 9232301,
+    "total_actions_including_stop": 4
+  },
+  "development_test_summary": {
+    "failed": 0,
+    "passed": 164,
+    "scope": "BMPS and comparator focused test family",
+    "warnings": 1
+  },
+  "full_aether_claim_authorized": false,
+  "gates": {
+    "candidate_monte_carlo_decision_stability": "OPEN",
+    "confirmatory_authorization": "NOT_GRANTED",
+    "evpi_plus_rcomp_closure": "NOT_ESTABLISHED",
+    "exact_bellman_recurrence": "SUPPORTED_FOR_DOCUMENTED_INTEGER_COUNT_BETA_BERNOULLI_TASK",
+    "general_aether_rcomp_equivalence": "NOT_ESTABLISHED",
+    "independent_evaluation": "IMPLEMENTED_WITH_SHARED_POTENTIAL_OUTCOMES_AND_SEPARATE_POLICY_RANDOMNESS",
+    "terminal_reward_and_cost_alignment": "ALIGNED_IN_EXPECTATION_FOR_LATENT_MEAN_TERMINAL_REWARD_MINUS_COMPUTATION_COST"
+  },
+  "superiority_claim_authorized": false,
+  "version": "v9.23"
+}

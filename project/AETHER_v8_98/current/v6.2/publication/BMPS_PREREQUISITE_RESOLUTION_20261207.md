@@ -1,0 +1,72 @@
+# BMPS prerequisite resolution and evidence boundary (2026-12-07)
+
+**Active branch:** `current/v6.2`  
+**Purpose:** Resolve the BMPS-native comparison choices that can be settled from the preserved primary source and development evidence, validate the bounded depth-2 candidate, and identify the evidence that still prevents a canonical parity/fidelity claim.  
+**Execution boundary:** No confirmatory seed was created and no confirmatory experiment was run. Focused tests below exercise deterministic code/protocol checks only.
+
+## Decision summary
+
+| Item | Decision/evidence | Status |
+|---|---|---|
+| BMPS source and comparator claim | Local BMPS is a paper-aligned implementation of the published feature-linear policy formulas. Exact author-code reproduction is not established; the paper leaves relevant optimizer settings unspecified. Keep that claim ceiling. | Formula-level local audit complete; canonical fidelity remains open. |
+| Depth-2 candidate | Keep bounded Bellman lookahead at depth 2 as the AETHER candidate, with posterior-best-arm mean at the truncation boundary. Exact-oracle evidence is limited to deterministic finite grids and a same-repository oracle. | Development validated; no protocol-wide/external approval. |
+| Reward | Primary: posterior-expected selected-arm reward minus all computation costs. Secondary: latent-world selected-arm mean minus all computation costs. Do not substitute one metric for the other. | Locally specified and code tested. |
+| Cost and horizon | Use the seven-point geometric grid `{1e-4, 3.16227766e-4, 1e-3, 3.16227766e-3, 1e-2, 3.16227766e-2, 1e-1}` as a declared local replication grid. `h=25` includes mandatory final STOP, so at most 24 computations. | Local protocol choice; not claimed as exact author grid. |
+| Shortlist | Primary operational variant: 5,000 selection episodes per each of five shortlisted candidates (25,000 candidate-episode evaluations); sensitivity: 5,000 pooled total (1,000 per candidate with equal allocation). Use common selection worlds across candidates where legal and disclose coupling. | Both deterministic accounting variants are implemented/tested; source intent remains ambiguous. |
+| Practical-effect threshold and power | Local `delta_min = 0.01` absolute net-reward units, interpreted as a one-percentage-point gain against a terminal reward scale of 0–1. Plan 80% power with conservative per-arm-count alpha 0.0125, Holm across four arm counts, and 2,000 paired worlds per arm-count × cost cell (56,000 total). | Planning decision made; 0.01 is an explicit project threshold, not a threshold established by the paper or external stakeholders. |
+| Resource parity | Preserve separate native-work, equal-wall-clock, and quality-versus-resource panels; include tuning, training, validation, selection, held-out inference and orchestration. Never collapse unlike BMPS posterior draws and depth-2 DP states into a single work unit. | Rules specified and isolation pipeline exercised; canonical multi-condition parity is not established. |
+
+## Primary-source fidelity boundary
+
+The source is Callaway et al. (2018), *Learning to Select Computations*, Sections 4.2.1–4.2.2 ([UAI paper PDF](https://www.auai.org/uai2018/proceedings/papers/269.pdf)). It specifies independent Beta beliefs initialized at Beta(1,1), Bernoulli computations, computation reward `-lambda`, STOP reward equal to the largest posterior mean, `k=2..5`, horizon `h=25` with final STOP, and a cost range from `1e-4` to `1e-1`. It reports 10 iterations of 1,000 training episodes, evaluating five best weight vectors over 5,000 additional episodes and selecting the best, then 2,000 test episodes per cost/arm-count condition.
+
+The prose does not identify an exact discrete cost vector or whether the 5,000 shortlist episodes are pooled or per candidate. The paper also does not pin down all local GP/BO choices (kernel, acquisition, initialization/candidate generation, parameterization) or feature Monte Carlo configuration. Those cannot be reverse-engineered into author facts from the available source. Therefore the approved local description is **paper-aligned BMPS feature-linear implementation with declared local optimizer/MC choices**, not author-code reproduction or exact canonical reproduction. The published comparator roster also includes optimal DP, meta-greedy, blinkered and full-deliberation policies, plus DQN; the narrow AETHER comparison is specifically depth-2 versus the local BMPS implementation, not a reproduction of the whole paper's benchmark suite.
+
+The local source/code audit reports formula alignment for independent Beta-Bernoulli updates, VOI1/VPI/VPI-sub features, linear estimated VOC, simplex/cost weight constraints, positive-VOC-else-STOP behavior and direct policy search. That is code-level inspection, not an independent source-semantic review. Preserve the source ambiguity and claim ceiling in the manuscript.
+
+For a reproducible local comparator, freeze the implementation values currently in `bmps_protocol.py`: 10 BO proposals, 3 uniform initial points, 1,000 training episodes per proposal, GP `ConstantKernel(1.0) * Matern(nu=2.5) + WhiteKernel(1e-5)` with normalized targets, EI `xi=0.001` over 512 uniform candidate points per proposal, five shortlisted candidates, the per-candidate 5,000 selection budget as primary with pooled-total sensitivity, 2,000 held-out episodes per condition, and 3,000 feature-Monte-Carlo samples per decision. The first three policy weights use the local stick-breaking simplex parameterization and the cost weight is horizon-bounded. These are code-pinned local settings, not values attributed to Callaway et al.; the sample count and optimizer choices must be named in the paper. Keep the 512-sample development resource sweep distinct from this final local config.
+
+## Candidate validation against the exact oracle
+
+The oracle is the repository's exact finite-horizon Beta-Bernoulli dynamic program. It is deterministic and useful for small-state development checks, but it is not independently implemented and is not a scalable comparator.
+
+- The v9.27 grid covers 75 state/cost/horizon cells for each depth. Depth 2 matched the oracle's first action in 75/75 cells; mean exact policy-value gap was 0.000052 and maximum 0.001667. This is a finite grid, not universal equivalence.
+- The later v9.44 deterministic two-arm lattice covers 1,640 cells (`alpha_1, alpha_2, beta_1, beta_2` each in `{1,2,3}`). Depth 2 matched the oracle's selected action in 1,586/1,640 (96.71%); it selected an oracle-optimal action, including ties, in 1,588/1,640 (96.83%). There were 52 cells with positive regret above numerical tolerance; mean decision regret was 0.00002717 and maximum 0.00166667. At exactly two remaining computations it matched the exact horizon solution.
+- A v9.51 extension adds 168 deterministic cells for `k=4,5`, two fixed posterior states per arm count, seven costs and 1–6 remaining computations. The depth-2 action matched the exact oracle on 168/168 cells with zero action regret in this finite grid; the targeted regression passed (1 passed).
+- These are distinct finite grids. The 75/75 result must not be generalized to the larger lattice, and the k=4/5 result covers only two states and short horizons. Together the checks support implementation correctness on these grids, not protocol-wide optimality or an independent oracle validation.
+- Focused validation: **28 passed** in 10.03 seconds across the existing exact-oracle, lookahead, dual-metric, shortlist, BMPS fidelity, resource-panel and isolated-lifecycle suites, plus the new k=4/5 exact-grid regression (**1 passed** in 4.85 seconds). One existing AnyIO/pytest deprecation warning per invocation; no confirmatory path invoked.
+
+## Reward, cost and shortlist semantics
+
+At each legal computation, subtract its declared task-level `lambda`; the horizon contains the forced STOP. The primary outcome follows the metalevel objective and is the posterior expected reward of the arm selected at STOP minus accumulated computation cost. Also retain latent-world selected-arm mean minus the same costs as a secondary metric. Report both for every method on common worlds; do not label the latent-world score as the source paper's sampled Bernoulli terminal reward.
+
+The seven-point grid and two shortlist budget modes above are the local protocol. Use the same partition policy across compared candidates and keep optimizer training, shortlist selection and held-out test streams separate. The pooled mode must reject budgets that cannot be equally allocated. Neither budget mode is claimed to be the paper's uniquely intended meaning.
+
+## Practical-effect threshold and sample-size plan
+
+The operational threshold is fixed locally at `delta_min=0.01` net-reward units. Since terminal reward is in `[0,1]`, this means requiring at least one absolute percentage point of expected terminal reward improvement before calling an effect practically worthwhile for this project. Computation cost is already subtracted from the metric. This scale-based rationale makes the choice interpretable; it does not prove that 0.01 is scientifically or decision-theoretically important in every application. Keep that limitation explicit.
+
+The existing development-only plan uses the v949 variance-only pilot (32 paired worlds per each of 28 arm-count/cost cells), simultaneous one-sided 95% chi-square upper variance bounds with Bonferroni `0.05/28`, and a two-sided noncentral-t calculation. With the four primary arm-count tests protected conservatively at alpha `0.0125` each and 80% target power, the estimated minimum is 821 paired worlds per cost cell at worst (by arm count); the chosen plan is 2,000 per cell, retaining the source-reported 2,000-test-episode floor. This is 56,000 paired worlds total. It is a planning result conditional on the pilot variance bound, complete paired outcomes, and the stated effect threshold; it is not a guarantee of actual power or a claim the effect threshold came from the BMPS paper.
+
+Primary estimand: within each arm count, the equal-weight mean of the seven cost-specific paired differences in posterior-expected net reward (depth-2 minus BMPS). Test the four arm-count aggregates with Holm at family alpha 0.05. Cost-specific estimates are secondary/descriptive unless separately preregistered. Do not alter the candidate, MDE, cost set, missingness rules, or resource assumptions after confirmatory outcomes are opened; any prospective design change requires re-computing and hash-locking power first.
+
+The v949 outcomes have since been inspected in the separate post-hoc exploratory report. The variance/power calculation was made before those means were inspected and used variance-only summaries. P5 is closed only for the local development power plan; keep the distinction and do not relabel the saved pilot as confirmatory or blinded going forward.
+
+## Canonical resource-parity decision
+
+The v950 pilot covered one local condition; the v951 extension now covers the full 28-cell `k × lambda` grid at `h=25`, with 8 paired synthetic worlds/cell (224 total), 448 isolated method jobs, and 4/4 order balance per cell. Every job completed; there were 3,435 unique local-registry uint32 handoffs and zero exact-literal overlaps. Depth-2 had lower median end-to-end wall time in all 28 cells (overall medians 2.184 s vs 2.490 s BMPS); CPU medians: 2.141 s BMPS vs 2.078 s depth-2; RSS medians: 151.9 MiB BMPS vs 150.9 MiB depth-2. The pilot deliberately saved no rewards. It used fixed local BMPS weights and excludes Bayesian-optimization training and shortlist selection; the measurements are from one platform under development smoke ceilings (120 seconds wall, 120 CPU seconds, 2 GB RSS). BMPS and depth-2 native counters remain unlike units.
+
+Canonical full-lifecycle parity is still open. Before a paper-scale claim, include all tuning/training/shortlist/test costs and report separately: (A) equal task-level computation opportunities/costs, (B) equal end-to-end wall-clock caps on the same machine, and (C) quality-resource curves without a shared cap. Repeat/order-balance each cell, preserve all failures/timeouts and missing measurements, include per-method isolated-process wall/CPU/RSS when directly available, and report native counters in their own units. Choose and hash the study caps using development measurements before any confirmatory manifest is made. A single-condition pilot or a smoke ceiling is not canonical resource parity. No cross-machine timing claim without repeated runs on at least two machines.
+
+## Current gate effect and remaining work
+
+This note resolves the **local** BMPS task/reward/cost/shortlist definitions, records an explicit local practical-effect threshold and power plan, and documents current exact-oracle validation. P2 is closed for the scoped depth-2 candidate implementation; P3 is closed for the paper-aligned local BMPS comparator scope. These do not claim universal candidate optimality or exact author-code reproduction. P8, P7 and P9 remain open, and Stage 2 is not frozen.
+
+- **P2 (candidate/oracle):** the bounded depth-2 candidate is supported on the specified finite grids; exact-oracle independence and protocol-wide coverage are absent. Retain the depth-2 claim ceiling and positive-regret cases.
+- **P3 (comparator):** closed for the disclosed paper-aligned local implementation. Author optimizer/MC settings and exact source grid are unavailable; there is no author-code reproduction or independent semantic review. Retain “paper-aligned local BMPS” terminology.
+- **P5 (power):** threshold and development planning are explicit. Bind the final analysis implementation/environment and any permitted design refinements into P9 before execution; no confirmatory outcomes are present.
+- **P8 (resources):** a full 28-cell inference-only profile is recorded; canonical parity remains open because BMPS training/BO/shortlist costs are omitted and caps are development smoke ceilings.
+- **P7/P9/P11:** historical/transformed seed ownership/disjointness and runtime/cross-host RNG closure, final locked run/analysis/environment bundle, and effective execution authorization remain separate blockers.
+
+No confirmatory seeds or comparisons were started. The resource sweep used fixed synthetic development roots only. Stage 2 remains open and unfrozen.
+

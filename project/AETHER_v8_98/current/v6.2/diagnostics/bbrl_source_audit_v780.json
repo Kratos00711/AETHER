@@ -1,0 +1,43 @@
+{
+  "schema": "aether.bbrl.source_audit.v780",
+  "date": "2026-12-05",
+  "primary_article": "Castronovo et al. (2016), Benchmarking for Bayesian Reinforcement Learning, PLOS ONE 11(6):e0157088",
+  "doi": "10.1371/journal.pone.0157088",
+  "accessible_author_manuscript": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+  "public_source_repository": "https://github.com/mcastron/BBRL",
+  "findings": {
+    "fdm_benchmarks": ["Generalised Chain: 5 states, 3 actions", "Generalised Double-Loop: 9 states, 2 actions", "Grid: 25 states, 4 actions"],
+    "accurate_prior": "Prior distribution identical to test distribution",
+    "inaccurate_prior": "Uniform FDM with every transition concentration equal to one",
+    "evaluation_protocol": "Offline train on prior; sample N test MDPs; one trajectory per sampled MDP; aggregate discounted returns",
+    "timing": "Separate offline and online computation; BBRL result files report trajectory-level computation time because per-decision time may be difficult to measure",
+    "BEB_2016": "Algorithm 11 adds beta / c_<s,a,s'>^(t) to each transition reward",
+    "BEB_zero_count": "Undefined in the pseudocode; no implementation convention adopted",
+    "Grid_goal": "State (5,5) is unreachable; reaching goal through (4,5)-down or (5,4)-right returns to (1,1) with reward 10"
+  },
+  "code_access": {
+    "author_cpp_checkout": "NOT_AVAILABLE_IN_RUNTIME",
+    "code_copied": false,
+    "commit_sha_verified": false,
+    "binary_parity_claim": false
+  },
+  "implementation_crosscheck": {
+    "gc_tensor": "MANUALLY_CROSSCHECKED_AGAINST_AUTHOR_MANUSCRIPT_APPENDIX_B",
+    "gdl_tensor": "MANUALLY_CROSSCHECKED_AGAINST_AUTHOR_MANUSCRIPT_APPENDIX_B",
+    "grid_tensor": "MANUALLY_CROSSCHECKED_AGAINST_AUTHOR_MANUSCRIPT_APPENDIX_B",
+    "rewards": "MANUALLY_CROSSCHECKED_AGAINST_AUTHOR_MANUSCRIPT_APPENDIX_B",
+    "automated_source_file_diff": false
+  },
+  "references": [
+    {"section": "FDM and accurate/inaccurate priors", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088", "lines": "409-420"},
+    {"section": "Offline/online protocol and trajectory timing", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "80-95, 125-168, 223-248"},
+    {"section": "BEB Algorithm 11", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "1025-1042"},
+    {"section": "Appendix B distributions", "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf", "lines": "1043-1177"}
+  ],
+  "limitations": [
+    "No BBRL author C++ source was checked out or compiled",
+    "No bitwise or binary parity claim",
+    "No full N=500 reproduction",
+    "S2 standalone supplement was not separately retrieved; Appendix B is available in the author manuscript"
+  ]
+}

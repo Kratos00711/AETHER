@@ -1,0 +1,19 @@
+version: 1
+experiment: P5_N4_KG_estimator_sensitivity_exact
+seed_role: development_only
+agent_counts: [4]
+n_seeds: 5
+ticks: 8
+seed_base: 930000
+batch_size: 4
+tick_budget_per_agent: 8
+posterior_models: 256
+kg_mc_samples: 32
+kg_estimator: exact
+mode: budget_constrained
+lambda_c: 0.0
+policy_library:
+  - aggressive
+  - defensive
+  - reactive_counter
+  - shift_aggressive_to_evasive

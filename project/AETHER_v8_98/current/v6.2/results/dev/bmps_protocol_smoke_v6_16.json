@@ -1,0 +1,10 @@
+{
+  "classification": "development_smoke_test_not_confirmatory",
+  "protocol": "BMPS_multi_option_budget_separated_v1",
+  "condition": {"arms": 2, "horizon_total_actions": 5, "max_computations": 4, "cost": 0.02, "mc_samples_per_feature_call": 64},
+  "budgets": {"bo_iterations": 2, "train_episodes_per_iteration": 4, "selection_top_k": 1, "selection_episodes_per_candidate": 5, "test_episodes": 7},
+  "selected_weights": [0.48798512474774214, 0.29409992176317595, 0.2179149534890819, 2.6571954177738895],
+  "test": {"mean": 0.6818588255836434, "sd": 0.24803248234253975, "se": 0.09374746647776849, "n": 7},
+  "partition_audit": {"train_unique_seeds": 8, "selection_unique_seeds": 5, "test_unique_seeds": 7, "pairwise_disjoint": true},
+  "interpretation": "Orchestration smoke test only; tiny budgets, not a performance claim."
+}

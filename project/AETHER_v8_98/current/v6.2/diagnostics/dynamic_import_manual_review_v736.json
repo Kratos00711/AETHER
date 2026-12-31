@@ -1,0 +1,32 @@
+{
+  "schema": "aether.dynamic-import-manual-review.v736",
+  "status": "source_inspected_static_review_only",
+  "items": [
+    {
+      "path": "experiments/frozen_policy_transfer_v629.py",
+      "sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "dynamic_surface": "__import__",
+      "classification": "statically_resolvable_local_module_import",
+      "manual_source_review": "Literal target is aether_v6.frozen_policy; the dynamic import is not an unresolved external launcher."
+    },
+    {
+      "path": "experiments/uct_disagreement_predictive_value_v648.py",
+      "sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "dynamic_surface": "importlib.util.spec_from_file_location",
+      "classification": "resolved_local_file_import_posthoc_reanalysis",
+      "manual_source_review": "Loads experiments/uct_oracle_action_quality_audit_v647.py; source docstring says no new UCT search runs; performs grouped CV and cluster bootstrap over saved v6.44 checkpoint-derived records."
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "dynamic_surface": "importlib.util.spec_from_file_location",
+      "classification": "resolved_local_file_import_new_development_evaluation_draws",
+      "manual_source_review": "Loads v6.47 audit helper; reuses v6.44 latent worlds and frozen policy maps but generates new independent evaluation RNG streams and realized-return evaluation draws; not an independent world replication or confirmatory run."
+    }
+  ],
+  "limitations": [
+    "No script was executed.",
+    "This review classifies source intent and import targets, not empirical validity.",
+    "The v6.49 new evaluation draws are development computations, not confirmatory evidence."
+  ]
+}

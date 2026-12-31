@@ -1,0 +1,126 @@
+{
+  "external_reviewer_obtained": false,
+  "limitations": [
+    "packet construction is not an external review",
+    "source hashes establish identity, not correctness",
+    "no confirmatory data or experiments are included",
+    "reviewer must inspect canonical references independently"
+  ],
+  "packet_id": "v7.52",
+  "packet_sha256": "292c59686d74bea4045538320b7f9ce29f09517eae296896238c3635c4cd2756",
+  "purpose": "Independent scrutiny of comparator source fidelity, toy-oracle validity, and budget-comparison assumptions",
+  "required_reviewer_declaration": {
+    "affiliation": null,
+    "independence_and_conflicts": null,
+    "name_or_persistent_reviewer_id": null,
+    "review_date": null,
+    "signature_or_verifiable_attestation": null
+  },
+  "review_findings": null,
+  "review_questions": [
+    "Are the named methods faithful to the cited canonical algorithms within the declared restricted domain?",
+    "Are the toy references mathematically independent of the production code paths and correctly derived?",
+    "Does BAMCP sample one static latent model per simulation and preserve correct Bayes-adaptive histories?",
+    "Are the rollout policy, exploration rule, terminal treatment, and action semantics disclosed and acceptable?",
+    "Do local timing factors measure the declared native operations without hidden work or systematic timer bias?",
+    "Are the bootstrap intervals and their small-sample limitations represented correctly?",
+    "Does the matched-budget contract compare the same objective, protocol, workload and hardware where required?",
+    "Which comparator families, if any, should remain ineligible for confirmatory comparison and why?"
+  ],
+  "review_scope": [
+    "KG",
+    "IDS/V-IDS",
+    "BMPS",
+    "Dynamic VOC",
+    "BAMCP"
+  ],
+  "review_status": "NOT_REVIEWED",
+  "schema": "aether.external-comparator-review-packet.v1",
+  "source_files": [
+    {
+      "bytes": 6520,
+      "path": "src/aether_v6/bamcp.py",
+      "sha256": "da7a2447e5beac41e3be8194cd1f284f1d4aebbefa8cb31ca29b7f1120dcd91d"
+    },
+    {
+      "bytes": 12116,
+      "path": "src/aether_v6/arena.py",
+      "sha256": "13e1ff85473288c1aa8d5387b13cb4d476be4080828c606dd6193972fc05d690"
+    },
+    {
+      "bytes": 3315,
+      "path": "src/aether_v6/bamcp_exact_reference_v749.py",
+      "sha256": "b22944093c10911d0ba5f1f16d48ce59b873c7ce2555b398fdaf41c82bf23c6f"
+    },
+    {
+      "bytes": 3534,
+      "path": "src/aether_v6/comparator_toy_validation_v744.py",
+      "sha256": "086d9eca13e5da91c8b8711b6325fbccd1beff143d42d1e4d3429bd04b6c7f9c"
+    },
+    {
+      "bytes": 8515,
+      "path": "src/aether_v6/comparator_fidelity_v741.py",
+      "sha256": "527ed45f274d0b6bab771d6f89dbababc70a8ab82af647d59c5a91e498774fc2"
+    },
+    {
+      "bytes": 21049,
+      "path": "src/aether_v6/bmps.py",
+      "sha256": "b121b286cb31cbde2533886cd409eb7ece021254660b8316f7d804331b5fc0ec"
+    },
+    {
+      "bytes": 7522,
+      "path": "src/aether_v6/bandit_baselines.py",
+      "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+    },
+    {
+      "bytes": 5085,
+      "path": "src/aether_v6/ids_quadrature.py",
+      "sha256": "f13f6885394e6684ada9c508913675ea62b35b0eb5dd865bed944cb61848911b"
+    },
+    {
+      "bytes": 12252,
+      "path": "src/aether_v6/voc.py",
+      "sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243"
+    },
+    {
+      "bytes": 7886,
+      "path": "src/aether_v6/budget_objective_contract_v742.py",
+      "sha256": "63e2eb27303585ccc5a41177f76776b322a418fe66095271f48707de82357aa7"
+    },
+    {
+      "bytes": 3126,
+      "path": "src/aether_v6/local_calibration_loader_v748.py",
+      "sha256": "d93c9f36dd749755de2ee06532a39abdacd9453805398d4b84f4ae1daa463814"
+    },
+    {
+      "bytes": 1931,
+      "path": "src/aether_v6/matched_comparison_contract_v751.py",
+      "sha256": "9c427a1e874aec0d431fbcc3f36426d94c6ecd9af261bdf3ff308b77b6380ff6"
+    },
+    {
+      "bytes": 1236,
+      "path": "tests/test_bamcp_exact_reference_v749.py",
+      "sha256": "c654a52bfb091795483911bfa017de0fa280aba72b78b362968ba9382e59f822"
+    },
+    {
+      "bytes": 1293,
+      "path": "tests/test_matched_comparison_contract_v751.py",
+      "sha256": "4327d125740caf71858115a93d3d10f679aadb9daccb0aca679d636be828e3c3"
+    },
+    {
+      "bytes": 1035,
+      "path": "tests/test_g4_eligibility_v753.py",
+      "sha256": "e05421c1c5dec3f3aebc2c374a9a85282963f175f66b8b6776d57bd8adb51b65"
+    },
+    {
+      "bytes": 6154,
+      "path": "diagnostics/LOCAL_NATIVE_WORK_CALIBRATION_v750.json",
+      "sha256": "98d5ca2c36df349748b38de450612941710fc3a59f70bb37b2cd608f8371c2b1"
+    },
+    {
+      "bytes": 4410,
+      "path": "diagnostics/COMPARATOR_ADVERSARIAL_REVIEW_v747.json",
+      "sha256": "25f20ac7a4c726c32571afd98425e6b49e6e1b4687d4369f0e062d7cd3322f68"
+    }
+  ]
+}

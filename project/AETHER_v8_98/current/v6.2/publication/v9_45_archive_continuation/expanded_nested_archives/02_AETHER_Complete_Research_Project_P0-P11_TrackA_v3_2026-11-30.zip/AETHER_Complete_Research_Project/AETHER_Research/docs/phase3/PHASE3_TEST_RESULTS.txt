@@ -1,0 +1,25 @@
+AETHER Phase 3 validation record
+Date: 2026-11-27
+Runtime: CPython 3.13.5
+NumPy: 2.3.5
+
+Full test suite: 75 passed.
+Phase 0 integrity check: PASS.
+Runtime lock check: PASS (28 exact-pinned distributions).
+Phase 1 validation script: PASS.
+Phase 2 validation script: PASS.
+Phase 3 validation script: PASS.
+Python compileall: PASS.
+Final SHA-256 manifest: refreshed after implementation and documentation updates.
+
+Phase 3 grid:
+- Horizons: 2 and 3.
+- Posterior models per cell: 64.
+- Rollouts per posterior model/action: 16, 64, 256.
+- Exact conditional Q: recursive enumeration of all response branches.
+- Rollout regret: evaluated against exact Q averaged over the same finite posterior-model sample.
+
+Limitations:
+- Posterior integration is finite Monte Carlo, not analytic.
+- The continuation policy is posterior-predictive greedy, not Bayes-optimal.
+- This phase does not establish THINK/PROBE/ACT performance or novelty.

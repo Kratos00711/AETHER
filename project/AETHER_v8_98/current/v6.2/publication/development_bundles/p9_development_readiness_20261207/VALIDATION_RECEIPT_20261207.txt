@@ -1,0 +1,15 @@
+AETHER P7–P9 development validation receipt — 2026-12-07
+
+Scope: development/synthetic validation only. No confirmatory roots, seeds, comparisons, Stage 2 freeze, or Stage 3 authorization.
+
+Command 1:
+python -m pytest -q tests/test_v944_manifest_rng_bindings.py tests/test_development_rng_manifest_v945.py tests/test_bmps_development_manifest_rng_v945.py tests/test_bmps_pipeline_v691.py
+Result: 21 passed, 5 warnings, 3.57 s. Warnings: existing pytest/AnyIO deprecation and four scikit-learn GP kernel-bound convergence warnings from tiny synthetic fixtures.
+
+Command 2:
+python -m pytest -q tests/test_v944_manifest_rng_bindings.py::test_single_laptop_registry_path_runs_manifest_bound_depth2_episode tests/test_single_host_rng_registry_v952.py
+Result: 3 passed, 1 skipped, 1 warning, 4.92 s. Warning: existing pytest/AnyIO deprecation.
+
+Canonical-budget resource-only runner:
+python tools/run_bmps_canonical_resource_grid_v953.py --output publication/development_pilots/bmps_canonical_resource_grid_v953
+Result: 28/28 BMPS arm/cost cells completed, 0 failures, 0 timeouts. Rewards discarded; one observation/cell. This is not a matched depth-2 comparison or evidence of resource parity.

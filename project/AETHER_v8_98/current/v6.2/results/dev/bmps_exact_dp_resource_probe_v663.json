@@ -1,0 +1,145 @@
+{
+  "cases": [
+    {
+      "arms": 2,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.0005984240001453145,
+      "horizon_total_actions": 4,
+      "max_computations": 3,
+      "python_tracemalloc_peak_bytes": 10696,
+      "value": 0.5877777777777777,
+      "visited_cached_states": 35
+    },
+    {
+      "arms": 2,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.0011649889997897844,
+      "horizon_total_actions": 6,
+      "max_computations": 5,
+      "python_tracemalloc_peak_bytes": 26688,
+      "value": 0.5908333333333333,
+      "visited_cached_states": 126
+    },
+    {
+      "arms": 2,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.0030184980000740325,
+      "horizon_total_actions": 8,
+      "max_computations": 7,
+      "python_tracemalloc_peak_bytes": 60440,
+      "value": 0.5913333333333334,
+      "visited_cached_states": 330
+    },
+    {
+      "arms": 3,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.0007193259998530266,
+      "horizon_total_actions": 4,
+      "max_computations": 3,
+      "python_tracemalloc_peak_bytes": 17832,
+      "value": 0.6172222222222221,
+      "visited_cached_states": 84
+    },
+    {
+      "arms": 3,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.00367185300001438,
+      "horizon_total_actions": 6,
+      "max_computations": 5,
+      "python_tracemalloc_peak_bytes": 61040,
+      "value": 0.6358333333333333,
+      "visited_cached_states": 462
+    },
+    {
+      "arms": 3,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.017705457999909413,
+      "horizon_total_actions": 8,
+      "max_computations": 7,
+      "python_tracemalloc_peak_bytes": 330384,
+      "value": 0.6400231481481482,
+      "visited_cached_states": 1716
+    },
+    {
+      "arms": 4,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.0014982220000092639,
+      "horizon_total_actions": 4,
+      "max_computations": 3,
+      "python_tracemalloc_peak_bytes": 33240,
+      "value": 0.6355555555555554,
+      "visited_cached_states": 165
+    },
+    {
+      "arms": 4,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.01715738400025657,
+      "horizon_total_actions": 6,
+      "max_computations": 5,
+      "python_tracemalloc_peak_bytes": 220984,
+      "value": 0.6567592592592593,
+      "visited_cached_states": 1287
+    },
+    {
+      "arms": 4,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.07139738800015039,
+      "horizon_total_actions": 8,
+      "max_computations": 7,
+      "python_tracemalloc_peak_bytes": 1104952,
+      "value": 0.6665007716049383,
+      "visited_cached_states": 6435
+    },
+    {
+      "arms": 5,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.0024868539999260975,
+      "horizon_total_actions": 4,
+      "max_computations": 3,
+      "python_tracemalloc_peak_bytes": 59624,
+      "value": 0.6355555555555554,
+      "visited_cached_states": 286
+    },
+    {
+      "arms": 5,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.03128978199993071,
+      "horizon_total_actions": 6,
+      "max_computations": 5,
+      "python_tracemalloc_peak_bytes": 683320,
+      "value": 0.6641203703703703,
+      "visited_cached_states": 3003
+    },
+    {
+      "arms": 5,
+      "classification": "small_development_resource_probe_not_paper_scale",
+      "cost": 0.01,
+      "elapsed_seconds": 0.2366484690001016,
+      "horizon_total_actions": 8,
+      "max_computations": 7,
+      "python_tracemalloc_peak_bytes": 3570872,
+      "value": 0.6796682098765432,
+      "visited_cached_states": 19448
+    }
+  ],
+  "limitations": [
+    "tracemalloc measures Python allocations, not total process RSS or native allocator memory",
+    "results are machine- and interpreter-specific",
+    "small horizons do not establish feasibility at horizon 25",
+    "no paper-scale or confirmatory experiment was run"
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "probe": "bmps_exact_dp_small_resource_probe_v663",
+  "python": "3.13.5"
+}

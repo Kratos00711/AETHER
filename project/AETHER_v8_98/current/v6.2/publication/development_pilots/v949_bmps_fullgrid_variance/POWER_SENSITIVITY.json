@@ -1,0 +1,280 @@
+{
+  "schema": "aether.bmps-depth2-fullgrid-power-sensitivity.v1",
+  "classification": "development_only_variance_planning_not_preregistration",
+  "pilot_result_sha256": "3477168a1bc57b37d78368d84304046c83f3a7f06aae0dd8439f1ee6016de919",
+  "manifest_sha256": "bb1c3b987766804a478a95357b53fa9ac73e5e8b886045a8c8b4717191295ffb",
+  "n_pairs": 896,
+  "per_cell_n": 32,
+  "mc_samples": 512,
+  "mde_for_planning_only": 0.01,
+  "mde_basis": "carry forward v9.17 Track B planning MDE on normalized [0,1] reward scale; not asserted as substantive clinical/domain threshold or superiority margin",
+  "family_alpha": 0.05,
+  "planning_alpha_per_arm_count_within_each_cost": 0.0125,
+  "method": "paired t noncentrality power with one-sided 95% upper SD bound",
+  "target_power": 0.8,
+  "per_cell": [
+    {
+      "arms": 2,
+      "cost": 0.0001,
+      "n_pairs": 32,
+      "paired_sd": 0.12177726685146663,
+      "upper_95pct_sd": 0.15441416995169982,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2662,
+      "planned_n_max_2000": 2662
+    },
+    {
+      "arms": 2,
+      "cost": 0.00031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.17171933395017444,
+      "upper_95pct_sd": 0.21774095528779383,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 5290,
+      "planned_n_max_2000": 5290
+    },
+    {
+      "arms": 2,
+      "cost": 0.001,
+      "n_pairs": 32,
+      "paired_sd": 0.13708265580755147,
+      "upper_95pct_sd": 0.17382147800308176,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 3373,
+      "planned_n_max_2000": 3373
+    },
+    {
+      "arms": 2,
+      "cost": 0.0031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.12869467392315892,
+      "upper_95pct_sd": 0.16318547595002064,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2973,
+      "planned_n_max_2000": 2973
+    },
+    {
+      "arms": 2,
+      "cost": 0.01,
+      "n_pairs": 32,
+      "paired_sd": 0.183108395389658,
+      "upper_95pct_sd": 0.23218234089428635,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 6015,
+      "planned_n_max_2000": 6015
+    },
+    {
+      "arms": 2,
+      "cost": 0.0316227766016838,
+      "n_pairs": 32,
+      "paired_sd": 0.16653174806573764,
+      "upper_95pct_sd": 0.21116307101506257,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 4976,
+      "planned_n_max_2000": 4976
+    },
+    {
+      "arms": 2,
+      "cost": 0.1,
+      "n_pairs": 32,
+      "paired_sd": 0.08450122477956937,
+      "upper_95pct_sd": 0.10714796629615823,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 1284,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 3,
+      "cost": 0.0001,
+      "n_pairs": 32,
+      "paired_sd": 0.1157149849938305,
+      "upper_95pct_sd": 0.146727166907019,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2404,
+      "planned_n_max_2000": 2404
+    },
+    {
+      "arms": 3,
+      "cost": 0.00031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.11374230081304487,
+      "upper_95pct_sd": 0.14422579371784736,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2323,
+      "planned_n_max_2000": 2323
+    },
+    {
+      "arms": 3,
+      "cost": 0.001,
+      "n_pairs": 32,
+      "paired_sd": 0.1451226839646746,
+      "upper_95pct_sd": 0.1840162730282052,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 3780,
+      "planned_n_max_2000": 3780
+    },
+    {
+      "arms": 3,
+      "cost": 0.0031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.07487150089411003,
+      "upper_95pct_sd": 0.09493742931267564,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 1009,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 3,
+      "cost": 0.01,
+      "n_pairs": 32,
+      "paired_sd": 0.1266382731800153,
+      "upper_95pct_sd": 0.16057794975034098,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2879,
+      "planned_n_max_2000": 2879
+    },
+    {
+      "arms": 3,
+      "cost": 0.0316227766016838,
+      "n_pairs": 32,
+      "paired_sd": 0.13733863831421164,
+      "upper_95pct_sd": 0.17414606507347724,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 3385,
+      "planned_n_max_2000": 3385
+    },
+    {
+      "arms": 3,
+      "cost": 0.1,
+      "n_pairs": 32,
+      "paired_sd": 0.08787999923323268,
+      "upper_95pct_sd": 0.11143226882819642,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 1388,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 4,
+      "cost": 0.0001,
+      "n_pairs": 32,
+      "paired_sd": 0.10015085783764713,
+      "upper_95pct_sd": 0.1269917775524843,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 1802,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 4,
+      "cost": 0.00031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.12103783077046829,
+      "upper_95pct_sd": 0.15347656138458554,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2630,
+      "planned_n_max_2000": 2630
+    },
+    {
+      "arms": 4,
+      "cost": 0.001,
+      "n_pairs": 32,
+      "paired_sd": 0.11067596324024256,
+      "upper_95pct_sd": 0.1403376626787964,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2200,
+      "planned_n_max_2000": 2200
+    },
+    {
+      "arms": 4,
+      "cost": 0.0031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.12326551256051586,
+      "upper_95pct_sd": 0.15630127278943484,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2728,
+      "planned_n_max_2000": 2728
+    },
+    {
+      "arms": 4,
+      "cost": 0.01,
+      "n_pairs": 32,
+      "paired_sd": 0.10897247247784768,
+      "upper_95pct_sd": 0.13817762806070605,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2133,
+      "planned_n_max_2000": 2133
+    },
+    {
+      "arms": 4,
+      "cost": 0.0316227766016838,
+      "n_pairs": 32,
+      "paired_sd": 0.23580693438232597,
+      "upper_95pct_sd": 0.2990043460731791,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 9973,
+      "planned_n_max_2000": 9973
+    },
+    {
+      "arms": 4,
+      "cost": 0.1,
+      "n_pairs": 32,
+      "paired_sd": 0.13619246343602937,
+      "upper_95pct_sd": 0.17269270972226972,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 3329,
+      "planned_n_max_2000": 3329
+    },
+    {
+      "arms": 5,
+      "cost": 0.0001,
+      "n_pairs": 32,
+      "paired_sd": 0.07265089471056757,
+      "upper_95pct_sd": 0.09212168981147997,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 950,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 5,
+      "cost": 0.00031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.10763897348017931,
+      "upper_95pct_sd": 0.13648674480983183,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2081,
+      "planned_n_max_2000": 2081
+    },
+    {
+      "arms": 5,
+      "cost": 0.001,
+      "n_pairs": 32,
+      "paired_sd": 0.07802473715788077,
+      "upper_95pct_sd": 0.09893574831687568,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 1095,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 5,
+      "cost": 0.0031622776601683794,
+      "n_pairs": 32,
+      "paired_sd": 0.06473367760588906,
+      "upper_95pct_sd": 0.08208261980149635,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 755,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 5,
+      "cost": 0.01,
+      "n_pairs": 32,
+      "paired_sd": 0.09233596788899354,
+      "upper_95pct_sd": 0.1170824588767984,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 1532,
+      "planned_n_max_2000": 2000
+    },
+    {
+      "arms": 5,
+      "cost": 0.0316227766016838,
+      "n_pairs": 32,
+      "paired_sd": 0.1488116543584998,
+      "upper_95pct_sd": 0.18869390552946425,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 3974,
+      "planned_n_max_2000": 3974
+    },
+    {
+      "arms": 5,
+      "cost": 0.1,
+      "n_pairs": 32,
+      "paired_sd": 0.10879245144328456,
+      "upper_95pct_sd": 0.13794936050843937,
+      "n_for_mde_0.01_power_0.80_alpha_0.0125": 2126,
+      "planned_n_max_2000": 2126
+    }
+  ],
+  "required_n_floor": 9973,
+  "recommended_per_cell_target_if_precommitting": 9973,
+  "limitations": [
+    "32 paired worlds per cell; upper SD bound remains uncertain.",
+    "No treatment means or effect direction analyzed.",
+    "The pilot itself uses development synthetic roots and does not prove transformed historical disjointness.",
+    "Alpha .0125 adjusts four arm-count strata within each cost; cost contrasts remain secondary as in v9.28.",
+    "No timing/RSS/CPU parity: episode runner is paired in-process.",
+    "The MDE is a power-planning value carried forward, not substantive acceptance threshold.",
+    "No confirmatory root or outcome generated."
+  ]
+}

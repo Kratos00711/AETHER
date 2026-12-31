@@ -1,0 +1,67 @@
+{
+  "schema": "aether.v914-trackb-formula-reconciliation.v1",
+  "active_branch": "current/v6.2",
+  "classification": "internal_source_reconciliation_with_synthetic_formula_tests",
+  "stage2_gate_status": "OPEN_NOT_FROZEN",
+  "confirmatory_or_comparison_execution": false,
+  "seeds_allocated": false,
+  "release_or_simulation_scripts_executed": false,
+  "test_result": {
+    "command": "pytest tests/test_v914_trackb_formula_reconciliation.py -q",
+    "passed": 2,
+    "failed": 0,
+    "scope": "16 screen patterns x 16 latent patterns; stopping rule across 6 costs x 2 screens"
+  },
+  "findings": {
+    "default_allocation_formula": "matches frozen Track B v4 dynamic, pair-aware fixed-prior and equal-split selections under 4 projects, budget 10, 3 completion slots",
+    "default_terminal_reward": "matches frozen normalized return within absolute tolerance 1e-15",
+    "adaptive_stop_rule": "matches frozen strict continue rule across tested costs",
+    "estimand_difference": "v9.14 S2 compares adaptive stopping to best fixed query budget; frozen v4 H2 primary compares with fixed 3-query policy",
+    "seed_lineage": "F914 family ownership and derived stream disjointness unresolved; not rerun",
+    "independence": "no independent review; no gate closed"
+  },
+  "sources": [
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/workspace_patch/AETHER_v914_workspace_patch/publication/v9_14_release_hardening/analytic_trackb.py",
+      "bytes": 4646,
+      "sha256": "1e63ea65775fb3cd0eb2a4f83b7b27775ee63073bf718701b9ca10babc098510",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/workspace_patch/AETHER_v914_workspace_patch/publication/v9_14_release_hardening/run_s1_s2.py",
+      "bytes": 7991,
+      "sha256": "3ca5520531c945f93a67ae73c6823c4f1e5b7383d23d33f4d36b256c6bb61fee",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/workspace_patch/AETHER_v914_workspace_patch/publication/v9_14_release_hardening/V9_14_PROTOCOL.md",
+      "bytes": 3042,
+      "sha256": "cc22770b3a9064ad3d445315422a65813cba2e06edabbeb8bc8fdee1ed75b400",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/run_independent_replication.py",
+      "bytes": 13564,
+      "sha256": "81a58386ffd9807d4a98aac9c717580296765f2c35d6097c41df26f983dd451f",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "AETHER_v8_98/historical/TrackB_release_v4/frozen_source/AETHER_TrackB_Redesign_v4/src/aether_v4/model.py",
+      "bytes": 6767,
+      "sha256": "fbdafaf7b56868a5d49a58dabe69da558270d14145de7acf537fb750a9e98f9a",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "AETHER_v8_98/historical/TrackB_release_v4/frozen_source/AETHER_TrackB_Redesign_v4/src/aether_v4/allocator.py",
+      "bytes": 7176,
+      "sha256": "3efdf73ad8e42f01d51d7303463331220a89d8b6b4c1aedd33d193a6cd3d6bcc",
+      "role": "reviewed_source"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/tests/test_v914_trackb_formula_reconciliation.py",
+      "bytes": 3411,
+      "sha256": "1a5c53f79f0b36148554763ec0fa32d414c265226b1f921cdd78596d7b54080b",
+      "role": "development_test"
+    }
+  ]
+}

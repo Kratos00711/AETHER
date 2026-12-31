@@ -1,0 +1,37 @@
+{
+  "schema": "aether.bbrl_500mdp_randomagent_smoke.v908",
+  "classification": "NATIVE_PIPELINE_SMOKE_ONLY_NOT_COMPARATOR_EVIDENCE",
+  "agent": "RandomAgent",
+  "benchmark": "GC",
+  "mdps": 500,
+  "offline_seed": 908002,
+  "run_seed": 908003,
+  "experiment_sha256": "2b1c4e8447caec5d55100e36001bf8c979579bcbeb274702d8bace6d4298a6f7",
+  "result_raw_sha256": "deac9f9aaa7c19d64fbc5825a3e3087c94e0591cfc35351c018e6a461e23a91c",
+  "result_compressed_sha256": "625c8ee0dd23f97f3cc3336a0fbcaea3f1a5663343bb28ae14e1cde270948393",
+  "parsed": {
+    "mdp_count": 500,
+    "rlist_count": 500,
+    "gamma": 0.95,
+    "horizon": 250,
+    "safe_simulations": true,
+    "trailing_bytes": 0
+  },
+  "checks": {
+    "mdp_count_500": true,
+    "reward_vector_count_500": true,
+    "reward_length_250_all": true,
+    "gamma_095": true,
+    "horizon_250": true,
+    "safe_simulations_true": true,
+    "zero_trailing_bytes": true
+  },
+  "all_checks_pass": true,
+  "descriptive_discounted_return": {
+    "n": 500,
+    "mean": 32.16433022231446,
+    "min": 14.599591976757708,
+    "max": 112.91579331099214
+  },
+  "claim_policy": "Do not compare this RandomAgent diagnostic with BEB/BFS3 pilot means; it validates only the 500-MDP native pipeline."
+}

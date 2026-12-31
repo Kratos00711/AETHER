@@ -1,0 +1,298 @@
+{
+  "case_count": 3,
+  "fixture_model": {
+    "action_count": 2,
+    "discount_factor": 0.9,
+    "fixture_note": "synthetic two-state tabular contract; not a published benchmark instance",
+    "initial_state": 0,
+    "prior_concentration": [
+      [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ]
+    ],
+    "rewards": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "state_count": 2,
+    "successor_count": 2,
+    "transition_probabilities": [
+      [
+        [
+          0.8,
+          0.2
+        ],
+        [
+          0.3,
+          0.7
+        ]
+      ],
+      [
+        [
+          0.6,
+          0.4
+        ],
+        [
+          0.1,
+          0.9
+        ]
+      ]
+    ]
+  },
+  "fixture_sha256": "3ccf8dec78d420f7bbf2c5884682171baadf960d6d48c84fe72f64dba857e14b",
+  "methods": [
+    "BEB-KN",
+    "SBOSS",
+    "BFS3/FSSS"
+  ],
+  "native_execution_performed": false,
+  "native_parity_established": false,
+  "provenance_class": "fixture_only",
+  "request": {
+    "case_count": 3,
+    "case_set_sha256": "a56b23436bb240bc09bf8db1047994bf828e71cb5f36673bdb58afd09cb5b2c2",
+    "cases": [
+      {
+        "budget": 64,
+        "case_id": "tiny-tabular-two-state-v1",
+        "fixture": {
+          "action_count": 2,
+          "discount_factor": 0.9,
+          "fixture_note": "synthetic two-state tabular contract; not a published benchmark instance",
+          "initial_state": 0,
+          "prior_concentration": [
+            [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "rewards": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "state_count": 2,
+          "successor_count": 2,
+          "transition_probabilities": [
+            [
+              [
+                0.8,
+                0.2
+              ],
+              [
+                0.3,
+                0.7
+              ]
+            ],
+            [
+              [
+                0.6,
+                0.4
+              ],
+              [
+                0.1,
+                0.9
+              ]
+            ]
+          ]
+        },
+        "method": "BEB-KN",
+        "seed": 20261205
+      },
+      {
+        "budget": 64,
+        "case_id": "tiny-tabular-two-state-v1",
+        "fixture": {
+          "action_count": 2,
+          "discount_factor": 0.9,
+          "fixture_note": "synthetic two-state tabular contract; not a published benchmark instance",
+          "initial_state": 0,
+          "prior_concentration": [
+            [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "rewards": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "state_count": 2,
+          "successor_count": 2,
+          "transition_probabilities": [
+            [
+              [
+                0.8,
+                0.2
+              ],
+              [
+                0.3,
+                0.7
+              ]
+            ],
+            [
+              [
+                0.6,
+                0.4
+              ],
+              [
+                0.1,
+                0.9
+              ]
+            ]
+          ]
+        },
+        "method": "SBOSS",
+        "seed": 20261205
+      },
+      {
+        "budget": 64,
+        "case_id": "tiny-tabular-two-state-v1",
+        "fixture": {
+          "action_count": 2,
+          "discount_factor": 0.9,
+          "fixture_note": "synthetic two-state tabular contract; not a published benchmark instance",
+          "initial_state": 0,
+          "prior_concentration": [
+            [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ],
+            [
+              [
+                1.0,
+                1.0
+              ],
+              [
+                1.0,
+                1.0
+              ]
+            ]
+          ],
+          "rewards": [
+            [
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "state_count": 2,
+          "successor_count": 2,
+          "transition_probabilities": [
+            [
+              [
+                0.8,
+                0.2
+              ],
+              [
+                0.3,
+                0.7
+              ]
+            ],
+            [
+              [
+                0.6,
+                0.4
+              ],
+              [
+                0.1,
+                0.9
+              ]
+            ]
+          ]
+        },
+        "method": "BFS3/FSSS",
+        "seed": 20261205
+      }
+    ],
+    "metadata": {
+      "fixture_pack_schema": "aether.bbrl.differential_fixture_pack.v812",
+      "provenance_class": "fixture_only"
+    },
+    "protocol_version": 1,
+    "request_sha256": "eeadf8cc4f4f2c4d967e553ea98e2737f7d9872ac639f48940d4efa74daf3769",
+    "requested_methods": [
+      "BEB-KN",
+      "BFS3/FSSS",
+      "SBOSS"
+    ],
+    "run_id": "bbrl-native-conformance-v812",
+    "schema": "aether.bbrl.protocol_envelope.v801"
+  },
+  "schema": "aether.bbrl.differential_fixture_pack.v812"
+}

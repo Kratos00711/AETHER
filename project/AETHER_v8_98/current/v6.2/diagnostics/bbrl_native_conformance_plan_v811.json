@@ -1,0 +1,29 @@
+{
+  "blockers": [
+    "immutable upstream source snapshot unavailable or unverified",
+    "SBOSS --delta/--C source mapping and independent parser regression evidence missing"
+  ],
+  "claims": {
+    "algorithm_parity": false,
+    "native_cli_conformance": false,
+    "research_gate_promotion": false
+  },
+  "execution_authorized": false,
+  "native_execution_performed": false,
+  "next_required_review": [
+    "inspect the actual source at recorded lines",
+    "verify option registration, defaults, types and validation",
+    "verify output serialization and timing boundaries",
+    "review GPL and dependency notices",
+    "only then request explicit source-code execution authorization"
+  ],
+  "parser_source_evidence": null,
+  "requested_methods": [
+    "BEB-KN",
+    "BFS3/FSSS",
+    "SBOSS"
+  ],
+  "schema": "aether.bbrl.native_conformance_plan.v811",
+  "source_commit": null,
+  "status": "blocked"
+}

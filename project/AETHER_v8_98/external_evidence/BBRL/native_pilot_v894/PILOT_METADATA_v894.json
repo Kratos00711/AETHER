@@ -1,0 +1,84 @@
+{
+  "pilot_id": "BBRL-v8.94-GC-RandomAgent-one-MDP-controlled-smoke",
+  "classification": "NATIVE_SMOKE_TEST_NOT_EMPIRICAL_REPRODUCTION",
+  "source_archive_sha256": "88b0365eb6fe6e49bf8070a107eea03dc663bc62778a2725d9ad8b3fbe5016af",
+  "binary_sha256": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb",
+  "binary_size_bytes": 20403736,
+  "toolchain": {
+    "compiler": "g++ (Debian 14.2.0-19) 14.2.0",
+    "cmake": "3.31.6",
+    "build_mode": "Release",
+    "compatibility_flag": "-std=gnu++11 appended in disposable source copy"
+  },
+  "seeds": {
+    "experiment_generation": 894000,
+    "offline_learning": 894000,
+    "online_run": 894001
+  },
+  "protocol": {
+    "benchmark": "GC",
+    "prior": "GC",
+    "test": "GC",
+    "n_mdps": 1,
+    "trajectories_per_mdp": 1,
+    "gamma": 0.95,
+    "horizon": 250,
+    "threads": 1,
+    "safe_simulations": false,
+    "save_trajectories": false
+  },
+  "exit_statuses": {
+    "cmake_configure": 0,
+    "cmake_build": 0,
+    "new_experiment": 0,
+    "offline_learning": 0,
+    "run_experiment": 0,
+    "decompress_all": 0
+  },
+  "observed_stdout": {
+    "offline_time_ms": 0.0,
+    "online_time_per_trajectory_ms": 0.032959,
+    "expected_return_reported": 63.4271,
+    "confidence_interval_reported": [
+      63.4271,
+      63.4271
+    ]
+  },
+  "interpretation": "Single MDP/trajectory smoke test only. The displayed interval is degenerate at N=1 and has no inferential value. It is not compared with the paper and is not a reproduced benchmark result. This preliminary run created the experiment without --safe_simulations; native source consumes that flag only at experiment creation. It is retained as an initial diagnostic and is superseded for safe-mode validation by safe_simulation_corrected/.",
+  "result_serialization": {
+    "saveTraj_flag": 0,
+    "mdp_list_serialized": true,
+    "reward_list_serialized": true,
+    "mapping": "reward vectors are stored in rList in the same positional order as mdpList; no explicit stable external MDP identifier was found",
+    "full_transition_trajectories_saved": false
+  },
+  "files_sha256": {
+    "CMAKE_CXX11_COMPATIBILITY_SHIM.patch": "1cac4fbf4422d0efe05874cc29dd0ca73094723f18391e8c0ed878b21c25a31e",
+    "COMMANDS_v894.txt": "465fe9c22a7ada63998ca195bd48020f38b4e0757c2a689b55ccf57c84747d31",
+    "bin/BBRL-DDS": "b0388e65f92ca39d356fbc17bd519d55751eadd6899315ba5fcc71601513d8bb",
+    "bin/BBRL-zlib": "8259fa9bf1403d3e6f11410ddadbf5afbeb49e426470374414a0799757d75c39",
+    "cmake_configure.log": "7c310046cea3aadc85b0164c4d4b6535a314a429ea614325ea24aedd81e1225e",
+    "data/agents/GC-RandomAgent.dat": "a804de048f07f3fb85ec17cc74bf4fc79c31bc504dce6ec6a14f7c626ac3112b",
+    "data/agents/GC-RandomAgent.dat.zz": "c1a9cc78eac26b8c167b7e78113d50e92e55ff1e06a870c939189d32141912ef",
+    "data/distributions/GC-distrib.dat": "740310a3a16a6229aaeef66d909751763e523021b0afacb3b044b7a8ce5eeee4",
+    "data/experiments/v894-GC-pilot-controlled.dat": "0eb6b612bebb74eb202e8e289d9fcff8781268f263613d62d375b0dd2150d85d",
+    "data/experiments/v894-GC-pilot-controlled.dat.zz": "6e07212fe4b7b9931e155f8ad89e8106e69e6a8e6f0cee92454a7d25d3434296",
+    "data/results/v894-GC-RandomAgent.dat": "f478a5e7b693dfd6dbdf967a63733791ba9049f6d8c9a5370202d073528ec9d7",
+    "data/results/v894-GC-RandomAgent.dat.zz": "a0be67865555c7f844e0d88dffe8d4780696ee40feec5f4420a8a3b672279f25",
+    "native_build.log": "5a5056ac135ded087a343f8905bbbbf4043deffa312cc414b01a555c0dba174e",
+    "new_experiment.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "new_experiment.stdout": "c559ec359a58026cde90ecb41c11f3318509671349fd7cd7777c708672463ac7",
+    "offline.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "offline.stdout": "c2823005be4ebc099f37da3c257214df27636ab35ecfc3757bb49c7678fc9ef1",
+    "run.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "run.stdout": "5be02fccc24372ea63e3ffc60c69984aafe6484301379d2ed078df0205099344"
+  },
+  "safe_simulation_wiring_audit": {
+    "reference_makeInit_passes_flag": false,
+    "reference_makeRE_passes_flag": true,
+    "native_flag_consumption": "newExperiment only",
+    "preliminary_pilot_serialized_safeSim": false,
+    "corrected_pilot_serialized_safeSim": true,
+    "corrected_pilot_path": "safe_simulation_corrected/"
+  }
+}

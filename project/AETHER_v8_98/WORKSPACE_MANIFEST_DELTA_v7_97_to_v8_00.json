@@ -1,0 +1,78 @@
+{
+  "parent_checkpoint": "v7.97",
+  "checkpoint": "v8.00",
+  "new_files": [
+    {
+      "path": "src/aether_v6/bayes_rl_bbrl_native_exec_v798.py",
+      "sha256": "b63376b76a2973c72544d4b72eb130b4754c0efefedf61d35d990ccdefa80bde",
+      "bytes": 3047
+    },
+    {
+      "path": "tests/test_bayes_rl_bbrl_native_exec_v798.py",
+      "sha256": "d3ff41071cbe5faa2fa78bfcc1a7627a00e665f3f35b91dcd1e9fc2ea8cd6af8",
+      "bytes": 2483
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_bbrl_semantic_contract_v799.py",
+      "sha256": "40d9c42be3a9a4d9bb043fd76dda3226645bd3eb4984d2d59986a6596ff17c22",
+      "bytes": 2116
+    },
+    {
+      "path": "tests/test_bayes_rl_bbrl_semantic_contract_v799.py",
+      "sha256": "5501033484accb063cff7a0a9abbe3d4f6ddd550397bc786aa86427e6f037ec9",
+      "bytes": 1355
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_bbrl_reproducibility_v800.py",
+      "sha256": "8df9f297f39d62f043e612b445b8f5e3ccc16dea5b4b715ed887d744218bacd9",
+      "bytes": 2550
+    },
+    {
+      "path": "tests/test_bayes_rl_bbrl_reproducibility_v800.py",
+      "sha256": "ab9b658b524d904193167bf9726b3b818b431f3d5d492c4a2d466322654fd053",
+      "bytes": 1214
+    },
+    {
+      "path": "tools/validate_bbrl_semantic_record_v799.py",
+      "sha256": "22e5426d171d6bb5d55356689c70b1abd78cc4d88c51540795a7914f4140ca9a",
+      "bytes": 311
+    },
+    {
+      "path": "tools/create_bbrl_repro_manifest_v800.py",
+      "sha256": "bda564626bdbb8d3b3ab2804ad5c9fa5d73ac7879d3668ecb340124c92925552",
+      "bytes": 662
+    },
+    {
+      "path": "docs/AETHER_v7_98_v8_00_BBRL_Native_Conformance.md",
+      "sha256": "9df977e3df7d4402c2850ce2753afc2b143e2cace3e2b782fe9ad9d3d2baf2bf",
+      "bytes": 1731
+    },
+    {
+      "path": "diagnostics/bbrl_release_batch_v798_v800.json",
+      "sha256": "b7cb4670b36df546452a86c4186822bab1fc1762410b5243504ddf41b2676d51",
+      "bytes": 621
+    },
+    {
+      "path": "CURRENT_STATUS_v8_00.md",
+      "sha256": "9d2aead39ba84f424316d2dd4ea6a7ffcd085f60ef355c1dca8d412ad4263328",
+      "bytes": 817
+    },
+    {
+      "path": "STATE_v8_00_CONTINUATION.md",
+      "sha256": "a6559c4b551a24028b837b1b19bec7fb42776c18e4aed9ae01af912242cc572d",
+      "bytes": 1230
+    }
+  ],
+  "parent_files_missing": [],
+  "parent_files_modified": [],
+  "self_referential_manifest_excluded_from_integrity_check": true,
+  "validation": {
+    "parent_manifest_entries": 3629,
+    "parent_files_missing": 0,
+    "parent_files_modified_excluding_self_manifest": 0,
+    "new_python_ast_files": 8,
+    "new_json_files": 1,
+    "focused_bbrl_tests": "86 passed",
+    "full_repository_suite": "not run"
+  }
+}

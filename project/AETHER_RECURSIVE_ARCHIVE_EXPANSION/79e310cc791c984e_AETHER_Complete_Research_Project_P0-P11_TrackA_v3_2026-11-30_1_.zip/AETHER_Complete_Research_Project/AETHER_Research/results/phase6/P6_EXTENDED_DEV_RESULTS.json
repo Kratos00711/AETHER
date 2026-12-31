@@ -1,0 +1,155 @@
+{
+  "run_id": "AETHER-P6-EXT-DEV-2026-11-28-001",
+  "phase": "P6",
+  "seed_role": "development_only",
+  "n_seeds": 32,
+  "horizon": 6,
+  "exact_dp_mean_return": 0.875,
+  "exact_dp_prior_value": 0.8008873456790123,
+  "policies": {
+    "posterior_mean": {
+      "mean_return": 1.125,
+      "mean_paired_regret": -0.25,
+      "paired_regret_95_ci": [
+        -0.78125,
+        0.3125
+      ]
+    }
+  },
+  "probe_sensitivity": {
+    "0.5": {
+      "mean_return": 1.15625,
+      "mean_paired_regret": -0.28125,
+      "paired_regret_95_ci": [
+        -1.09375,
+        0.5
+      ],
+      "mean_probes_per_episode": 4.25,
+      "probe_rate_per_decision": 0.7083333333333334
+    },
+    "1.0": {
+      "mean_return": 1.15625,
+      "mean_paired_regret": -0.28125,
+      "paired_regret_95_ci": [
+        -1.09375,
+        0.53125
+      ],
+      "mean_probes_per_episode": 4.25,
+      "probe_rate_per_decision": 0.7083333333333334
+    },
+    "2.0": {
+      "mean_return": 1.15625,
+      "mean_paired_regret": -0.28125,
+      "paired_regret_95_ci": [
+        -1.09375,
+        0.5
+      ],
+      "mean_probes_per_episode": 4.25,
+      "probe_rate_per_decision": 0.7083333333333334
+    }
+  },
+  "bamcp_grid": {
+    "256_posterior_mean_greedy_root-robust_child": {
+      "spec": {
+        "simulations": 256,
+        "rollout_policy": "posterior_mean_greedy",
+        "rollout_epsilon": 0.1,
+        "root_recommendation": "robust_child"
+      },
+      "mean_return": 0.15625,
+      "mean_paired_regret": 0.71875,
+      "paired_regret_95_ci": [
+        -0.25,
+        1.6875
+      ]
+    },
+    "512_posterior_mean_greedy_root-robust_child": {
+      "spec": {
+        "simulations": 512,
+        "rollout_policy": "posterior_mean_greedy",
+        "rollout_epsilon": 0.1,
+        "root_recommendation": "robust_child"
+      },
+      "mean_return": 0.8125,
+      "mean_paired_regret": 0.0625,
+      "paired_regret_95_ci": [
+        -0.78125,
+        0.875
+      ]
+    },
+    "512_epsilon_greedy_root-robust_child": {
+      "spec": {
+        "simulations": 512,
+        "rollout_policy": "epsilon_greedy",
+        "rollout_epsilon": 0.1,
+        "root_recommendation": "robust_child"
+      },
+      "mean_return": 0.90625,
+      "mean_paired_regret": -0.03125,
+      "paired_regret_95_ci": [
+        -0.75,
+        0.71875
+      ]
+    },
+    "512_posterior_mean_greedy_root-max_mean": {
+      "spec": {
+        "simulations": 512,
+        "rollout_policy": "posterior_mean_greedy",
+        "rollout_epsilon": 0.1,
+        "root_recommendation": "max_mean"
+      },
+      "mean_return": 0.75,
+      "mean_paired_regret": 0.125,
+      "paired_regret_95_ci": [
+        -0.71875,
+        0.9375
+      ]
+    }
+  },
+  "interpretation": "Development-only sensitivity evidence; not confirmatory and not used to tune on test seeds.",
+  "configuration_path": "configs/phase6/extended_development.yaml",
+  "configuration_sha256": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+  "seed_manifest_path": "results/phase6/P6_EXTENDED_DEV_SEED_MANIFEST.json",
+  "seed_manifest_sha256": "f800d6ab7a86897b3eadb6c598e46f67c75c7b34b8c934083ed253616797c808",
+  "source_sha256": {
+    "configs/phase6/extended_development.yaml": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+    "scripts/run_phase6_extended_development.py": "fe557fb4f3808aab6d85d3b2007c11921ac01aa45439172adae6e07ab4adf30d",
+    "src/triage/planners/probe.py": "01650c1703b34019b057a1e806e9b193db942af4cc24ba8750eebcb4bb5430a4",
+    "src/triage/planners/arena_probe.py": "5ff358f333875e1393e8b064e8e86a3c74706d2a98ed5b2862188b194b05cdd6",
+    "src/triage/planners/bamcp.py": "369264eddf82fa36ff0096c3a14d2993f4eaff4d7f7a474391e524b99e9f63ef",
+    "src/triage/planners/allocator.py": "4ddd51f568e1f61e29499b1bdd531b80a584b7373cf2a5c84fec8aa4bce0c87e",
+    "src/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "src/triage/envs/arena_n.py": "7b1eded476f3915d5c7e74aabbf8599acef321d48faaba505ab7c12eb7c3f2e4",
+    "src/aether/envs/t1_repeated_game.py": "9496d946ba480928c04f9f0e6947ce0a476a136eaf6b9627f953b3c3085f9f40",
+    "src/aether/oracles/t1_dp.py": "795e7586bcfff00bf9472bf63b65f5bac30ec496e012fa922000a01d976bb952"
+  },
+  "source_sha256_at_run": {
+    "configs/phase6/extended_development.yaml": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+    "scripts/run_phase6_extended_development.py": "fe557fb4f3808aab6d85d3b2007c11921ac01aa45439172adae6e07ab4adf30d",
+    "src/triage/planners/probe.py": "01650c1703b34019b057a1e806e9b193db942af4cc24ba8750eebcb4bb5430a4",
+    "src/triage/planners/arena_probe.py": "5ff358f333875e1393e8b064e8e86a3c74706d2a98ed5b2862188b194b05cdd6",
+    "src/triage/planners/bamcp.py": "369264eddf82fa36ff0096c3a14d2993f4eaff4d7f7a474391e524b99e9f63ef",
+    "src/triage/planners/allocator.py": "4ddd51f568e1f61e29499b1bdd531b80a584b7373cf2a5c84fec8aa4bce0c87e",
+    "src/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "src/triage/envs/arena_n.py": "7b1eded476f3915d5c7e74aabbf8599acef321d48faaba505ab7c12eb7c3f2e4",
+    "src/aether/envs/t1_repeated_game.py": "9496d946ba480928c04f9f0e6947ce0a476a136eaf6b9627f953b3c3085f9f40",
+    "src/aether/oracles/t1_dp.py": "795e7586bcfff00bf9472bf63b65f5bac30ec496e012fa922000a01d976bb952"
+  },
+  "source_sha256_current": {
+    "configs/phase6/extended_development.yaml": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+    "pyproject.toml": "c6d9d21a7b0e874f44c1a3290519392c3c38ee8a6b9462b090976f36e4c0d37e",
+    "scripts/run_phase6_extended_development.py": "fe557fb4f3808aab6d85d3b2007c11921ac01aa45439172adae6e07ab4adf30d",
+    "src/aether/envs/t1_repeated_game.py": "9496d946ba480928c04f9f0e6947ce0a476a136eaf6b9627f953b3c3085f9f40",
+    "src/aether/oracles/t1_dp.py": "795e7586bcfff00bf9472bf63b65f5bac30ec496e012fa922000a01d976bb952",
+    "src/triage/envs/arena_n.py": "21daf38ac76c5417e5d7df75c67255d7279cdc4a6f44b439f9a8e5e9161c3b4e",
+    "src/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "src/triage/planners/__init__.py": "fac5e38f1453c3c3b57fb9c6f69bf935e104fb1b2cc221508e7f02328b9f6442",
+    "src/triage/planners/allocator.py": "807c1595550ecc6fe95ba44e305732218d54013f9218892314fe431a39832806",
+    "src/triage/planners/arena_probe.py": "79e459f17a8d4a250f20d7aac95a9596fa91d4331db800829872126f6824b2f4",
+    "src/triage/planners/bamcp.py": "369264eddf82fa36ff0096c3a14d2993f4eaff4d7f7a474391e524b99e9f63ef",
+    "src/triage/planners/probe.py": "01650c1703b34019b057a1e806e9b193db942af4cc24ba8750eebcb4bb5430a4"
+  },
+  "source_hash_note": "source_sha256_at_run preserves the original run-time snapshot; source_sha256_current is refreshed for the synchronized 1.6.0 release.",
+  "commit_hash": null,
+  "provenance_note": "No Git metadata in release; source/config/seed hashes recorded."
+}

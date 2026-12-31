@@ -1,0 +1,157 @@
+{
+  "classification": "development-only seed ledger; no v6 confirmatory seed manifest exists",
+  "confirmatory_seed_generation_authorized": false,
+  "development_roots": [
+    {
+      "purpose": "Arena-Deep initial H6-K2 comparison",
+      "seeds": "10001-10064",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H8-K3, H10-K3, H8-K4 design pilots",
+      "seeds": "20001-20048",
+      "status": "used-development-across-configurations"
+    },
+    {
+      "purpose": "Arena-Deep high-budget experiment interrupted by execution timeout",
+      "seeds": "30001-30032",
+      "status": "retired-possibly-started-do-not-reuse"
+    },
+    {
+      "purpose": "Arena-Deep H10-K5 pilot",
+      "seeds": "40001-40016",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H10-K5 depth-1 pilot",
+      "seeds": "50001-50012",
+      "status": "used-development"
+    },
+    {
+      "purpose": "IDS-VIDS-KG five-arm Bernoulli pilot",
+      "seeds": "61001-61020",
+      "status": "used-development"
+    },
+    {
+      "purpose": "One-parameter BMPS tuning pilot",
+      "seeds": "62001-62020",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Gaussian bandit-tree VOC pilot",
+      "seeds": "63001-63008",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option initial tuning",
+      "seeds": "64001-64008",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option initial evaluation",
+      "seeds": "64021-64040",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option second tuning",
+      "seeds": "64101-64132",
+      "status": "used-development"
+    },
+    {
+      "purpose": "BMPS multi-option second evaluation",
+      "seeds": "64201-64232",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H8-K4 G1 pilot",
+      "seeds": "71001-71032",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Arena-Deep H10-K5 G1 pilot",
+      "seeds": "72001-72016",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Independent BAMCP Arena-Deep pilot",
+      "seeds": "73001-73024",
+      "status": "used-development"
+    },
+    {
+      "purpose": "One-parameter BMPS preliminary tuning pilot",
+      "seeds": "101-110",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Corrected VOC prior/latent-world separation pilot after source audit",
+      "seeds": "63009-63016",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Corrected BAMCP tree-expansion and batch-probe G1 pilot",
+      "seeds": "83001-83032",
+      "status": "used-development"
+    },
+    {
+      "purpose": "Corrected BAMCP high-budget G1 diagnostic",
+      "seeds": "84001-84008",
+      "status": "used-development"
+    },
+    {
+      "purpose": "G1 tuning sweep using pre-child-registration BAMCP",
+      "seeds": "74001-74008",
+      "status": "retired-pre-v6.1-BAMCP"
+    },
+    {
+      "purpose": "G1 comparison using pre-child-registration BAMCP and single-observation PROBE",
+      "seeds": "75001-75032",
+      "status": "retired-pre-v6.1-semantics"
+    },
+    {
+      "purpose": "High-budget G1 diagnostic using pre-child-registration BAMCP",
+      "seeds": "76001-76008",
+      "status": "retired-pre-v6.1-BAMCP"
+    },
+    {
+      "purpose": "Post-child-registration but pre-batch-PROBE G1 pilot",
+      "seeds": "77001-77032",
+      "status": "retired-pre-v6.1-PROBE"
+    },
+    {
+      "purpose": "Post-child-registration but pre-batch-PROBE high-budget tuning",
+      "seeds": "78001-78008",
+      "status": "retired-pre-v6.1-PROBE"
+    },
+    {
+      "purpose": "Post-child-registration but pre-batch-PROBE G1 evaluation",
+      "seeds": "79001-79032",
+      "status": "retired-pre-v6.1-PROBE"
+    },
+    {
+      "purpose": "Delayed-chain pilot before BAMCP tree repair and batch PROBE",
+      "seeds": "80001-80016",
+      "status": "retired-pre-v6.1"
+    },
+    {
+      "purpose": "Delayed-chain pilot after tree repair but before batch PROBE",
+      "seeds": "81001-81016",
+      "status": "retired-pre-v6.1-PROBE"
+    },
+    {
+      "purpose": "Delayed-chain exact-DP comparison after tree repair but before batch PROBE",
+      "seeds": "82001-82064",
+      "status": "retired-pre-v6.1-PROBE"
+    }
+  ],
+  "notes": [
+    "Unit-test seeds are not research roots and are not listed here.",
+    "Development roots are not confirmatory evidence and may not be presented as such.",
+    "The v6 confirmatory family has not been generated.",
+    "Before freeze, compare every proposed confirmatory root against the full historical P9/v4/v5 used-and-retired seed corpus, not only the known root families.",
+    "Historical confirmatory outputs and seeds are not modified or replayed.",
+    "VOC pilot seeds 63001-63008 are retained as historical development evidence but are superseded for inference because the prior/latent-world semantics were not valid; corrected audit uses disjoint roots 63009-63016.",
+    "BAMCP pilot roots used before the child-node expansion repair are permanently non-confirmatory and cannot be recycled for confirmatory use. The corrected G1 development run is 83001-83032; high-budget diagnostic roots are 84001-84008.",
+    "The original probe observation model was dominated by harvest because both returned one Bernoulli observation and harvest paid reward. v6.1 now uses a three-trial diagnostic batch for PROBE; all earlier Arena G1/PROBE results are historical under the old observation semantics and are not pooled with v6.1.",
+    "All seed ranges 74001-82064 were used only for development and are retired from any confirmatory pool because they predate either the BAMCP child-node fix, the batch-PROBE observation model, or both. Only 83001-84008 represent corrected v6.1 G1 development roots."
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "pilot_id": "AETHER-v8.96c-BEB-common-test-MDP-paired-prior-pilot",
+  "agent": "BEBAgent",
+  "beta": 1.0,
+  "benchmarks": ["GC", "GDL", "Grid"],
+  "mdps_per_benchmark": 30,
+  "test_mdp_source": "v8.95 serialized accurate-distribution experiment; reused byte-identically within each prior pair",
+  "prior_conditions": {
+    "accurate": ["GC-distrib.dat", "GDL-distrib.dat", "Grid-distrib.dat"],
+    "inaccurate": ["UGC-distrib.dat", "UGDL-distrib.dat", "UGrid-distrib.dat"]
+  },
+  "run_seeds": {"GC": 896110, "GDL": 896120, "Grid": 896130},
+  "discount_factor": 0.95,
+  "horizon": 250,
+  "threads": 1,
+  "safe_simulations": true,
+  "per_command_wall_timeout_seconds": 90,
+  "peak_rss_measured": false,
+  "classification": "NATIVE_AGENT_EXECUTION_AND_PAIRED_PRIOR_DIAGNOSTIC_NOT_PAPER_REPRODUCTION"
+}

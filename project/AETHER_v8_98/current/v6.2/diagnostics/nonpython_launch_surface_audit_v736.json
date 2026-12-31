@@ -1,0 +1,1233 @@
+{
+  "schema": "aether.nonpython-launch-surface-audit.v736",
+  "status": "static_inventory_only_not_execution_proof",
+  "files_scanned": 95,
+  "files_with_launch_signals": 27,
+  "items": [
+    {
+      "path": ".github/workflows/aether-tests.yml",
+      "surface": "workflow_or_task",
+      "sha256": "601580c1358115896c1adbab138e3f15906a8c273cb1c280c73603d67c601b6d",
+      "size_bytes": 778,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 8,
+          "text": "    name: ${{ matrix.os }} / Python ${{ matrix.python-version }}"
+        },
+        {
+          "line": 13,
+          "text": "        python-version: ['3.11', '3.12', '3.13']"
+        },
+        {
+          "line": 17,
+          "text": "      - uses: actions/setup-python@v5"
+        },
+        {
+          "line": 19,
+          "text": "          python-version: ${{ matrix.python-version }}"
+        },
+        {
+          "line": 23,
+          "text": "        run: python -m pip install -r current/v6.2/requirements.txt"
+        },
+        {
+          "line": 26,
+          "text": "        run: python -m pytest -q"
+        }
+      ]
+    },
+    {
+      "path": "current/v6.2/RUN_TESTS_WORKSPACE.sh",
+      "surface": "shell",
+      "sha256": "8b8f1d965eb2a72d266e0dda43d5d6836af78ae4581d8c56b5b65f03e968ade6",
+      "size_bytes": 79,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 4,
+          "text": "python -m pytest -q"
+        }
+      ]
+    },
+    {
+      "path": "current/v6.2/pytest.ini",
+      "surface": "build_config",
+      "sha256": "a4b14745a9070ab9da3898633a80658a94094de90878b35f936bfa3822817e3c",
+      "size_bytes": 32,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "[pytest]"
+        },
+        {
+          "line": 2,
+          "text": "pythonpath = src tools"
+        }
+      ]
+    },
+    {
+      "path": "current/v6.2/run_tests.sh",
+      "surface": "shell",
+      "sha256": "794c337f6d989664d576e8e8cb7184af24be561ebe804ef2dedd734bc90f7217",
+      "size_bytes": 113,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 4,
+          "text": "python -m pytest -q"
+        },
+        {
+          "line": 5,
+          "text": "python -m compileall -q src tests"
+        }
+      ]
+    },
+    {
+      "path": "current/v6.3/RUN_TESTS_WORKSPACE.sh",
+      "surface": "shell",
+      "sha256": "1cefec77b9dbb19ab57a2107a66efaceff1161cd9f95c3314f7d1c33afac9077",
+      "size_bytes": 94,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 4,
+          "text": "PYTHONPATH=src python -m pytest -q"
+        }
+      ]
+    },
+    {
+      "path": "current/v6.3/run_tests.sh",
+      "surface": "shell",
+      "sha256": "cd08063fc5fdc115697b765dd6a09da53bba73aacea44bee7e48856ee98ad3b1",
+      "size_bytes": 128,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 4,
+          "text": "PYTHONPATH=src python -m pytest -q"
+        },
+        {
+          "line": 5,
+          "text": "python -m compileall -q src tests"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/.github/workflows/tests.yml",
+      "surface": "workflow_or_task",
+      "sha256": "02874a8943c7e1cc458e1f0cd464f2d78f682ca70d320c22c5779aa6996c8c7c",
+      "size_bytes": 899,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "      - uses: actions/setup-python@v5"
+        },
+        {
+          "line": 12,
+          "text": "          python-version: '3.13.5'"
+        },
+        {
+          "line": 13,
+          "text": "      - run: python -m pip install --upgrade pip"
+        },
+        {
+          "line": 14,
+          "text": "      - run: python -m pip install -r requirements-py313.lock"
+        },
+        {
+          "line": 15,
+          "text": "      - run: python -m pip check"
+        },
+        {
+          "line": 16,
+          "text": "      - run: python -m pip install --no-build-isolation --no-deps -e ."
+        },
+        {
+          "line": 17,
+          "text": "      - run: python scripts/run_phase6_probe.py"
+        },
+        {
+          "line": 18,
+          "text": "      - run: python -m pytest -q"
+        },
+        {
+          "line": 19,
+          "text": "      - run: python scripts/run_phase1_validation.py"
+        },
+        {
+          "line": 20,
+          "text": "      - run: python scripts/run_phase2_validation.py"
+        },
+        {
+          "line": 21,
+          "text": "      - run: python scripts/run_phase3_validation.py"
+        },
+        {
+          "line": 22,
+          "text": "      - run: python scripts/run_statistical_calibration.py"
+        },
+        {
+          "line": 23,
+          "text": "      - run: python scripts/check_phase0.py"
+        },
+        {
+          "line": 24,
+          "text": "      - run: python scripts/check_runtime_lock.py"
+        },
+        {
+          "line": 25,
+          "text": "      - run: python -m compileall -q src tests scripts"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/Makefile",
+      "surface": "build_config",
+      "sha256": "86e45aa96f7c059c6e952f145aad22341224daae1e5bc1dd82878d399b7745c1",
+      "size_bytes": 448,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "PYTHON ?= python"
+        },
+        {
+          "line": 6,
+          "text": "\tPYTHONPATH=src $(PYTHON) -m pytest -q"
+        },
+        {
+          "line": 9,
+          "text": "\t$(PYTHON) scripts/check_phase0.py"
+        },
+        {
+          "line": 12,
+          "text": "\t$(PYTHON) scripts/check_runtime_lock.py"
+        },
+        {
+          "line": 15,
+          "text": "\t$(PYTHON) -m compileall -q src tests scripts"
+        },
+        {
+          "line": 18,
+          "text": "\t$(PYTHON) -m pip check"
+        },
+        {
+          "line": 23,
+          "text": "\tPYTHONPATH=src $(PYTHON) -m triage.experiments.run_phase5_allocator_validation"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/phase5_source_snapshot/configs/phase5/global_allocator.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "f9e1e17b0729a5271fa4627e7c344043fc8eb345aebc01357b35fa02550c6b10",
+      "size_bytes": 576,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/pre_p6_source_snapshot/configs/phase6/extended_development.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+      "size_bytes": 801,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/pre_p6_source_snapshot/configs/phase6/probe.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+      "size_bytes": 398,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/pre_p6_source_snapshot/configs/phase6/scientific_validation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a3a41951546b54e324530f10acc82eaf8a9dd21c40398e7b86af44d1b676306c",
+      "size_bytes": 607,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/pre_p6_source_snapshot/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "c6d9d21a7b0e874f44c1a3290519392c3c38ee8a6b9462b090976f36e4c0d37e",
+      "size_bytes": 753,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/archive/pre_p8_source_snapshot/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "efbaafd7a8e6540d9b1e6387660733d32452b1d61f77f685adeabce24c2d4baf",
+      "size_bytes": 753,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase1/t1.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "de40ebdfaee3e2b7bba7ff68d820a9d1e3165f07f58858a5ebac7d31e72a93d0",
+      "size_bytes": 1104,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 5,
+          "text": "python: \"3.13.5\""
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase2/estimators.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "d1530c975efe4cc574490398e9a90d8a709d20e1937badb763fff08a36e86324",
+      "size_bytes": 453,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase3/arena_n.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "d9fee1413f69be30f8e6bbebca7022a3f68dd3caf64ee5f4f901ca76929ff1c5",
+      "size_bytes": 720,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase3/multistep.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "b399fd35d9858e696919cdda46ff85911269c81235348f5af52123c995a6a046",
+      "size_bytes": 437,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase4/development_investigation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "11755a0ce551d0740693f10fea771bcb8bb4186755b562c0ada6cdbd99cbddf1",
+      "size_bytes": 629,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase4/statistical_calibration.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "243cea664a005e8384b2488f198170ec253d2fd14edbf0d15394046052f603bd",
+      "size_bytes": 469,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase4/think_router.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "dbba2e7b6c52b0e8cbf6c28a042681255889e6748bda8ed941adcaaa07a1c3ac",
+      "size_bytes": 584,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase5/global_allocator.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "f9e1e17b0729a5271fa4627e7c344043fc8eb345aebc01357b35fa02550c6b10",
+      "size_bytes": 576,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase5/kg_sensitivity_exact.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a4412e658609029bba267ef09f876b332a8ddceca727697ac99e3dbdc717a03d",
+      "size_bytes": 380,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase5/kg_sensitivity_mc32.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "8c52bf563e581a1564ef56053a8b88ec204d639ab73dc2bad47720b5b2b540d2",
+      "size_bytes": 376,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase6/extended_development.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+      "size_bytes": 801,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase6/probe.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+      "size_bytes": 398,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase6/scientific_validation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a3a41951546b54e324530f10acc82eaf8a9dd21c40398e7b86af44d1b676306c",
+      "size_bytes": 607,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase7/shift_validation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "15bc477a2505bae46b7ab297220c7c8269ffece2f48f4012a680bfc4f16f26ec",
+      "size_bytes": 1177,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N16.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "0785ed78895b0ac0a2180f87085b356e13b480ad9733942b9206c4dfabf4bc75",
+      "size_bytes": 407,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N256.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "025dc7a3d7914a9275134f51c51f7ea09cee34ed009616ec51b12c9839c73a89",
+      "size_bytes": 408,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N4.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "38f8b824ddab452e75860081ce13da6e2f3b186d44c9cec0acdfbd35dc7649f1",
+      "size_bytes": 405,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N64.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "6d92f24a22db5f66fbc1747b30b537bd82fd356c9eeb61c28e07ddf4b66eb499",
+      "size_bytes": 407,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3/equal_wallclock.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a618d4ffc01086ecd256392fb9dfb24348d0819a339dccf6bd635b2dd3486eb0",
+      "size_bytes": 409,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N16.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "5167f0d9bb47ac06f549cd9362f61c42498ebeddf49e3404891ed494e18ac579",
+      "size_bytes": 406,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N256.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "9bce5a543fb256a15ca5d9af8105124e838f7c4fe7e7004522db9f50e29d3482",
+      "size_bytes": 408,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N4.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "8f69e92d9d8de2540bb2d47d34c486f5002205ffd9cd771beb230a72dd8beaa3",
+      "size_bytes": 404,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N64.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "50a6b0de009d769c74401dd5cad271f1f052457061b59a8224c04b8961f5ad0b",
+      "size_bytes": 407,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/amendment_e3_v2/equal_wallclock.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "2768fc2e93b299a938d92683249eab1c4f88cd0d1dd3ee476df680207ee9497c",
+      "size_bytes": 409,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e1_estimators.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "e72c9a27535bb4fa6ccdab381ff75eaa4d26435f57f24ec09a2b7fad10592fda",
+      "size_bytes": 529,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e2_think.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "29613e837628d367a375997e5a89a094704460b576e502af37b00d5639bb35e4",
+      "size_bytes": 629,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N16.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "e508fe8e75406a94be212a38e57661d407073c4d4c26e0701188390dfcef89a2",
+      "size_bytes": 403,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N256.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "af09f2dae4f0dbcb59f42dca8a5232bc1650082bf749f5d885016f5a51a60966",
+      "size_bytes": 405,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N4.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "7fb4c2fbc959105213117f78a464d1d7fe52aa9e894425618d9df282ec5b5bed",
+      "size_bytes": 402,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N64.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "e22300dcbdf44e0d966e5072d2e95ab3f90687cf822c7d9662922f9e7183d7b6",
+      "size_bytes": 403,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/phase9/e3_allocator/equal_wallclock.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "70c7ea7b871475670339180d65ef2f03a922e5156b36f566fd5a60b277db5e70",
+      "size_bytes": 414,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/t1.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "517281131664ac10aabea8725586c04d793b445ffce56af10b6bc5acc78a80fd",
+      "size_bytes": 987,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 4,
+          "text": "python: \"3.13.5\""
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/configs/t1_proposal.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "f57ae934bdfa57db6ff1196ccc52db45aff197add03a6e02704c78323f3ccb94",
+      "size_bytes": 1791,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 5,
+          "text": "python: \"3.13.5\""
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "05c3efc0637df42e3c738d4332cbb0e4a72c1416db28c31db2aa406e8c83db36",
+      "size_bytes": 758,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\".\", \"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/scripts/run_phase5_n256_parallel.sh",
+      "surface": "shell",
+      "sha256": "6dffe75bfb25e746d4df833616411019be4b73b9c3a1f67f5ccd62cb83ff12a5",
+      "size_bytes": 813,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 6,
+          "text": "    PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u - <<PY > \"/mnt/data/AETHER_P5_work/N256_${start}.log\" 2>&1"
+        },
+        {
+          "line": 14,
+          "text": "print('completed',p,'records',len(r['records']),'seconds',round(time.perf_counter()-t,1),'runner_sha256',r['metadata']['source_sha256']['run_phase5_allocator_validation.py'],flush=True)"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/AETHER_Complete_Research_Project/AETHER_Research/scripts/run_phase5_n256_precision_tail.sh",
+      "surface": "shell",
+      "sha256": "7e8bfe7270796d0ff1e5021297fd0e43a8f076891ba518910f035ee04267e458",
+      "size_bytes": 814,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 6,
+          "text": "    PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u - <<PY > \"/mnt/data/AETHER_P5_work/N256_tail_${start}.log\" 2>&1"
+        },
+        {
+          "line": 14,
+          "text": "print('completed',p,'records',len(r['records']),'seconds',round(time.perf_counter()-t,1),'runner_sha256',r['metadata']['source_sha256']['run_phase5_allocator_validation.py'],flush=True)"
+        }
+      ]
+    },
+    {
+      "path": "historical/TrackB_G1-G4/reference/dependency-pins/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "05c3efc0637df42e3c738d4332cbb0e4a72c1416db28c31db2aa406e8c83db36",
+      "size_bytes": 758,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\".\", \"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/.github/workflows/tests.yml",
+      "surface": "workflow_or_task",
+      "sha256": "02874a8943c7e1cc458e1f0cd464f2d78f682ca70d320c22c5779aa6996c8c7c",
+      "size_bytes": 899,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "      - uses: actions/setup-python@v5"
+        },
+        {
+          "line": 12,
+          "text": "          python-version: '3.13.5'"
+        },
+        {
+          "line": 13,
+          "text": "      - run: python -m pip install --upgrade pip"
+        },
+        {
+          "line": 14,
+          "text": "      - run: python -m pip install -r requirements-py313.lock"
+        },
+        {
+          "line": 15,
+          "text": "      - run: python -m pip check"
+        },
+        {
+          "line": 16,
+          "text": "      - run: python -m pip install --no-build-isolation --no-deps -e ."
+        },
+        {
+          "line": 17,
+          "text": "      - run: python scripts/run_phase6_probe.py"
+        },
+        {
+          "line": 18,
+          "text": "      - run: python -m pytest -q"
+        },
+        {
+          "line": 19,
+          "text": "      - run: python scripts/run_phase1_validation.py"
+        },
+        {
+          "line": 20,
+          "text": "      - run: python scripts/run_phase2_validation.py"
+        },
+        {
+          "line": 21,
+          "text": "      - run: python scripts/run_phase3_validation.py"
+        },
+        {
+          "line": 22,
+          "text": "      - run: python scripts/run_statistical_calibration.py"
+        },
+        {
+          "line": 23,
+          "text": "      - run: python scripts/check_phase0.py"
+        },
+        {
+          "line": 24,
+          "text": "      - run: python scripts/check_runtime_lock.py"
+        },
+        {
+          "line": 25,
+          "text": "      - run: python -m compileall -q src tests scripts"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/Makefile",
+      "surface": "build_config",
+      "sha256": "86e45aa96f7c059c6e952f145aad22341224daae1e5bc1dd82878d399b7745c1",
+      "size_bytes": 448,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "PYTHON ?= python"
+        },
+        {
+          "line": 6,
+          "text": "\tPYTHONPATH=src $(PYTHON) -m pytest -q"
+        },
+        {
+          "line": 9,
+          "text": "\t$(PYTHON) scripts/check_phase0.py"
+        },
+        {
+          "line": 12,
+          "text": "\t$(PYTHON) scripts/check_runtime_lock.py"
+        },
+        {
+          "line": 15,
+          "text": "\t$(PYTHON) -m compileall -q src tests scripts"
+        },
+        {
+          "line": 18,
+          "text": "\t$(PYTHON) -m pip check"
+        },
+        {
+          "line": 23,
+          "text": "\tPYTHONPATH=src $(PYTHON) -m triage.experiments.run_phase5_allocator_validation"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/phase5_source_snapshot/configs/phase5/global_allocator.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "f9e1e17b0729a5271fa4627e7c344043fc8eb345aebc01357b35fa02550c6b10",
+      "size_bytes": 576,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/pre_p6_source_snapshot/configs/phase6/extended_development.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+      "size_bytes": 801,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/pre_p6_source_snapshot/configs/phase6/probe.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+      "size_bytes": 398,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/pre_p6_source_snapshot/configs/phase6/scientific_validation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a3a41951546b54e324530f10acc82eaf8a9dd21c40398e7b86af44d1b676306c",
+      "size_bytes": 607,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/pre_p6_source_snapshot/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "c6d9d21a7b0e874f44c1a3290519392c3c38ee8a6b9462b090976f36e4c0d37e",
+      "size_bytes": 753,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/archive/pre_p8_source_snapshot/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "efbaafd7a8e6540d9b1e6387660733d32452b1d61f77f685adeabce24c2d4baf",
+      "size_bytes": 753,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase1/t1.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "de40ebdfaee3e2b7bba7ff68d820a9d1e3165f07f58858a5ebac7d31e72a93d0",
+      "size_bytes": 1104,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 5,
+          "text": "python: \"3.13.5\""
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase2/estimators.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "d1530c975efe4cc574490398e9a90d8a709d20e1937badb763fff08a36e86324",
+      "size_bytes": 453,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase3/arena_n.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "d9fee1413f69be30f8e6bbebca7022a3f68dd3caf64ee5f4f901ca76929ff1c5",
+      "size_bytes": 720,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase3/multistep.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "b399fd35d9858e696919cdda46ff85911269c81235348f5af52123c995a6a046",
+      "size_bytes": 437,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase4/development_investigation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "11755a0ce551d0740693f10fea771bcb8bb4186755b562c0ada6cdbd99cbddf1",
+      "size_bytes": 629,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase4/statistical_calibration.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "243cea664a005e8384b2488f198170ec253d2fd14edbf0d15394046052f603bd",
+      "size_bytes": 469,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase4/think_router.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "dbba2e7b6c52b0e8cbf6c28a042681255889e6748bda8ed941adcaaa07a1c3ac",
+      "size_bytes": 584,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase5/global_allocator.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "f9e1e17b0729a5271fa4627e7c344043fc8eb345aebc01357b35fa02550c6b10",
+      "size_bytes": 576,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase5/kg_sensitivity_exact.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a4412e658609029bba267ef09f876b332a8ddceca727697ac99e3dbdc717a03d",
+      "size_bytes": 380,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase5/kg_sensitivity_mc32.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "8c52bf563e581a1564ef56053a8b88ec204d639ab73dc2bad47720b5b2b540d2",
+      "size_bytes": 376,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase6/extended_development.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "407b6a843dca74a175615897ed76cfc7ad3c90c1632d52de5392047245db01eb",
+      "size_bytes": 801,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase6/probe.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+      "size_bytes": 398,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase6/scientific_validation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a3a41951546b54e324530f10acc82eaf8a9dd21c40398e7b86af44d1b676306c",
+      "size_bytes": 607,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase7/shift_validation.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "15bc477a2505bae46b7ab297220c7c8269ffece2f48f4012a680bfc4f16f26ec",
+      "size_bytes": 1177,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N16.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "0785ed78895b0ac0a2180f87085b356e13b480ad9733942b9206c4dfabf4bc75",
+      "size_bytes": 407,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N256.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "025dc7a3d7914a9275134f51c51f7ea09cee34ed009616ec51b12c9839c73a89",
+      "size_bytes": 408,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N4.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "38f8b824ddab452e75860081ce13da6e2f3b186d44c9cec0acdfbd35dc7649f1",
+      "size_bytes": 405,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3/equal_budget_N64.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "6d92f24a22db5f66fbc1747b30b537bd82fd356c9eeb61c28e07ddf4b66eb499",
+      "size_bytes": 407,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3/equal_wallclock.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "a618d4ffc01086ecd256392fb9dfb24348d0819a339dccf6bd635b2dd3486eb0",
+      "size_bytes": 409,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N16.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "5167f0d9bb47ac06f549cd9362f61c42498ebeddf49e3404891ed494e18ac579",
+      "size_bytes": 406,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N256.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "9bce5a543fb256a15ca5d9af8105124e838f7c4fe7e7004522db9f50e29d3482",
+      "size_bytes": 408,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N4.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "8f69e92d9d8de2540bb2d47d34c486f5002205ffd9cd771beb230a72dd8beaa3",
+      "size_bytes": 404,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3_v2/equal_budget_N64.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "50a6b0de009d769c74401dd5cad271f1f052457061b59a8224c04b8961f5ad0b",
+      "size_bytes": 407,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/amendment_e3_v2/equal_wallclock.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "2768fc2e93b299a938d92683249eab1c4f88cd0d1dd3ee476df680207ee9497c",
+      "size_bytes": 409,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e1_estimators.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "e72c9a27535bb4fa6ccdab381ff75eaa4d26435f57f24ec09a2b7fad10592fda",
+      "size_bytes": 529,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e2_think.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "29613e837628d367a375997e5a89a094704460b576e502af37b00d5639bb35e4",
+      "size_bytes": 629,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N16.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "e508fe8e75406a94be212a38e57661d407073c4d4c26e0701188390dfcef89a2",
+      "size_bytes": 403,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N256.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "af09f2dae4f0dbcb59f42dca8a5232bc1650082bf749f5d885016f5a51a60966",
+      "size_bytes": 405,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N4.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "7fb4c2fbc959105213117f78a464d1d7fe52aa9e894425618d9df282ec5b5bed",
+      "size_bytes": 402,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e3_allocator/equal_budget_N64.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "e22300dcbdf44e0d966e5072d2e95ab3f90687cf822c7d9662922f9e7183d7b6",
+      "size_bytes": 403,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/phase9/e3_allocator/equal_wallclock.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "70c7ea7b871475670339180d65ef2f03a922e5156b36f566fd5a60b277db5e70",
+      "size_bytes": 414,
+      "parse_status": "text_scan",
+      "launch_signals": []
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/t1.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "517281131664ac10aabea8725586c04d793b445ffce56af10b6bc5acc78a80fd",
+      "size_bytes": 987,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 4,
+          "text": "python: \"3.13.5\""
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/configs/t1_proposal.yaml",
+      "surface": "workflow_or_task",
+      "sha256": "f57ae934bdfa57db6ff1196ccc52db45aff197add03a6e02704c78323f3ccb94",
+      "size_bytes": 1791,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 5,
+          "text": "python: \"3.13.5\""
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/pyproject.toml",
+      "surface": "build_config",
+      "sha256": "05c3efc0637df42e3c738d4332cbb0e4a72c1416db28c31db2aa406e8c83db36",
+      "size_bytes": 758,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 10,
+          "text": "requires-python = \">=3.13,<3.14\""
+        },
+        {
+          "line": 22,
+          "text": "dev = [\"pytest>=9,<10\"]"
+        },
+        {
+          "line": 28,
+          "text": "[tool.pytest.ini_options]"
+        },
+        {
+          "line": 31,
+          "text": "pythonpath = [\".\", \"src\"]"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/scripts/run_phase5_n256_parallel.sh",
+      "surface": "shell",
+      "sha256": "6dffe75bfb25e746d4df833616411019be4b73b9c3a1f67f5ccd62cb83ff12a5",
+      "size_bytes": 813,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 6,
+          "text": "    PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u - <<PY > \"/mnt/data/AETHER_P5_work/N256_${start}.log\" 2>&1"
+        },
+        {
+          "line": 14,
+          "text": "print('completed',p,'records',len(r['records']),'seconds',round(time.perf_counter()-t,1),'runner_sha256',r['metadata']['source_sha256']['run_phase5_allocator_validation.py'],flush=True)"
+        }
+      ]
+    },
+    {
+      "path": "historical/main_P0-P11_TrackA/AETHER_Research/scripts/run_phase5_n256_precision_tail.sh",
+      "surface": "shell",
+      "sha256": "7e8bfe7270796d0ff1e5021297fd0e43a8f076891ba518910f035ee04267e458",
+      "size_bytes": 814,
+      "parse_status": "text_scan",
+      "launch_signals": [
+        {
+          "line": 1,
+          "text": "#!/usr/bin/env bash"
+        },
+        {
+          "line": 6,
+          "text": "    PYTHONPATH=src OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -u - <<PY > \"/mnt/data/AETHER_P5_work/N256_tail_${start}.log\" 2>&1"
+        },
+        {
+          "line": 14,
+          "text": "print('completed',p,'records',len(r['records']),'seconds',round(time.perf_counter()-t,1),'runner_sha256',r['metadata']['source_sha256']['run_phase5_allocator_validation.py'],flush=True)"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Text matches are candidate launch signals, not proof that commands execute.",
+    "Generated files, remote CI configuration, external schedulers and ignored/unavailable files are outside this inventory.",
+    "Notebook code cells were parsed but never executed.",
+    "No experiments or confirmatory runs were launched."
+  ]
+}

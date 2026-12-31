@@ -1,0 +1,28 @@
+{
+  "schema": "aether.bbrl.native_source_acquisition_attempt.v889",
+  "date": "2026-12-05",
+  "release_linked_commit_sha": "5bc9913f022973dee8b5890fbae15edb900fdb0f",
+  "attempts": [
+    {
+      "kind": "commit_archive",
+      "url": "https://codeload.github.com/mcastron/BBRL/tar.gz/5bc9913f022973dee8b5890fbae15edb900fdb0f",
+      "result": "not_accessible_via_web_tool",
+      "bytes_retrieved": false,
+      "sha256": null
+    },
+    {
+      "kind": "tag_ref_api",
+      "url": "https://api.github.com/repos/mcastron/BBRL/git/ref/tags/2.0",
+      "result": "not_accessible_via_web_tool",
+      "response_verified": false
+    },
+    {
+      "kind": "commit_api",
+      "url": "https://api.github.com/repos/mcastron/BBRL/commits/5bc9913f022973dee8b5890fbae15edb900fdb0f",
+      "result": "not_accessible_via_web_tool",
+      "response_verified": false
+    }
+  ],
+  "admission": "BLOCKED",
+  "note": "The release-linked commit permalink is observed, but the tag ref target and source archive remain unverified; no source bytes or archive digest were created."
+}

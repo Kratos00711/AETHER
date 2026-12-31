@@ -1,0 +1,21 @@
+newExperiment() reads bool safeSimulations = parsing::hasFlag(argc, argv, "--safe_simulations") and passes it to the Experiment constructor. runExperiment() loads the serialized Experiment and does not read or override --safe_simulations. The checked-in makeInit.lua command omits --safe_simulations, while makeRE.lua places the flag in the run command. Therefore the checked-in generated experiment is serialized with safeSim=false; the later run-stage flag does not change it. The corrected diagnostic passes --safe_simulations at --new_experiment time and confirms serialized safe_simulations=true.
+
+--- newExperiment excerpt ---
+void newExperiment(int argc, char* argv[])   throw (parsing::ParsingException);
+
+--- runExperiment excerpt ---
+void runExperiment(int argc, char* argv[])   throw (AgentException,
+                                                    MDPException,
+                                                    parsing::ParsingException);
+
+void mdpDistribGen(int argc, char* argv[]) throw (MDPException,
+                                                  parsing::ParsingException);
+void formulaSetGen(int argc, char* argv[]) throw (parsing::ParsingException);
+void slSamplesGen(int argc, char* argv[])  throw (bad_cast,
+                                                  parsing::ParsingException);
+void newAgentFactory(int argc, char* argv[]) throw (SerializableException,
+                                                    parsing::ParsingException);
+
+void help();
+
+

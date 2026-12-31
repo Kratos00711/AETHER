@@ -1,0 +1,94 @@
+{
+  "gate_promotion_performed": false,
+  "gate_status_snapshot": {
+    "G0": {
+      "reason": "Mathematical estimand review and independent human expert review remain outstanding.",
+      "status": "OPEN"
+    },
+    "G1": {
+      "reason": "Frozen v4 point estimate does not clear registered acceptance criteria.",
+      "status": "NOT PASSED"
+    },
+    "G2": {
+      "reason": "Full estimator calibration and required evidence package remain incomplete.",
+      "status": "OPEN / INCOMPLETE"
+    },
+    "G3": {
+      "reason": "Oracle diagnostic is not evidence of deployable allocator performance.",
+      "status": "OPEN / NOT DEMONSTRATED"
+    },
+    "G4": {
+      "reason": "Required canonical comparator coverage and matched-budget evidence remain incomplete.",
+      "status": "OPEN / NOT PASSED"
+    },
+    "G5": {
+      "reason": "Independent reproduction and external benchmark evidence remain incomplete.",
+      "status": "OPEN / INCOMPLETE"
+    },
+    "G6": {
+      "reason": "Final evidence and release audit are not complete.",
+      "status": "NOT FROZEN"
+    }
+  },
+  "limitations": [
+    "Path presence is not proof that an artifact is complete, frozen, valid, or independently reviewed.",
+    "The v6 preregistration is explicitly a draft; thresholds and confirmatory seed manifest are not frozen.",
+    "The comparator fidelity registry is an internal bounded source-to-code review, not independent peer review.",
+    "No confirmatory experiments, seeds, tuning campaigns, or gate promotions are performed.",
+    "This audit is an internal engineering check, not an independent reproducibility certification."
+  ],
+  "missing_or_incomplete_roles": [
+    "confirmatory_test_seed_manifest",
+    "evaluation_world_manifest"
+  ],
+  "preregistration_complete": false,
+  "preregistration_roles": {
+    "analysis_plan_and_exclusions": {
+      "candidate_path": "prereg/prereg_v6_draft.md",
+      "status": "draft_candidate"
+    },
+    "comparator_fidelity_registry": {
+      "candidate_path": "diagnostics/COMPARATOR_FIDELITY_REGISTRY_v741.json",
+      "status": "internal_review_not_independent"
+    },
+    "confirmatory_test_seed_manifest": {
+      "candidate_path": null,
+      "status": "missing_no_confirmatory_seeds_generated"
+    },
+    "current_source_revision_and_hashes": {
+      "candidate_path": "WORKSPACE_MANIFEST_DELTA_v7_38_to_v7_43.json",
+      "status": "release_hash_manifest_present_git_commit_id_not_recorded"
+    },
+    "deviation_and_failure_log": {
+      "candidate_path": "diagnostics/DEVIATION_AND_FAILURE_LOG_v7_43.md",
+      "status": "release_deviation_log_present"
+    },
+    "environment_and_dependencies": {
+      "candidate_path": "requirements.txt",
+      "status": "present_environment_specification"
+    },
+    "evaluation_world_manifest": {
+      "candidate_path": null,
+      "status": "missing_frozen_confirmatory_world_manifest"
+    },
+    "hypothesis_registry": {
+      "candidate_path": "prereg/prereg_v6_draft.md",
+      "status": "draft_candidate"
+    },
+    "objective_and_budget_contract": {
+      "candidate_path": "src/aether_v6/budget_objective_contract_v742.py",
+      "status": "engineering_schema_only_not_frozen_protocol"
+    },
+    "primary_estimands_and_thresholds": {
+      "candidate_path": "prereg/prereg_v6_draft.md",
+      "status": "draft_candidate_thresholds_not_frozen"
+    },
+    "reproduction_instructions": {
+      "candidate_path": "docs/REPRODUCE_v7_43.md",
+      "status": "current_release_engineering_validation_runbook"
+    }
+  },
+  "root_label": "v6.2",
+  "schema": "aether.reproducibility-package-audit.v1",
+  "scientific_runs_performed": false
+}

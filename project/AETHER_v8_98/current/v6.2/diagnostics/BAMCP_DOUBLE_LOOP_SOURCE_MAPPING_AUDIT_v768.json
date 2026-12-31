@@ -1,0 +1,143 @@
+{
+  "checks": {
+    "1000_step_fixed_policy_returns_right_200_left_400": true,
+    "all_18_transition_rows_match_independent_literal": true,
+    "discounted_fixed_loop_values_match_geometric_series": true,
+    "known_R_s_a_rewards_independent_of_sampled_successor": true,
+    "symmetric_dirichlet_component_alpha_is_one_ninth": true
+  },
+  "classification": "DEVELOPMENT_SOURCE_MAPPING_AUDIT_NOT_CONFIRMATORY",
+  "fixed_policy_checks": {
+    "left_loop_1000_step_return": 400.0,
+    "left_loop_discounted_value": 7.2010399212046865,
+    "right_loop_1000_step_return": 200.0,
+    "right_loop_discounted_value": 3.6005199606023433
+  },
+  "limitations": [
+    "This audit validates the encoded task and prior, not the full BAMCP policy or empirical result.",
+    "Reward and prior semantics still require author-code parity review."
+  ],
+  "mismatches": [],
+  "prior": {
+    "component_alpha": 0.1111111111111111,
+    "components_per_row": 9,
+    "total_concentration": 1.0
+  },
+  "schema": "aether.bamcp-double-loop-source-mapping-audit.v1",
+  "source": "Guez, Silver & Dayan (2013), JAIR 48, Figure 9(a), pp. 866-867; Strens (1999), Figure 4.3 and Section 4.10",
+  "source_urls": [
+    "https://www.gatsby.ucl.ac.uk/~aguez/files/guez_jair2013.pdf",
+    "https://citeseerx.ist.psu.edu/document?doi=f8cf3870c90c87176e62d5313e4a6b8b274b4e47&repid=rep1&type=pdf"
+  ],
+  "state_action_rows": [
+    {
+      "action": "a",
+      "next_state": 1,
+      "reward": 0.0,
+      "state": 0
+    },
+    {
+      "action": "b",
+      "next_state": 5,
+      "reward": 0.0,
+      "state": 0
+    },
+    {
+      "action": "a",
+      "next_state": 2,
+      "reward": 0.0,
+      "state": 1
+    },
+    {
+      "action": "b",
+      "next_state": 2,
+      "reward": 0.0,
+      "state": 1
+    },
+    {
+      "action": "a",
+      "next_state": 3,
+      "reward": 0.0,
+      "state": 2
+    },
+    {
+      "action": "b",
+      "next_state": 3,
+      "reward": 0.0,
+      "state": 2
+    },
+    {
+      "action": "a",
+      "next_state": 4,
+      "reward": 0.0,
+      "state": 3
+    },
+    {
+      "action": "b",
+      "next_state": 4,
+      "reward": 0.0,
+      "state": 3
+    },
+    {
+      "action": "a",
+      "next_state": 0,
+      "reward": 1.0,
+      "state": 4
+    },
+    {
+      "action": "b",
+      "next_state": 0,
+      "reward": 1.0,
+      "state": 4
+    },
+    {
+      "action": "a",
+      "next_state": 0,
+      "reward": 0.0,
+      "state": 5
+    },
+    {
+      "action": "b",
+      "next_state": 6,
+      "reward": 0.0,
+      "state": 5
+    },
+    {
+      "action": "a",
+      "next_state": 0,
+      "reward": 0.0,
+      "state": 6
+    },
+    {
+      "action": "b",
+      "next_state": 7,
+      "reward": 0.0,
+      "state": 6
+    },
+    {
+      "action": "a",
+      "next_state": 0,
+      "reward": 0.0,
+      "state": 7
+    },
+    {
+      "action": "b",
+      "next_state": 8,
+      "reward": 0.0,
+      "state": 7
+    },
+    {
+      "action": "a",
+      "next_state": 0,
+      "reward": 2.0,
+      "state": 8
+    },
+    {
+      "action": "b",
+      "next_state": 0,
+      "reward": 2.0,
+      "state": 8
+    }
+  ],
+  "status": "PASS"
+}

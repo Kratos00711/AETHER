@@ -1,0 +1,78 @@
+{
+  "schema": "aether.bbrl_500mdp_experiment_validation.v908",
+  "experiments": {
+    "GC": {
+      "raw_path": "confirmatory_protocol_v908/data/experiments/v908-GC-500mdp-safe.dat",
+      "raw_sha256": "2b1c4e8447caec5d55100e36001bf8c979579bcbeb274702d8bace6d4298a6f7",
+      "compressed_path": "confirmatory_protocol_v908/data/experiments/v908-GC-500mdp-safe.dat.zz",
+      "compressed_sha256": "7166c83949d23c92973b34e39caccda38067b8c9d50d2c51f2ed59fc15c61a3e",
+      "parsed": {
+        "mdp_count": 500,
+        "simulations_per_mdp": 1,
+        "gamma": 0.95,
+        "horizon": 250,
+        "safe_simulations": true,
+        "trailing_bytes": 0
+      },
+      "checks": {
+        "500_mdp": true,
+        "one_simulation_per_mdp": true,
+        "gamma_0_95": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "zero_trailing_bytes": true,
+        "compressed_and_raw_exist": true
+      },
+      "pass": true
+    },
+    "GDL": {
+      "raw_path": "confirmatory_protocol_v908/data/experiments/v908-GDL-500mdp-safe.dat",
+      "raw_sha256": "cf2c7ab985481d2c576776d422049e6f3ac616b95aea7fe9b655c775b816a71f",
+      "compressed_path": "confirmatory_protocol_v908/data/experiments/v908-GDL-500mdp-safe.dat.zz",
+      "compressed_sha256": "8879ce6dc675d182dde24268a94c4669774b27526485da4b45b326632ae719fd",
+      "parsed": {
+        "mdp_count": 500,
+        "simulations_per_mdp": 1,
+        "gamma": 0.95,
+        "horizon": 250,
+        "safe_simulations": true,
+        "trailing_bytes": 0
+      },
+      "checks": {
+        "500_mdp": true,
+        "one_simulation_per_mdp": true,
+        "gamma_0_95": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "zero_trailing_bytes": true,
+        "compressed_and_raw_exist": true
+      },
+      "pass": true
+    },
+    "Grid": {
+      "raw_path": "confirmatory_protocol_v908/data/experiments/v908-Grid-500mdp-safe.dat",
+      "raw_sha256": "a2151d741faf18190d7cf9bcddd7d3cf6a3d487f3304a8c423144b55e164f257",
+      "compressed_path": "confirmatory_protocol_v908/data/experiments/v908-Grid-500mdp-safe.dat.zz",
+      "compressed_sha256": "6e91c4bbe674c088edf4bc0f66316ad1fd75a14e893f71f0d4083f0ea4756519",
+      "parsed": {
+        "mdp_count": 500,
+        "simulations_per_mdp": 1,
+        "gamma": 0.95,
+        "horizon": 250,
+        "safe_simulations": true,
+        "trailing_bytes": 0
+      },
+      "checks": {
+        "500_mdp": true,
+        "one_simulation_per_mdp": true,
+        "gamma_0_95": true,
+        "horizon_250": true,
+        "safe_simulations_true": true,
+        "zero_trailing_bytes": true,
+        "compressed_and_raw_exist": true
+      },
+      "pass": true
+    }
+  },
+  "all_pass": true
+}

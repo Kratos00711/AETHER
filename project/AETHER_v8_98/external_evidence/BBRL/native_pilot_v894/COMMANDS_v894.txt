@@ -1,0 +1,18 @@
+# v8.94 controlled one-MDP native smoke pilot
+# Run directory: this folder's parent (data/ paths are relative)
+# Preserved source bytes are unchanged. Disposable copy appends -std=gnu++11 to top-level CMAKE_CXX_FLAGS.
+
+cmake -S /tmp/aether_bbrl_v894_src -B /tmp/aether_bbrl_v894_build -DCMAKE_BUILD_TYPE=Release
+cmake --build /tmp/aether_bbrl_v894_build -j4
+
+# Seed 894000 controls sampled MDP creation.
+/tmp/aether_bbrl_v894_build/Release/BBRL-DDS --new_experiment --seed 894000 --name 'v894-GC-pilot-controlled' --mdp_distribution DirMultiDistribution --mdp_distribution_file data/distributions/GC-distrib.dat --n_mdps 1 --n_simulations_per_mdp 1 --discount_factor 0.95 --horizon_limit 250 --compress_output --output data/experiments/v894-GC-pilot-controlled.dat
+
+/tmp/aether_bbrl_v894_build/Release/BBRL-DDS --offline_learning --seed 894000 --agent RandomAgent --mdp_distribution DirMultiDistribution --mdp_distribution_file data/distributions/GC-distrib.dat --compress_output --output data/agents/GC-RandomAgent.dat
+
+# Seed 894001 controls online stochasticity.
+/tmp/aether_bbrl_v894_build/Release/BBRL-DDS --run_experiment --seed 894001 --experiment --experiment_file data/experiments/v894-GC-pilot-controlled.dat.zz --agent RandomAgent --agent_file data/agents/GC-RandomAgent.dat.zz --n_threads 1 --compress_output --safe_simulations --refresh_frequency 60 --backup_frequency 900 --output data/results/v894-GC-RandomAgent.dat
+
+/tmp/aether_bbrl_v894_build/Release/BBRL-zlib --decompress data/experiments/v894-GC-pilot-controlled.dat.zz
+/tmp/aether_bbrl_v894_build/Release/BBRL-zlib --decompress data/agents/GC-RandomAgent.dat.zz
+/tmp/aether_bbrl_v894_build/Release/BBRL-zlib --decompress data/results/v894-GC-RandomAgent.dat.zz

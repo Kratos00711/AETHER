@@ -1,0 +1,47 @@
+{
+  "schema": "aether.bbrl.public_source_evidence.v880",
+  "retrieved_at_utc": "2026-12-05",
+  "paper": {
+    "title": "Benchmarking for Bayesian Reinforcement Learning",
+    "doi": "10.1371/journal.pone.0157088",
+    "published": "2016-06-15",
+    "article_url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088",
+    "source_claims": [
+      {
+        "claim": "The paper identifies BBRL as a C++ open-source library and links the canonical mcastron/BBRL repository.",
+        "source": "PLOS article, abstract/data availability and Section 4",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088"
+      },
+      {
+        "claim": "S2 is titled MDP distributions in detail and has DOI 10.1371/journal.pone.0157088.s002.",
+        "source": "PLOS Supporting Information list",
+        "url": "https://doi.org/10.1371/journal.pone.0157088.s002"
+      },
+      {
+        "claim": "S3 is titled Paired sampled Z-test and has DOI 10.1371/journal.pone.0157088.s003.",
+        "source": "PLOS Supporting Information list",
+        "url": "https://doi.org/10.1371/journal.pone.0157088.s003"
+      },
+      {
+        "claim": "The historical experiment creation command specifies --n_simulations_per_mdp 1.",
+        "source": "PLOS article, Section 4 BBRL library",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0157088"
+      },
+      {
+        "claim": "The GitHub repository page lists GPL-2.0 and a BBRL 2.0 release dated 2016-02-18.",
+        "source": "Canonical GitHub repository landing page",
+        "url": "https://github.com/mcastron/BBRL"
+      }
+    ]
+  },
+  "artifact_status": {
+    "github_commit_sha": null,
+    "github_source_archive_bytes_acquired": false,
+    "s2_pdf_bytes_acquired": false,
+    "s3_pdf_bytes_acquired": false,
+    "native_build": false,
+    "native_parity": false
+  },
+  "runtime_blocker": "Temporary failure in name resolution for github.com; earlier direct requests to journals.plos.org also failed DNS resolution.",
+  "interpretation": "BBRL 2.0 is a candidate release to investigate, not verified proof of the exact source revision used for the published experiments."
+}

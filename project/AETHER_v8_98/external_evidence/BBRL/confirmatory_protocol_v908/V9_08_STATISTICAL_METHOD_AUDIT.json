@@ -1,0 +1,24 @@
+{
+  "schema": "aether.bbrl_statistical_audit.v908",
+  "paper_ci": {
+    "reported_form": "mean +/- 2 * empirical_SD / sqrt(N)",
+    "implementation": "paired_return_summary.paper_approx_95_interval_factor2",
+    "status": "implemented_as_descriptive_interval"
+  },
+  "s3_paired_z": {
+    "source_pdf": "S3_Paired_Sampled_Z_Test.pdf",
+    "source_sha256": "6dcf214c4ccf7fcd7c916bf376ef19dec465a83f7f79ebd02b5709d30a40c5a8",
+    "ambiguities": [
+      "Displayed s_bar_d expression is a mean squared deviation (variance), while prose describes s_bar_d as an estimate of sigma_d, the standard deviation.",
+      "The Z statistic divides by sigma_d; the printed notation does not clearly show the square-root conversion from variance to standard deviation.",
+      "One-sided alternative mu_d > 0 depends on the ordering of agents A and B."
+    ],
+    "resolution": "NONE; retain ambiguity; no canonical S3 result claimed"
+  },
+  "implemented_sensitivity": {
+    "paired_normal_using_sample_sd": "available; explicitly labelled sensitivity-only",
+    "holm_adjustment": "available for future multiplicity control",
+    "discounted_return_reconstruction": "available"
+  },
+  "confirmatory_inference_status": "BLOCKED_PENDING_S3_INTERPRETATION_AND_ANALYSIS_PLAN_LOCK"
+}

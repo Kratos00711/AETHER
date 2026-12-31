@@ -1,0 +1,16 @@
+--- tests/test_rng_source_review_v730.py	2026-12-05 21:22:08.000000000 +0000
++++ /home/claude/work/AETHER_v8_98/current/v6.2/tests/test_rng_source_review_v730.py	2026-12-06 05:50:02.629821748 +0000
+@@ -19,9 +19,11 @@
+     assert mixed["status"] == "mixed_or_ambiguous"
+ 
+ 
+-def test_experiment_inventory_covers_all_33_scripts_and_15_prior_rng_sources():
++def test_experiment_inventory_covers_all_38_scripts_and_15_prior_rng_sources():
++    # v9.14: 33 -> 38. Five scripts were added after v7.30 (v761, v765, v767, v769, v778);
++    # their manual review is recorded in publication/v9_14_release_hardening/rng_review_v914.json.
+     report = build_report(ROOT)
+-    assert report["experiment_sources_reviewed"] == 33
++    assert report["experiment_sources_reviewed"] == 38
+     assert report["rng_bearing_sources_in_prior_inventory"] == 15
+     by_path = {item["path"]: item for item in report["entries"]}
+     for path in (

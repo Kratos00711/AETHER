@@ -1,0 +1,36 @@
+{
+  "schema": "aether.workspace_manifest_delta.v782",
+  "parent_archive": "AETHER_Full_Integrated_Workspace_v7_81_Paired_Protocol_2026-12-05.zip",
+  "new_archive": "AETHER_Full_Integrated_Workspace_v7_82_Appendix_A_C_2026-12-05.zip",
+  "active_branch": "current/v6.2",
+  "checkpoint": "v7.82",
+  "baseline_files": 4058,
+  "current_files_before_manifests": 4068,
+  "new_files": 10,
+  "modified_previous_files": 0,
+  "missing_previous_files": 0,
+  "historical_or_source_archive_modified_files": 0,
+  "new_files_list": [
+    "aether_v687_v688_batch/current/v6.2/CURRENT_STATUS_v7_82.md",
+    "aether_v687_v688_batch/current/v6.2/STATE_v7_82_CONTINUATION.md",
+    "aether_v687_v688_batch/current/v6.2/diagnostics/algorithm_conformance_v782.json",
+    "aether_v687_v688_batch/current/v6.2/diagnostics/bbrl_appendix_a_to_c_audit_v782.json",
+    "aether_v687_v688_batch/current/v6.2/docs/AETHER_v7_82_BBRL_Appendix_A_to_C_Audit.md",
+    "aether_v687_v688_batch/current/v6.2/results/dev/fdm_parallel_smoke_v782.json",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_bbrl_analysis_v782.py",
+    "aether_v687_v688_batch/current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+    "aether_v687_v688_batch/current/v6.2/tests/test_bayes_rl_bbrl_analysis_v782.py",
+    "aether_v687_v688_batch/current/v6.2/tools/run_fdm_parallel_smoke_v782.py"
+  ],
+  "modified_previous_files_list": [],
+  "missing_previous_files_list": [],
+  "validation": {
+    "focused_pytest": "43 passed across all tests/test_bayes_rl_*.py files",
+    "python_compileall": "passed",
+    "python_ast": "309 files, 0 errors",
+    "json": "1331 files, 0 errors before final workspace manifests",
+    "paired_development_smoke": "6 suites; 4 agents x 2 MDPs per suite; 48 trajectories; fingerprints verified; not confirmatory",
+    "full_integrated_suite": "not run to completion; no claim"
+  },
+  "gate_states": "unchanged: G0 OPEN; G1 NOT PASSED; G2 OPEN/INCOMPLETE; G3 OPEN/NOT DEMONSTRATED; G4 OPEN/NOT PASSED; G5 OPEN/INCOMPLETE; G6 NOT FROZEN"
+}

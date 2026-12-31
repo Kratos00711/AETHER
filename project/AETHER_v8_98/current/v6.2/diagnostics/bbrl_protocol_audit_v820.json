@@ -1,0 +1,39 @@
+{
+  "schema": "aether.bbrl.protocol_audit.v820",
+  "source": "https://doi.org/10.1371/journal.pone.0157088",
+  "components": {
+    "model": "aether.bbrl.paper_model.v817",
+    "estimator": "aether.bbrl.estimator_protocol.v818",
+    "timing": "aether.bbrl.timing_semantics.v819"
+  },
+  "consistent_points": [
+    "prior and test distributions are distributions over MDPs, not individual transition matrices",
+    "offline training uses the prior; evaluation MDPs are drawn from the test distribution",
+    "accurate and inaccurate prior are defined by equality or inequality of those distributions",
+    "finite-sample protocol samples N MDPs and one trajectory per MDP",
+    "offline and online time are separate quantities",
+    "paper analyzes elapsed time after parameterized agents run; it does not provide one common hard compute budget"
+  ],
+  "implementation_decisions_not_to_make_without_more_evidence": [
+    "do not flatten transition weights into a native file format by guessing row order",
+    "do not treat number of sampled MDPs as number of independent trajectories within one MDP",
+    "do not label post-hoc runtime filtering as an enforced compute budget",
+    "do not report a 95% interval until exact estimator and assumptions are verified against typeset paper/S3",
+    "do not equate AETHER phase-aware resource counters with historical BBRL timer outputs"
+  ],
+  "source_access": {
+    "paper_accessible": true,
+    "upstream_cpp_source_acquired": false,
+    "commit_sha": null,
+    "native_build_performed": false,
+    "native_execution_performed": false,
+    "parity_established": false
+  },
+  "open_items": [
+    "inspect S2 distribution supplement for exact complete GC/GDL/Grid parameters",
+    "inspect S3 paired sampled Z-test details before implementing significance tests",
+    "obtain commit-pinned BBRL C++ source and verify parser/serialization semantics",
+    "compare documented workflow with native --help and source implementation"
+  ],
+  "research_gate_effect": "none; all existing gate statuses remain unchanged"
+}

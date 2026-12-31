@@ -1,0 +1,166 @@
+{
+  "schema": "aether.bbrl.orbi_manuscript_reaudit.v889",
+  "source": {
+    "title": "Benchmarking for Bayesian Reinforcement Learning",
+    "institutional_host": "University of Liège ORBI repository",
+    "url": "https://orbi.uliege.be/bitstream/2268/185881/1/BBRL.pdf",
+    "paper_doi": "https://doi.org/10.1371/journal.pone.0157088",
+    "printed_pages_inspected": [
+      32,
+      33,
+      34,
+      35
+    ],
+    "appendix_b_pages": [
+      32,
+      33,
+      34
+    ],
+    "appendix_c_pages": [
+      34,
+      35
+    ],
+    "browser_pdf_text_and_page_images_inspected": true,
+    "raw_pdf_bytes_retrieved_into_workspace": false,
+    "raw_pdf_sha256": null,
+    "official_plos_s2_s3_pdf_bytes_retrieved": false
+  },
+  "appendix_b": {
+    "parameter_semantics": "FDM/Dirichlet transition concentration weights, not normalized probabilities",
+    "tensor_order": "[state, action, successor]",
+    "grid_coordinate_mapping": "n(i,j)=5(i-1)+j (one-based paper labels)",
+    "grid_action_order": [
+      "up",
+      "down",
+      "left",
+      "right"
+    ],
+    "grid_goal_state_25_unreachable": true,
+    "grid_goal_adjacent_resets": [
+      {
+        "from_coordinate": [
+          4,
+          5
+        ],
+        "action": "down",
+        "to_coordinate": [
+          1,
+          1
+        ],
+        "reward": 10.0
+      },
+      {
+        "from_coordinate": [
+          5,
+          4
+        ],
+        "action": "right",
+        "to_coordinate": [
+          1,
+          1
+        ],
+        "reward": 10.0
+      }
+    ],
+    "cross_source_fixture_discrepancy": {
+      "legacy_faq_fixture_v815_gc_state_5_row": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "author_manuscript_appendix_b_gc_state_5_row": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "handling": "retain source-specific variants; no overwrite or silent reconciliation"
+    },
+    "independent_equation_reconstruction": true,
+    "comparison": {
+      "GC": {
+        "expected_theta_shape": [
+          5,
+          3,
+          5
+        ],
+        "expected_reward_shape": [
+          5,
+          3,
+          5
+        ],
+        "v821_appendix_theta_mismatch_count": 0,
+        "v779_development_theta_mismatch_count": 0,
+        "v779_development_reward_mismatch_count": 0,
+        "theta_total_concentration": 33.0,
+        "positive_reward_edge_count": 30
+      },
+      "GDL": {
+        "expected_theta_shape": [
+          9,
+          2,
+          9
+        ],
+        "expected_reward_shape": [
+          9,
+          2,
+          9
+        ],
+        "v821_appendix_theta_mismatch_count": 0,
+        "v779_development_theta_mismatch_count": 0,
+        "v779_development_reward_mismatch_count": 0,
+        "theta_total_concentration": 26.0,
+        "positive_reward_edge_count": 4
+      },
+      "Grid": {
+        "expected_theta_shape": [
+          25,
+          4,
+          25
+        ],
+        "expected_reward_shape": [
+          25,
+          4,
+          25
+        ],
+        "v821_appendix_theta_mismatch_count": 0,
+        "v779_development_theta_mismatch_count": 0,
+        "v779_development_reward_mismatch_count": 0,
+        "theta_total_concentration": 180.0,
+        "positive_reward_edge_count": 2
+      }
+    }
+  },
+  "appendix_c": {
+    "same_sampled_mdps_for_both_agents": true,
+    "difference_definition": "d_i = R_A(M_i) - R_B(M_i)",
+    "mean_difference": "xbar_d = (1/N) sum_i d_i",
+    "printed_dispersion_expression": "sbar_d = (1/N) sum_i (xbar_d - d_i)^2",
+    "source_labels_printed_expression_as": "standard deviation",
+    "printed_expression_is_algebraically_a": "mean squared deviation (variance-like quantity; no square root shown)",
+    "source_normal_approximation_condition": "N >= 30",
+    "hypotheses": {
+      "H0": "mu_d = 0",
+      "H_alpha": "mu_d > 0"
+    },
+    "test_statistic": "Z = xbar_d / (sigma_d / sqrt(N))",
+    "published_one_sided_95_percent_cutoff": 1.645,
+    "boundary_wording_discrepancy": "Step 3 says Z > Z_alpha; Step 4 decision bullet says Z >= Z_alpha",
+    "non_rejection_wording": "not significantly different",
+    "equivalence_test_defined": false,
+    "directional_test_only": true,
+    "implementation_policy": "retain literal formula and separately report dimensionally consistent SD interpretations; never label non-rejection as equivalence"
+  },
+  "evidence_boundary": {
+    "institutional_manuscript_appendices_available_for_inspection": true,
+    "official_s2_pdf_bytes_retrieved": false,
+    "official_s3_pdf_bytes_retrieved": false,
+    "native_bbrl_source_archive_retrieved": false,
+    "native_source_admission": "BLOCKED",
+    "native_parser_or_algorithm_parity_claimed": false,
+    "aether_prospective_protocol_equivalence_claimed": false
+  }
+}

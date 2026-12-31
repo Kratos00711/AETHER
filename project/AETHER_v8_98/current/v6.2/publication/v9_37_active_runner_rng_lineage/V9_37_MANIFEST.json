@@ -1,0 +1,228 @@
+{
+  "schema": "aether.v9.37.active_runner_rng_lineage.v1",
+  "status": "BLOCKED_STATIC_TRACE_ONLY",
+  "active_branch": "current/v6.2",
+  "source_files": [
+    {
+      "path": "src/aether_v6/bmps_paired_resource_runner_v921.py",
+      "sha256": "ec0019348fa548653cb719b325637b4b80f08086ab6223fb43a82ca5f8997a66",
+      "size_bytes": 8393,
+      "rng_lines": [
+        {
+          "line": 58,
+          "text": "root = np.random.SeedSequence(int(seed))"
+        },
+        {
+          "line": 60,
+          "text": "theta = np.random.default_rng(world_ss).beta(1.0, 1.0, size=int(arms))"
+        },
+        {
+          "line": 61,
+          "text": "potential = np.random.default_rng(potential_ss).random((int(arms), int(horizon))) < theta[:, None]"
+        },
+        {
+          "line": 87,
+          "text": "decision_rng = np.random.default_rng(bmps_ss if method == \"bmps\" else aether_ss)"
+        },
+        {
+          "line": 89,
+          "text": "decision_seed = int(decision_rng.integers(0, 2**32, dtype=np.uint32))"
+        }
+      ]
+    },
+    {
+      "path": "src/aether_v6/bmps_paired_candidate_runner_v920.py",
+      "sha256": "584d1eebd19c48b8c5a0395f676b2bcd3d7346088835d855e29d359a64cd1710",
+      "size_bytes": 3476,
+      "rng_lines": [
+        {
+          "line": 25,
+          "text": "root=np.random.SeedSequence(int(seed))"
+        },
+        {
+          "line": 27,
+          "text": "theta=np.random.default_rng(world_ss).beta(1.,1.,size=int(arms))"
+        },
+        {
+          "line": 30,
+          "text": "potential_rng=np.random.default_rng(potential_ss)"
+        },
+        {
+          "line": 37,
+          "text": "decision_rng=np.random.default_rng(ss)"
+        },
+        {
+          "line": 39,
+          "text": "decision_seed=int(decision_rng.integers(0,2**32,dtype=np.uint32))"
+        }
+      ]
+    },
+    {
+      "path": "src/aether_v6/bmps.py",
+      "sha256": "4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4",
+      "size_bytes": 22289,
+      "rng_lines": [
+        {
+          "line": 110,
+          "text": "rng=np.random.default_rng(seed); theta=float(rng.beta(*prior)); a,b=prior; spent=0.; n=0"
+        },
+        {
+          "line": 121,
+          "text": "rng=np.random.default_rng(seed); X=[]; y=[]"
+        },
+        {
+          "line": 130,
+          "text": "normalize_y=True,random_state=seed,n_restarts_optimizer=1)"
+        },
+        {
+          "line": 153,
+          "text": "rng=np.random.default_rng(seed); draws=rng.beta(a,b,size=(mc_samples,k))"
+        },
+        {
+          "line": 183,
+          "text": "draws=np.random.default_rng(seed).beta(a,b,size=(mc_samples,k))"
+        },
+        {
+          "line": 288,
+          "text": "world_ss, outcome_ss, feature_ss = np.random.SeedSequence(int(seed)).spawn(3)"
+        },
+        {
+          "line": 289,
+          "text": "world_rng=np.random.default_rng(world_ss)"
+        },
+        {
+          "line": 290,
+          "text": "outcome_rng=np.random.default_rng(outcome_ss)"
+        },
+        {
+          "line": 291,
+          "text": "feature_rng=np.random.default_rng(feature_ss)"
+        },
+        {
+          "line": 296,
+          "text": "feature_seed=int(feature_rng.integers(0, 2**32, dtype=np.uint32))"
+        },
+        {
+          "line": 307,
+          "text": "rng=np.random.default_rng(seed); X=[]; scores=[]"
+        },
+        {
+          "line": 319,
+          "text": "normalize_y=True,random_state=seed,n_restarts_optimizer=1)"
+        },
+        {
+          "line": 364,
+          "text": "rng=np.random.default_rng(seed); theta=rng.beta(1.,1.,size=arms)"
+        }
+      ]
+    },
+    {
+      "path": "src/aether_v6/aether_bmps_adapter_v919.py",
+      "sha256": "7a0d6d812c9261d06eb31c40c816db0d45c924b16e2dade65989df8715b8f0b7",
+      "size_bytes": 5545,
+      "rng_lines": [
+        {
+          "line": 34,
+          "text": "rng: np.random.Generator) -> float:"
+        },
+        {
+          "line": 76,
+          "text": "children = np.random.SeedSequence(int(seed)).spawn(1 + 2 * len(a))"
+        },
+        {
+          "line": 77,
+          "text": "current_rng = np.random.default_rng(children[0])"
+        },
+        {
+          "line": 87,
+          "text": "rng1 = np.random.default_rng(children[1 + 2 * i])"
+        },
+        {
+          "line": 88,
+          "text": "rng0 = np.random.default_rng(children[2 + 2 * i])"
+        }
+      ]
+    },
+    {
+      "path": "src/aether_v6/bmps_protocol.py",
+      "sha256": "2fa531049dc55151ba56f4bbe4ce6bc1e0ff3f92c67a717d38f558d6db8ec4d3",
+      "size_bytes": 11609,
+      "rng_lines": [
+        {
+          "line": 22,
+          "text": "def _episode_seeds(rng: np.random.Generator, n: int) -> list[int]:"
+        },
+        {
+          "line": 23,
+          "text": "return [int(x) for x in rng.integers(0, 2**32, size=n, dtype=np.uint32)]"
+        },
+        {
+          "line": 111,
+          "text": "root = np.random.SeedSequence(int(seed))"
+        },
+        {
+          "line": 113,
+          "text": "proposal_rng = np.random.default_rng(proposal_ss)"
+        },
+        {
+          "line": 114,
+          "text": "train_rng = np.random.default_rng(train_ss)"
+        },
+        {
+          "line": 115,
+          "text": "select_rng = np.random.default_rng(select_ss)"
+        },
+        {
+          "line": 116,
+          "text": "test_rng = np.random.default_rng(test_ss)"
+        },
+        {
+          "line": 143,
+          "text": "normalize_y=True, random_state=int(seed) + iteration,"
+        },
+        {
+          "line": 187,
+          "text": "\"gp_random_state\": \"root_seed_plus_bo_iteration_index\","
+        },
+        {
+          "line": 193,
+          "text": "\"proposal_rng\": \"numpy_default_rng_from_seedsequence_child_stream\","
+        }
+      ]
+    },
+    {
+      "path": "src/aether_v6/bmps_pipeline_v691.py",
+      "sha256": "b9140a951b5452819999578508ededaf0a0fb80e9370f57db27f022bbd9c7640",
+      "size_bytes": 6371,
+      "rng_lines": [
+        {
+          "line": 20,
+          "text": "root = np.random.SeedSequence(int(seed))"
+        },
+        {
+          "line": 21,
+          "text": "test_rng = np.random.default_rng(root.spawn(4)[3])"
+        },
+        {
+          "line": 22,
+          "text": "values = [int(x) for x in test_rng.integers(0, 2**32, size=n, dtype=np.uint32)]"
+        }
+      ]
+    }
+  ],
+  "claims": {
+    "paired_runner_static_call_path_traced": true,
+    "runtime_execution_reviewed": false,
+    "global_seed_disjointness_established": false,
+    "confirmatory_seeds_generated": false,
+    "experiments_run": false,
+    "stage3_authorized": false
+  },
+  "limitations": [
+    "No runtime tracing performed",
+    "Only immediate paired-runner call path traced",
+    "No frozen confirmatory seed registry integrated",
+    "No spawn-key/derived-seed lineage emitted by runner",
+    "Nested archive coverage limitations from v9.36 remain"
+  ]
+}

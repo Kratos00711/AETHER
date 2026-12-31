@@ -1,0 +1,278 @@
+{
+  "run_id": "AETHER-P6-DEV-2026-11-28-001",
+  "phase": "P6",
+  "experiment": "P6_T1_probe_development",
+  "seed_role": "development_only",
+  "configuration_path": "configs/phase6/probe.yaml",
+  "configuration_sha256": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+  "seed_manifest_path": "results/phase6/P6_DEV_SEED_MANIFEST.json",
+  "seed_manifest_sha256": "bafe9c072ef602ef95a70612057069d0998fa4380038334e6a2cf934b4bc30dd",
+  "source_sha256": {
+    "configs/phase6/probe.yaml": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+    "scripts/run_phase6_probe.py": "51ba205938295ecca1e59d001ee5ddcc4cc2ec28d49a0029d9bd8ee8f2245e56",
+    "src/triage/planners/probe.py": "01650c1703b34019b057a1e806e9b193db942af4cc24ba8750eebcb4bb5430a4",
+    "src/triage/planners/bamcp.py": "85da6b1dd637bfc64e6ecb8187387303be23a641aba8beac0754ffee79388403",
+    "src/triage/planners/__init__.py": "cf54d2ff726c0c2e3ab085961f3a619e5bc4f93c14bfafba8ff18e437589ebf3",
+    "src/triage/planners/allocator.py": "e264ea405d1038602829f923ba8f00dfbfdbc5d74f1643529a094228620d6e81",
+    "src/triage/planners/triage_policy.py": "1d2cf97d8a06c508d898e2d45fd3b74d616ec2fde360a383b4022c4bc3f851f9",
+    "src/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "src/triage/envs/arena_n.py": "7b1eded476f3915d5c7e74aabbf8599acef321d48faaba505ab7c12eb7c3f2e4",
+    "src/triage/__init__.py": "08cd31f02d19f073a1ccf92fadbb6d2206a4cf0c868d1e81b0d09eb9f5f74150",
+    "pyproject.toml": "8f6cc0a73b647c9e05c1f4e46d2d391bc14e42cc746e2adc084e17e90b4dad55",
+    "src/aether/envs/t1_repeated_game.py": "9496d946ba480928c04f9f0e6947ce0a476a136eaf6b9627f953b3c3085f9f40",
+    "src/aether/oracles/t1_dp.py": "795e7586bcfff00bf9472bf63b65f5bac30ec496e012fa922000a01d976bb952",
+    "src/aether/estimators/uncertainty.py": "9e727e442994868961565a2e2547afab241e3d11dbf8fdcce5f34caa35dd0f59"
+  },
+  "commit_hash": null,
+  "provenance_note": "No Git metadata is present in this release; exact source/config/seed hashes are recorded instead.",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "machine": "x86_64",
+  "processor": "",
+  "dependency_versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "PyYAML": "6.0.3"
+  },
+  "design": {
+    "posterior_models_per_probe_decision": 512,
+    "bamcp_simulations_per_decision": 256,
+    "bamcp_exploration": 1.4142135623730951,
+    "bamcp_rollout_policy": "posterior_mean_greedy",
+    "bamcp_root_recommendation": "robust_child_most_visited",
+    "context_frequencies": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "h_eff_counts_future_decisions_only": true,
+    "h_eff_capped_by_future_decisions": true,
+    "ess_fallback_threshold_fraction": 0.25
+  },
+  "horizon": 6,
+  "n_development_seeds": 64,
+  "payoff_matrix": [
+    [
+      0.0,
+      -1.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      -1.0
+    ],
+    [
+      -1.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "exact_dp_value_at_prior": 0.8008873456790123,
+  "policies": {
+    "exact_dp": {
+      "mean_return": 1.09375,
+      "std_return": 2.3416094722722063,
+      "regret_vs_exact": 0.0,
+      "paired_regret_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "act_posterior_mean": {
+      "mean_return": 0.953125,
+      "std_return": 2.2069852129451912,
+      "regret_vs_exact": 0.140625,
+      "paired_regret_ci": [
+        -0.265625,
+        0.53125
+      ],
+      "mean_paired_return_difference": -0.140625
+    },
+    "B8_bamcp": {
+      "mean_return": 0.46875,
+      "std_return": 1.7814631938693293,
+      "regret_vs_exact": 0.625,
+      "paired_regret_ci": [
+        0.171875,
+        1.046875
+      ],
+      "mean_paired_return_difference": -0.625
+    }
+  },
+  "probe_h_eff_sensitivity": {
+    "0.0": {
+      "mean_return": 0.953125,
+      "regret_vs_exact": 0.140625,
+      "paired_regret_ci": [
+        -0.265625,
+        0.546875
+      ],
+      "probe_rate": 0.0,
+      "probe_decisions": 0,
+      "total_decisions": 384,
+      "ess_fallback_resamples": 0,
+      "mean_importance_sampling_ess": 351.4403537034482
+    },
+    "0.5": {
+      "mean_return": 1.046875,
+      "regret_vs_exact": 0.046875,
+      "paired_regret_ci": [
+        -0.40625,
+        0.484375
+      ],
+      "probe_rate": 0.6875,
+      "probe_decisions": 264,
+      "total_decisions": 384,
+      "ess_fallback_resamples": 0,
+      "mean_importance_sampling_ess": 352.43473608714703
+    },
+    "1.0": {
+      "mean_return": 1.390625,
+      "regret_vs_exact": -0.296875,
+      "paired_regret_ci": [
+        -0.703125,
+        0.140625
+      ],
+      "probe_rate": 0.640625,
+      "probe_decisions": 246,
+      "total_decisions": 384,
+      "ess_fallback_resamples": 0,
+      "mean_importance_sampling_ess": 351.97371576750476
+    },
+    "2.0": {
+      "mean_return": 1.109375,
+      "regret_vs_exact": -0.015625,
+      "paired_regret_ci": [
+        -0.484375,
+        0.484375
+      ],
+      "probe_rate": 0.6927083333333334,
+      "probe_decisions": 266,
+      "total_decisions": 384,
+      "ess_fallback_resamples": 0,
+      "mean_importance_sampling_ess": 352.08269106799264
+    },
+    "4.0": {
+      "mean_return": 1.140625,
+      "regret_vs_exact": -0.046875,
+      "paired_regret_ci": [
+        -0.5,
+        0.40625
+      ],
+      "probe_rate": 0.6614583333333334,
+      "probe_decisions": 254,
+      "total_decisions": 384,
+      "ess_fallback_resamples": 0,
+      "mean_importance_sampling_ess": 352.11537113817747
+    }
+  },
+  "probe_routing_diagnostics": {
+    "spearman_probe_vs_evpi": {
+      "rho": 0.4263123879793354,
+      "episode_cluster_bootstrap_95_ci": [
+        0.39772567337294124,
+        0.4550504705768136
+      ],
+      "bootstrap_replicates": 2000,
+      "clusters": 64
+    },
+    "spearman_probe_vs_h_eff": {
+      "rho": 0.7044613779804288,
+      "episode_cluster_bootstrap_95_ci": [
+        0.682564060729269,
+        0.7268822023369655
+      ],
+      "bootstrap_replicates": 2000,
+      "clusters": 64
+    },
+    "decision_rows": 1920,
+    "probe_rate_by_evpi_quartile": [
+      {
+        "lower": 0.026837729565337698,
+        "upper": 0.13629144717130795,
+        "n": 480,
+        "probe_rate": 0.24375
+      },
+      {
+        "lower": 0.13629144717130795,
+        "upper": 0.20396096196780428,
+        "n": 480,
+        "probe_rate": 0.44583333333333336
+      },
+      {
+        "lower": 0.20396096196780428,
+        "upper": 0.30038146651850217,
+        "n": 480,
+        "probe_rate": 0.6625
+      },
+      {
+        "lower": 0.30038146651850217,
+        "upper": 0.36572288466166525,
+        "n": 480,
+        "probe_rate": 0.79375
+      }
+    ],
+    "probe_rate_by_h_eff_quartile": [
+      {
+        "lower": 0.0,
+        "upper": 0.6666666666666666,
+        "n": 896,
+        "probe_rate": 0.20647321428571427
+      },
+      {
+        "lower": 0.6666666666666666,
+        "upper": 1.6666666666666665,
+        "n": 512,
+        "probe_rate": 0.76171875
+      },
+      {
+        "lower": 1.6666666666666665,
+        "upper": 5.0,
+        "n": 512,
+        "probe_rate": 0.888671875
+      }
+    ],
+    "interpretation": "Exploratory development-seed associations; not a confirmatory test."
+  },
+  "limitations": [
+    "PROBE uses exact one-step Q_a(theta) and a myopic reuse-weighted EVPI reduction; it is not a Bayes-optimal information-gathering policy.",
+    "H_eff uses a uniform context-frequency proxy of 1/3; sensitivity is reported rather than learned from held-out traces.",
+    "B8 is a compact BAMCP-style posterior-sampling MCTS baseline, not an externally validated BAMCP implementation.",
+    "All runs use development seeds only; no test-seed or confirmatory claim is made."
+  ],
+  "source_sha256_at_run": {
+    "configs/phase6/probe.yaml": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+    "scripts/run_phase6_probe.py": "51ba205938295ecca1e59d001ee5ddcc4cc2ec28d49a0029d9bd8ee8f2245e56",
+    "src/triage/planners/probe.py": "01650c1703b34019b057a1e806e9b193db942af4cc24ba8750eebcb4bb5430a4",
+    "src/triage/planners/bamcp.py": "85da6b1dd637bfc64e6ecb8187387303be23a641aba8beac0754ffee79388403",
+    "src/triage/planners/__init__.py": "cf54d2ff726c0c2e3ab085961f3a619e5bc4f93c14bfafba8ff18e437589ebf3",
+    "src/triage/planners/allocator.py": "e264ea405d1038602829f923ba8f00dfbfdbc5d74f1643529a094228620d6e81",
+    "src/triage/planners/triage_policy.py": "1d2cf97d8a06c508d898e2d45fd3b74d616ec2fde360a383b4022c4bc3f851f9",
+    "src/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "src/triage/envs/arena_n.py": "7b1eded476f3915d5c7e74aabbf8599acef321d48faaba505ab7c12eb7c3f2e4",
+    "src/triage/__init__.py": "08cd31f02d19f073a1ccf92fadbb6d2206a4cf0c868d1e81b0d09eb9f5f74150",
+    "pyproject.toml": "8f6cc0a73b647c9e05c1f4e46d2d391bc14e42cc746e2adc084e17e90b4dad55",
+    "src/aether/envs/t1_repeated_game.py": "9496d946ba480928c04f9f0e6947ce0a476a136eaf6b9627f953b3c3085f9f40",
+    "src/aether/oracles/t1_dp.py": "795e7586bcfff00bf9472bf63b65f5bac30ec496e012fa922000a01d976bb952",
+    "src/aether/estimators/uncertainty.py": "9e727e442994868961565a2e2547afab241e3d11dbf8fdcce5f34caa35dd0f59"
+  },
+  "source_sha256_current": {
+    "configs/phase6/probe.yaml": "04d6ab5a38a3ffc9ae2366dd2350bba048e597b0f0e24ca1eea1e9e29f25b70d",
+    "pyproject.toml": "c6d9d21a7b0e874f44c1a3290519392c3c38ee8a6b9462b090976f36e4c0d37e",
+    "scripts/run_phase6_probe.py": "51ba205938295ecca1e59d001ee5ddcc4cc2ec28d49a0029d9bd8ee8f2245e56",
+    "src/aether/envs/t1_repeated_game.py": "9496d946ba480928c04f9f0e6947ce0a476a136eaf6b9627f953b3c3085f9f40",
+    "src/aether/estimators/uncertainty.py": "9e727e442994868961565a2e2547afab241e3d11dbf8fdcce5f34caa35dd0f59",
+    "src/aether/oracles/t1_dp.py": "795e7586bcfff00bf9472bf63b65f5bac30ec496e012fa922000a01d976bb952",
+    "src/triage/__init__.py": "a780139a16a4e5c0483f3acacafd91b272be4f5688026c7203430f5df0278f42",
+    "src/triage/envs/arena_n.py": "21daf38ac76c5417e5d7df75c67255d7279cdc4a6f44b439f9a8e5e9161c3b4e",
+    "src/triage/models/dirichlet_model.py": "75312c3da7c54f1511c0e8487629f0cc8db4fb92e21c8363e42ee5d49bd893a8",
+    "src/triage/planners/__init__.py": "fac5e38f1453c3c3b57fb9c6f69bf935e104fb1b2cc221508e7f02328b9f6442",
+    "src/triage/planners/allocator.py": "807c1595550ecc6fe95ba44e305732218d54013f9218892314fe431a39832806",
+    "src/triage/planners/arena_probe.py": "79e459f17a8d4a250f20d7aac95a9596fa91d4331db800829872126f6824b2f4",
+    "src/triage/planners/bamcp.py": "369264eddf82fa36ff0096c3a14d2993f4eaff4d7f7a474391e524b99e9f63ef",
+    "src/triage/planners/probe.py": "01650c1703b34019b057a1e806e9b193db942af4cc24ba8750eebcb4bb5430a4",
+    "src/triage/planners/triage_policy.py": "1d2cf97d8a06c508d898e2d45fd3b74d616ec2fde360a383b4022c4bc3f851f9"
+  },
+  "source_hash_note": "source_sha256_at_run preserves the original run-time snapshot; source_sha256_current is refreshed for the synchronized 1.6.0 release."
+}

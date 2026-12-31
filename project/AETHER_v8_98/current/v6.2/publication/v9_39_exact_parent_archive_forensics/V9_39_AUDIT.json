@@ -1,0 +1,43 @@
+{
+  "version": "v9.39",
+  "gate": "STAGE_2_BLOCKED",
+  "parent_archive": {
+    "filename": "AETHER_MASTER_COMPLETE_ALL_HISTORY_v9_11_PLUS_v9_13_PLUS_v9_14_PLUS_v9_15_PLUS_v9_16_PROTOCOL.zip",
+    "bytes": 185390472,
+    "zip_entries": 5634,
+    "sha256": "cafdc2ab7ff4d087ac98f50e832cec6e7541e6cf02b53614082621580680e701"
+  },
+  "scan": {
+    "json_paths": 2050,
+    "parsed_json": 2049,
+    "malformed_json": 1,
+    "seed_integer_occurrences": 130024,
+    "distinct_seed_integer_values": 53777,
+    "scanner_definition": "Collect all non-boolean integer descendants beneath any object key whose name contains 'seed' case-insensitively."
+  },
+  "v917_manifest_claim": {
+    "archive_scan_json_files": 2047,
+    "archive_seed_integer_count": 51531,
+    "reproduced_exactly": false
+  },
+  "confirmatory_manifest": {
+    "roots": 206,
+    "unique_roots": 206,
+    "numeric_overlap_with_independent_parent_scan": 0
+  },
+  "limitations": [
+    "Original archive_seed_values.json export is absent.",
+    "Original v9.17 seed extraction script is not retained.",
+    "Numeric root equality does not prove derived RNG stream disjointness.",
+    "One parent JSON file is empty/malformed."
+  ],
+  "confirmatory_seeds_generated": false,
+  "experiments_executed": false,
+  "verification": {
+    "focused_test_command": "PYTHONPATH=src pytest -q tests/test_v939_exact_parent_forensics.py tests/test_confirmatory_manifest_guard_v938.py",
+    "focused_tests_passed": 15,
+    "focused_tests_failed": 0,
+    "scanner_rerun": "/tmp/v939_reproduced.json",
+    "scanner_rerun_matches_recorded_counts": true
+  }
+}

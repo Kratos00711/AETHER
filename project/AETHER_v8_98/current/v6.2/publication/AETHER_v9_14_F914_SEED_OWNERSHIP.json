@@ -1,0 +1,95 @@
+{
+  "schema": "aether.v914-f914-seed-ownership.v1",
+  "active_branch": "current/v6.2",
+  "family": "F914",
+  "range_start_inclusive": 914000001,
+  "range_end_inclusive": 914004096,
+  "cardinality": 4096,
+  "ownership_disposition": "reported_consumed_by_v9_14_S1; quarantine_from_reuse_pending_independent_review",
+  "consumption_evidence": "v9.14 protocol and source define the range; shipped S1 result reports 4096 roots and 4-SE checks for all four methods",
+  "per_root_receipt_present": false,
+  "reproduced_in_current_continuation": false,
+  "earlier_disjointness_scan": {
+    "source_reported_distinct_numbers": 45722,
+    "digits": "9-10",
+    "file_types": [
+      "json",
+      "py",
+      "md",
+      "txt",
+      "csv",
+      "tsv",
+      "yaml"
+    ],
+    "reported_exact_collisions": 0,
+    "limits": [
+      "earlier v9.14 workspace snapshot, not the current full archive",
+      "excludes binary files and unlisted formats",
+      "does not check transformed streams, narrowing, runtime reachability or cross-host ownership"
+    ]
+  },
+  "v9_35_inventory_query": {
+    "inventory_scope": "integrated v9.34 workspace; predates supplied v9.14 candidate archive",
+    "candidate_sources": 3264,
+    "explicit_seed_literal_occurrences": 100694,
+    "F914_exact_value_hits": 0,
+    "interpretation": "scope exclusion; not evidence of non-use or disjointness"
+  },
+  "current_literal_scan": "only both range endpoints occur as full-number literals in the supplied inner archives; run_s1_s2.py constructs range(914000001,914004097)",
+  "independent_review": "not performed",
+  "gate_status": {
+    "P7": "OPEN",
+    "Stage2": "OPEN_NOT_FROZEN",
+    "Stage3_authorized": false
+  },
+  "sources": [
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/V9_14_PROTOCOL.md",
+      "bytes": 3042,
+      "sha256": "cc22770b3a9064ad3d445315422a65813cba2e06edabbeb8bc8fdee1ed75b400",
+      "role": "candidate_historical_evidence"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/run_s1_s2.py",
+      "bytes": 7957,
+      "sha256": "0184aeeb1807f543efc3a7977f6b540c78dfeeaf2efd4775a6291de455542baf",
+      "role": "candidate_historical_evidence"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/results/s1_s2_results.json",
+      "bytes": 3254,
+      "sha256": "d056f52217a2b3df071166f0d963ac8e391115ba120f560abda45a00e270002b",
+      "role": "candidate_historical_evidence"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/results/seed_disjointness_v914.txt",
+      "bytes": 607,
+      "sha256": "cfeeb181d19ea5ec196915d986d9abbfd3d8a41ba2fca4f5f27baf573b279364",
+      "role": "candidate_historical_evidence"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/rng_review_v914.json",
+      "bytes": 4667,
+      "sha256": "a1943777d12215fab305b3f7ac678b01e8acfa1aa61c875b76763e42fee0de49",
+      "role": "candidate_historical_evidence"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/v9_35_seed_inventory/V9_35_SEED_RNG_INVENTORY.json",
+      "bytes": 31690319,
+      "sha256": "c63ef059fac1993ebe70786c488bca1e4633cce3ab7820a94656221b3c58a6eb",
+      "role": "prior_inventory_scope"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/v9_35_seed_inventory/AETHER_v9_35_REPORT.md",
+      "bytes": 3940,
+      "sha256": "59bbe05060373ba7ed58eaa3da6baada0a0612a542e3f4b0986c1d9acea3131e",
+      "role": "prior_inventory_scope"
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_F914_SEED_QUARANTINE.md",
+      "bytes": 3560,
+      "sha256": "0147c6a49d557d92f19243d0db97f063a0024b476ba76672ed7d5d5921e0282d",
+      "role": "current_governance_note"
+    }
+  ]
+}

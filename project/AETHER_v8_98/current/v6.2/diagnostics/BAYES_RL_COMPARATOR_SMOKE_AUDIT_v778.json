@@ -1,0 +1,123 @@
+{
+  "classification": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "interpretation": "One deterministic-seed integration smoke. Algorithm parameterizations are not matched; do not rank methods or claim paper reproduction.",
+  "methods": [
+    {
+      "algorithm": "bamcp",
+      "diagnostics": {
+        "depth_limit": 4,
+        "expanded_history_nodes": 10,
+        "lazy_transition_rows_sampled_total": 40,
+        "max_observed_depth": 4,
+        "mean_lazy_rows_per_simulation": 4.0,
+        "real_observations_in_posterior": 99,
+        "rollout_epsilon": 0.5,
+        "rollout_learning_rate_aether_setting": 0.1,
+        "root_action_mean_returns": [
+          0.8573749999999999,
+          1.0658999999999998
+        ],
+        "root_action_visits": [
+          5,
+          5
+        ],
+        "root_visits": 10,
+        "simulations": 10,
+        "uct_exploration_constant": 3.0
+      },
+      "mean_planning_ms": 0.5419557699497091,
+      "p95_planning_ms": 0.6731339999532793,
+      "return": 14.0
+    },
+    {
+      "algorithm": "beb",
+      "diagnostics": {
+        "algorithm_id": "BEB_KOLTER_NG_2009",
+        "beta": 2.0,
+        "bonus": "beta/(1+sum posterior Dirichlet parameters)",
+        "iterations": 439,
+        "value_at_state": 12.198745241680507
+      },
+      "mean_planning_ms": 6.4405307300330605,
+      "p95_planning_ms": 6.910054000400123,
+      "return": 26.0
+    },
+    {
+      "algorithm": "sboss",
+      "diagnostics": {
+        "algorithm_id": "SBOSS_CASTRO_PRECUP_2010_PSEUDOCODE_PORT",
+        "delta": 1.0,
+        "drift_at_decision": 0.558419450206439,
+        "epsilon": 0.05,
+        "policy_rebuilt": false,
+        "sample_cap_hit": false,
+        "sample_order": "per-state, per-base-action; action projection stores original action label",
+        "samples_per_state_action": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "value_iteration_iterations": 430
+      },
+      "mean_planning_ms": 5.20498259003034,
+      "p95_planning_ms": 9.845325000242156,
+      "return": 29.0
+    },
+    {
+      "algorithm": "bfs3",
+      "diagnostics": {
+        "C": 2,
+        "K": 8,
+        "algorithm_id": "BFS3_FSSS_PSEUDOCODE_PORT",
+        "depth": 4,
+        "fsss_bound_type": "empirical_successor_frequency_upper_lower_bounds",
+        "fsss_nodes": 7,
+        "node_cap_hit": false,
+        "posterior_model_sampled_once_per_plan": true,
+        "root_q": [
+          1.8524999999999998,
+          1.8524999999999998
+        ]
+      },
+      "mean_planning_ms": 1.2653797900202335,
+      "p95_planning_ms": 1.171674999568495,
+      "return": 19.0
+    }
+  ],
+  "seed": 20261205,
+  "steps_per_method": 100,
+  "version": "v7.78"
+}

@@ -1,0 +1,36 @@
+{
+  "version": "v9.31",
+  "source": "Callaway et al. (2018), UAI, Sections 4.2.1-4.2.3",
+  "benchmark": {
+    "arm_counts": [2, 3, 4, 5],
+    "horizon_total_actions": 25,
+    "final_action": "STOP",
+    "prior": "independent Beta(1,1)",
+    "computation_cost_range": [0.0001, 0.1],
+    "training": {"bo_iterations": 10, "episodes_per_iteration": 1000},
+    "test_episodes_per_cost_arm_condition": 2000
+  },
+  "cost_grids": {
+    "primary_replication_grid": {
+      "values": "seven-point log-spaced vector from 1e-4 to 1e-1 defined in v9.28 protocol",
+      "provenance": "local replication design choice; not exact author grid"
+    },
+    "figure_tick_sensitivity": [0.0001, 0.001, 0.01, 0.1],
+    "exact_author_discrete_grid": null
+  },
+  "shortlist": {
+    "candidates": 5,
+    "episodes_reported": 5000,
+    "primary_operational_variant": "per_candidate_5000",
+    "sensitivity_variant": "pooled_total_5000",
+    "canonical_interpretation_established": false,
+    "same_episode_set_across_candidates": "must be declared and audited"
+  },
+  "optimizer": {
+    "method_family": "Bayesian optimization over direct policy-search weights",
+    "local_gp_kernel_acquisition_initialization_parameterization_and_mc_count": "implementation choices; not author-specified in inspected main text",
+    "claim_ceiling": "paper-aligned implementation; not author-code reproduction"
+  },
+  "confirmatory_authorized": false,
+  "stage_2_frozen": false
+}

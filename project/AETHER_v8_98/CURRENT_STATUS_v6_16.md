@@ -1,0 +1,3 @@
+# AETHER v6.16 — integrated workspace status
+
+Active development line remains `current/v6.2/` (historical package path; current increment v6.16). Added BMPS staged paper-protocol harness, disjoint data partitions, and domain-separated episode RNG streams. Targeted BMPS suite: 19 passed. Reduced smoke run only; full suite timed out at 300 seconds around 52% and is NOT VERIFIED. G4 remains open; no confirmatory seeds. Read `current/v6.2/CURRENT_STATUS_v6_16.md`, `current/v6.2/docs/BMPS_Paper_Protocol_Audit_v6_16.md`, `current/v6.2/STATE.md`, and `governance/GATE_LEDGER.md`. Historical archives remain immutable.

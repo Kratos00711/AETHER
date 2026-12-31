@@ -1,0 +1,2641 @@
+..ss..s.ss.............................................................. [  4%]
+....................................................s................... [  9%]
+F....................................................................... [ 13%]
+...................F........FF.FFFF..................................... [ 18%]
+........................................................................ [ 22%]
+...............................................................F........ [ 27%]
+........................................................................ [ 32%]
+..............F......................................................... [ 36%]
+........................................................................ [ 41%]
+.......................FFFFFFF.......................................... [ 45%]
+........................................................................ [ 50%]
+........................................................................ [ 55%]
+........................................s.........F......F.............. [ 59%]
+............................F........................................... [ 64%]
+.......................................................................F [ 68%]
+...............................................................FFFFFFFF. [ 73%]
+....................FFFFFFFFFFFF...........s............................ [ 78%]
+..............FF................................................s.s..... [ 82%]
+.....................................................s.............F.... [ 87%]
+....ss.................................................................. [ 91%]
+........................................................................ [ 96%]
+........................................................                 [100%]
+================================== FAILURES ===================================
+______________________ test_source_tree_rejects_symlinks ______________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_source_tree_rejects_symli0')
+
+    def test_source_tree_rejects_symlinks(tmp_path):
+        f=tmp_path/"real"; f.write_text("x")
+>       (tmp_path/"link").symlink_to(f)
+
+tests\test_bayes_rl_bbrl_admission_v861_v870.py:25: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_source_tree_rejects_symli0/link')
+target = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_source_tree_rejects_symli0/real')
+target_is_directory = False
+
+    def symlink_to(self, target, target_is_directory=False):
+        """
+        Make this path a symlink pointing to the target path.
+        Note the order of arguments (link, target) is the reverse of os.symlink.
+        """
+>       os.symlink(target, self, target_is_directory)
+E       OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\anmol\\AppData\\Local\\Temp\\pytest-of-anmol\\pytest-14\\test_source_tree_rejects_symli0\\real' -> 'C:\\Users\\anmol\\AppData\\Local\\Temp\\pytest-of-anmol\\pytest-14\\test_source_tree_rejects_symli0\\link'
+
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py:789: OSError
+__________________________ test_symlink_is_rejected ___________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_symlink_is_rejected0')
+
+    def test_symlink_is_rejected(tmp_path):
+        src=tmp_path/"src"; src.mkdir(); target=tmp_path/"target"; target.write_text("x")
+>       (src/"link").symlink_to(target)
+
+tests\test_bayes_rl_bbrl_native_admission_v791.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_symlink_is_rejected0/src/link')
+target = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_symlink_is_rejected0/target')
+target_is_directory = False
+
+    def symlink_to(self, target, target_is_directory=False):
+        """
+        Make this path a symlink pointing to the target path.
+        Note the order of arguments (link, target) is the reverse of os.symlink.
+        """
+>       os.symlink(target, self, target_is_directory)
+E       OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\anmol\\AppData\\Local\\Temp\\pytest-of-anmol\\pytest-14\\test_symlink_is_rejected0\\target' -> 'C:\\Users\\anmol\\AppData\\Local\\Temp\\pytest-of-anmol\\pytest-14\\test_symlink_is_rejected0\\src\\link'
+
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py:789: OSError
+______________________ test_digest_pinned_json_roundtrip ______________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_digest_pinned_json_roundt0')
+
+    def test_digest_pinned_json_roundtrip(tmp_path):
+     p=executable(tmp_path,"import sys,json; x=json.load(sys.stdin); print(json.dumps({'echo':x['case_id']}))")
+>    r=run_native(p,{"case_id":"c1"},expected_sha256=sha256_file(p),execute=True,allow_native_execution=True)
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bayes_rl_bbrl_native_exec_v798.py:20: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+binary = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_digest_pinned_json_roundt0/fake-native')
+payload = {'case_id': 'c1'}
+expected_sha256 = '3e114e6722323b1e263b314fdd4305dad3fcc95aae6b8e3041ed0c1709fd5eb8'
+execute = True, allow_native_execution = True, timeout_seconds = 30.0
+max_output_bytes = 2000000
+
+    def run_native(binary: str | Path, payload: dict, *, expected_sha256: str,
+                   execute: bool=False, allow_native_execution: bool=False,
+                   timeout_seconds: float=30.0, max_output_bytes: int=2_000_000) -> dict:
+        """Send one JSON object on stdin; require one JSON object on stdout.
+    
+        This adapter does not build binaries. The caller must supply a separately
+        admitted binary and its independently recorded SHA-256.
+        """
+        path=Path(binary)
+        if not execute or not allow_native_execution:
+            return {"schema":SCHEMA,"status":"plan_only","executed":False}
+        if timeout_seconds<=0 or timeout_seconds>300: raise ValueError("timeout_seconds must be in (0, 300]")
+        if max_output_bytes<1 or max_output_bytes>20_000_000: raise ValueError("invalid max_output_bytes")
+        if not path.is_file(): raise FileNotFoundError(path)
+        mode=path.stat().st_mode
+>       if not (mode & (stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)): raise PermissionError("native binary is not executable")
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: native binary is not executable
+
+src\aether_v6\bayes_rl_bbrl_native_exec_v798.py:29: PermissionError
+________________________ test_digest_mismatch_refused _________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_digest_mismatch_refused0')
+
+    def test_digest_mismatch_refused(tmp_path):
+     p=executable(tmp_path,"print('{}')")
+     with pytest.raises(ValueError,match="digest mismatch"):
+>     run_native(p,{},expected_sha256="0"*64,execute=True,allow_native_execution=True)
+
+tests\test_bayes_rl_bbrl_native_exec_v798.py:26: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+binary = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_digest_mismatch_refused0/fake-native')
+payload = {}
+expected_sha256 = '0000000000000000000000000000000000000000000000000000000000000000'
+execute = True, allow_native_execution = True, timeout_seconds = 30.0
+max_output_bytes = 2000000
+
+    def run_native(binary: str | Path, payload: dict, *, expected_sha256: str,
+                   execute: bool=False, allow_native_execution: bool=False,
+                   timeout_seconds: float=30.0, max_output_bytes: int=2_000_000) -> dict:
+        """Send one JSON object on stdin; require one JSON object on stdout.
+    
+        This adapter does not build binaries. The caller must supply a separately
+        admitted binary and its independently recorded SHA-256.
+        """
+        path=Path(binary)
+        if not execute or not allow_native_execution:
+            return {"schema":SCHEMA,"status":"plan_only","executed":False}
+        if timeout_seconds<=0 or timeout_seconds>300: raise ValueError("timeout_seconds must be in (0, 300]")
+        if max_output_bytes<1 or max_output_bytes>20_000_000: raise ValueError("invalid max_output_bytes")
+        if not path.is_file(): raise FileNotFoundError(path)
+        mode=path.stat().st_mode
+>       if not (mode & (stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)): raise PermissionError("native binary is not executable")
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: native binary is not executable
+
+src\aether_v6\bayes_rl_bbrl_native_exec_v798.py:29: PermissionError
+_______________________ test_invalid_digest_and_payload _______________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_invalid_digest_and_payloa0')
+
+    def test_invalid_digest_and_payload(tmp_path):
+     p=executable(tmp_path,"print('{}')")
+>    with pytest.raises(ValueError): run_native(p,{},expected_sha256="A"*64,execute=True,allow_native_execution=True)
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bayes_rl_bbrl_native_exec_v798.py:35: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+binary = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_invalid_digest_and_payloa0/fake-native')
+payload = {}
+expected_sha256 = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'
+execute = True, allow_native_execution = True, timeout_seconds = 30.0
+max_output_bytes = 2000000
+
+    def run_native(binary: str | Path, payload: dict, *, expected_sha256: str,
+                   execute: bool=False, allow_native_execution: bool=False,
+                   timeout_seconds: float=30.0, max_output_bytes: int=2_000_000) -> dict:
+        """Send one JSON object on stdin; require one JSON object on stdout.
+    
+        This adapter does not build binaries. The caller must supply a separately
+        admitted binary and its independently recorded SHA-256.
+        """
+        path=Path(binary)
+        if not execute or not allow_native_execution:
+            return {"schema":SCHEMA,"status":"plan_only","executed":False}
+        if timeout_seconds<=0 or timeout_seconds>300: raise ValueError("timeout_seconds must be in (0, 300]")
+        if max_output_bytes<1 or max_output_bytes>20_000_000: raise ValueError("invalid max_output_bytes")
+        if not path.is_file(): raise FileNotFoundError(path)
+        mode=path.stat().st_mode
+>       if not (mode & (stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)): raise PermissionError("native binary is not executable")
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: native binary is not executable
+
+src\aether_v6\bayes_rl_bbrl_native_exec_v798.py:29: PermissionError
+__________________________ test_nonzero_exit_refused __________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_nonzero_exit_refused0')
+
+    def test_nonzero_exit_refused(tmp_path):
+     p=executable(tmp_path,"raise SystemExit(4)")
+     with pytest.raises(RuntimeError,match="status 4"):
+>     run_native(p,{},expected_sha256=sha256_file(p),execute=True,allow_native_execution=True)
+
+tests\test_bayes_rl_bbrl_native_exec_v798.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+binary = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_nonzero_exit_refused0/fake-native')
+payload = {}
+expected_sha256 = '34809e56be11713b9329609d80a59fb8ad3c1f5ecee5ee5e5a3fa4024f6dfcb9'
+execute = True, allow_native_execution = True, timeout_seconds = 30.0
+max_output_bytes = 2000000
+
+    def run_native(binary: str | Path, payload: dict, *, expected_sha256: str,
+                   execute: bool=False, allow_native_execution: bool=False,
+                   timeout_seconds: float=30.0, max_output_bytes: int=2_000_000) -> dict:
+        """Send one JSON object on stdin; require one JSON object on stdout.
+    
+        This adapter does not build binaries. The caller must supply a separately
+        admitted binary and its independently recorded SHA-256.
+        """
+        path=Path(binary)
+        if not execute or not allow_native_execution:
+            return {"schema":SCHEMA,"status":"plan_only","executed":False}
+        if timeout_seconds<=0 or timeout_seconds>300: raise ValueError("timeout_seconds must be in (0, 300]")
+        if max_output_bytes<1 or max_output_bytes>20_000_000: raise ValueError("invalid max_output_bytes")
+        if not path.is_file(): raise FileNotFoundError(path)
+        mode=path.stat().st_mode
+>       if not (mode & (stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)): raise PermissionError("native binary is not executable")
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: native binary is not executable
+
+src\aether_v6\bayes_rl_bbrl_native_exec_v798.py:29: PermissionError
+__________________________ test_invalid_json_refused __________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_invalid_json_refused0')
+
+    def test_invalid_json_refused(tmp_path):
+     p=executable(tmp_path,"print('not-json')")
+     with pytest.raises(ValueError,match="valid UTF-8 JSON"):
+>     run_native(p,{},expected_sha256=sha256_file(p),execute=True,allow_native_execution=True)
+
+tests\test_bayes_rl_bbrl_native_exec_v798.py:46: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+binary = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_invalid_json_refused0/fake-native')
+payload = {}
+expected_sha256 = '80adff92c46c1f8113568dd99accb10fdf082b0ea740b99218aca4fbc9f79158'
+execute = True, allow_native_execution = True, timeout_seconds = 30.0
+max_output_bytes = 2000000
+
+    def run_native(binary: str | Path, payload: dict, *, expected_sha256: str,
+                   execute: bool=False, allow_native_execution: bool=False,
+                   timeout_seconds: float=30.0, max_output_bytes: int=2_000_000) -> dict:
+        """Send one JSON object on stdin; require one JSON object on stdout.
+    
+        This adapter does not build binaries. The caller must supply a separately
+        admitted binary and its independently recorded SHA-256.
+        """
+        path=Path(binary)
+        if not execute or not allow_native_execution:
+            return {"schema":SCHEMA,"status":"plan_only","executed":False}
+        if timeout_seconds<=0 or timeout_seconds>300: raise ValueError("timeout_seconds must be in (0, 300]")
+        if max_output_bytes<1 or max_output_bytes>20_000_000: raise ValueError("invalid max_output_bytes")
+        if not path.is_file(): raise FileNotFoundError(path)
+        mode=path.stat().st_mode
+>       if not (mode & (stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)): raise PermissionError("native binary is not executable")
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: native binary is not executable
+
+src\aether_v6\bayes_rl_bbrl_native_exec_v798.py:29: PermissionError
+__________________________ test_output_limit_refused __________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_output_limit_refused0')
+
+    def test_output_limit_refused(tmp_path):
+     p=executable(tmp_path,"print('x'*1000)")
+     with pytest.raises(ValueError,match="output exceeded"):
+>     run_native(p,{},expected_sha256=sha256_file(p),execute=True,allow_native_execution=True,max_output_bytes=100)
+
+tests\test_bayes_rl_bbrl_native_exec_v798.py:51: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+binary = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_output_limit_refused0/fake-native')
+payload = {}
+expected_sha256 = 'a0a1141a6d12e001e18ccf6946f12165d0fb8e6dafa23c94df25907487333e57'
+execute = True, allow_native_execution = True, timeout_seconds = 30.0
+max_output_bytes = 100
+
+    def run_native(binary: str | Path, payload: dict, *, expected_sha256: str,
+                   execute: bool=False, allow_native_execution: bool=False,
+                   timeout_seconds: float=30.0, max_output_bytes: int=2_000_000) -> dict:
+        """Send one JSON object on stdin; require one JSON object on stdout.
+    
+        This adapter does not build binaries. The caller must supply a separately
+        admitted binary and its independently recorded SHA-256.
+        """
+        path=Path(binary)
+        if not execute or not allow_native_execution:
+            return {"schema":SCHEMA,"status":"plan_only","executed":False}
+        if timeout_seconds<=0 or timeout_seconds>300: raise ValueError("timeout_seconds must be in (0, 300]")
+        if max_output_bytes<1 or max_output_bytes>20_000_000: raise ValueError("invalid max_output_bytes")
+        if not path.is_file(): raise FileNotFoundError(path)
+        mode=path.stat().st_mode
+>       if not (mode & (stat.S_IXUSR|stat.S_IXGRP|stat.S_IXOTH)): raise PermissionError("native binary is not executable")
+                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       PermissionError: native binary is not executable
+
+src\aether_v6\bayes_rl_bbrl_native_exec_v798.py:29: PermissionError
+_________________ test_preflight_writes_nonexecution_contract _________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_preflight_writes_nonexecu0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000024BF13A8510>
+
+    def test_preflight_writes_nonexecution_contract(tmp_path, monkeypatch):
+        fakebin=tmp_path/"bin"; fakebin.mkdir()
+        for exe, version in [("cmake", "cmake version 3.29"), ("c++", "c++ (GCC) 14.1")]:
+            p=fakebin/exe; p.write_text(f"#!/bin/sh\necho '{version}'\n"); p.chmod(0o755)
+        monkeypatch.setenv("PATH", str(fakebin))
+        src=tmp_path/"src"; src.mkdir(); (src/"main.cpp").write_text("int main(){}\n")
+        out=tmp_path/"out"
+        r=run_preflight(out, src)
+>       assert r["minimum_preflight"]["ready_for_cmake_configure_attempt"] is True
+E       assert False is True
+
+tests\test_bayes_rl_bbrl_toolchain_preflight_v790.py:13: AssertionError
+_________________ test_artifact_path_symlink_escape_rejected __________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_artifact_path_symlink_esc0')
+
+    def test_artifact_path_symlink_escape_rejected(tmp_path):
+        outside=tmp_path.parent/"outside-aether"; outside.write_text("x")
+>       (tmp_path/"link").symlink_to(outside)
+
+tests\test_bayes_rl_reproduction_package_v808.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_artifact_path_symlink_esc0/link')
+target = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/outside-aether')
+target_is_directory = False
+
+    def symlink_to(self, target, target_is_directory=False):
+        """
+        Make this path a symlink pointing to the target path.
+        Note the order of arguments (link, target) is the reverse of os.symlink.
+        """
+>       os.symlink(target, self, target_is_directory)
+E       OSError: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\anmol\\AppData\\Local\\Temp\\pytest-of-anmol\\pytest-14\\outside-aether' -> 'C:\\Users\\anmol\\AppData\\Local\\Temp\\pytest-of-anmol\\pytest-14\\test_artifact_path_symlink_esc0\\link'
+
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py:789: OSError
+_________________________ test_valid_result_admitted __________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_valid_result_admitted0')
+
+    def test_valid_result_admitted(tmp_path):
+>       r=validate_bfs3_result(fixture_result(tmp_path),mdp_count=2,reward_length=2,gamma=.95,horizon=2)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:13: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_valid_result_admitted0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+________________________ test_trailing_bytes_rejected _________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_trailing_bytes_rejected0')
+
+    def test_trailing_bytes_rejected(tmp_path):
+        p=fixture_result(tmp_path); p.write_text(p.read_text()+"junk")
+>       r=validate_bfs3_result(p,mdp_count=2,reward_length=2,gamma=.95,horizon=2)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:18: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_trailing_bytes_rejected0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+________________________ test_wrong_mdp_count_rejected ________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_mdp_count_rejected0')
+
+    def test_wrong_mdp_count_rejected(tmp_path):
+>       r=validate_bfs3_result(fixture_result(tmp_path),mdp_count=3,reward_length=2,gamma=.95,horizon=2)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:22: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_mdp_count_rejected0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+______________________ test_wrong_reward_length_rejected ______________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_reward_length_rejec0')
+
+    def test_wrong_reward_length_rejected(tmp_path):
+>       r=validate_bfs3_result(fixture_result(tmp_path),mdp_count=2,reward_length=3,gamma=.95,horizon=2)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:26: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_reward_length_rejec0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+__________________________ test_wrong_gamma_rejected __________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_gamma_rejected0')
+
+    def test_wrong_gamma_rejected(tmp_path):
+>       r=validate_bfs3_result(fixture_result(tmp_path),mdp_count=2,reward_length=2,gamma=.9,horizon=2)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_gamma_rejected0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+_________________________ test_wrong_horizon_rejected _________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_horizon_rejected0')
+
+    def test_wrong_horizon_rejected(tmp_path):
+>       r=validate_bfs3_result(fixture_result(tmp_path),mdp_count=2,reward_length=2,gamma=.95,horizon=3)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:34: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_wrong_horizon_rejected0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+__________________________ test_unsafe_flag_rejected __________________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_unsafe_flag_rejected0')
+
+    def test_unsafe_flag_rejected(tmp_path):
+>       r=validate_bfs3_result(fixture_result(tmp_path),mdp_count=2,reward_length=2,gamma=.95,horizon=2,safe_simulations=False)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_bbrl_native_smoke_v903.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\bbrl_native_smoke_v903.py:22: in validate_bfs3_result
+    parsed=parse_experiment(p)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_unsafe_flag_rejected0/result.dat')
+
+    def parse_experiment(path):
+        data = Path(path).read_bytes(); pos = 0
+        def line():
+            nonlocal pos
+            end = data.find(b"\n", pos)
+            if end < 0: raise ValueError("unexpected EOF while reading line")
+            value = data[pos:end].decode("utf-8"); pos = end + 1; return value
+        def skip_block(n):
+            nonlocal pos
+            if n < 0 or pos+n > len(data): raise ValueError("invalid serialized block length")
+            block=data[pos:pos+n]; pos += n
+            if pos < len(data) and data[pos:pos+1] == b"\n": pos += 1
+            return block
+>       if line() != "Serializable": raise ValueError("not a BBRL Serializable stream")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: not a BBRL Serializable stream
+
+tools\parse_bbrl_result_v894.py:18: ValueError
+____________ test_ids_two_arm_uniform_beta_closed_form_statistics _____________
+
+alpha = [1, 1], beta = [1, 1], dps = 50
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_ids_two_arm_uniform_beta_closed_form_statistics():
+>       delta, info, vinfo, pstar = beta_bernoulli_ids_high_precision([1, 1], [1, 1], dps=50)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_canonical_reference_cases_v754_v758.py:42: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [1, 1], beta = [1, 1], dps = 50
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+_______ test_v758_review_and_g4_artifacts_remain_pending_and_hash_bound _______
+
+    def test_v758_review_and_g4_artifacts_remain_pending_and_hash_bound():
+        import hashlib, json
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[1]
+        packet = json.loads((root / "diagnostics/EXTERNAL_COMPARATOR_REVIEW_PACKET_v758.json").read_text())
+        eligibility = json.loads((root / "diagnostics/G4_COMPARATOR_ELIGIBILITY_v758.json").read_text())
+        assert packet["external_reviewer_obtained"] is False
+        assert packet["external_reviewer_contacted"] is False
+        assert packet["review_status"] == "PENDING_NOT_OBTAINED"
+        assert eligibility["gate_status"] == "OPEN_NOT_PASSED"
+        assert eligibility["gate_promotion"] is False
+        for item in packet["source_files"]:
+            path = root / item["path"]
+>           assert path.stat().st_size == item["bytes"]
+E           AssertionError: assert 22289 == 21049
+E            +  where 22289 = os.stat_result(st_mode=33206, st_ino=562949953506660, st_dev=8542241791437660219, st_nlink=1, st_uid=0, st_gid=0, st_size=22289, st_atime=1796572452, st_mtime=1796559276, st_ctime=1796559276).st_size
+E            +    where os.stat_result(st_mode=33206, st_ino=562949953506660, st_dev=8542241791437660219, st_nlink=1, st_uid=0, st_gid=0, st_size=22289, st_atime=1796572452, st_mtime=1796559276, st_ctime=1796559276) = stat()
+E            +      where stat = WindowsPath('D:/Research Paper/AETHER/CODEX Work/AETHER_v8_98/current/v6.2/src/aether_v6/bmps.py').stat
+
+tests\test_canonical_reference_cases_v754_v758.py:117: AssertionError
+_______ test_adversarial_review_is_explicitly_bounded_and_source_bound ________
+
+    def test_adversarial_review_is_explicitly_bounded_and_source_bound():
+        root=Path(__file__).parents[1]
+        p=root/'diagnostics'/'COMPARATOR_ADVERSARIAL_REVIEW_v747.json'
+        data=json.loads(p.read_text())
+        assert data['external_reviewer']=='not obtained; no claim of external independent review'
+        assert data['confirmatory_experiments_run'] is False
+        assert len(data['findings'])==5
+        for item in data['source_files']:
+            raw=(root/item['path']).read_bytes()
+>           assert hashlib.sha256(raw).hexdigest()==item['sha256']
+E           AssertionError: assert '4482779e21ff...c32faaabfc0d4' == 'b121b286cb31...804331b5fc0ec'
+E             
+E             - b121b286cb31cbde2533886cd409eb7ece021254660b8316f7d804331b5fc0ec
+E             + 4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4
+
+tests\test_comparator_review_artifact_v747.py:14: AssertionError
+__ test_external_review_packet_is_hash_bound_but_not_falsely_marked_reviewed __
+
+    def test_external_review_packet_is_hash_bound_but_not_falsely_marked_reviewed():
+        p=json.loads((ROOT/'diagnostics/EXTERNAL_COMPARATOR_REVIEW_PACKET_v752.json').read_text())
+        assert p['review_status']=='NOT_REVIEWED'
+        assert p['external_reviewer_obtained'] is False
+        for item in p['source_files']:
+            data=(ROOT/item['path']).read_bytes()
+>           assert len(data)==item['bytes']
+E           assert 22289 == 21049
+E            +  where 22289 = len(b'"""BMPS-faithful one-parameter Beta-Bernoulli metalevel benchmark.\n\nImplements Callaway et al.\'s feature-linear m...erminal_reward",\n        "policy_information": "alpha,beta",\n        "evaluator_only_information": "theta",\n    }\n')
+
+tests\test_external_review_packet_v752.py:11: AssertionError
+_____ test_high_precision_reference_matches_scipy_logit_reference[a0-b0] ______
+
+alpha = [1, 1], beta = [1, 1], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+a = [1, 1], b = [1, 1]
+
+    @pytest.mark.parametrize("a,b", [
+        ([1, 1], [1, 1]),
+        ([2, 3, 4], [3, 2, 5]),
+        ([0.5, 0.7], [0.8, 0.6]),
+        ([1.2, 2.4, 3.1, 1.8], [2.1, 1.1, 2.7, 3.3]),
+    ])
+    def test_high_precision_reference_matches_scipy_logit_reference(a, b):
+>       hp = beta_bernoulli_ids_high_precision(a, b, dps=40)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ids_high_precision_v611.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [1, 1], beta = [1, 1], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+_____ test_high_precision_reference_matches_scipy_logit_reference[a1-b1] ______
+
+alpha = [2, 3, 4], beta = [3, 2, 5], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+a = [2, 3, 4], b = [3, 2, 5]
+
+    @pytest.mark.parametrize("a,b", [
+        ([1, 1], [1, 1]),
+        ([2, 3, 4], [3, 2, 5]),
+        ([0.5, 0.7], [0.8, 0.6]),
+        ([1.2, 2.4, 3.1, 1.8], [2.1, 1.1, 2.7, 3.3]),
+    ])
+    def test_high_precision_reference_matches_scipy_logit_reference(a, b):
+>       hp = beta_bernoulli_ids_high_precision(a, b, dps=40)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ids_high_precision_v611.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [2, 3, 4], beta = [3, 2, 5], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+_____ test_high_precision_reference_matches_scipy_logit_reference[a2-b2] ______
+
+alpha = [0.5, 0.7], beta = [0.8, 0.6], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+a = [0.5, 0.7], b = [0.8, 0.6]
+
+    @pytest.mark.parametrize("a,b", [
+        ([1, 1], [1, 1]),
+        ([2, 3, 4], [3, 2, 5]),
+        ([0.5, 0.7], [0.8, 0.6]),
+        ([1.2, 2.4, 3.1, 1.8], [2.1, 1.1, 2.7, 3.3]),
+    ])
+    def test_high_precision_reference_matches_scipy_logit_reference(a, b):
+>       hp = beta_bernoulli_ids_high_precision(a, b, dps=40)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ids_high_precision_v611.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [0.5, 0.7], beta = [0.8, 0.6], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+_____ test_high_precision_reference_matches_scipy_logit_reference[a3-b3] ______
+
+alpha = [1.2, 2.4, 3.1, 1.8], beta = [2.1, 1.1, 2.7, 3.3], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+a = [1.2, 2.4, 3.1, 1.8], b = [2.1, 1.1, 2.7, 3.3]
+
+    @pytest.mark.parametrize("a,b", [
+        ([1, 1], [1, 1]),
+        ([2, 3, 4], [3, 2, 5]),
+        ([0.5, 0.7], [0.8, 0.6]),
+        ([1.2, 2.4, 3.1, 1.8], [2.1, 1.1, 2.7, 3.3]),
+    ])
+    def test_high_precision_reference_matches_scipy_logit_reference(a, b):
+>       hp = beta_bernoulli_ids_high_precision(a, b, dps=40)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ids_high_precision_v611.py:14: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [1.2, 2.4, 3.1, 1.8], beta = [2.1, 1.1, 2.7, 3.3], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+_______________ test_high_precision_uniform_two_arm_closed_form _______________
+
+alpha = [1, 1], beta = [1, 1], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_high_precision_uniform_two_arm_closed_form():
+>       delta, info, vinfo, pstar = beta_bernoulli_ids_high_precision([1, 1], [1, 1])
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ids_high_precision_v611.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [1, 1], beta = [1, 1], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+__________ test_high_precision_reference_rejects_nonpositive_shapes ___________
+
+alpha = [0.0, 0.08], beta = [0.07, 0.06], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_high_precision_reference_rejects_nonpositive_shapes():
+        with pytest.raises(ValueError, match="Beta shapes >= 0.5"):
+>           beta_bernoulli_ids_high_precision([0.0, 0.08], [0.07, 0.06])
+
+tests\test_ids_high_precision_v611.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [0.0, 0.08], beta = [0.07, 0.06], dps = 40
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+____ test_high_precision_reference_enforces_documented_half_shape_boundary ____
+
+alpha = [0.5, 0.7], beta = [0.8, 0.6], dps = 30
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_high_precision_reference_enforces_documented_half_shape_boundary():
+        # Exactly 0.5 is inside the audited envelope; just below it is not.
+>       result = beta_bernoulli_ids_high_precision([0.5, 0.7], [0.8, 0.6], dps=30)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_ids_high_precision_v611.py:37: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [0.5, 0.7], beta = [0.8, 0.6], dps = 30
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+__ test_high_precision_extreme_endpoint_case_is_rejected_at_domain_boundary ___
+
+alpha = [0.05, 0.08], beta = [0.07, 0.06], dps = 25
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+>           import mpmath as mp
+E           ModuleNotFoundError: No module named 'mpmath'
+
+src\aether_v6\ids_high_precision_reference.py:25: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_high_precision_extreme_endpoint_case_is_rejected_at_domain_boundary():
+        with pytest.raises(ValueError, match="Beta shapes >= 0.5"):
+>           beta_bernoulli_ids_high_precision([0.05, 0.08], [0.07, 0.06], dps=25)
+
+tests\test_ids_high_precision_v611.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+alpha = [0.05, 0.08], beta = [0.07, 0.06], dps = 25
+
+    def beta_bernoulli_ids_high_precision(alpha, beta, *, dps: int = 40):
+        """Return (delta, mutual_information, variance_information, pstar).
+    
+        Uses arbitrary-precision tanh-sinh integration with mpmath. The current
+        supported domain is finite Beta shapes >= 0.5 and 2--5 arms; inputs outside
+        this explicitly audited envelope are rejected rather than silently accepted.
+        This deliberately conservative domain is a validation boundary, not a
+        mathematical limitation of the underlying integrals.
+        """
+        try:
+            import mpmath as mp
+        except ImportError as exc:  # pragma: no cover - dependency installation path
+>           raise ImportError("mpmath is required for the high-precision reference") from exc
+E           ImportError: mpmath is required for the high-precision reference
+
+src\aether_v6\ids_high_precision_reference.py:27: ImportError
+___ test_isolated_adapter_preserves_output_native_units_and_phase_counters ____
+
+call = <function _direct_adapter at 0x0000024BF10D37E0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_isolated_adapter_preserves_output_native_units_and_phase_counters():
+        direct, direct_record = _direct_adapter()
+>       isolated, isolated_record = run_isolated_comparator(_direct_adapter, context=CTX, timeout_seconds=3)
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_isolated_comparator_v703_v705.py:32: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function _direct_adapter at 0x0000024BF10D37E0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+___________ test_isolated_adapter_fails_closed_on_worker_exception ____________
+
+    def test_isolated_adapter_fails_closed_on_worker_exception():
+        def fail(): raise ValueError('intentional worker failure')
+>       with pytest.raises(RuntimeError, match='intentional worker failure'):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: Regex pattern did not match.
+E         Expected regex: 'intentional worker failure'
+E         Actual message: 'cloudpickle is required for spawn-isolated comparator callables'
+
+tests\test_isolated_comparator_v703_v705.py:45: AssertionError
+_______________ test_isolated_adapter_timeout_returns_no_record _______________
+
+call = <function test_isolated_adapter_timeout_returns_no_record.<locals>.slow at 0x0000024BF372ED40>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 0.05, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+    def test_isolated_adapter_timeout_returns_no_record():
+        def slow():
+            time.sleep(2)
+            return _direct_adapter()
+        with pytest.raises(TimeoutError, match='no completed record'):
+>           run_isolated_comparator(slow, context=CTX, timeout_seconds=0.05)
+
+tests\test_isolated_comparator_v703_v705.py:54: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_timeout_returns_no_record.<locals>.slow at 0x0000024BF372ED40>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 0.05, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[condition_id] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372D8A0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'condition_id'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372D8A0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[budget_mode] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F060>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'budget_mode'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F060>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[test_seed_block] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372EDE0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'test_seed_block'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372EDE0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[test_seed_manifest_sha256] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372EAC0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'test_seed_manifest_sha256'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372EAC0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[evaluation_world_manifest_sha256] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F560>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'evaluation_world_manifest_sha256'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F560>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[hardware_fingerprint] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F920>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'hardware_fingerprint'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F920>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[software_fingerprint] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372FD80>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'software_fingerprint'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372FD80>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[algorithm_seed] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372C860>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'algorithm_seed'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372C860>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+_ test_isolated_adapter_rejects_execution_context_identity_mismatch[wallclock_measurement_method] _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F9C0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+>           import cloudpickle
+E           ModuleNotFoundError: No module named 'cloudpickle'
+
+src\aether_v6\isolated_lifecycle_v700.py:138: ModuleNotFoundError
+
+The above exception was the direct cause of the following exception:
+
+field = 'wallclock_measurement_method'
+
+    @pytest.mark.parametrize("field", [
+        "condition_id", "budget_mode", "test_seed_block",
+        "test_seed_manifest_sha256", "evaluation_world_manifest_sha256",
+        "hardware_fingerprint", "software_fingerprint", "algorithm_seed",
+        "wallclock_measurement_method",
+    ])
+    def test_isolated_adapter_rejects_execution_context_identity_mismatch(field):
+        from dataclasses import replace
+    
+        changed = {
+            "condition_id": "other-condition",
+            "budget_mode": "equal_simulation",
+            "test_seed_block": "other-block",
+            "test_seed_manifest_sha256": "c" * 64,
+            "evaluation_world_manifest_sha256": "d" * 64,
+            "hardware_fingerprint": "other-hardware",
+            "software_fingerprint": "other-software",
+            "algorithm_seed": CTX.algorithm_seed + 1,
+            "wallclock_measurement_method": "time.perf_counter",
+        }[field]
+    
+        def mismatched():
+            output, record = _direct_adapter()
+            return output, replace(record, **{field: changed}).validate()
+    
+        with pytest.raises(ValueError, match="differs from execution context"):
+>           run_isolated_comparator(mismatched, context=CTX, timeout_seconds=3)
+
+tests\test_isolated_comparator_v703_v705.py:84: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+call = <function test_isolated_adapter_rejects_execution_context_identity_mismatch.<locals>.mismatched at 0x0000024BF372F9C0>
+context = ExecutionContext(condition_id='v703-toy', budget_mode='equal_wallclock', test_seed_block='v703-block', test_seed_manif...ba6b0aaae6', hardware_fingerprint='hw', software_fingerprint='sw', algorithm_seed=7, wallclock_measurement_method=None)
+timeout_seconds = 3, sample_interval_seconds = 0.02, gpu_device_index = None
+evaluation_contract = None, evaluation_method_id = None
+execution_stage = 'development'
+
+    def run_isolated_comparator(
+        call, *, context: ExecutionContext, timeout_seconds: float | None = None,
+        sample_interval_seconds: float = 0.02, gpu_device_index: int | None = None,
+        evaluation_contract: Mapping[str, object] | None = None,
+        evaluation_method_id: str | None = None,
+        execution_stage: str = "development",
+    ):
+        """Run a complete in-process comparator adapter inside one fresh process.
+    
+        The callable must close over all required inputs and return ``(output,
+        ResourceRecord)`` from the normal adapter. Its phase timings/native counts
+        are preserved; outer process-tree CPU/RSS and end-to-end wall are attached
+        with explicit measurement provenance. The callable is serialized with
+        cloudpickle and executed under ``spawn`` so the worker does not inherit
+        parent thread pools or CUDA runtime state. Captured objects must remain
+        serializable; unsupported closures fail before worker launch. This wrapper
+        isolates a *whole adapter call*, not each internal phase.
+        """
+        import multiprocessing as mp
+        from dataclasses import replace
+        import math
+        from .resource_sampling_v670 import ProcessTreeSampler
+    
+        context.validate()
+        from .evaluation_entrypoint_guard_v721 import preflight_entrypoint
+        preflight_entrypoint(
+            evaluation_contract=evaluation_contract,
+            evaluation_method_id=evaluation_method_id,
+            execution_stage=execution_stage,
+        )
+        if "spawn" not in mp.get_all_start_methods():
+            raise RuntimeError("spawn multiprocessing is unavailable")
+        if not callable(call):
+            raise TypeError("call must be callable")
+        try:
+            import cloudpickle
+        except ImportError as exc:
+>           raise RuntimeError("cloudpickle is required for spawn-isolated comparator callables") from exc
+E           RuntimeError: cloudpickle is required for spawn-isolated comparator callables
+
+src\aether_v6\isolated_lifecycle_v700.py:140: RuntimeError
+__________________________ test_v911_package_passes ___________________________
+
+    def test_v911_package_passes():
+        root=Path(__file__).resolve().parents[3]
+        package=root/"current/v6.2/publication/v9_11_final_paper_preparation"
+>       assert audit(root,package)==[]
+               ^^^^^^^^^^^^^^^^^^^
+
+tests\test_paper_release_audit_v911.py:8: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\paper_release_audit_v911.py:17: in audit
+    tex=(package/"main.tex").read_text() if (package/"main.tex").exists() else ""
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py:546: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_abc.py:633: in read_text
+    return f.read()
+           ^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <encodings.cp1252.IncrementalDecoder object at 0x0000024BF14B3750>
+input = b"% Options for packages loaded elsewhere\n\\PassOptionsToPackage{unicode}{hyperref}\n\\PassOptionsToPackage{hyphens}{...e/environment.\n\\item\n  Obtain co-author/supervisor sign-off before submission.\n\\end{itemize}\n\n\\end{document}\n"
+final = True
+
+    def decode(self, input, final=False):
+>       return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 25429: character maps to <undefined>
+
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py:23: UnicodeDecodeError
+_______________________ test_missing_figure_is_detected _______________________
+
+tmp_path = WindowsPath('C:/Users/anmol/AppData/Local/Temp/pytest-of-anmol/pytest-14/test_missing_figure_is_detecte0')
+
+    def test_missing_figure_is_detected(tmp_path):
+        root=Path(__file__).resolve().parents[3]
+        package=root/"current/v6.2/publication/v9_11_final_paper_preparation"
+        # Copy only package files, then remove one referenced figure.
+        import shutil
+        clone=tmp_path/"pkg"; shutil.copytree(package,clone)
+        (clone/"figures/fig1_g1_multistep_effect.png").unlink()
+>       assert any("missing figure referenced" in e for e in audit(root,clone))
+                                                             ^^^^^^^^^^^^^^^^^
+
+tests\test_paper_release_audit_v911.py:17: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\paper_release_audit_v911.py:17: in audit
+    tex=(package/"main.tex").read_text() if (package/"main.tex").exists() else ""
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py:546: in read_text
+    return PathBase.read_text(self, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\pathlib\_abc.py:633: in read_text
+    return f.read()
+           ^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <encodings.cp1252.IncrementalDecoder object at 0x0000024BF135D4F0>
+input = b"% Options for packages loaded elsewhere\n\\PassOptionsToPackage{unicode}{hyperref}\n\\PassOptionsToPackage{hyphens}{...e/environment.\n\\item\n  Obtain co-author/supervisor sign-off before submission.\n\\end{itemize}\n\n\\end{document}\n"
+final = True
+
+    def decode(self, input, final=False):
+>       return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       UnicodeDecodeError: 'charmap' codec can't decode byte 0x81 in position 25429: character maps to <undefined>
+
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\encodings\cp1252.py:23: UnicodeDecodeError
+_________ test_spawn_worker_crash_returns_clear_error_without_orphan __________
+
+    @pytest.mark.skipif("spawn" not in multiprocessing.get_all_start_methods(), reason="spawn unavailable")
+    def test_spawn_worker_crash_returns_clear_error_without_orphan():
+        with pytest.raises(RuntimeError, match="without a result"):
+>           run_spawn_isolated_adapter(__name__, "_crash_worker", kwargs={"context": _ctx()},
+                                       context=_ctx(), timeout_seconds=8)
+
+tests\test_spawn_failure_injection_v722.py:50: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\aether_v6\isolated_family_runner_v706.py:196: in run_spawn_isolated_adapter
+    if parent.poll(2.0):
+       ^^^^^^^^^^^^^^^^
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py:257: in poll
+    return self._poll(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <multiprocessing.connection.PipeConnection object at 0x0000024BF371F830>
+timeout = 2.0
+
+    def _poll(self, timeout):
+        if (self._got_empty_message or
+>                   _winapi.PeekNamedPipe(self._handle)[0] != 0):
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E                   BrokenPipeError: [WinError 109] The pipe has been ended
+
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\multiprocessing\connection.py:344: BrokenPipeError
+============================== warnings summary ===============================
+C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+tests/test_bmps_protocol_v616.py::test_protocol_uses_disjoint_train_selection_test_partitions
+tests/test_bmps_protocol_v616.py::test_manifest_bound_protocol_uses_declared_roles_and_seedless_entry
+tests/test_v944_manifest_rng_bindings.py::test_bmps_protocol_integrates_with_real_manifest_service_and_registry
+  C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:445: ConvergenceWarning: The optimal value found for dimension 0 of parameter k2__noise_level is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+    warnings.warn(
+
+tests/test_bmps_protocol_v616.py::test_manifest_bound_protocol_uses_declared_roles_and_seedless_entry
+tests/test_v944_manifest_rng_bindings.py::test_bmps_protocol_integrates_with_real_manifest_service_and_registry
+  C:\Users\anmol\AppData\Local\Programs\Python\Python313\Lib\site-packages\sklearn\gaussian_process\kernels.py:445: ConvergenceWarning: The optimal value found for dimension 0 of parameter k1__k1__constant_value is close to the specified lower bound 1e-05. Decreasing the bound and calling fit again may find a better value.
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_bayes_rl_bbrl_admission_v861_v870.py::test_source_tree_rejects_symlinks
+FAILED tests/test_bayes_rl_bbrl_native_admission_v791.py::test_symlink_is_rejected
+FAILED tests/test_bayes_rl_bbrl_native_exec_v798.py::test_digest_pinned_json_roundtrip
+FAILED tests/test_bayes_rl_bbrl_native_exec_v798.py::test_digest_mismatch_refused
+FAILED tests/test_bayes_rl_bbrl_native_exec_v798.py::test_invalid_digest_and_payload
+FAILED tests/test_bayes_rl_bbrl_native_exec_v798.py::test_nonzero_exit_refused
+FAILED tests/test_bayes_rl_bbrl_native_exec_v798.py::test_invalid_json_refused
+FAILED tests/test_bayes_rl_bbrl_native_exec_v798.py::test_output_limit_refused
+FAILED tests/test_bayes_rl_bbrl_toolchain_preflight_v790.py::test_preflight_writes_nonexecution_contract
+FAILED tests/test_bayes_rl_reproduction_package_v808.py::test_artifact_path_symlink_escape_rejected
+FAILED tests/test_bbrl_native_smoke_v903.py::test_valid_result_admitted - Val...
+FAILED tests/test_bbrl_native_smoke_v903.py::test_trailing_bytes_rejected - V...
+FAILED tests/test_bbrl_native_smoke_v903.py::test_wrong_mdp_count_rejected - ...
+FAILED tests/test_bbrl_native_smoke_v903.py::test_wrong_reward_length_rejected
+FAILED tests/test_bbrl_native_smoke_v903.py::test_wrong_gamma_rejected - Valu...
+FAILED tests/test_bbrl_native_smoke_v903.py::test_wrong_horizon_rejected - Va...
+FAILED tests/test_bbrl_native_smoke_v903.py::test_unsafe_flag_rejected - Valu...
+FAILED tests/test_canonical_reference_cases_v754_v758.py::test_ids_two_arm_uniform_beta_closed_form_statistics
+FAILED tests/test_canonical_reference_cases_v754_v758.py::test_v758_review_and_g4_artifacts_remain_pending_and_hash_bound
+FAILED tests/test_comparator_review_artifact_v747.py::test_adversarial_review_is_explicitly_bounded_and_source_bound
+FAILED tests/test_external_review_packet_v752.py::test_external_review_packet_is_hash_bound_but_not_falsely_marked_reviewed
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_reference_matches_scipy_logit_reference[a0-b0]
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_reference_matches_scipy_logit_reference[a1-b1]
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_reference_matches_scipy_logit_reference[a2-b2]
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_reference_matches_scipy_logit_reference[a3-b3]
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_uniform_two_arm_closed_form
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_reference_rejects_nonpositive_shapes
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_reference_enforces_documented_half_shape_boundary
+FAILED tests/test_ids_high_precision_v611.py::test_high_precision_extreme_endpoint_case_is_rejected_at_domain_boundary
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_preserves_output_native_units_and_phase_counters
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_fails_closed_on_worker_exception
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_timeout_returns_no_record
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[condition_id]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[budget_mode]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[test_seed_block]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[test_seed_manifest_sha256]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[evaluation_world_manifest_sha256]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[hardware_fingerprint]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[software_fingerprint]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[algorithm_seed]
+FAILED tests/test_isolated_comparator_v703_v705.py::test_isolated_adapter_rejects_execution_context_identity_mismatch[wallclock_measurement_method]
+FAILED tests/test_paper_release_audit_v911.py::test_v911_package_passes - Uni...
+FAILED tests/test_paper_release_audit_v911.py::test_missing_figure_is_detected
+FAILED tests/test_spawn_failure_injection_v722.py::test_spawn_worker_crash_returns_clear_error_without_orphan
+44 failed, 1511 passed, 15 skipped, 6 warnings in 84.81s (0:01:24)

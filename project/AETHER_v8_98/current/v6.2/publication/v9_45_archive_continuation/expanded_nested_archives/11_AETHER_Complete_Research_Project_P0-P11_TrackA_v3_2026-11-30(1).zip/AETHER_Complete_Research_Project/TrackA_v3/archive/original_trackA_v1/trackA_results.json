@@ -1,0 +1,142 @@
+{
+ "payoff_range": 7.0,
+ "seeds": {
+  "posteriors": 20261129,
+  "rollouts": 7,
+  "h1": 99
+ },
+ "analysis1_budget_buys": {
+  "per_arm_rollouts": [
+   2,
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256
+  ],
+  "total_simulations": [
+   12,
+   24,
+   48,
+   96,
+   192,
+   384,
+   768,
+   1536
+  ],
+  "mean_rcomp_normalized": [
+   0.06358774753130092,
+   0.047057495352237064,
+   0.032203999682043606,
+   0.01983278367659646,
+   0.011150960842268428,
+   0.0058627008158579404,
+   0.003041767897067185,
+   0.0015656770941351306
+  ],
+  "agreement_with_exact": [
+   0.3728333333333333,
+   0.4484833333333333,
+   0.5341833333333333,
+   0.6256750000000001,
+   0.711075,
+   0.7834666666666668,
+   0.8405666666666667,
+   0.8819083333333333
+  ],
+  "mean_evpi_normalized": 0.020442848596228778,
+  "exact_greedy_total_regret_normalized": 0.020442848596228778,
+  "n_posteriors": 300,
+  "crosscheck_rcomp_per_arm16_mine_vs_repo": {
+   "mine_mean": 0.14574012224356814,
+   "repo_mean": 0.14671321096409354,
+   "max_abs_diff_over_40_posteriors": 0.015320970695970701
+  }
+ },
+ "analysis2_evpi_scaling": {
+  "M": [
+   4,
+   8,
+   16,
+   32,
+   64,
+   128,
+   256,
+   512,
+   1024
+  ],
+  "rmse_normalized_by_payoff_range": [
+   0.023518163663019138,
+   0.01673601292015594,
+   0.011752637895545537,
+   0.008345404616476338,
+   0.0058559477473072285,
+   0.004199777829087657,
+   0.0029345492626053253,
+   0.0020998722239246774,
+   0.0014811162742237982
+  ],
+  "loglog_slope": -0.4989006373235417,
+  "reference_draws": 400000,
+  "max_reference_se_raw": 0.0009773325486435716,
+  "n_posteriors": 40,
+  "replicates_per_M_per_posterior": 300,
+  "extrapolated_M_for_rmse_0.01": 21.946959372283267,
+  "note": "Arena-N one-step setting; normalized by Arena payoff range (7.0). Not directly comparable with E1 (T1 payoff range)."
+ },
+ "analysis3_h5_reanalysis": {
+  "n_regimes": 120,
+  "spearman_crr_vs_savings": [
+   -0.2495925682628412,
+   [
+    -0.4417015957231265,
+    -0.043797211913142765
+   ]
+  ],
+  "spearman_1minus_crr_vs_savings": [
+   0.2495925682628412,
+   [
+    0.0437972119131428,
+    0.4417015957231265
+   ]
+  ],
+  "kendall_tau_1minus_crr_vs_savings": 0.17268406549871207,
+  "spearman_rcomp_vs_savings": [
+   -0.5110415709739734,
+   [
+    -0.6332116096532451,
+    -0.3556729482082267
+   ]
+  ],
+  "spearman_evpi_vs_savings": [
+   -0.4324179301812907,
+   [
+    -0.5819094079480337,
+    -0.2620870979374485
+   ]
+  ],
+  "spearman_evpi_vs_rcomp": 0.6388502307963044,
+  "partial_rank_rcomp_given_evpi": [
+   -0.3384694258973088,
+   [
+    -0.5008637656943946,
+    -0.15647963931092204
+   ]
+  ],
+  "partial_rank_evpi_given_rcomp": [
+   -0.1602020241501819,
+   [
+    -0.3638851545429569,
+    0.058425111638288
+   ]
+  ],
+  "frac_crr_exactly_0": 0.125,
+  "frac_crr_exactly_1": 0.03333333333333333,
+  "mean_qq_savings_shifted": 0.4996296296296297,
+  "mean_qq_savings_not_shifted": 0.6084953703703703,
+  "spearman_shifted_flag_vs_savings": -0.294701479383007,
+  "note": "Post-hoc, exploratory. Rank-based partial correlations via rank residuals; bootstrap resamples regimes (4000)."
+ }
+}

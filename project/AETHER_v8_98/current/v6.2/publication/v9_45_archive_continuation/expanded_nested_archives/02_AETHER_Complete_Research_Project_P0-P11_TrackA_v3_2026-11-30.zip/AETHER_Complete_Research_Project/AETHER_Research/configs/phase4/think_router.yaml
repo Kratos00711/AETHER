@@ -1,0 +1,27 @@
+version: 1
+experiment: P4_THINK_development_pilot
+seed_role: development_only
+n_seeds_per_policy: 6
+decisions_per_run: 6
+seed_base: 310000
+simulation_budget_per_decision: 48
+batch_size: 2
+mode: budget_constrained
+lambda_c: 0.0
+posterior_models: 256
+bootstrap_resamples: 10000
+bootstrap_seed: 12345
+policy_stride: 10000
+policy_library:
+  - aggressive
+  - defensive
+  - evasive
+  - mixed_stochastic
+  - random_legal
+  - pattern_non_markov
+  - cycle_non_markov
+  - reactive_counter
+  - reactive_mirror
+  - shift_aggressive_to_evasive
+  - shift_defensive_to_aggressive
+  - heldout_unseen

@@ -1,0 +1,46 @@
+{
+  "assumptions_and_caveats": [
+    "The paper describes sigma as the empirical standard deviation of observed returns and N as the number of sampled MDPs.",
+    "Under independent, identically distributed MDP-level observations, the standard error of their sample mean scales as s/sqrt(N), not s/N.",
+    "The conventional interval here uses a normal critical value and sample SD; for small N or non-normal observations, a Student-t or distribution-aware interval may be more appropriate.",
+    "The paper's protocol samples one trajectory per MDP, so each observed return combines variation across sampled MDPs and trajectory randomness; the empirical SD is across these observed returns.",
+    "The source does not establish whether the printed denominator N is a typographical error, an undocumented alternative convention, or mirrored by the original exporter. Native implementation evidence is still required.",
+    "The displayed interval is for the estimated mean performance over the test distribution; it is not a confidence interval for an individual MDP return."
+  ],
+  "confidence_level": 0.95,
+  "conventional_normal_mean_interval": {
+    "formula": "mean +/- z_(1-alpha/2)*s_sample/sqrt(N)",
+    "half_width": 1.3859038243496775,
+    "interval": [
+      1.6140961756503225,
+      4.385903824349677
+    ],
+    "source_status": "statistical comparison, not the paper's printed formula"
+  },
+  "decision": "retain_both_source_literal_and_conventional_interpretation",
+  "half_width_ratio_conventional_to_printed": 2.1913063514414532,
+  "mean": 3.0,
+  "n_mdp_level_observations": 5,
+  "normal_critical_value": 1.9599639845400536,
+  "observations": [
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "paper_printed_expression": {
+    "formula": "mean +/- 2*sigma/N",
+    "half_width": 0.6324555320336759,
+    "interval": [
+      2.367544467966324,
+      3.632455532033676
+    ],
+    "source_status": "literal transcription; not silently corrected"
+  },
+  "schema": "aether.bbrl.confidence_interval.v825",
+  "source": "https://doi.org/10.1371/journal.pone.0157088",
+  "source_location": "Section 3.2, protocol steps 2-4 and displayed 95% interval; author manuscript pp. 5-6; PLOS article Section 3.2",
+  "standard_deviation": 1.5811388300841898,
+  "standard_deviation_convention": "sample SD, ddof=1"
+}

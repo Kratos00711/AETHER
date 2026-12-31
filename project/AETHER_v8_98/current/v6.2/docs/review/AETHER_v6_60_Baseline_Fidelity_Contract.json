@@ -1,0 +1,229 @@
+{
+  "version": "v6.60",
+  "classification": "development_source_code_test_audit_only",
+  "gate": {
+    "G4": "OPEN_NOT_PASSED",
+    "G0": "OPEN",
+    "G1": "NOT_PASSED",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G5": "OPEN",
+    "G6": "NOT_FROZEN"
+  },
+  "universal_leaderboard_permitted": false,
+  "comparators": [
+    {
+      "id": "bmps",
+      "role": "metalevel_computation_selection",
+      "scope": "one_parameter_and_independent_beta_bernoulli_multi_option",
+      "status": "partial_canonical_formula_alignment; author_BO_and_paper_scale_replication_incomplete",
+      "key_files": [
+        "src/aether_v6/bmps.py",
+        "src/aether_v6/bmps_protocol.py",
+        "docs/BMPS_Paper_Protocol_Audit_v6_16.md",
+        "docs/BMPS_Horizon_Fidelity_Audit_v6_15.md",
+        "tests/test_bmps_fidelity_v665.py",
+        "docs/review/AETHER_v6_65_BMPS_Canonical_Formula_Fidelity_Audit.md",
+        "docs/review/AETHER_v6_65_BMPS_Canonical_Formula_Fidelity_Contract.json",
+        "src/aether_v6/bmps_execution_preflight_v666.py",
+        "docs/review/AETHER_v6_66_BMPS_Execution_and_Resource_Parity_Contract.json",
+        "docs/review/AETHER_v6_66_BMPS_Execution_and_Resource_Parity_Preflight.md",
+        "tests/test_bmps_execution_preflight_v666.py"
+      ],
+      "open_items": [
+        "full_k2_to_5_h25_cost_grid",
+        "paper_scale_protocol_execution",
+        "independent_bo_settings_replication",
+        "matched_compute_and_wall_clock",
+        "exact_discrete_cost_vector_source_or_reviewer_resolution",
+        "BMPS_shortlist_5000_episode_interpretation_resolution",
+        "DQN_author_hyperparameters_or_explicit_variant_label",
+        "vector_resource_accounting_and_separate_equal_simulation_equal_wallclock_panels",
+        "source_aligned_posterior_expected_terminal_reward_reported",
+        "author_GP_kernel_acquisition_initial_design_and_feature_MC_settings_unreported_in_inspected_main_text",
+        "independent_author_BO_settings_replication",
+        "selection_5000_episode_per_candidate_vs_pooled_interpretation_unresolved",
+        "independent_quadrature_crosscheck_extended_beyond_two_arm_global_VPI_and_per_arm_VPI_sub",
+        "paper_scale_full_grid_and_matched_resource_execution",
+        "independent_resolution_or_sensitivity_registration_of_5000_episode_shortlist_ambiguity",
+        "exact_test_seed_and_evaluation_world_manifest_parity_on_real_runs",
+        "measured_resource_vectors_for_all_applicable_comparators"
+      ],
+      "dqn_status": "transparent_v663_variant_not_author_code_reproduction",
+      "cost_grid_status": "range_only_exact_discrete_vector_unresolved",
+      "v6_65_formula_audit": "VOI1_global_VPI_one_hot_VPI_sub_linear_VOC_and_weight_constraints_formula_aligned; author_code_reproduction_not_established",
+      "monte_carlo_validation": "fixed_seed two-arm deterministic-quadrature comparison and three-arm VPI-sub checks; unit tests only",
+      "v6_66_execution_preflight": "two shortlist interpretations bracketed; BO variant explicitly labelled; no execution authorization"
+    },
+    {
+      "id": "static_voc_phi",
+      "role": "metalevel_computation_selection",
+      "scope": "correlated_gaussian_static_voc_on_finite_stochastic_pst_plus_restricted_independent_gaussian_root_group_reference",
+      "status": "source_aligned_partial_not_full_algorithm1",
+      "key_files": [
+        "src/aether_v6/stochastic_pst.py",
+        "src/aether_v6/partial_search_graph.py",
+        "src/aether_v6/uct_rollout_sampler.py",
+        "docs/Stochastic_PST_VOC_Phi_v6_25.md",
+        "docs/UCT_Rollout_Sampler_Integration_v6_26.md",
+        "docs/UCT_Rollout_Dependence_Audit_v6_27.md"
+      ],
+      "open_items": [
+        "rollout_likelihood_calibration",
+        "adaptive_sample_bias_and_coverage",
+        "depth7_128_arm_convergence",
+        "paper_grid_and_budget_parity"
+      ]
+    },
+    {
+      "id": "dynamic_voc_psi",
+      "role": "metalevel_computation_selection",
+      "scope": "restricted_independent_gaussian_deterministic_root_group_nested_mc_and_quadrature_reference",
+      "status": "restricted_reference_not_full_stochastic_pst_algorithm1",
+      "key_files": [
+        "src/aether_v6/voc.py",
+        "src/aether_v6/voc_reference.py",
+        "docs/Static_Dynamic_VOC_Policy_Audit_v6_18.md",
+        "docs/Static_Dynamic_VOC_Quadrature_Audit_v6_17.md"
+      ],
+      "open_items": [
+        "stochastic_correlated_pst_integration",
+        "full_search_graph_uct",
+        "full_bias_convergence_grid",
+        "matched_wall_clock"
+      ]
+    },
+    {
+      "id": "ids",
+      "role": "object_level_information_acquisition",
+      "scope": "independent_beta_bernoulli_posterior_mc_with_quadrature_and_high_precision_references",
+      "status": "restricted_canonical_specialization_policy_replication_incomplete",
+      "key_files": [
+        "src/aether_v6/bandit_baselines.py",
+        "src/aether_v6/ids_quadrature.py",
+        "src/aether_v6/ids_high_precision_reference.py",
+        "docs/IDS_VIDS_Fidelity_Audit_v6_7.md",
+        "docs/IDS_VIDS_High_Precision_Crosscheck_v6_11.md"
+      ],
+      "high_precision_domain": {
+        "arms_min": 2,
+        "arms_max": 5,
+        "beta_shape_min": 0.5
+      },
+      "open_items": [
+        "policy_level_canonical_replication",
+        "broader_declared_domain",
+        "decision_mc_error",
+        "matched_tuning_and_runtime"
+      ]
+    },
+    {
+      "id": "vids",
+      "role": "object_level_information_acquisition",
+      "scope": "independent_beta_bernoulli_variance_information_ratio",
+      "status": "restricted_canonical_specialization_policy_replication_incomplete",
+      "key_files": [
+        "src/aether_v6/bandit_baselines.py",
+        "src/aether_v6/ids_quadrature.py",
+        "src/aether_v6/ids_high_precision_reference.py",
+        "docs/IDS_VIDS_Fidelity_Audit_v6_7.md"
+      ],
+      "open_items": [
+        "policy_level_canonical_replication",
+        "variance_information_mc_error",
+        "matched_tuning_and_runtime"
+      ]
+    },
+    {
+      "id": "kg",
+      "role": "one_step_information_acquisition",
+      "scope": "exact_one_step_independent_beta_bernoulli_kg",
+      "status": "one_step_specialization_validated_not_multistep_planner",
+      "key_files": [
+        "src/aether_v6/bandit_baselines.py",
+        "docs/KG_Horizon_Applicability_Audit_v6_14.md"
+      ],
+      "is_multistep_optimal": false,
+      "open_items": [
+        "policy_level_benchmark_integration",
+        "broader_belief_models",
+        "matched_budget_runtime"
+      ]
+    },
+    {
+      "id": "bamcp",
+      "role": "bayes_adaptive_sequential_planning",
+      "scope": "root_sampled_static_beta_bernoulli_arena_with_persistent_belief_history_uct",
+      "status": "implementation_repaired_canonical_fidelity_under_review",
+      "key_files": [
+        "src/aether_v6/bamcp.py",
+        "src/aether_v6/bamcp_chain.py",
+        "docs/BAMCP_Fidelity_Audit_v6_1.md"
+      ],
+      "g1": "NOT_PASSED",
+      "open_items": [
+        "independent_source_level_review",
+        "toy_reference_replication",
+        "uct_selection_backup_parity",
+        "matched_tuning_and_runtime"
+      ]
+    },
+    {
+      "id": "generic_finite_mdp_uct",
+      "role": "structural_toy_reference",
+      "scope": "generic_finite_mdp_only",
+      "status": "not_canonical_gaussian_voc_uct",
+      "canonical_voc_baseline": false,
+      "key_files": [
+        "docs/UCT_MCTS_Reference_Implementation_v6_20.md"
+      ]
+    },
+    {
+      "id": "hierarchical_ucb",
+      "role": "diagnostic_heuristic",
+      "scope": "restricted_root_group_then_leaf_ucb",
+      "status": "not_canonical_uct_or_mcts",
+      "canonical_voc_baseline": false,
+      "key_files": [
+        "src/aether_v6/voc.py"
+      ]
+    }
+  ],
+  "protocol_requirements": [
+    "role_appropriate_panels",
+    "same_public_belief_and_exogenous_seed_streams_where_applicable",
+    "tuning_budget_parity",
+    "equal_simulation_count_and_equal_wall_clock_reported_separately",
+    "end_to_end_time_includes_inference_planning_controller_environment_scoring_logging",
+    "no_confirmatory_runs_before_g0_to_g5_pass_and_g6_freeze"
+  ],
+  "v6_64_protocol_addendum": {
+    "resource_accounting": "vector-valued; no scalar equivalence between unlike operations",
+    "comparison_panels": [
+      "equal_simulation",
+      "equal_wallclock",
+      "joint_cap"
+    ],
+    "missing_measurements_are_not_zero": true,
+    "source_aligned_dqn_score": "max_posterior_mean_minus_accumulated_computation_cost",
+    "gate_effect": "none"
+  },
+  "v6_65_addendum": {
+    "classification": "source_formula_audit_and_targeted_numerical_unit_tests_only",
+    "bmps_formula_status": "formula_aligned_in_independent_beta_bernoulli_multi_option_scope",
+    "author_implementation_parity": "not_established",
+    "targeted_tests": "40_passed_one_existing_sklearn_gp_convergence_warning",
+    "full_suite": "NOT_RUN_NOT_VERIFIED",
+    "experiments": "no_paper_scale_or_confirmatory_runs",
+    "gate_state": "unchanged_G0_open_G1_not_passed_G2_open_G3_open_G4_open_not_passed_G5_open_G6_not_frozen"
+  },
+  "v6_66_addendum": {
+    "classification": "non_executing_preflight_and_synthetic_resource_contract_tests",
+    "bmps_shortlist_interpretation": "ambiguous; both per_candidate and pooled_total_equal_allocation variants explicitly represented",
+    "bo_settings": "named AETHER GP-EI variant; not author settings",
+    "cost_grid": "seven-point log candidate grid; not source exact and not frozen",
+    "resource_parity": "exact test seed and evaluation-world SHA256 identities required; no measured method-level parity yet",
+    "execution_authorized": false,
+    "gate_promotion": false
+  }
+}

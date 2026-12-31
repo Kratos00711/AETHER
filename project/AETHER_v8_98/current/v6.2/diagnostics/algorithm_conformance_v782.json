@@ -1,0 +1,57 @@
+{
+  "schema": "aether.bbrl.algorithm_conformance.v782",
+  "date": "2026-12-05",
+  "parent": "v7.81",
+  "active_branch": "current/v6.2",
+  "algorithms": {
+    "SBOSS_V782": {
+      "status": "INDEPENDENT_PSEUDOCODE_PORT_WITH_LITERAL_MODULO_ACTION_PROJECTION",
+      "source": "Castronovo et al. (2016), Appendix A Algorithms 9-10",
+      "action_projection": "expanded_action_index % n_base_actions",
+      "sample_count_conventions": [
+        "ceil",
+        "minimum one",
+        "explicit cap"
+      ],
+      "merged_action_order": "within each state: base-action-major, sample-major; expanded action IDs reset per state",
+      "author_cpp_parity": false
+    },
+    "BEB_BBRL_2016": {
+      "status": "BLOCKED_ZERO_COUNT_SEMANTICS_UNRESOLVED",
+      "bonus": "beta / observed_transition_count(s,a,s')",
+      "zero_count": "undefined in accessible Appendix A pseudocode"
+    },
+    "BFS3_FSSS": {
+      "status": "INDEPENDENT_PYTHON_PSEUDOCODE_PORT_UNVERIFIED_AGAINST_AUTHOR_CPP",
+      "source": "Castronovo et al. (2016), Appendix A Algorithms 6-8"
+    }
+  },
+  "paired_sampled_z": {
+    "source": "Appendix C",
+    "n_minimum": 30,
+    "alpha": 0.05,
+    "critical_z": 1.645,
+    "variance_denominator": "N",
+    "standard_deviation": "sqrt(population variance)",
+    "note": "Source labels mean squared deviation as standard deviation; implementation preserves the N denominator and resolves the dimensional inconsistency explicitly."
+  },
+  "development_smoke": {
+    "file": "results/dev/fdm_parallel_smoke_v782.json",
+    "suite_count": 6,
+    "trajectory_count": 48,
+    "agents": [
+      "beb_kn",
+      "sboss_v781",
+      "sboss_v782",
+      "bfs3"
+    ],
+    "paired_mdp_fingerprints_verified": true,
+    "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY"
+  },
+  "prohibited_claims": [
+    "BBRL C++ parity",
+    "full author offline-learning parity",
+    "confirmatory evidence",
+    "gate promotion"
+  ]
+}

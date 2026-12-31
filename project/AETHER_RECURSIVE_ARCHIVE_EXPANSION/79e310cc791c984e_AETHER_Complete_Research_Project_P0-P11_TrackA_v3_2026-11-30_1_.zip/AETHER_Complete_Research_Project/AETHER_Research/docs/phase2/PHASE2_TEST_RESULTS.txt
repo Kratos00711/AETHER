@@ -1,0 +1,46 @@
+AETHER Phase 2 validation record
+Date: 2026-11-27
+Python: CPython 3.13.5
+NumPy: 2.3.5
+
+Automated test suite:
+  python -m pytest -q
+  Result: 69 passed (after audit corrections)
+
+Phase 0 integrity:
+  python scripts/check_phase0.py
+  Result: PASS
+
+Pinned runtime lock structure:
+  python scripts/check_runtime_lock.py
+  Result: PASS; 28 exact-pinned distributions verified
+
+Compilation:
+  python -m compileall -q src tests scripts
+  Result: PASS
+
+Phase 1 validation:
+  python scripts/run_phase1_validation.py
+  Result: PASS; top-down and bottom-up exact dynamic-programming oracles agree
+  at horizons 4, 6, and 8.
+
+Phase 2 validation:
+  python scripts/run_phase2_validation.py
+  Result: PASS; EVPI estimator comparison and finite-rollout budget grid written
+  to PHASE2_VALIDATION.md and PHASE2_RESULTS.json.
+
+Scientific limitations:
+  - EVPI reference is a 200,000-draw numerical posterior estimate, not an
+    analytic exact integral.
+  - The two-half EVPI diagnostic is algebraically identical to pooled nested Monte Carlo in this exact one-step setup; it is not an independent estimator.
+  - Root-action computational regret is evaluated against exact posterior-predictive action values, not per-model clairvoyant values.
+  - The benchmark uses one-step fixed continuation (terminate after action).
+  - THINK/PROBE/ACT, information-gathering actions, multi-step estimators,
+    multi-agent allocation, Arena-N, and Unity are not implemented.
+  - No novelty or performance-superiority claim is established.
+
+Environment caveat retained from Phase 1:
+  - A fresh isolated dependency installation could not be verified because
+    package-index DNS/network access was unavailable in the environment.
+  - The shared/global environment has a pre-existing moviepy/pillow conflict;
+    this is unrelated to the AETHER test suite.

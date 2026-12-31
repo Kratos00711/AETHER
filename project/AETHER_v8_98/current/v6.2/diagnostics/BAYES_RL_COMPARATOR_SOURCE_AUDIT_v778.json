@@ -1,0 +1,49 @@
+{
+  "access_note": "Repository metadata pages were reviewed through public web sources. Raw source checkout was not available in this runtime; a connected GitHub source workflow is still needed for exact source-level parity audit.",
+  "date": "2026-12-05",
+  "license_handling": "No source code copied from either repository. Independent implementations written from paper descriptions. BBRL source is GPL-2.0; any future direct code reuse must preserve license obligations.",
+  "paper_algorithm_sources": [
+    {
+      "algorithm": "BEB_KOLTER_NG_2009",
+      "implemented": "state-action bonus beta/(1+alpha_0(s,a))",
+      "source": "Kolter & Ng (2009), Eq. (1)"
+    },
+    {
+      "algorithm": "SBOSS",
+      "implemented": "mean-MDP drift; posterior row sampling; merged MDP; VI; explicit action projection",
+      "source": "Castronovo et al. (2016), Algorithms 9-10; Castro & Precup (2010)"
+    },
+    {
+      "algorithm": "BFS3_FSSS",
+      "implemented": "posterior model; C-branching FSSS; K rollouts; upper/lower bounds; optimistic successor expansion",
+      "source": "Castronovo et al. (2016), Algorithms 6-8; Asmuth & Littman (2011)"
+    },
+    {
+      "algorithm": "BEB_BBRL_2016_TRANSITION_BONUS",
+      "implemented": false,
+      "reason": "transition-specific beta/c_<s,a,s'> differs from Kolter-Ng state-action formulation; zero-count/prior-pseudocount semantics not sufficiently resolved",
+      "source": "Castronovo et al. (2016), Section 5.1.8 and Algorithm 11"
+    }
+  ],
+  "repositories": [
+    {
+      "author_cpp_parity": "NOT_ESTABLISHED",
+      "code_copied": false,
+      "commit_sha": "NOT_PINNED",
+      "license": "MIT",
+      "public_metadata": "README identifies BAMCP and other BRL algorithms including BEB, BOSS, BFS3",
+      "source_checkout": "NOT_AVAILABLE_IN_RUNTIME",
+      "url": "https://github.com/acguez/bamcp"
+    },
+    {
+      "author_cpp_parity": "NOT_ESTABLISHED",
+      "code_copied": false,
+      "commit_sha": "NOT_PINNED",
+      "license": "GPL-2.0",
+      "public_metadata": "README identifies C++ BRL library; changelog adds BFS3Agent, SBOSSAgent and BEBAgent",
+      "source_checkout": "NOT_AVAILABLE_IN_RUNTIME",
+      "url": "https://github.com/mcastron/BBRL"
+    }
+  ],
+  "version": "v7.78"
+}

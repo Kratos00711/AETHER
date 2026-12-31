@@ -1,0 +1,5 @@
+PYTHONPATH=src pytest -q tests/test_v944_rng_handoff_registry.py tests/test_v944_manifest_rng_bindings.py tests/test_v943_manifest_rng_integration.py tests/test_v942_manifest_bound_rng_service.py tests/test_v941_rng_lineage_safe_runner.py tests/test_bmps_paired_resource_runner_v921.py tests/test_v940_rng_domain_audit.py tests/test_confirmatory_manifest_guard_v938.py
+
+Result: 43 passed, 0 failed in 7.48 seconds.
+Two spawned processes contended on the same synthetic manifest namespace and shared temporary SQLite database; one registration succeeded and one was rejected.
+All confirmatory roots and experiment execution remained untouched.

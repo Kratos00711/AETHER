@@ -1,0 +1,22 @@
+{
+  "verification": "AETHER Track B v4 freeze",
+  "pass": true,
+  "checks": {
+    "file_set_exact": true,
+    "all_sha256_match": true,
+    "file_count_matches": true,
+    "G1_G5_pass": true,
+    "confirmatory_seed_audit_pass": true,
+    "dry_run_pass": true,
+    "confirmatory_outcomes_not_run": true,
+    "ledger_all_unused": true,
+    "ledger_consumed_count_zero": true,
+    "confirmatory_root_count_matches": true
+  },
+  "missing_paths": [],
+  "unexpected_paths": [],
+  "hash_mismatches": [],
+  "file_count": 45,
+  "confirmatory_roots": 395,
+  "confirmatory_consumed_count": 0
+}

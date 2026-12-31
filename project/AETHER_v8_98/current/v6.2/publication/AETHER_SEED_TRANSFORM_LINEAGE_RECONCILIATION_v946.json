@@ -1,0 +1,1783 @@
+{
+  "schema": "aether.seed-transform-lineage-reconciliation.v946",
+  "classification": "static_formula_catalog_and_algebraic_triage_not_seed_ownership_or_disjointness",
+  "active_branch": "current/v6.2",
+  "stage2_status": "OPEN_NOT_FROZEN",
+  "stage3_authorized": false,
+  "confirmatory_seed_generation_authorized": false,
+  "transform_scan": {
+    "path": "AETHER_v8_98/current/v6.2/diagnostics/current_seed_transform_inventory_v946.json",
+    "sha256": "e918cf86c40e73ff18bbc363de288c5534f85d6b556490062d7fc33d21e48f52",
+    "python_files_scanned": 307,
+    "files_with_transform_candidates": 45,
+    "transform_candidate_count": 74,
+    "transform_family_counts": {
+      "arithmetic_or_bitwise": 62,
+      "mixed": 1,
+      "xor": 11
+    },
+    "parse_errors": 0
+  },
+  "v730_experiment_source_review": {
+    "path": "AETHER_v8_98/current/v6.2/diagnostics/experiment_source_audit_v730.json",
+    "sha256": "7c074078fa82df4b548d8765926c18768fd791c941f57b30674c5a53193d55ac",
+    "hash_matched_reviews_for_transformed_experiment_sources": 17,
+    "interpretation": "source-only classifications; not independent review or runtime proof"
+  },
+  "algebraic_triage": [
+    {
+      "family": "XOR with fixed constant",
+      "candidate_count": 11,
+      "property": "bijective on non-negative integer inputs when width/representation is fixed; it is deterministic and does not create independent entropy or prove disjointness"
+    },
+    {
+      "family": "mixed XOR/arithmetic",
+      "candidate_count": 1,
+      "property": "composition is deterministic; collisions across different roots/transforms remain possible"
+    },
+    {
+      "family": "arithmetic or bitwise",
+      "candidate_count": 62,
+      "property": "some fixed-root additions are injective absent modular truncation; odd-stride maps modulo 2^32 can permute one root\u2019s counter values, but separate root namespaces can overlap and modulo/consumer width matters"
+    }
+  ],
+  "transformed_expressions": [
+    {
+      "path": "experiments/budget_matched_policy_uct_v631.py",
+      "file_sha256": "0e676f4700b8892b0c3522ae16d40bd57a355bfe9f7f50aecc281d9ecfa3ff0f",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 82,
+      "context": "other_assignment",
+      "expression": "uct_seed+3000000",
+      "line": 90,
+      "normalized_expression": "uct_seed + 3000000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "uct_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/budget_matched_policy_uct_v631.py",
+      "file_sha256": "0e676f4700b8892b0c3522ae16d40bd57a355bfe9f7f50aecc281d9ecfa3ff0f",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 36,
+      "context": "other_seed_related_arithmetic",
+      "expression": "uct_seed+3000000",
+      "line": 95,
+      "normalized_expression": "uct_seed + 3000000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "uct_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/frozen_policy_transfer_v629.py",
+      "file_sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 87,
+      "context": "other_assignment",
+      "expression": "seed + 100000 + offset",
+      "line": 45,
+      "normalized_expression": "seed + 100000 + offset",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/frozen_policy_transfer_v629.py",
+      "file_sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 93,
+      "context": "other_assignment",
+      "expression": "seed + 110000 + offset",
+      "line": 46,
+      "normalized_expression": "seed + 110000 + offset",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/frozen_policy_transfer_v629.py",
+      "file_sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 93,
+      "context": "other_assignment",
+      "expression": "seed + 120000 + offset",
+      "line": 47,
+      "normalized_expression": "seed + 120000 + offset",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/frozen_policy_transfer_v629.py",
+      "file_sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 90,
+      "context": "keyword_handoff:seed",
+      "expression": "seed + 130000 + offset",
+      "line": 48,
+      "normalized_expression": "seed + 130000 + offset",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/g2_tie_robust_interval_calibration_v6_4.py",
+      "file_sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb",
+      "source_classification": "synthetic_calibration",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 38,
+      "context": "other_assignment",
+      "expression": "seed+ci*10000+n",
+      "line": 26,
+      "normalized_expression": "seed + ci * 10000 + n",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/run_bamcp_double_loop_development_v767.py",
+      "file_sha256": "4bb51005674c0552bf21ea5caf3c283ce7f851b8c10b5e82470e131d7cf45678",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 20,
+      "context": "seed_variable_assignment:rng_state",
+      "expression": "(6364136223846793005 * rng_state + 1442695040888963407) % (2**64)",
+      "line": 33,
+      "normalized_expression": "(6364136223846793005 * rng_state + 1442695040888963407) % 2 ** 64",
+      "operators": [
+        "Add",
+        "Mod",
+        "Mult",
+        "Pow"
+      ],
+      "seed_identifiers": [
+        "rng_state"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+      "file_sha256": "45ca29d4e3e44c57940e410dacf7fc50eb091a2bf8faaa95f8bde5565298cd1b",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 41,
+      "context": "keyword_handoff:seed",
+      "expression": "seed + t",
+      "line": 29,
+      "normalized_expression": "seed + t",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/run_bayes_rl_baseline_smoke_v778.py",
+      "file_sha256": "7e9698e2fd47adaf83540832b370c8926a305def07e6369320cd176f3ce4ffb1",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 82,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+t",
+      "line": 22,
+      "normalized_expression": "seed + t",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/run_bayes_rl_baseline_smoke_v778.py",
+      "file_sha256": "7e9698e2fd47adaf83540832b370c8926a305def07e6369320cd176f3ce4ffb1",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 43,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+t",
+      "line": 24,
+      "normalized_expression": "seed + t",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/same_world_frozen_policy_v630.py",
+      "file_sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 81,
+      "context": "other_assignment",
+      "expression": "eval_seed+1000000",
+      "line": 41,
+      "normalized_expression": "eval_seed + 1000000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "eval_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/same_world_frozen_policy_v630.py",
+      "file_sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 88,
+      "context": "other_assignment",
+      "expression": "eval_seed+2000000",
+      "line": 42,
+      "normalized_expression": "eval_seed + 2000000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "eval_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/same_world_frozen_policy_v630.py",
+      "file_sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 74,
+      "context": "keyword_handoff:seed",
+      "expression": "eval_seed+3000000",
+      "line": 43,
+      "normalized_expression": "eval_seed + 3000000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "eval_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_checkpointed_replication_v644.py",
+      "file_sha256": "3db1923b1ef7e562216aeca342c6459796559ba3165db13ec570573ac3642573",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 84,
+      "context": "keyword_handoff:seed",
+      "expression": "seed + 19",
+      "line": 204,
+      "normalized_expression": "seed + 19",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_disagreement_predictive_value_v648.py",
+      "file_sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "source_classification": "posthoc_model_and_resampling_analysis",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 34,
+      "context": "other_assignment",
+      "expression": "RNG_SEED+ci",
+      "line": 40,
+      "normalized_expression": "RNG_SEED + ci",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "RNG_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_disagreement_predictive_value_v648.py",
+      "file_sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "source_classification": "posthoc_model_and_resampling_analysis",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 35,
+      "context": "other_assignment",
+      "expression": "RNG_SEED+1000+ci",
+      "line": 61,
+      "normalized_expression": "RNG_SEED + 1000 + ci",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "RNG_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "file_sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb",
+      "source_classification": "posthoc_resampling_analysis",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 51,
+      "context": "other_assignment",
+      "expression": "BOOT_SEED+i*1009",
+      "line": 158,
+      "normalized_expression": "BOOT_SEED + i * 1009",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "BOOT_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_frozen_parameter_replication_v634.py",
+      "file_sha256": "d19e375bf635fd4573be3ae2dc32b78e72d9793d870be023f7cfdac30e552cf1",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 80,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+19",
+      "line": 50,
+      "normalized_expression": "seed + 19",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_heldout_hyperparameter_audit_v633.py",
+      "file_sha256": "02c3e2e58cb9a299b1aef2752a49e33802a9285b351b482721f4ece0671635df",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 11,
+      "context": "seed_variable_assignment:seed",
+      "expression": "seed_base + depth*100000 + mi*10000 + wi*1000 + ei*100 + candidates().index(key)",
+      "line": 41,
+      "normalized_expression": "seed_base + depth * 100000 + mi * 10000 + wi * 1000 + ei * 100 + candidates().index(key)",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed_base"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_heldout_hyperparameter_audit_v633.py",
+      "file_sha256": "02c3e2e58cb9a299b1aef2752a49e33802a9285b351b482721f4ece0671635df",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 76,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+17",
+      "line": 47,
+      "normalized_expression": "seed + 17",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_metric_inference_review_v646.py",
+      "file_sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3",
+      "source_classification": "posthoc_resampling_analysis",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 48,
+      "context": "other_assignment",
+      "expression": "BOOT_SEED + i * 10000 + j * 1000 + k * 100",
+      "line": 182,
+      "normalized_expression": "BOOT_SEED + i * 10000 + j * 1000 + k * 100",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "BOOT_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_nested_precision_audit_v637.py",
+      "file_sha256": "f2e0e4a6754013c87e6a360f931c5b7632fbd70564cb13cdc6f849d83e5a6158",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 82,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+19",
+      "line": 47,
+      "normalized_expression": "seed + 19",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_policy_observability_audit_v638.py",
+      "file_sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "source_classification": "development_search_replay",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 77,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+19",
+      "line": 58,
+      "normalized_expression": "seed + 19",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_policy_observability_audit_v638.py",
+      "file_sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "source_classification": "development_search_replay",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 60,
+      "context": "other_seed_related_arithmetic",
+      "expression": "seed+1",
+      "line": 99,
+      "normalized_expression": "seed + 1",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_policy_visitation_instrumentation_v640.py",
+      "file_sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "source_classification": "development_search_replay",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 77,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+19",
+      "line": 58,
+      "normalized_expression": "seed + 19",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_policy_visitation_instrumentation_v640.py",
+      "file_sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "source_classification": "development_search_replay",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 60,
+      "context": "other_seed_related_arithmetic",
+      "expression": "seed+1",
+      "line": 122,
+      "normalized_expression": "seed + 1",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_precision_plan_v643.py",
+      "file_sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "source_classification": "posthoc_precision_planning",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 32,
+      "context": "other_assignment",
+      "expression": "seed + target_worlds",
+      "line": 43,
+      "normalized_expression": "seed + target_worlds",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_precision_plan_v643.py",
+      "file_sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "source_classification": "posthoc_precision_planning",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 71,
+      "context": "keyword_handoff:seed",
+      "expression": "SEED + i * 1000",
+      "line": 77,
+      "normalized_expression": "SEED + i * 1000",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "source_classification": "development_outcome_evaluation",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 37,
+      "context": "other_assignment",
+      "expression": "seed + 100_000",
+      "line": 133,
+      "normalized_expression": "seed + 100000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "source_classification": "development_outcome_evaluation",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 63,
+      "context": "other_assignment",
+      "expression": "RNG_SEED + i",
+      "line": 323,
+      "normalized_expression": "RNG_SEED + i",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "RNG_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "source_classification": "development_outcome_evaluation",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 63,
+      "context": "other_assignment",
+      "expression": "RNG_SEED + i",
+      "line": 324,
+      "normalized_expression": "RNG_SEED + i",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "RNG_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "source_classification": "development_outcome_evaluation",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 49,
+      "context": "other_assignment",
+      "expression": "RNG_SEED + 200_000 + i",
+      "line": 325,
+      "normalized_expression": "RNG_SEED + 200000 + i",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "RNG_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_realized_return_external_outcome_v649.py",
+      "file_sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "source_classification": "development_outcome_evaluation",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 38,
+      "context": "other_assignment",
+      "expression": "RNG_SEED + 900_000",
+      "line": 357,
+      "normalized_expression": "RNG_SEED + 900000",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "RNG_SEED"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/uct_variance_decomposition_v635.py",
+      "file_sha256": "23fc0f060eb8089df61e52d43c19cfb1ee87f9ba3a0dd2e9e038490d55f9aeb1",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 82,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+19",
+      "line": 48,
+      "normalized_expression": "seed + 19",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/voc_uct_rollout_calibration_v626.py",
+      "file_sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 45,
+      "context": "keyword_handoff:seed",
+      "expression": "100 + seed",
+      "line": 21,
+      "normalized_expression": "100 + seed",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "experiments/voc_uct_rollout_calibration_v626.py",
+      "file_sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26",
+      "source_classification": "no_static_rng_api_detected",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 20,
+      "context": "other_seed_related_arithmetic",
+      "expression": "100 + seed",
+      "line": 24,
+      "normalized_expression": "100 + seed",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bamcp_double_loop_planner_v766.py",
+      "file_sha256": "8e7835edeb92afa6bdb11689a4f6c3e7a452fa5e767110fb59a8f33a2b384548",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 36,
+      "context": "other_assignment",
+      "expression": "sim_seed ^ 0x9E3779B97F4A7C15",
+      "line": 171,
+      "normalized_expression": "sim_seed ^ 11400714819323198485",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "sim_seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bandit_experiment.py",
+      "file_sha256": "673e64ed0ed92377227c0ea93694c0a73dd34bc71f2c4b22cf6271a64653da82",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 37,
+      "context": "other_assignment",
+      "expression": "seed^0xBADC0DE",
+      "line": 13,
+      "normalized_expression": "seed ^ 195936478",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bandit_experiment.py",
+      "file_sha256": "673e64ed0ed92377227c0ea93694c0a73dd34bc71f2c4b22cf6271a64653da82",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 86,
+      "context": "keyword_handoff:seed",
+      "expression": "(seed+t*104729)&0xffffffff",
+      "line": 15,
+      "normalized_expression": "seed + t * 104729 & 4294967295",
+      "operators": [
+        "Add",
+        "BitAnd",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bandit_pipeline_v681_v682.py",
+      "file_sha256": "d7151dd94b9530a552f74e9f3a6c6bffb62337393ec5f065c3fa231671c42452",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 52,
+      "context": "other_assignment",
+      "expression": "seed ^ 0xBADC0DE",
+      "line": 141,
+      "normalized_expression": "seed ^ 195936478",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bandit_pipeline_v681_v682.py",
+      "file_sha256": "d7151dd94b9530a552f74e9f3a6c6bffb62337393ec5f065c3fa231671c42452",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 21,
+      "context": "keyword_handoff:seed",
+      "expression": "(seed + t * 104729) & 0xffffffff",
+      "line": 154,
+      "normalized_expression": "seed + t * 104729 & 4294967295",
+      "operators": [
+        "Add",
+        "BitAnd",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_bfs3_conformance_v783.py",
+      "file_sha256": "ee7b675479c43d8d18b54e72f9d6aaf87253c08930e975409f007abaa7f306a7",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 39,
+      "context": "other_assignment",
+      "expression": "seed + 7919",
+      "line": 173,
+      "normalized_expression": "seed + 7919",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_bfs3_conformance_v784.py",
+      "file_sha256": "ed81206dec3148ab3998369db5fdedb961664a094ee73143d9220f79f47f8246",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 39,
+      "context": "other_assignment",
+      "expression": "seed + 7919",
+      "line": 173,
+      "normalized_expression": "seed + 7919",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_bfs3_conformance_v785.py",
+      "file_sha256": "1461619a505647284eec000bf980b66078449bfef447d1f4773faab215ed3921",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 39,
+      "context": "other_assignment",
+      "expression": "seed + 7919",
+      "line": 133,
+      "normalized_expression": "seed + 7919",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+      "file_sha256": "f16af22a91a28b31cdd12e01f682bbf679bdbbfd6363909dcf60849f570d4aef",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 44,
+      "context": "keyword_handoff:seed",
+      "expression": "trajectory_seed * 1009 + step",
+      "line": 59,
+      "normalized_expression": "trajectory_seed * 1009 + step",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "trajectory_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+      "file_sha256": "aa3275d6853f71edd20e3f1693307517e6ad69dd11ff854810ef84649a2fdde9",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 44,
+      "context": "keyword_handoff:seed",
+      "expression": "trajectory_seed * 1009 + step",
+      "line": 60,
+      "normalized_expression": "trajectory_seed * 1009 + step",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "trajectory_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+      "file_sha256": "37ffe7c55a985486f96be25d5f768324a6408c5150632ec249e2aa418c23bd67",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 44,
+      "context": "keyword_handoff:seed",
+      "expression": "trajectory_seed * 1009 + step",
+      "line": 64,
+      "normalized_expression": "trajectory_seed * 1009 + step",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "trajectory_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+      "file_sha256": "a175ca33c3f5af707d7a93c1e08d520876bb0e306329c9f08954201322d2606d",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 48,
+      "context": "keyword_handoff:seed",
+      "expression": "trajectory_seed * 1009 + step",
+      "line": 91,
+      "normalized_expression": "trajectory_seed * 1009 + step",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "trajectory_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+      "file_sha256": "3c8fb2786a736a5e22a9988f8bfeafd50e1c7dc52e469962e919248ca724c4e8",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 48,
+      "context": "keyword_handoff:seed",
+      "expression": "trajectory_seed * 1009 + step",
+      "line": 114,
+      "normalized_expression": "trajectory_seed * 1009 + step",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "trajectory_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+      "file_sha256": "330a21a5eb72a198ffde2cdf1e851063ee3d7f64281465543d324d697ef35272",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 48,
+      "context": "keyword_handoff:seed",
+      "expression": "trajectory_seed * 1009 + step",
+      "line": 140,
+      "normalized_expression": "trajectory_seed * 1009 + step",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "trajectory_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_paired_panel_v807.py",
+      "file_sha256": "79574781d61eb7f1f2eed868371e3448a1865fb5dbe2320bb9cdc1fe4c65b784",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 97,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+index",
+      "line": 25,
+      "normalized_expression": "seed + index",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bayes_rl_reference_baselines_v774.py",
+      "file_sha256": "ec692fdd3d7ee06ead60de714fd0046ec2b769fd55e6992d865eb27b5d42bc95",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 31,
+      "context": "other_assignment",
+      "expression": "seed + 7919",
+      "line": 252,
+      "normalized_expression": "seed + 7919",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bmps.py",
+      "file_sha256": "4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 44,
+      "context": "keyword_handoff:seed",
+      "expression": "(seed+n*7919)&0xffffffff",
+      "line": 371,
+      "normalized_expression": "seed + n * 7919 & 4294967295",
+      "operators": [
+        "Add",
+        "BitAnd",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bmps.py",
+      "file_sha256": "4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 83,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+n",
+      "line": 373,
+      "normalized_expression": "seed + n",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bmps_horizon_aware_reference_v925.py",
+      "file_sha256": "f59794c7874586cebcc36bcd780d1e31578ebc9e6e9588f142ffdf692d1c1c75",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 25,
+      "context": "keyword_handoff:seed",
+      "expression": "candidate_seed + si * 10000 + ci * 100 + horizon",
+      "line": 71,
+      "normalized_expression": "candidate_seed + si * 10000 + ci * 100 + horizon",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "candidate_seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/bmps_protocol.py",
+      "file_sha256": "5af78633d564ef1dd6422548826fef6de35a1270a933f5d0517f65ca48a6c95f",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 28,
+      "context": "other_assignment",
+      "expression": "int(seed) + i",
+      "line": 171,
+      "normalized_expression": "int(seed) + i",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "file_sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 24,
+      "context": "seed_variable_assignment:fold_seed",
+      "expression": "seed + len(deltas) + 1",
+      "line": 201,
+      "normalized_expression": "seed + len(deltas) + 1",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/nested_grouped_cv_v654.py",
+      "file_sha256": "9a5ab949e6c30ed09de74e9f5f4c1b45a03cdf5c1745f10a162a2d960d03c071",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 56,
+      "context": "keyword_handoff:seed",
+      "expression": "seed + 1009 * (outer_id + 1)",
+      "line": 149,
+      "normalized_expression": "seed + 1009 * (outer_id + 1)",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/rollout_decomposition.py",
+      "file_sha256": "3574b95502ce2d3302fd56579f1e36ebba92e598dbfd861036e15cc717f47b70",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 38,
+      "context": "other_assignment",
+      "expression": "seed + 1",
+      "line": 88,
+      "normalized_expression": "seed + 1",
+      "operators": [
+        "Add"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/sparse_dirichlet_prior_v771.py",
+      "file_sha256": "6d4709c91ce4fd08c532c2a41393eed51ba0cb69a00fb31f1072418ce9674092",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 22,
+      "context": "other_assignment",
+      "expression": "seed ^ 0x5A17",
+      "line": 112,
+      "normalized_expression": "seed ^ 23063",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/v649_analysis_schema_v655.py",
+      "file_sha256": "b3b219a7e953f3ed99e32e2d2ad8382a40bfa2e735034886dbad53dd2d283391",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 17,
+      "context": "keyword_handoff:seed",
+      "expression": "seed + cell_index * 10007",
+      "line": 207,
+      "normalized_expression": "seed + cell_index * 10007",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc.py",
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 64,
+      "context": "keyword_handoff:seed",
+      "expression": "seed ^ 0xD1A6",
+      "line": 56,
+      "normalized_expression": "seed ^ 53670",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc.py",
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 46,
+      "context": "other_assignment",
+      "expression": "seed ^ 0x51A71C",
+      "line": 85,
+      "normalized_expression": "seed ^ 5351196",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc.py",
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 53,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+i*7919",
+      "line": 115,
+      "normalized_expression": "seed + i * 7919",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc.py",
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 52,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+r*104729",
+      "line": 126,
+      "normalized_expression": "seed + r * 104729",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc.py",
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 78,
+      "context": "keyword_handoff:seed",
+      "expression": "seed+t*104729",
+      "line": 170,
+      "normalized_expression": "seed + t * 104729",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc.py",
+      "file_sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 97,
+      "context": "keyword_handoff:seed",
+      "expression": "seed ^ 0xD1A6",
+      "line": 186,
+      "normalized_expression": "seed ^ 53670",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc_experiment.py",
+      "file_sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 38,
+      "context": "other_assignment",
+      "expression": "int(seed) ^ 0xA17E2",
+      "line": 21,
+      "normalized_expression": "int(seed) ^ 661474",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc_experiment.py",
+      "file_sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 52,
+      "context": "other_assignment",
+      "expression": "seed ^ 0x0B5E7",
+      "line": 68,
+      "normalized_expression": "seed ^ 46567",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc_experiment.py",
+      "file_sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 54,
+      "context": "keyword_handoff:seed",
+      "expression": "(seed ^ 0x1234) + t * 104729",
+      "line": 72,
+      "normalized_expression": "(seed ^ 4660) + t * 104729",
+      "operators": [
+        "Add",
+        "BitXor",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "mixed",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc_experiment.py",
+      "file_sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 51,
+      "context": "other_assignment",
+      "expression": "seed ^ 0x9ABC",
+      "line": 116,
+      "normalized_expression": "seed ^ 39612",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc_pipeline_v683_v684.py",
+      "file_sha256": "e4c85e11814238d9804460e22b6d58011e2cf05eae97f509c0035a138a304537",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 53,
+      "context": "keyword_handoff:seed",
+      "expression": "seed + t * 104729",
+      "line": 156,
+      "normalized_expression": "seed + t * 104729",
+      "operators": [
+        "Add",
+        "Mult"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "arithmetic_or_bitwise",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    },
+    {
+      "path": "src/aether_v6/voc_pipeline_v683_v684.py",
+      "file_sha256": "e4c85e11814238d9804460e22b6d58011e2cf05eae97f509c0035a138a304537",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "classification": "static_transform_candidate_not_lineage_or_disjointness_proof",
+      "column": 55,
+      "context": "keyword_handoff:seed",
+      "expression": "seed ^ 0xD1A6",
+      "line": 217,
+      "normalized_expression": "seed ^ 53670",
+      "operators": [
+        "BitXor"
+      ],
+      "seed_identifiers": [
+        "seed"
+      ],
+      "transform_family": "xor",
+      "ownership_review": "unresolved_root_and_manifest_crosswalk_required"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/budget_matched_policy_uct_v631.py",
+      "sha256": "0e676f4700b8892b0c3522ae16d40bd57a355bfe9f7f50aecc281d9ecfa3ff0f",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/frozen_policy_transfer_v629.py",
+      "sha256": "dc2751162cc9b74d7824bc19b44ad70f7eb395965795ef2c6204da87f7e6da72",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/g2_tie_robust_interval_calibration_v6_4.py",
+      "sha256": "63fcea57097cbd54c964fb105d067e12a37236ab0a01f0369088930a9b9493cb",
+      "source_classification": "synthetic_calibration",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/run_bamcp_double_loop_development_v767.py",
+      "sha256": "4bb51005674c0552bf21ea5caf3c283ce7f851b8c10b5e82470e131d7cf45678",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/run_bamcp_double_loop_protocol_sweep_v769.py",
+      "sha256": "45ca29d4e3e44c57940e410dacf7fc50eb091a2bf8faaa95f8bde5565298cd1b",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/run_bayes_rl_baseline_smoke_v778.py",
+      "sha256": "7e9698e2fd47adaf83540832b370c8926a305def07e6369320cd176f3ce4ffb1",
+      "source_classification": "experiment_source_not_hash-matched_to_v730_review",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/same_world_frozen_policy_v630.py",
+      "sha256": "bac38f7ab2b22d811d8a094b869acc99955d8f0efffc8d5748300b069b48b4b4",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_checkpointed_replication_v644.py",
+      "sha256": "3db1923b1ef7e562216aeca342c6459796559ba3165db13ec570573ac3642573",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_disagreement_predictive_value_v648.py",
+      "sha256": "1d7744e7fa465fb5d966b137082a39e1185b2d5fc8343ede10389d53b3d887dd",
+      "source_classification": "posthoc_model_and_resampling_analysis",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_effort_adjusted_replication_analysis_v644.py",
+      "sha256": "8b177efc9f277d13604249343530dfcf31e68ccdf964e8ce4ce271afbbf286bb",
+      "source_classification": "posthoc_resampling_analysis",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_frozen_parameter_replication_v634.py",
+      "sha256": "d19e375bf635fd4573be3ae2dc32b78e72d9793d870be023f7cfdac30e552cf1",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_heldout_hyperparameter_audit_v633.py",
+      "sha256": "02c3e2e58cb9a299b1aef2752a49e33802a9285b351b482721f4ece0671635df",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_metric_inference_review_v646.py",
+      "sha256": "4f19c9a4eaad0bd136bef707091afaba1e5d8d56a2dc831222576fc4833062e3",
+      "source_classification": "posthoc_resampling_analysis",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_nested_precision_audit_v637.py",
+      "sha256": "f2e0e4a6754013c87e6a360f931c5b7632fbd70564cb13cdc6f849d83e5a6158",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_policy_observability_audit_v638.py",
+      "sha256": "8b9dd2872c7d075a5ce77667c945cf22b0bd3f410d6aa15d6f072cf2783581a6",
+      "source_classification": "development_search_replay",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_policy_visitation_instrumentation_v640.py",
+      "sha256": "af05a979216976ba37b517c48b23fe319c17863845c75c393442240eaf41e11b",
+      "source_classification": "development_search_replay",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_precision_plan_v643.py",
+      "sha256": "b1678a6f26396d10f63007b44b127a53ec6a531544a04956befcb5052395e11a",
+      "source_classification": "posthoc_precision_planning",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_realized_return_external_outcome_v649.py",
+      "sha256": "c4041b7551f2bc80c767738acc746b4eed2c5804783087d724d31f77d919f5f6",
+      "source_classification": "development_outcome_evaluation",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/uct_variance_decomposition_v635.py",
+      "sha256": "23fc0f060eb8089df61e52d43c19cfb1ee87f9ba3a0dd2e9e038490d55f9aeb1",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/experiments/voc_uct_rollout_calibration_v626.py",
+      "sha256": "1836acce6a119de908019229d40d4146ebb48f325d1b7753b1b942c3156b2b26",
+      "source_classification": "no_static_rng_api_detected",
+      "v730_hash_matched_review": true
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bamcp_double_loop_planner_v766.py",
+      "sha256": "8e7835edeb92afa6bdb11689a4f6c3e7a452fa5e767110fb59a8f33a2b384548",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bandit_experiment.py",
+      "sha256": "673e64ed0ed92377227c0ea93694c0a73dd34bc71f2c4b22cf6271a64653da82",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+      "sha256": "d7151dd94b9530a552f74e9f3a6c6bffb62337393ec5f065c3fa231671c42452",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_bfs3_conformance_v783.py",
+      "sha256": "ee7b675479c43d8d18b54e72f9d6aaf87253c08930e975409f007abaa7f306a7",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_bfs3_conformance_v784.py",
+      "sha256": "ed81206dec3148ab3998369db5fdedb961664a094ee73143d9220f79f47f8246",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_bfs3_conformance_v785.py",
+      "sha256": "1461619a505647284eec000bf980b66078449bfef447d1f4773faab215ed3921",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v783.py",
+      "sha256": "f16af22a91a28b31cdd12e01f682bbf679bdbbfd6363909dcf60849f570d4aef",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v784.py",
+      "sha256": "aa3275d6853f71edd20e3f1693307517e6ad69dd11ff854810ef84649a2fdde9",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_fdm_bfs3_protocol_v785.py",
+      "sha256": "37ffe7c55a985486f96be25d5f768324a6408c5150632ec249e2aa418c23bd67",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v780.py",
+      "sha256": "a175ca33c3f5af707d7a93c1e08d520876bb0e306329c9f08954201322d2606d",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v781.py",
+      "sha256": "3c8fb2786a736a5e22a9988f8bfeafd50e1c7dc52e469962e919248ca724c4e8",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_fdm_protocol_v782.py",
+      "sha256": "330a21a5eb72a198ffde2cdf1e851063ee3d7f64281465543d324d697ef35272",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_paired_panel_v807.py",
+      "sha256": "79574781d61eb7f1f2eed868371e3448a1865fb5dbe2320bb9cdc1fe4c65b784",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bayes_rl_reference_baselines_v774.py",
+      "sha256": "ec692fdd3d7ee06ead60de714fd0046ec2b769fd55e6992d865eb27b5d42bc95",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps.py",
+      "sha256": "4482779e21ff1a76c5f13406fda929560a3179ccd5a5e6106fcc32faaabfc0d4",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_horizon_aware_reference_v925.py",
+      "sha256": "f59794c7874586cebcc36bcd780d1e31578ebc9e6e9588f142ffdf692d1c1c75",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_protocol.py",
+      "sha256": "5af78633d564ef1dd6422548826fef6de35a1270a933f5d0517f65ca48a6c95f",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/nested_grouped_cv_v654.py",
+      "sha256": "9a5ab949e6c30ed09de74e9f5f4c1b45a03cdf5c1745f10a162a2d960d03c071",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rollout_decomposition.py",
+      "sha256": "3574b95502ce2d3302fd56579f1e36ebba92e598dbfd861036e15cc717f47b70",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/sparse_dirichlet_prior_v771.py",
+      "sha256": "6d4709c91ce4fd08c532c2a41393eed51ba0cb69a00fb31f1072418ce9674092",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/v649_analysis_schema_v655.py",
+      "sha256": "b3b219a7e953f3ed99e32e2d2ad8382a40bfa2e735034886dbad53dd2d283391",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/voc.py",
+      "sha256": "12dac73091ed1976dfd27bc3651b465c736d1f9b3e9f46038c7da436b0b3a243",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/voc_experiment.py",
+      "sha256": "8994b7c5940cb8dd4696ef2377fbdec4d7c114956d34c989891376de9d82ed84",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    },
+    {
+      "path": "AETHER_v8_98/current/v6.2/src/aether_v6/voc_pipeline_v683_v684.py",
+      "sha256": "e4c85e11814238d9804460e22b6d58011e2cf05eae97f509c0035a138a304537",
+      "source_classification": "active_library_source_runtime_reachability_unverified",
+      "v730_hash_matched_review": false
+    }
+  ],
+  "known_gaps": [
+    "No historical/prospective seed root is joined to every formula input.",
+    "No cross-transform value-space or collision scan was performed.",
+    "Runtime reachability, call ordering and consumer integer-width semantics are incomplete.",
+    "v9.14 F914 interval remains reported-consumed/quarantined; per-root receipts and cross-archive transformed-stream disjointness remain absent.",
+    "Independent RNG lineage review remains outstanding."
+  ],
+  "confirmatory_seeds_generated": false,
+  "confirmatory_experiments_run": false,
+  "validation": {
+    "focused_combined_suite_passed": 35,
+    "failed": 0,
+    "warnings": 3,
+    "classification": "synthetic_unit_tests_and_static_scan_only"
+  },
+  "scanner": {
+    "path": "AETHER_v8_98/current/v6.2/tools/audit_seed_transform_lineage_v946.py",
+    "bytes": 7623,
+    "sha256": "8ac2199f7ea27dc59c54213ba1600da80ee4a0dff93de7037479325e72e760a8"
+  },
+  "scanner_test": {
+    "path": "AETHER_v8_98/current/v6.2/tests/test_seed_transform_lineage_audit_v946.py",
+    "bytes": 1869,
+    "sha256": "c77831423f83aa0dc9842fb879f07ff1bc74bdd54f8e66cba4bee771bb268365"
+  },
+  "output_inventory": {
+    "path": "AETHER_v8_98/current/v6.2/diagnostics/current_seed_transform_inventory_v946.json",
+    "bytes": 112351,
+    "sha256": "e918cf86c40e73ff18bbc363de288c5534f85d6b556490062d7fc33d21e48f52"
+  }
+}

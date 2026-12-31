@@ -1,0 +1,242 @@
+--- /mnt/data/aether_trackA_work/input/TrackA_Manuscript_Draft_v1.md	2026-11-29 18:23:20.000000000 +0000
++++ /mnt/data/aether_trackA_work/TrackA_v2/paper/TrackA_Manuscript_Draft_v2.md	2026-11-29 18:41:45.887160338 +0000
+@@ -1,8 +1,10 @@
+ # When Does More Computation Not Help? Separating Information and Computation Regret in Shared-Budget Decisions: A Preregistered Stress Test
+ 
+ **Authors:** [Author names and affiliations — to be filled in]
+-**Draft:** v1, 29 November 2026 | **Status:** manuscript draft for internal review; not yet submitted
+-**Companion files:** `trackA_exploratory_analysis.py`, `trackA_results.json`, `fig1_budget_buys.png`, `fig2_h5_predictors.png`, `fig3_evpi_scaling.png`
++**Draft:** v2, 30 November 2026 | **Status:** internal revision; not yet submitted
++**Companion files:** `analysis/trackA_exploratory_analysis.py`, `results/trackA_results.json`, `results/table1_budget_buys.csv`, `results/table2_h5_components.csv`, `results/table3_evpi_scaling.csv`, and `figures/fig1_budget_buys.png`–`fig3_evpi_scaling.png`
++
++> **Track A scope and integrity note.** This revision is an honest empirical paper based on the existing confirmatory record plus separately labelled post-hoc analyses. The original P9 results, seed-use ledger, preregistration, source tree and hashes were not modified. No P9 test seed was replayed or consumed. The B1 diagnostic is a fresh synthetic-state exploratory analysis, not a reconstruction of E2, E3 or E5.
+ 
+ > **Reading guide.** Sections 1–5 report a preregistered confirmatory study. Section 6 reports **post-hoc, exploratory** analyses written after the confirmatory results were known; every result there is labelled exploratory. No claim in this paper asserts that the studied method outperforms established methods. Items in square brackets are placeholders to be completed by the authors.
+ 
+@@ -10,7 +12,7 @@
+ 
+ ## Abstract
+ 
+-Planning agents can be uncertain about a decision for two different reasons: they may have simulated too little (computation can help), or they may know too little about the opponent (only new observations can help). We study an operational decomposition of expected decision regret into an information term (EVPI of the opponent model) and a finite-computation term (R_comp), and a family of controllers built on it: a decomposition-aware THINK router, a shared-budget global allocator across agents, and a PROBE rule. We preregistered five hypotheses (H1–H5), froze code, configuration, runtime and test seeds, and ran the confirmatory study on a repeated Bayesian game (T1) and an asynchronous multi-agent boss-fight abstraction (Arena-N). **All five preregistered gates failed.** At equal simulation budget, equal split had lower regret than the global allocator at N = 16, 64 and 256 (paired differences 0.034, 0.031, 0.023 normalized regret); the held-out Spearman correlation between pilot CRR and compute savings was −0.25 against a required +0.60. A bounded positive result held: exponential forgetting (λ = 0.90) lowered cumulative regret relative to no forgetting in all four synthetic shift regimes. Exploratory analyses explain much of the null: in the one-step setting used by the THINK router and allocator, simulations only estimate a value that the code already computes exactly, so a rollout-greedy planner with 48 simulations agreed with the exact action 53.4% of the time while the exact planner needs none; the preregistered H5 sign conflicted with the framework's own logic; and the EVPI estimator error shrank at the Monte Carlo rate, so the tolerance required more posterior samples than were tested. We distil these into an evaluation checklist for compute-allocation claims. We make no novelty or superiority claim.
++Planning agents can be uncertain about a decision for two different reasons: they may have simulated too little (computation can help), or they may know too little about the opponent (only new observations can help). We study an operational decomposition of expected decision regret into an information term (EVPI of the opponent model) and a finite-computation term (R_comp), and a family of controllers built on it: a decomposition-aware THINK router, a shared-budget global allocator across agents, and a PROBE rule. We preregistered five hypotheses (H1–H5), froze code, configuration, runtime and test seeds, and ran the confirmatory study on a repeated Bayesian game (T1) and an asynchronous multi-agent boss-fight abstraction (Arena-N). **All five preregistered gates failed.** At equal simulation budget, equal split had lower regret than the global allocator at N = 16, 64 and 256 (paired differences 0.034, 0.031, 0.023 normalized regret); the held-out Spearman correlation between pilot CRR and compute savings was −0.25 against a required +0.60. A bounded positive result held: exponential forgetting (λ = 0.90) lowered cumulative regret relative to no forgetting in all four synthetic shift regimes. Separately labelled exploratory analyses identify a one-step testbed mismatch: the rollout-greedy procedure estimates a posterior-mean value that can be computed directly. In a new synthetic-state diagnostic, 48 rollout simulations agreed with exact posterior-mean greedy selection in 51.9% of cases; exact evaluation used zero Monte Carlo rollouts but still incurred arithmetic runtime. The original E2/E3/E5 outputs do not preserve decision-level posterior states, so the fraction of their reported gaps that would vanish under B1 is not reconstructible. The preregistered H5 sign also conflicts with the framework's directional intuition, and a separate Arena-N EVPI estimator check follows approximately the expected inverse-square-root error rate. We distil these into an evaluation checklist for compute-allocation claims. We make no novelty or superiority claim.
+ 
+ ---
+ 
+@@ -25,7 +27,7 @@
+ **Contributions** (each bounded by the evidence reported here):
+ 
+ 1. **A fully disclosed preregistered negative result** for a decomposition-guided THINK/PROBE/ACT framework and a shared-budget allocator in two synthetic testbeds, including the seed-use history and protocol amendments.
+-2. **A diagnosis, labelled exploratory,** of three causes: (a) in the one-step testbed the simulated quantity is available exactly at no cost, so compute buys only estimation noise; (b) the preregistered H5 sign was inconsistent with the framework's logic and the ratio CRR is degenerate and scale-free, while R_comp alone is a stronger correlate of savings; (c) the EVPI estimator error follows the Monte Carlo rate, so tolerance and sample count must be matched.
++2. **A post-hoc diagnosis, labelled exploratory,** of three plausible mechanisms: (a) in the one-step testbed the simulated quantity is available exactly from posterior means without Monte Carlo rollouts, so rollouts add estimation noise; (b) the preregistered H5 sign was inconsistent with the framework's logic and the ratio CRR is degenerate and scale-free, while R_comp alone is a stronger correlate of savings; (c) the EVPI estimator error follows the Monte Carlo rate, so tolerance and sample count must be matched.
+ 3. **An evaluation checklist** for claims about computation allocation (Section 7.3).
+ 4. **A bounded positive result:** exponential forgetting reduced cumulative regret under four synthetic shift regimes. This is a textbook mechanism and is reported as supporting evidence only.
+ 
+@@ -44,7 +46,7 @@
+ - **Closest recent framings.** Tuisov [13] casts search as a computation-allocation problem; Al Nazi & Dipta [14] study prospective metacognitive control under a shared token budget for language-model task portfolios and use the name TRIAGE, which is why we do not use that name in the title.
+ - **Opponent modelling with search.** Goodman & Lucas [15] and Uriarte & Ontañón [16] study how opponent models interact with search in real-time games.
+ - **Uncertainty decomposition.** The aleatoric/epistemic split has an extensive literature, including recent work on how reducible each part is [21]. Our decomposition is a decision-level version of the same idea, defined relative to a posterior over opponent models.
+-- **Non-concave value of information.** Myopic knowledge-gradient policies can undervalue early measurements when the value of information is non-concave [22].
++- **Non-concave value of information.** The marginal value of information need not be concave, which can complicate myopic allocation rules [22].
+ 
+ Our setting differs from terminal-only computation allocation in being sequential and interactive (actions change external reward) and in sharing a simulation budget across agents; these differences do not by themselves establish novelty, and we claim none.
+ 
+@@ -187,58 +189,64 @@
+ 
+ ## 6. Exploratory analyses (post-hoc)
+ 
+-> **These analyses were designed and run after the confirmatory results were known.** They use no P9 test seeds, are not preregistered, and should be read as hypothesis-generating explanations. The script, seeds and outputs are in the companion files.
++> **These analyses were designed and run after the confirmatory results were known.** They use no P9 test seeds, are not preregistered, and should be read as hypothesis-generating explanations. The independent synthetic RNG seeds, H5 source file, analysis code and outputs are in the companion files. Every Section 6 table and figure is exploratory/post-hoc.
+ 
+-### 6.1 What does the simulation budget buy? (one-step Arena-N)
+-In the THINK router, the allocator and baselines B4–B7, a "simulation" draws an opponent response from the posterior-mean response row and reads the one-step payoff; the same code computes the exact expected value q = (posterior-mean response) · (payoff) directly. A simulation therefore estimates a quantity that is available exactly, so R_comp measures pure Monte Carlo noise, and exact greedy action selection has zero R_comp with zero simulations by construction. (B0 and B3 are multi-step MCTS and are different in this respect.)
++### 6.1 What does the simulation budget buy? (one-step Arena-N; R1/R2 diagnostic)
+ 
+-We quantified this on 300 random posteriors (histories of 0–40 observations per context; seeds in the script), splitting the budget equally across the six arms:
++**Exploratory / post-hoc.** In the THINK router, allocator and one-step baselines B4–B7, a rollout draws an opponent response from the posterior-mean response row and reads the one-step payoff. The expected value of that draw is exactly computable as \(q_a = \sum_j p_{aj} u_{aj}\), which is also the posterior-predictive action value used by the exact greedy B1 baseline. In this setting, the rollout-greedy procedure adds Monte Carlo selection noise around a known expectation. B0 and B3 use multi-step MCTS and are not covered by this one-step equivalence.
+ 
+-| Total simulations | Normalized R_comp | Agreement with exact action |
+-|---|---|---|
+-| 12 | 0.0636 | 37.3% |
+-| 24 | 0.0471 | 44.8% |
+-| 48 | 0.0322 | 53.4% |
+-| 96 | 0.0198 | 62.6% |
+-| 192 | 0.0112 | 71.1% |
+-| 384 | 0.0059 | 78.3% |
+-| 768 | 0.0030 | 84.1% |
+-| 1536 | 0.0016 | 88.2% |
+-| **Exact (0 simulations)** | **0** | **100%** |
++We generated 300 independent synthetic Dirichlet posterior states (0–40 observations per context) and compared equal-per-action rollout budgets with exact posterior-mean greedy selection. The intervals below are 95% bootstrap intervals over posterior states; they do not represent uncertainty over P9 episodes or policies.
++
++| Total rollout simulations | Normalized \(R_{comp}\) [95% CI] | Agreement with exact action [95% CI] |
++|---:|---:|---:|
++| 12 | 0.0637 [0.0614, 0.0661] | 35.8% [34.2%, 37.4%] |
++| 24 | 0.0475 [0.0458, 0.0492] | 43.5% [41.8%, 45.3%] |
++| 48 | 0.0331 [0.0320, 0.0342] | 51.9% [50.0%, 54.0%] |
++| 96 | 0.0207 [0.0198, 0.0216] | 61.7% [59.6%, 63.9%] |
++| 192 | 0.0120 [0.0114, 0.0127] | 70.7% [68.5%, 72.9%] |
++| 384 | 0.0063 [0.0058, 0.0068] | 78.6% [76.4%, 80.7%] |
++| 768 | 0.0033 [0.0029, 0.0036] | 84.5% [82.5%, 86.5%] |
++| 1536 | 0.0016 [0.0014, 0.0019] | 88.9% [87.0%, 90.6%] |
++| **Exact B1 (0 rollout simulations)** | **0** | **100%** |
+ 
+-Mean normalized EVPI over these posteriors was 0.0204, so by Proposition 1 the total regret against a clairvoyant is 0.0204 for the exact planner and 0.0526 for 48 simulations (0.0204 + 0.0322). A cross-check of the script's R_comp against the repository's `estimate_decomposition` at 16 rollouts per arm gave means 0.1457 (script) and 0.1467 (repository), raw units, with a maximum absolute difference of 0.0153 over 40 posteriors (Monte Carlo noise). See `fig1_budget_buys.png`.
++Mean normalized EVPI across these synthetic states was 0.0226. Under the decomposition, the exact greedy action therefore has total regret 0.0226 relative to the clairvoyant benchmark, while the 48-rollout procedure has estimated total regret 0.0557 (0.0226 + 0.0331). Exact greedy means zero Monte Carlo rollouts, **not zero CPU cost**: computing the posterior mean and action values still takes time. No equal-wall-clock comparison was performed.
+ 
+-*Implication.* In this testbed, compute allocation across agents is allocation of estimation noise; it is unsurprising that regret is nearly flat across allocators and that large simulation savings are available at little cost. Whether a comparison against exact greedy would change the confirmatory E2/E3 conclusions was not tested under the frozen protocol and should be treated as an open question.
++**R1 limitation: original P9 comparisons cannot be reconstructed.** The archived E2 records preserve episode-level summaries; E3 preserves allocator-run aggregates; E5 preserves regime and episode summaries. None stores the per-decision posterior parameters or exact-Q vectors required to replay each decision against B1. Therefore, the proportion of the original E2/E3/E5 gaps that would vanish under B1 is **not estimable from the preserved outputs**. We did not replay P9 seeds, reconstruct missing states, or alter the confirmatory records. This subsection is a separate synthetic-state diagnostic only; it must not be described as an E2/E3/E5 re-analysis.
++
++A cross-check on 20 synthetic states gave mean raw \(R_{comp}\) 0.1283 for the standalone calculation and 0.1292 for the repository estimator at 16 rollouts per action; maximum absolute difference was 0.0229, consistent with the independent Monte Carlo streams used for the two estimates. See `figures/fig1_budget_buys.png` and `results/table1_budget_buys.csv`.
++
++*Implication.* This is evidence about the one-step known-model setting, not evidence that exact greedy dominates multi-step search in general. Before claiming a computation-allocation method is useful, the testbed must pass a necessity gate showing that exact evaluation is unavailable or that a simulation planner beats exact greedy/expectimax by a pre-specified margin.
+ 
+ ### 6.2 Why H5 failed: sign, components and degeneracy of CRR
+-The framework implies that when CRR is low (most regret is information-driven), computation is wasted and savings should be *higher*, i.e. a **negative** relation between CRR and savings. The preregistered gate demanded ρ ≥ +0.60, a positive relation. The observed relation was in the framework-consistent direction but weak.
++**Exploratory / post-hoc.** The framework’s qualitative intuition suggests that when CRR is low (a larger information-driven share), computation may be less useful and savings may be higher, corresponding to a negative CRR–savings association. The preregistered gate nevertheless demanded ρ ≥ +0.60. The original confirmatory H5 remains **failed**; the following directional and component analyses are post-hoc and do not repair that failure. We report both the registered direction and its theory-consistent reverse, alongside two-sided component and partial-rank associations, rather than retroactively choosing a new confirmatory sign.
+ 
+ | Statistic (120 held-out regimes; bootstrap over regimes) | Estimate | 95% CI |
+ |---|---|---|
+-| Spearman ρ(CRR, savings) | −0.250 | [−0.442, −0.044] |
+-| Spearman ρ(1 − CRR, savings) | +0.250 | [0.044, 0.442] |
++| Spearman ρ(CRR, savings) | −0.250 | [−0.438, −0.054] |
++| Spearman ρ(1 − CRR, savings) | +0.250 | [0.054, 0.438] |
+ | Kendall τ(1 − CRR, savings) | +0.173 | — |
+-| Spearman ρ(R_comp, savings) | −0.511 | [−0.633, −0.356] |
+-| Spearman ρ(EVPI, savings) | −0.432 | [−0.582, −0.262] |
++| Spearman ρ(R_comp, savings) | −0.511 | [−0.638, −0.358] |
++| Spearman ρ(EVPI, savings) | −0.432 | [−0.580, −0.265] |
+ | Spearman ρ(EVPI, R_comp) | +0.639 | — |
+-| Partial rank correlation of R_comp given EVPI | −0.338 | [−0.501, −0.156] |
+-| Partial rank correlation of EVPI given R_comp | −0.160 | [−0.364, 0.058] |
++| Partial rank correlation of R_comp given EVPI | −0.338 | [−0.505, −0.165] |
++| Partial rank correlation of EVPI given R_comp | −0.160 | [−0.352, 0.051] |
++
++(The confirmatory interval in Section 5.6 is retained unchanged. This post-hoc interval uses a separate vectorized 4,000-resample bootstrap; neither interval changes the registered H5 verdict.)
+ 
+-(The confidence interval for ρ(CRR, savings) differs slightly from the one in Section 5.6 because it comes from a separate bootstrap; both exclude zero and the point estimate is identical.)
++Three observations follow. (i) The compute-reducible part behaves as the framework predicts: regimes with more R_comp admit less quality-preserving saving, even after controlling for EVPI. (ii) The information part does not show the predicted positive effect: its partial correlation is negative, with an interval that includes zero. (iii) CRR is a weaker signal than R_comp itself and is degenerate: 12.5% of regimes have CRR exactly 0 and 3.3% exactly 1. The shift indicator is also related to savings (mean qualified savings 0.4996 for shifted regimes versus 0.6085 for unshifted; Spearman −0.295), so regime properties other than CRR account for part of the variation. See `fig2_h5_predictors.png`. The post-hoc results do not establish a causal allocation rule. They motivate a future design that keeps \(R_{comp}\) and EVPI as separate predictors, preregisters the sign or uses a two-sided/partial-correlation estimand, and states how zero denominators are handled. CRR at 0/0 remains undefined and must be represented as an explicit status, not silently coerced to a numeric endpoint.
+ 
+-Three observations follow. (i) The compute-reducible part behaves as the framework predicts: regimes with more R_comp admit less quality-preserving saving, even after controlling for EVPI. (ii) The information part does not show the predicted positive effect: its partial correlation is negative, with an interval that includes zero. (iii) CRR is a weaker signal than R_comp itself and is degenerate: 12.5% of regimes have CRR exactly 0 and 3.3% exactly 1. The shift indicator is also related to savings (mean qualified savings 0.4996 for shifted regimes versus 0.6085 for unshifted; Spearman −0.295), so regime properties other than CRR account for part of the variation. See `fig2_h5_predictors.png`. We attribute the original sign mismatch to ambiguous hypothesis wording in the planning document; the lesson is to state the expected sign of every correlation in the preregistration (Section 7.3).
++### 6.3 EVPI estimator scaling in Arena-N (R6 short validation)
+ 
+-### 6.3 Why H1 failed: Monte Carlo scaling and tolerance
+-From the confirmatory E1 data, the EVPI RMSE falls with M roughly as M^−0.59 (log–log slope fitted to five points); extrapolating a 1/√M law from M = 64 gives M ≈ 200 for RMSE 0.01, beyond the tested grid (this extrapolation was not tested). To check the scaling directly, we estimated EVPI in the one-step Arena-N setting on 40 random posteriors against a 400,000-draw reference (maximum standard error 0.00098 raw), with 300 replicates per M:
++**Exploratory / post-hoc.** The confirmatory E1/T1 RMSE values in Section 5.2 are retained as registered. The separate Arena-N check below uses 20 fresh synthetic posterior states and 80 Monte Carlo replicates per sample size. Its reference is a randomized Sobol quadrature over independent Gamma transforms of the six Dirichlet rows (four independent scrambles, \(2^{14}\) points per scramble, 65,536 points per posterior). The maximum estimated standard error of the reference was 0.00051 raw payoff units (median 0.00021), below the Monte Carlo estimator RMSE throughout the grid. This is a high-precision numerical reference, not a symbolic closed-form oracle.
+ 
+-| M | 4 | 8 | 16 | 32 | 64 | 128 | 256 | 512 | 1024 |
+-|---|---|---|---|---|---|---|---|---|---|
+-| RMSE / payoff range | 0.0235 | 0.0167 | 0.0118 | 0.0083 | 0.0059 | 0.0042 | 0.0029 | 0.0021 | 0.0015 |
++| Posterior samples \(M\) | 4 | 8 | 16 | 32 | 64 | 128 | 256 | 512 | 1024 |
++|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
++| RMSE / Arena payoff range | 0.0223 | 0.0157 | 0.0117 | 0.0080 | 0.0056 | 0.0040 | 0.0029 | 0.0021 | 0.0014 |
+ 
+-The fitted log–log slope was −0.499, i.e. the 1/√M rate. A 0.01 tolerance was first met at M = 32 in this setting, whereas E1's T1 setting required many more samples by extrapolation; the required M therefore depends on payoff range and posterior spread. These Arena-N values are not comparable with E1's normalization. The practical consequence is that a tolerance must be matched to the sample count (or variance reduction, quasi-Monte-Carlo, or analytic/quadrature references used). See `fig3_evpi_scaling.png`.
++The fitted log–log slope was −0.495, close to the inverse-square-root reference rate. In this Arena-N setting the 0.01 normalized tolerance was first met at \(M=32\). This does not retroactively pass H1: E1 uses the distinct T1 setting, payoff scale and registered numerical reference. Do not combine the two curves or transfer the Arena-N sample-size conclusion to T1. See `figures/fig3_evpi_scaling.png` and `results/table3_evpi_scaling.csv`.
+ 
+ ### 6.4 Why the global allocator underperformed (descriptive)
+-The allocator priority multiplies the KG index by the current CRR (Section 3.4). Given the boundary behaviour of CRR (Section 6.2), agents whose CRR is zero receive priority zero, consistent with the observed low Jain fairness (0.74–0.85 versus about 0.98 for equal split), although we did not run a controlled ablation. Allocator overhead was large (up to 0.45 s per call at N = 256). Myopic KG indices are also known to undervalue early samples under non-concave value of information [22]. A controlled test of these explanations requires a new preregistered study.
++The allocator priority multiplies the KG index by the current CRR (Section 3.4). Given the boundary behaviour of CRR (Section 6.2), agents whose CRR is zero receive priority zero, consistent with the observed low Jain fairness (0.74–0.85 versus about 0.98 for equal split), although we did not run a controlled ablation. Allocator overhead was large (up to 0.45 s per call at N = 256). The marginal value of information need not be concave, which can complicate myopic allocation rules [22]. A controlled test of these explanations requires a new preregistered study.
+ 
+ ---
+ 
+@@ -248,7 +256,7 @@
+ The confirmatory evidence does not support H1–H5. The exploratory analyses suggest that the null results are largely explained by the testbed and hypothesis design rather than by evidence that the identity is wrong: in the one-step testbed computation has little to buy, the H5 sign was inconsistent, and the EVPI tolerance outran the tested sample count. The one result with a clear confirmatory benefit, exponential forgetting under shift, is a standard mechanism.
+ 
+ ### 7.2 What the evidence does and does not show
+-- It does **not** show that decomposition-guided compute allocation fails in general; the testbed is synthetic and one-step, and exact evaluation is free.
++- It does **not** show that decomposition-guided compute allocation fails in general; the testbed is synthetic and one-step, and exact posterior-mean evaluation avoids rollouts but still has CPU cost.
+ - It does **not** show that the identity or CRR is wrong; it shows that CRR (as a ratio) predicted savings poorly in 120 synthetic regimes, and that R_comp correlated more strongly.
+ - It **does** show that, in this testbed, adding a decomposition-aware allocator did not beat equal split at equal simulations, and that its overhead was large.
+ 
+@@ -279,12 +287,12 @@
+ ---
+ 
+ ## 9. Conclusion
+-A preregistered evaluation of a decomposition-guided THINK/PROBE/ACT framework and a shared-budget allocator failed all five of its confirmatory gates. Exploratory analysis shows that the failures trace in large part to design choices: simulations that estimate an exactly known value, a hypothesis sign at odds with the framework, a degenerate ratio index, and an estimator tolerance that outran its sample size. We contribute the full record, the diagnosis, and a checklist for evaluating compute-allocation claims. We make no claim of novelty or superiority.
++A preregistered evaluation of a decomposition-guided THINK/PROBE/ACT framework and a shared-budget allocator failed all five of its confirmatory gates. Exploratory analyses point to plausible design-related explanations for part of the observed pattern: rollouts estimating a value available from posterior means, a hypothesis sign at odds with the framework’s directional intuition, a degenerate ratio index, and an estimator tolerance that was not matched to the tested sample-size grid. These post-hoc explanations do not establish how much of the confirmatory gaps they account for. We contribute the full record, the diagnosis, and a checklist for evaluating compute-allocation claims. We make no claim of novelty or superiority.
+ 
+ ---
+ 
+ ## Declarations
+-- **Data and code availability.** The repository contains all code, configurations, raw confirmatory outputs and the seed-use ledger. Freeze tag `prereg-freeze` (commit `e91c005f45640c2be91329a0c28a463a98d2396f`); final E3 amendment commit `c7299c6f6c5161652835984280017f322e322f67`; master-plan SHA-256 `c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6`. Section 6 is reproduced by `trackA_exploratory_analysis.py` (seeds 20261129, 7, 99, 424242 and the bootstrap seed 5).
++- **Data and code availability.** The repository contains all code, configurations, raw confirmatory outputs and the seed-use ledger. Freeze tag `prereg-freeze` (commit `e91c005f45640c2be91329a0c28a463a98d2396f`); final E3 amendment commit `c7299c6f6c5161652835984280017f322e322f67`; master-plan SHA-256 `c87ccd47477780c52edd32743353b5bfef6605b5ff6a04ac49ef70dbf0a3e9e6`. Section 6 is reproduced by `analysis/trackA_exploratory_analysis.py` using fresh synthetic RNG seeds recorded in `results/trackA_results.json`; it reads the P10 H5 held-out CSV and source modules but does not read or consume P9 test seeds.
+ - **AI assistance.** [Edit to match actual use and the venue's policy.] The software, analyses and drafts were produced with assistance from AI systems (ChatGPT and Claude); the authors are responsible for the content.
+ - **Ethics.** No human subjects or personal data were used. Human traces were not collected.
+ - **Conflicts of interest / funding.** [To be completed.]
+@@ -293,28 +301,28 @@
+ ---
+ 
+ ## References (all must be verified before submission; see Appendix D)
+-[1] Russell, S. & Wefald, E. (1991). Principles of metareasoning. *Artificial Intelligence* 49.
+-[2] Halpern, J. Y. & Pass, R. (2010). I don't want to think about it now: decision theory with costly computation. *KR 2010*.
+-[3] Callaway, F., Gul, S., Krueger, P. M., Griffiths, T. L. & Lieder, F. (2018). Learning to select computations. *UAI 2018*.
+-[4] Hay, N., Russell, S., Tolpin, D. & Shimony, S. E. (2012). Selecting computations: theory and applications. *UAI 2012*.
+-[5] Tolpin, D. & Shimony, S. E. (2012). MCTS based on simple regret. *AAAI 2012*.
+-[6] Sezener, C. E. & Dayan, P. (2020). Static and dynamic values of computation in MCTS. *UAI 2020*.
+-[7] Lin, C. H., Kolobov, A., Kamar, E. & Horvitz, E. (2015). Metareasoning for planning under uncertainty. arXiv:1505.00399.
+-[8] Frazier, P., Powell, W. & Dayanik, S. (2008, 2009). Knowledge-gradient policies.
+-[9] Russo, D. & Van Roy, B. (2018). Learning to optimize via information-directed sampling. *Operations Research*.
+-[10] Guez, A., Silver, D. & Dayan, P. (2013). Scalable and efficient Bayes-adaptive reinforcement learning based on Monte-Carlo tree search. *JAIR*.
+-[11] Carlin, A. & Zilberstein, S. (2012). Bounded rationality in multiagent systems using decentralized metareasoning.
+-[12] Langlois, S. T. et al. (2020). Metareasoning structures, problems, and modes for multiagent systems: a survey. *IEEE Access*.
++[1] Russell, S. J. & Wefald, E. H. (1991). Principles of metareasoning. *Artificial Intelligence*, 49(1–3), 361–395. DOI: 10.1016/0004-3702(91)90015-C.
++[2] Halpern, J. Y. & Pass, R. (2010). I don’t want to think about it now: decision theory with costly computation. Reported as KR 2010; the official proceedings entry, final page range and DOI remain unverified in this audit. Full-text PDF confirms title and authors.
++[3] Callaway, F., Gul, S., Krueger, P. M., Griffiths, T. L. & Lieder, F. (2018). Learning to select computations. *Proceedings of the 34th Conference on Uncertainty in Artificial Intelligence*, PMLR R16, 775–784.
++[4] Hay, N., Russell, S., Tolpin, D. & Shimony, S. E. (2012). Selecting computations: theory and applications. *Proceedings of the 28th Conference on Uncertainty in Artificial Intelligence*, PMLR R10, 344–353.
++[5] Tolpin, D. & Shimony, S. E. (2012). MCTS based on simple regret. *Proceedings of the 26th AAAI Conference on Artificial Intelligence*, 570–576. DOI: 10.1609/AAAI.V26I1.8126.
++[6] Sezener, E. & Dayan, P. (2020). Static and dynamic values of computation in MCTS. *Proceedings of the 36th Conference on Uncertainty in Artificial Intelligence*, PMLR 124, 31–40.
++[7] Lin, C. H., Kolobov, A., Kamar, E. & Horvitz, E. (2015). Metareasoning for planning under uncertainty. *Proceedings of IJCAI 2015*, 1601–1608. arXiv:1505.00399.
++[8] Frazier, P. I., Powell, W. B. & Dayanik, S. (2008). A knowledge-gradient policy for sequential information collection. *SIAM Journal on Control and Optimization*, 47(5), 2410–2439. DOI: 10.1137/070693424.
++[9] Russo, D. & Van Roy, B. (2018). Learning to optimize via information-directed sampling. *Operations Research*, 66(1), 230–252. DOI: 10.1287/opre.2017.1663.
++[10] Guez, A., Silver, D. & Dayan, P. (2013). Scalable and efficient Bayes-adaptive reinforcement learning based on Monte-Carlo tree search. *Journal of Artificial Intelligence Research*, 48, 841–883. DOI: 10.1613/jair.4117.
++[11] Carlin, A. & Zilberstein, S. (2012). Bounded rationality in multiagent systems using decentralized metareasoning. In *Decision Making with Imperfect Decision Makers*, Intelligent Systems Reference Library 28, 1–28. DOI: 10.1007/978-3-642-24647-0_1.
++[12] Langlois, S. T., Akoroda, O., Carrillo, E., Herrmann, J. W., Azarm, S., Xu, H. & Otte, M. W. (2020). Metareasoning structures, problems, and modes for multiagent systems: a survey. *IEEE Access*, 8, 183080–183089. DOI: 10.1109/ACCESS.2020.3028751.
+ [13] Tuisov, A. (2026). Search as computation allocation. arXiv:2607.27871.
+ [14] Al Nazi, Z. & Dipta, S. R. (2026). TRIAGE: evaluating prospective metacognitive control in LLMs under resource constraints. arXiv:2605.13414.
+-[15] Goodman, J. & Lucas, S. (2020). Does it matter how well I know what you're thinking? Opponent modelling in an RTS game. arXiv:2006.08659.
+-[16] Uriarte, A. & Ontañón, S. (2016). Game-tree search over high-level game states in RTS games.
+-[17] Finding the time to think: learning planning budgets in real-time RL. arXiv:2606.26463.
+-[18] Scalable robust MCTS with anytime deterministic optimality guarantees. arXiv:2610.15461.
+-[19] Dynamic resource allocation for ensemble determinization MCTS. arXiv:2607.13007.
+-[20] Sezener, C. E. (2018). Computing the value of computation for planning. arXiv:1811.03035.
+-[21] Bickford Smith, F. et al. (2025). Rethinking aleatoric and epistemic uncertainty. *ICML 2025*.
+-[22] Frazier, P. & Powell, W. (2010). Paradoxes in learning and the marginal value of information. *Decision Analysis*.
++[15] Goodman, J. & Lucas, S. (2020). Does it matter how well I know what you’re thinking? Opponent modelling in an RTS game. arXiv:2006.08659 (preprint accepted for IEEE WCCI 2020).
++[16] Uriarte, A. & Ontañón, S. (2016). Improving Monte Carlo tree search policies in StarCraft via probabilistic models learned from replay data. *AIIDE 2016*.
++[17] Muppidi, A., Darwish, F., Cope, D., Henriques, J. F. & Foerster, J. N. (2026). Finding the time to think: learning planning budgets in real-time RL. arXiv:2606.26463.
++[18] Massas, T. & Indelman, V. (2026). Scalable robust MCTS with anytime deterministic optimality guarantees. arXiv:2610.15461.
++[19] Kowalski, J., Ciężkowski, A., Krzyżyński, A. & Winands, M. H. M. (2026). Dynamic resource allocation for ensemble determinization MCTS. arXiv:2607.13007.
++[20] Sezener, C. E. (2018). Computing the value of computation for planning. arXiv:1811.03035 (preprint/thesis record; publication type should be checked against the author record).
++[21] Bickford Smith, F., Kossen, J., Trollope, E., Van Der Wilk, M., Foster, A. & Rainforth, T. (2025). Rethinking aleatoric and epistemic uncertainty. *Proceedings of the 42nd International Conference on Machine Learning*, PMLR 267, 4345–4359.
++[22] Frazier, P. I. & Powell, W. B. (2010). Paradoxes in learning and the marginal value of information. *Decision Analysis*, 7(4), 378–403. DOI: 10.1287/deca.1100.0190.
+ 
+ ---
+ 
+@@ -322,9 +330,9 @@
+ ```bash
+ pip install numpy scipy pandas matplotlib numba pyyaml pydantic
+ cd AETHER_Research
+-REPO=$PWD OUT=/path/to/output python trackA_exploratory_analysis.py
++REPO=$PWD OUT=/path/to/TrackA_v2/results FIG=/path/to/TrackA_v2/figures python /path/to/TrackA_v2/analysis/trackA_exploratory_analysis.py
+ ```
+-The script reads the P10 H5 CSV (`results/phase10/H5_HELDOUT_PHASE_DIAGRAM.csv`) and the repository modules; it uses no confirmatory test seeds and writes `trackA_results.json` and the three figures.
++The script reads the P10 H5 CSV (`results/phase10/H5_HELDOUT_PHASE_DIAGRAM.csv`) and the read-only AETHER source modules. It uses fresh synthetic RNG streams, does not load P9 test-seed values, and writes the JSON, three CSV tables and three figures. All analyses are exploratory/post-hoc.
+ 
+ ## Appendix B. Pointers to confirmatory records
+ `results/phase9/P9_RUN_INDEX.json` (hash-bound results), `results/phase9/P9_TEST_SEED_USAGE.json` (seed-use ledger), `prereg/prereg_v1.md` and `prereg/freeze_integrity.json` (protocol and hashes), `results/phase10/P10_CLAIM_LEDGER.json` (decision table), `docs/phase9/amendments/` (E3 amendments).
+@@ -335,11 +343,12 @@
+ ## Appendix D. Pre-submission checklist for the authors
+ | Item | Status |
+ |---|---|
+-| Verify every reference [1]–[22] exists with the stated title, authors, venue and year; add DOIs | [ ] |
+-| Read the closest works in full ([3], [6], [13], [14], [17], [18]) and update Section 2 with specifics | [ ] |
++| Verify references [1]–[22] and correct metadata | See `docs/reference_verification.tsv`; partial/unverified entries remain flagged |
++| Read the closest works in full ([3], [6], [13], [14], [17], [18]) and update Section 2 with specifics | Metadata/abstract-level verification only for several; full-text review remains pending |
+ | Confirm the target venue's scope (null results?), page limit, template, review model, indexing and dates in writing | [ ] |
+-| Independent expert review of the regret definitions, CRR convention and the H5 sign discussion | [ ] |
++| Independent human expert review of regret definitions, CRR convention and H5 sign discussion | **Pending; not supplied by this AI-assisted audit** |
+ | Faculty supervisor or co-author review; university IP and policy check | [ ] |
+-| Decide on an exploratory B1/exact-baseline re-analysis of E2/E3 under a new, clearly labelled protocol | [ ] |
++| Original E2/E3/E5 B1 reconstruction | Not possible from archived aggregates; no P9 replay permitted |
++| Separate synthetic-state B1 diagnostic | Completed; exploratory/post-hoc only |
+ | Complete placeholders: author list, affiliations, funding, conflicts, AI-use statement | [ ] |
+ | Convert to the venue template; regenerate figures at required resolution | [ ] |

@@ -1,0 +1,203 @@
+{
+  "confirmatory_execution": false,
+  "deardens_maze_figure_transcription": {
+    "action_model": "0.9 intended direction; 0.05 each perpendicular; wall bump self-loop",
+    "action_model_status": "SOURCE_TEXT_PLUS_EXPLICIT_SYMMETRIC_SLIP_SPLIT",
+    "augmented_state_count": 264,
+    "blocked_cells": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "columns": 7,
+    "flag_count": 3,
+    "flags": [
+      [
+        0,
+        2
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        0
+      ]
+    ],
+    "gamma": 0.95,
+    "goal": [
+      0,
+      6
+    ],
+    "horizon": 20000,
+    "reward_timing": "on entering goal, reward equals collected flag count and reset immediately to start with flags cleared",
+    "reward_timing_status": "SOURCE_SPECIFIED_BY_STRENS_2000_SECTION_6_1",
+    "rows": 6,
+    "source": "Guez, Silver & Dayan (2013), Figure 9(b), Section 4.1",
+    "start": [
+      0,
+      0
+    ],
+    "walkable_cells": 33
+  },
+  "domains": {
+    "Dearden's Maze": {
+      "blockers": [
+        "exact support-size hyperprior and author implementation settings not recovered",
+        "perpendicular slip split is symmetric operationalization; exact author sparse-prior configuration and C++ parity remain unverified"
+      ],
+      "domain": "Dearden's Maze",
+      "eligibility": "DEVELOPMENT_ONLY",
+      "paper_reference_result": [
+        965.2,
+        73.0
+      ],
+      "source_protocol": {
+        "flags": 3,
+        "gamma": 0.95,
+        "goal_reward": "number of flags collected; immediate reset to start",
+        "planning_time_cap_s_per_step": 1.5,
+        "prior_family": "Sparse Dirichlet-Multinomial",
+        "slip_direction": "one of two perpendicular directions; symmetric 0.05/0.05 split is AETHER operationalization",
+        "slip_probability": 0.1,
+        "states": 264,
+        "steps": 20000,
+        "support_size_hyperprior": "not specified in Guez main paper; author code/config required"
+      }
+    },
+    "Double-loop": {
+      "blockers": [
+        "author C++ parity and full planning-time sweep not yet independently reproduced"
+      ],
+      "domain": "Double-loop",
+      "eligibility": "DEVELOPMENT_ONLY",
+      "paper_reference_result": [
+        387.6,
+        1.5
+      ],
+      "source_protocol": {
+        "actions": 2,
+        "bamcp_simulations": [
+          10,
+          100,
+          1000,
+          10000
+        ],
+        "gamma": 0.95,
+        "planning_time_cap_s_per_step": 0.25,
+        "prior_alpha": "1/|S|",
+        "prior_family": "symmetric Dirichlet-Multinomial",
+        "states": 9,
+        "steps": 1000
+      }
+    },
+    "Grid10": {
+      "blockers": [
+        "exact support-size hyperprior and author implementation settings not recovered"
+      ],
+      "domain": "Grid10",
+      "eligibility": "DEVELOPMENT_ONLY",
+      "paper_reference_result": [
+        32.7,
+        3.0
+      ],
+      "source_protocol": {
+        "actions": 4,
+        "columns": 10,
+        "gamma": 0.95,
+        "p_failure": 0.2,
+        "planning_time_cap_s_per_step": 1.0,
+        "prior_family": "Sparse Dirichlet-Multinomial",
+        "rows": 10,
+        "states": 100,
+        "steps": 2000,
+        "support_size_hyperprior": "not specified in main paper; author code/config required"
+      }
+    },
+    "Grid5": {
+      "blockers": [
+        "exact support-size hyperprior and author implementation settings not recovered"
+      ],
+      "domain": "Grid5",
+      "eligibility": "DEVELOPMENT_ONLY",
+      "paper_reference_result": [
+        72.9,
+        3.0
+      ],
+      "source_protocol": {
+        "actions": 4,
+        "columns": 5,
+        "gamma": 0.95,
+        "p_failure": 0.2,
+        "planning_time_cap_s_per_step": 1.0,
+        "prior_family": "Sparse Dirichlet-Multinomial",
+        "rows": 5,
+        "states": 25,
+        "steps": 1000,
+        "support_size_hyperprior": "not specified in main paper; author code/config required"
+      }
+    }
+  },
+  "double_loop": {
+    "author_cpp_parity": "NOT_ESTABLISHED",
+    "classification": "SOURCE_PARAMETER_ALIGNMENT_WITH_EXPLICIT_IMPLEMENTATION_DEVIATIONS",
+    "discount": 0.95,
+    "environment_steps": 1000,
+    "lazy_sampling": "implemented",
+    "learning_rate": {
+      "status": "AETHER_ENGINEERING_SETTING_NOT_PAPER_SPECIFIED",
+      "value": 0.1
+    },
+    "paper": "Guez, Silver & Dayan (2013), Appendix B; Section 4.1",
+    "paper_return_reproduction": "NOT_ESTABLISHED",
+    "rollout_learning": "implemented via off-policy Q-learning updates from real observations",
+    "rollout_policy_epsilon": 0.5,
+    "root_sampling": "implemented",
+    "search_depth": {
+      "status": "AETHER_ENGINEERING_CAP_NOT_PAPER_SPECIFIED",
+      "value": 256
+    },
+    "simulation_range": [
+      10,
+      10000
+    ],
+    "uct_exploration_constant": 3.0
+  },
+  "external_review": "NOT_OBTAINED",
+  "schema": "aether.bamcp-canonical-domain-audit.v1",
+  "source": "Guez, Silver & Dayan (2013), JAIR 48, Section 4.1, Appendix B, Figure 9"
+}

@@ -1,0 +1,64 @@
+{
+  "authorization": {
+    "confirmatory_experiments_authorized": false,
+    "gate_promotion_authorized": false,
+    "new_confirmatory_seeds_authorized": false,
+    "paper_claim_authorized": false
+  },
+  "budget_policy": {
+    "equal_wallclock": "require same hardware, timing method, workload fingerprint, and measured wall-clock cap",
+    "joint_cap": "only permitted with matching local calibration model, hardware and workload fingerprints",
+    "native_counters": "always report method-specific native counters",
+    "universal_native_work_equivalence": false
+  },
+  "controls": [
+    "same objective and terminal rule",
+    "same case set and protocol digest",
+    "report native counters and wall time separately",
+    "no cross-hardware conversion",
+    "no tuning on held-out or confirmatory cases",
+    "report all failures and ineligible methods"
+  ],
+  "development_seed_manifest": {
+    "purpose": "existing deterministic regression fixtures only; not confirmatory",
+    "seeds": [
+      11,
+      744
+    ]
+  },
+  "evaluation_stage": "development_only",
+  "execution_status": "NO_BENCHMARK_EXECUTED_IN_V753",
+  "objective": {
+    "aggregation": "mean_over_fixed_toy_cases",
+    "direction": "maximize",
+    "id": "finite-arena-expected-undiscounted-return",
+    "outcome": "episode_return",
+    "terminal_rule": "finite_horizon_terminal_value_zero"
+  },
+  "protocol_id": "AETHER-G4-DEV-v7.53",
+  "protocol_sha256": "75e9fc8980b7590ae31f0738b426fdbabc6e9ef7440febb253126149e2ee7537",
+  "schema": "aether.development-only-comparator-protocol.v1",
+  "status": "SPECIFIED_NOT_EXECUTED",
+  "toy_case_scope": [
+    {
+      "family": "KG",
+      "scope": "independent Beta-Bernoulli arms; one-step posterior-mean value of information"
+    },
+    {
+      "family": "IDS",
+      "scope": "two-arm independent Beta-Bernoulli regret/information statistics"
+    },
+    {
+      "family": "BMPS",
+      "scope": "two-arm finite computation-horizon Beta-Bernoulli metalevel DP"
+    },
+    {
+      "family": "Dynamic VOC",
+      "scope": "independent Gaussian leaves; static two-leaf one-step VOC"
+    },
+    {
+      "family": "BAMCP",
+      "scope": "two-context static Beta-Bernoulli Arena; finite horizon; exact Bayes-adaptive tiny oracle"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "classification": "post_hoc_exploratory_pair_aware_fixed_baseline_reanalysis",
+  "n_paired_roots": 64,
+  "primary_fixed_baseline_definition": "Complete the three projects with highest fixed stakes under the signal-independent prior ranking; equal priors make this set {0,1,3}. Each selected project receives both diagnostic computations.",
+  "dynamic_mean": 0.7301539434523809,
+  "pair_aware_fixed_prior_mean": 0.6999785714285713,
+  "dynamic_minus_pair_aware_fixed_prior_mean": 0.030175372023809516,
+  "paired_sd": 0.047636365305710096,
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261206,
+  "bootstrap_ci95_percentile": [
+    0.018926190476190468,
+    0.041781622023809514
+  ],
+  "paired_t": 5.067619551602093,
+  "df": 63,
+  "p_one_sided_descriptive": 1.8884983802482286e-06,
+  "status": "Not preregistered as primary; exploratory only. Same corrected 64 roots as H3/H4; do not describe as confirmatory.",
+  "secondary_equal_split_mean": 0.6377785714285714
+}

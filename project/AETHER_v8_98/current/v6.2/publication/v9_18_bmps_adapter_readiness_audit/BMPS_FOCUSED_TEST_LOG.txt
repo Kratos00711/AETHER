@@ -1,0 +1,5 @@
+BMPS-focused regression suite
+Command: python -m pytest -q tests/test_bmps*.py
+Result: 107 passed, 1 warning in 7.26s
+Warning: sklearn GaussianProcessRegressor WhiteKernel noise_level optimum reached lower bound 1e-5 in existing protocol partition test.
+Scope: BMPS-focused tests only; not full repository suite.

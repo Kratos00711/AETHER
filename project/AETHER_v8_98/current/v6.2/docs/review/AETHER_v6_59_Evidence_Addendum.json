@@ -1,0 +1,57 @@
+{
+  "version": "v6.59",
+  "classification": "internal development evidence; not independent review or confirmatory authorization",
+  "artifacts": [
+    {
+      "path": "src/aether_v6/full_pipeline_bootstrap_v659.py",
+      "role": "paired source-world cluster bootstrap around complete nested grouped-CV; development report writer",
+      "validation": "synthetic development fixtures only"
+    },
+    {
+      "path": "tests/test_full_pipeline_bootstrap_v659.py",
+      "role": "end-to-end capture, schema validation, nested-CV, bootstrap and report regression tests",
+      "validation": "5 tests"
+    },
+    {
+      "path": "docs/review/AETHER_v6_59_Full_Pipeline_Integration_and_Uncertainty.md",
+      "role": "design, interpretation, limitations and validation record"
+    },
+    {
+      "path": "STATE_v6_59_CONTINUATION.md",
+      "role": "continuation instructions and gate constraints"
+    }
+  ],
+  "targeted_validation": {
+    "command_scope": [
+      "tests/test_full_pipeline_bootstrap_v659.py",
+      "tests/test_raw_episode_capture_v656.py",
+      "tests/test_v649_analysis_schema_v655.py",
+      "tests/test_nested_grouped_cv_v654.py",
+      "tests/test_study_protocol_v652.py",
+      "tests/test_v651_review_readiness.py"
+    ],
+    "passed": 42,
+    "failed": 0,
+    "elapsed_seconds": 3.03,
+    "compileall": "passed"
+  },
+  "full_suite": {
+    "collected": 329,
+    "status": "NOT VERIFIED",
+    "reason": "monolithic run did not complete within execution window; no assertion failure inferred from timeout"
+  },
+  "scientific_boundaries": [
+    "No historical v6.49 run-level or episode-level outcomes reconstructed",
+    "No real AETHER dataset used in v6.59 validation",
+    "No worlds, UCT searches, evaluation episodes, confirmatory seeds or confirmatory runs generated",
+    "No exploration coefficient selected or changed",
+    "No gate promoted"
+  ],
+  "open_items": [
+    "qualified independent human review",
+    "full integrated test-suite completion",
+    "caller-side preprocessing audit",
+    "canonical baseline coverage and fidelity audit",
+    "RT-03, RT-04, RT-05, RT-06 and RT-08 scientific resolution"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "classification": "review_candidate_not_preregistered",
+  "decisions": [
+    {
+      "candidate": "separate_context_specific_models_primary; pooled context-indicator plus predeclared interactions as sensitivity",
+      "id": "RT-03",
+      "rationale_required": true,
+      "reviewer_decision": null,
+      "status": "OPEN",
+      "topic": "context_model_structure"
+    },
+    {
+      "candidate": "primary study limited to conditional predictive increment given eight-search peer bundle; report full acquisition costs; no equal-resource superiority claim",
+      "id": "RT-04",
+      "operational_study": "randomized disagreement-guided fixed-budget allocation versus predeclared baseline allocation under matched information, compute, latency, hardware, and tuning budgets",
+      "rationale_required": true,
+      "reviewer_decision": null,
+      "status": "OPEN",
+      "topic": "resource_comparator"
+    },
+    {
+      "candidate": "disjoint development pilot; fixed per-stratum N using conservative upper episode-SD and lower between-run-SD bounds; max over policy and paired-contrast precision constraints",
+      "id": "RT-05",
+      "numeric_episode_count": null,
+      "optional_stopping": false,
+      "provisional_relative_mcse_target": 0.05,
+      "reviewer_decision": null,
+      "status": "OPEN",
+      "topic": "leaf_level_monte_carlo_precision"
+    },
+    {
+      "candidate": "equal-weighted macro of 48 context-cell relative RMSE reductions across 12 benchmark cells; one primary inference; 12 cell and 48 context-cell effects secondary",
+      "id": "RT-06",
+      "practical_effect_threshold": null,
+      "primary_estimand": "Theta_macro = mean_over_12_cells(mean_over_4_contexts((RMSE_baseline-RMSE_extended)/RMSE_baseline))",
+      "reviewer_decision": null,
+      "secondary_adjustment_candidate": "Holm family-wise correction if confirmatory secondary claims are made; otherwise descriptive only",
+      "secondary_family_size": 60,
+      "status": "OPEN",
+      "topic": "primary_estimand_and_multiplicity"
+    },
+    {
+      "candidate": "world-cluster bootstrap reconstructing grouped folds and refitting full pipeline; paired episode resampling with shared episode indices or validated measurement-error propagation",
+      "id": "RT-07",
+      "reviewer_decision": null,
+      "status": "OPEN",
+      "topic": "full_pipeline_uncertainty"
+    },
+    {
+      "candidate": "exclude from predictive study; separate randomized intervention required for causal/operational benefit",
+      "id": "RT-08",
+      "reviewer_decision": null,
+      "status": "OPEN",
+      "topic": "causal_and_operational_claims"
+    }
+  ],
+  "execution_authorized": false,
+  "gates": {
+    "G0": "OPEN",
+    "G1": "NOT PASSED",
+    "G2": "OPEN",
+    "G3": "OPEN",
+    "G4": "OPEN / NOT PASSED",
+    "G5": "OPEN",
+    "G6": "NOT FROZEN"
+  },
+  "prohibited_until_authorized": [
+    "new_world_generation",
+    "UCT_searches",
+    "evaluation_episodes",
+    "confirmatory_seed_generation",
+    "confirmatory_runs",
+    "exploration_coefficient_selection_or_change"
+  ],
+  "review_status": "awaiting_qualified_independent_human_review",
+  "version": "v6.57"
+}

@@ -1,0 +1,1692 @@
+{
+  "classification": "development_only_G1_gate_evaluation",
+  "testbed": "Arena-Deep Bayesian contextual bandit core; K=3, binary-success encoded as 3 response categories with reward only for category 2",
+  "agents": [
+    {
+      "agent_id": "agent-low",
+      "horizon": 4,
+      "prior": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "stake": 0.75
+    },
+    {
+      "agent_id": "agent-mid",
+      "horizon": 6,
+      "prior": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "stake": 1.0
+    },
+    {
+      "agent_id": "agent-high",
+      "horizon": 8,
+      "prior": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "stake": 1.35
+    }
+  ],
+  "seed_partition": {
+    "tuning_roots": [
+      14364491686297522498,
+      13660453441268421287,
+      17762998355564562918,
+      4450072919360232501,
+      5119819572075627224,
+      16365487502901210856,
+      9715773133554168547,
+      9676603262605295350,
+      10101358254690665460,
+      6197515383914207417,
+      4606145559458064457,
+      10711758989269817258,
+      152257354106538366,
+      16030638762199472617,
+      8073939212646493144,
+      13474012548971112942,
+      15811674960446188977,
+      12243959415149678012,
+      4117537436408848219,
+      3860315900969563336,
+      373850036545279348,
+      7119141791130714177,
+      8978090531634822775,
+      14482272116499044666,
+      5301192834504336926,
+      15607294804322132531,
+      7092464644737466303,
+      11529011196329164689,
+      6782562671321566230,
+      11804372304264519651,
+      17959637384857342720,
+      7823796359670285520
+    ],
+    "gate_roots": [
+      6996473452848660378,
+      791538648199685348,
+      3954055755758582892,
+      11448470396166550997,
+      6567203049052490188,
+      5337578283057620701,
+      17061164220189775784,
+      14566913173655360958,
+      13979320863037822544,
+      11940518338662827197,
+      567162162927150752,
+      576983474150080537,
+      579827641111076555,
+      4860960930552424596,
+      10303697882863183559,
+      18198039945647087685,
+      13268588200993097386,
+      2383075210213021284,
+      17163881775083884266,
+      13137317757140705142,
+      12927328712574167274,
+      9610126206900385669,
+      2246716402158567756,
+      471380112386672824,
+      5815839626138939194,
+      18195660399569681357,
+      14417695062743460956,
+      15219843744613220944,
+      1423257614746470667,
+      3278976925941384101,
+      9746106164483244878,
+      3939008562582276288
+    ]
+  },
+  "tuning_budget": {
+    "expectimax_depths": [
+      1,
+      2
+    ],
+    "posterior_trajectories_per_action": [
+      128,
+      256
+    ],
+    "tuning_roots": 32,
+    "heldout_development_roots": 32
+  },
+  "tuning_scores_macro_mean_reward": {
+    "expectimax_depth_1": 2.5703125,
+    "expectimax_depth_2": 2.5703125,
+    "posterior_sampled_M_128": 2.6578125,
+    "posterior_sampled_M_256": 2.7239583333333335
+  },
+  "selected_expectimax_depth": 1,
+  "selected_posterior_trajectories_per_action": 256,
+  "gate_margin_delta_nec": 0.02,
+  "gate_summaries": {
+    "B1": {
+      "mean_improvement": -0.0078125,
+      "ci95_paired_cluster": [
+        -0.04036458333333333,
+        0.024739583333333332
+      ],
+      "clusters_positive": 15,
+      "n_clusters": 32
+    },
+    "expectimax": {
+      "mean_improvement": -0.012586805555555552,
+      "ci95_paired_cluster": [
+        -0.04991319444444444,
+        0.023003472222222224
+      ],
+      "clusters_positive": 14,
+      "n_clusters": 32
+    }
+  },
+  "G1_pass": false,
+  "records": [
+    {
+      "agent": "agent-low",
+      "root_index": 0,
+      "seed": 6996473452848660378,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": -0.6064814814814815,
+        "expectimax": -0.6064814814814815,
+        "posterior_sampled": -0.6064814814814815
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 1,
+      "seed": 791538648199685348,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 1.5,
+        "expectimax": 1.5,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": -0.10648148148148155,
+        "expectimax": -0.10648148148148155,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 2,
+      "seed": 3954055755758582892,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 3,
+      "seed": 11448470396166550997,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 4,
+      "seed": 6567203049052490188,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 2.25
+      },
+      "normalized_regret": {
+        "B1": -0.6064814814814815,
+        "expectimax": -0.6064814814814815,
+        "posterior_sampled": -0.35648148148148157
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 5,
+      "seed": 5337578283057620701,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.39351851851851843,
+        "expectimax": 0.39351851851851843,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 6,
+      "seed": 17061164220189775784,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.39351851851851843,
+        "expectimax": 0.39351851851851843,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 7,
+      "seed": 14566913173655360958,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 2.25
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": -0.35648148148148157
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 8,
+      "seed": 13979320863037822544,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 9,
+      "seed": 11940518338662827197,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 1.5,
+        "expectimax": 1.5,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": -0.10648148148148155,
+        "expectimax": -0.10648148148148155,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 10,
+      "seed": 567162162927150752,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 11,
+      "seed": 576983474150080537,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": -0.6064814814814815,
+        "expectimax": -0.6064814814814815,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 12,
+      "seed": 579827641111076555,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.39351851851851843,
+        "expectimax": 0.39351851851851843,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 13,
+      "seed": 4860960930552424596,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.39351851851851843,
+        "expectimax": 0.39351851851851843,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 14,
+      "seed": 10303697882863183559,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": -0.6064814814814815,
+        "expectimax": -0.6064814814814815,
+        "posterior_sampled": -0.6064814814814815
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 15,
+      "seed": 18198039945647087685,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.39351851851851843,
+        "expectimax": 0.39351851851851843,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 16,
+      "seed": 13268588200993097386,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 17,
+      "seed": 2383075210213021284,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 1.5,
+        "expectimax": 1.5,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": -0.10648148148148155,
+        "expectimax": -0.10648148148148155,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 18,
+      "seed": 17163881775083884266,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 19,
+      "seed": 13137317757140705142,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": -0.6064814814814815,
+        "expectimax": -0.6064814814814815,
+        "posterior_sampled": -0.6064814814814815
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 20,
+      "seed": 12927328712574167274,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 21,
+      "seed": 9610126206900385669,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 22,
+      "seed": 2246716402158567756,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 23,
+      "seed": 471380112386672824,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 24,
+      "seed": 5815839626138939194,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.39351851851851843,
+        "expectimax": 0.39351851851851843,
+        "posterior_sampled": 0.39351851851851843
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 25,
+      "seed": 18195660399569681357,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 1.5,
+        "expectimax": 1.5,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": -0.10648148148148155,
+        "expectimax": -0.10648148148148155,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 26,
+      "seed": 14417695062743460956,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 1.5,
+        "expectimax": 1.5,
+        "posterior_sampled": 1.5
+      },
+      "normalized_regret": {
+        "B1": -0.10648148148148155,
+        "expectimax": -0.10648148148148155,
+        "posterior_sampled": -0.10648148148148155
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 27,
+      "seed": 15219843744613220944,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 28,
+      "seed": 1423257614746470667,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 29,
+      "seed": 3278976925941384101,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 2.25,
+        "expectimax": 2.25,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": -0.35648148148148157,
+        "expectimax": -0.35648148148148157,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 30,
+      "seed": 9746106164483244878,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 2.25,
+        "expectimax": 2.25,
+        "posterior_sampled": 2.25
+      },
+      "normalized_regret": {
+        "B1": -0.35648148148148157,
+        "expectimax": -0.35648148148148157,
+        "posterior_sampled": -0.35648148148148157
+      }
+    },
+    {
+      "agent": "agent-low",
+      "root_index": 31,
+      "seed": 3939008562582276288,
+      "oracle_value": 1.1805555555555554,
+      "rewards": {
+        "B1": 0.75,
+        "expectimax": 0.75,
+        "posterior_sampled": 0.75
+      },
+      "normalized_regret": {
+        "B1": 0.14351851851851846,
+        "expectimax": 0.14351851851851846,
+        "posterior_sampled": 0.14351851851851846
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 0,
+      "seed": 6996473452848660378,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 1.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.26761433975172083
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 1,
+      "seed": 791538648199685348,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 4.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": -0.23238566024827914,
+        "posterior_sampled": -0.06571899358161248
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 2,
+      "seed": 3954055755758582892,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 2.0,
+        "posterior_sampled": 2.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.10094767308505419,
+        "posterior_sampled": 0.10094767308505419
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 3,
+      "seed": 11448470396166550997,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 5.0,
+        "expectimax": 4.0,
+        "posterior_sampled": 4.0
+      },
+      "normalized_regret": {
+        "B1": -0.3990523269149458,
+        "expectimax": -0.23238566024827914,
+        "posterior_sampled": -0.23238566024827914
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 4,
+      "seed": 6567203049052490188,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 1.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.26761433975172083
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 5,
+      "seed": 5337578283057620701,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 5.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": -0.3990523269149458,
+        "expectimax": -0.06571899358161248,
+        "posterior_sampled": -0.06571899358161248
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 6,
+      "seed": 17061164220189775784,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 2.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.10094767308505419,
+        "posterior_sampled": -0.06571899358161248
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 7,
+      "seed": 14566913173655360958,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 6.0,
+        "expectimax": 5.0,
+        "posterior_sampled": 5.0
+      },
+      "normalized_regret": {
+        "B1": -0.5657189935816125,
+        "expectimax": -0.3990523269149458,
+        "posterior_sampled": -0.3990523269149458
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 8,
+      "seed": 13979320863037822544,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": -0.06571899358161248,
+        "expectimax": -0.06571899358161248,
+        "posterior_sampled": -0.06571899358161248
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 9,
+      "seed": 11940518338662827197,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.4342810064183875,
+        "expectimax": 0.4342810064183875,
+        "posterior_sampled": 0.4342810064183875
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 10,
+      "seed": 567162162927150752,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 4.0,
+        "posterior_sampled": 2.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": -0.23238566024827914,
+        "posterior_sampled": 0.10094767308505419
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 11,
+      "seed": 576983474150080537,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 4.0,
+        "posterior_sampled": 4.0
+      },
+      "normalized_regret": {
+        "B1": -0.06571899358161248,
+        "expectimax": -0.23238566024827914,
+        "posterior_sampled": -0.23238566024827914
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 12,
+      "seed": 579827641111076555,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 6.0,
+        "expectimax": 6.0,
+        "posterior_sampled": 5.0
+      },
+      "normalized_regret": {
+        "B1": -0.5657189935816125,
+        "expectimax": -0.5657189935816125,
+        "posterior_sampled": -0.3990523269149458
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 13,
+      "seed": 4860960930552424596,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 1.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.26761433975172083
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 14,
+      "seed": 10303697882863183559,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 4.0,
+        "expectimax": 5.0,
+        "posterior_sampled": 5.0
+      },
+      "normalized_regret": {
+        "B1": -0.23238566024827914,
+        "expectimax": -0.3990523269149458,
+        "posterior_sampled": -0.3990523269149458
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 15,
+      "seed": 18198039945647087685,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 2.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.10094767308505419,
+        "posterior_sampled": -0.06571899358161248
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 16,
+      "seed": 13268588200993097386,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 2.0
+      },
+      "normalized_regret": {
+        "B1": -0.06571899358161248,
+        "expectimax": -0.06571899358161248,
+        "posterior_sampled": 0.10094767308505419
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 17,
+      "seed": 2383075210213021284,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 3.0,
+        "expectimax": 2.0,
+        "posterior_sampled": 4.0
+      },
+      "normalized_regret": {
+        "B1": -0.06571899358161248,
+        "expectimax": 0.10094767308505419,
+        "posterior_sampled": -0.23238566024827914
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 18,
+      "seed": 17163881775083884266,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 4.0,
+        "expectimax": 4.0,
+        "posterior_sampled": 2.0
+      },
+      "normalized_regret": {
+        "B1": -0.23238566024827914,
+        "expectimax": -0.23238566024827914,
+        "posterior_sampled": 0.10094767308505419
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 19,
+      "seed": 13137317757140705142,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 2.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.10094767308505419
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 20,
+      "seed": 12927328712574167274,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 4.0,
+        "expectimax": 3.0,
+        "posterior_sampled": 4.0
+      },
+      "normalized_regret": {
+        "B1": -0.23238566024827914,
+        "expectimax": -0.06571899358161248,
+        "posterior_sampled": -0.23238566024827914
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 21,
+      "seed": 9610126206900385669,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 6.0,
+        "expectimax": 4.0,
+        "posterior_sampled": 6.0
+      },
+      "normalized_regret": {
+        "B1": -0.5657189935816125,
+        "expectimax": -0.23238566024827914,
+        "posterior_sampled": -0.5657189935816125
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 22,
+      "seed": 2246716402158567756,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 1.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.26761433975172083
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 23,
+      "seed": 471380112386672824,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 1.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.26761433975172083
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 24,
+      "seed": 5815839626138939194,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 2.0,
+        "posterior_sampled": 3.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.10094767308505419,
+        "posterior_sampled": -0.06571899358161248
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 25,
+      "seed": 18195660399569681357,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 6.0,
+        "expectimax": 5.0,
+        "posterior_sampled": 5.0
+      },
+      "normalized_regret": {
+        "B1": -0.5657189935816125,
+        "expectimax": -0.3990523269149458,
+        "posterior_sampled": -0.3990523269149458
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 26,
+      "seed": 14417695062743460956,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 5.0,
+        "expectimax": 5.0,
+        "posterior_sampled": 6.0
+      },
+      "normalized_regret": {
+        "B1": -0.3990523269149458,
+        "expectimax": -0.3990523269149458,
+        "posterior_sampled": -0.5657189935816125
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 27,
+      "seed": 15219843744613220944,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 2.0,
+        "expectimax": 2.0,
+        "posterior_sampled": 2.0
+      },
+      "normalized_regret": {
+        "B1": 0.10094767308505419,
+        "expectimax": 0.10094767308505419,
+        "posterior_sampled": 0.10094767308505419
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 28,
+      "seed": 1423257614746470667,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 5.0,
+        "posterior_sampled": 4.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": -0.3990523269149458,
+        "posterior_sampled": -0.23238566024827914
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 29,
+      "seed": 3278976925941384101,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.4342810064183875,
+        "expectimax": 0.4342810064183875,
+        "posterior_sampled": 0.4342810064183875
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 30,
+      "seed": 9746106164483244878,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 0.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.4342810064183875
+      }
+    },
+    {
+      "agent": "agent-mid",
+      "root_index": 31,
+      "seed": 3939008562582276288,
+      "oracle_value": 2.605686038510325,
+      "rewards": {
+        "B1": 1.0,
+        "expectimax": 1.0,
+        "posterior_sampled": 1.0
+      },
+      "normalized_regret": {
+        "B1": 0.26761433975172083,
+        "expectimax": 0.26761433975172083,
+        "posterior_sampled": 0.26761433975172083
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 0,
+      "seed": 6996473452848660378,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 1.35,
+        "expectimax": 2.7,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.2760485732885202,
+        "expectimax": 0.15104857328852023,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 1,
+      "seed": 791538648199685348,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 6.75,
+        "expectimax": 2.7,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": -0.22395142671147972,
+        "expectimax": 0.15104857328852023,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 2,
+      "seed": 3954055755758582892,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 2.7,
+        "expectimax": 2.7,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.15104857328852023,
+        "expectimax": 0.15104857328852023,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 3,
+      "seed": 11448470396166550997,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 8.1,
+        "posterior_sampled": 8.1
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": -0.34895142671147966,
+        "posterior_sampled": -0.34895142671147966
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 4,
+      "seed": 6567203049052490188,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 2.7,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.15104857328852023,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 5,
+      "seed": 5337578283057620701,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 6.75,
+        "expectimax": 9.45,
+        "posterior_sampled": 9.45
+      },
+      "normalized_regret": {
+        "B1": -0.22395142671147972,
+        "expectimax": -0.47395142671147966,
+        "posterior_sampled": -0.47395142671147966
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 6,
+      "seed": 17061164220189775784,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 4.050000000000001
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.02604857328852019
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 7,
+      "seed": 14566913173655360958,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 8.1,
+        "expectimax": 9.45,
+        "posterior_sampled": 9.45
+      },
+      "normalized_regret": {
+        "B1": -0.34895142671147966,
+        "expectimax": -0.47395142671147966,
+        "posterior_sampled": -0.47395142671147966
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 8,
+      "seed": 13979320863037822544,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 4.050000000000001
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.02604857328852019
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 9,
+      "seed": 11940518338662827197,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 1.35
+      },
+      "normalized_regret": {
+        "B1": 0.4010485732885202,
+        "expectimax": 0.4010485732885202,
+        "posterior_sampled": 0.2760485732885202
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 10,
+      "seed": 567162162927150752,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 6.75
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": -0.22395142671147972
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 11,
+      "seed": 576983474150080537,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 6.75,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": -0.22395142671147972,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 12,
+      "seed": 579827641111076555,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 0.0,
+        "expectimax": 0.0,
+        "posterior_sampled": 1.35
+      },
+      "normalized_regret": {
+        "B1": 0.4010485732885202,
+        "expectimax": 0.4010485732885202,
+        "posterior_sampled": 0.2760485732885202
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 13,
+      "seed": 4860960930552424596,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 2.7,
+        "expectimax": 1.35,
+        "posterior_sampled": 4.050000000000001
+      },
+      "normalized_regret": {
+        "B1": 0.15104857328852023,
+        "expectimax": 0.2760485732885202,
+        "posterior_sampled": 0.02604857328852019
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 14,
+      "seed": 10303697882863183559,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 8.1,
+        "expectimax": 6.75,
+        "posterior_sampled": 6.75
+      },
+      "normalized_regret": {
+        "B1": -0.34895142671147966,
+        "expectimax": -0.22395142671147972,
+        "posterior_sampled": -0.22395142671147972
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 15,
+      "seed": 18198039945647087685,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 5.4,
+        "expectimax": 8.1,
+        "posterior_sampled": 5.4
+      },
+      "normalized_regret": {
+        "B1": -0.09895142671147977,
+        "expectimax": -0.34895142671147966,
+        "posterior_sampled": -0.09895142671147977
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 16,
+      "seed": 13268588200993097386,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 8.1,
+        "expectimax": 5.4,
+        "posterior_sampled": 5.4
+      },
+      "normalized_regret": {
+        "B1": -0.34895142671147966,
+        "expectimax": -0.09895142671147977,
+        "posterior_sampled": -0.09895142671147977
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 17,
+      "seed": 2383075210213021284,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 2.7,
+        "expectimax": 2.7,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.15104857328852023,
+        "expectimax": 0.15104857328852023,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 18,
+      "seed": 17163881775083884266,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 6.75,
+        "expectimax": 9.45,
+        "posterior_sampled": 9.45
+      },
+      "normalized_regret": {
+        "B1": -0.22395142671147972,
+        "expectimax": -0.47395142671147966,
+        "posterior_sampled": -0.47395142671147966
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 19,
+      "seed": 13137317757140705142,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 1.35,
+        "expectimax": 1.35,
+        "posterior_sampled": 1.35
+      },
+      "normalized_regret": {
+        "B1": 0.2760485732885202,
+        "expectimax": 0.2760485732885202,
+        "posterior_sampled": 0.2760485732885202
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 20,
+      "seed": 12927328712574167274,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 0.0,
+        "posterior_sampled": 1.35
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.4010485732885202,
+        "posterior_sampled": 0.2760485732885202
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 21,
+      "seed": 9610126206900385669,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 10.799999999999999,
+        "expectimax": 5.4,
+        "posterior_sampled": 8.1
+      },
+      "normalized_regret": {
+        "B1": -0.5989514267114796,
+        "expectimax": -0.09895142671147977,
+        "posterior_sampled": -0.34895142671147966
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 22,
+      "seed": 2246716402158567756,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 1.35,
+        "expectimax": 1.35,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.2760485732885202,
+        "expectimax": 0.2760485732885202,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 23,
+      "seed": 471380112386672824,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 24,
+      "seed": 5815839626138939194,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 1.35,
+        "expectimax": 1.35,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.2760485732885202,
+        "expectimax": 0.2760485732885202,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 25,
+      "seed": 18195660399569681357,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 2.7,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.15104857328852023,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 26,
+      "seed": 14417695062743460956,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 8.1,
+        "expectimax": 10.799999999999999,
+        "posterior_sampled": 10.799999999999999
+      },
+      "normalized_regret": {
+        "B1": -0.34895142671147966,
+        "expectimax": -0.5989514267114796,
+        "posterior_sampled": -0.5989514267114796
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 27,
+      "seed": 15219843744613220944,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 8.1,
+        "expectimax": 9.45,
+        "posterior_sampled": 5.4
+      },
+      "normalized_regret": {
+        "B1": -0.34895142671147966,
+        "expectimax": -0.47395142671147966,
+        "posterior_sampled": -0.09895142671147977
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 28,
+      "seed": 1423257614746470667,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 5.4,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": -0.09895142671147977,
+        "posterior_sampled": 0.15104857328852023
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 29,
+      "seed": 3278976925941384101,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 4.050000000000001
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.02604857328852019
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 30,
+      "seed": 9746106164483244878,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 4.050000000000001,
+        "expectimax": 4.050000000000001,
+        "posterior_sampled": 4.050000000000001
+      },
+      "normalized_regret": {
+        "B1": 0.02604857328852019,
+        "expectimax": 0.02604857328852019,
+        "posterior_sampled": 0.02604857328852019
+      }
+    },
+    {
+      "agent": "agent-high",
+      "root_index": 31,
+      "seed": 3939008562582276288,
+      "oracle_value": 4.331324591516019,
+      "rewards": {
+        "B1": 1.35,
+        "expectimax": 1.35,
+        "posterior_sampled": 2.7
+      },
+      "normalized_regret": {
+        "B1": 0.2760485732885202,
+        "expectimax": 0.2760485732885202,
+        "posterior_sampled": 0.15104857328852023
+      }
+    }
+  ],
+  "limitations": [
+    "No persistent exogenous world state, explicit probe action, delayed-investment action, asynchronous readiness, or deadline semantics in this finite Bayesian bandit core.",
+    "Expectimax depth tuned only over {1,2}; it is not claimed globally optimal.",
+    "Posterior-sampled planner is a Monte Carlo root-action planner with Thompson-style contingent continuation, not canonical BAMCP.",
+    "Evaluation shares latent-model seed across methods; environment transition randomness is paired by seed but action-dependent draw consumption means this is paired latent-world evaluation rather than strict common-random-number coupling."
+  ]
+}

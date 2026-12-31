@@ -1,0 +1,113 @@
+                              
+                              Command-line manual
+
+NAME
+     BBRL-export -- A tool for exporting results (by Castronovo Michael)
+
+
+
+USAGE OVERVIEW
+     This program will generate several graphs and latex tables corresponding to
+     the results you provide.
+     
+     BBRL-export will also generate a report file (in latex), and will
+     compile directly to generate a readable pdf file.
+     (depends on 'texlive' and 'latexmk' packages)
+     If you do not want to compile the report, use the flag '--no-pdf'.
+
+
+     --help
+
+     [
+          --agent <string>
+               "agent class name" 
+                    --agent_file <string>
+          --experiment
+               --experiment_file <string>
+     ]*
+     [--agent_files <string>]
+     [--experiment_files <string>]
+     [--prefix <string>]
+     [--suffix <string>]
+     [--no-pdf]
+
+
+OPTIONS DESCRIPTION
+     --agent <string>
+          The type of Agent to load among:
+               - RandomAgent
+               - OptimalAgent
+               - EAgent
+               - EGreedyAgent
+               - SoftMaxAgent
+               - VDBEEGreedyAgent
+               - FormulaAgent
+               - BAMCPAgent
+               - BFS3Agent
+               - SBOSSAgent
+               - BEBAgent
+               - OPPSDSAgent
+               - OPPSCSAgent
+               - ANNAgent
+
+          It has to be followed by a file (--agent_file).
+
+     --agent_file <string>
+          The file containing the data of the Agent to load.
+     
+     --agent_files <string>
+          The file containing the list of agent files to load.
+          e.g.:
+               RandomAgent
+               data/agents/random_agent.dat
+               EGreedyAgent
+               "data/agents/egreedy_agent(0.1).dat"
+               ...
+     
+     --experiment
+          Followed by the parameters of the Experiment to load.
+
+     --experiment_file <string>
+          The file containing the data of the Experiment to load.
+          
+     --experiment_files <string>
+          The file containing the list of experiment files to load.
+          e.g.:
+               "data/results/GC-1000-random_agent.dat.zz"
+               "data/results/GC-1000-egreedy_agent(0.1).dat.zz"
+               ...
+
+     --no-pdf
+          If specified, do not create a pdf file for the report.
+
+     --prefix <string>
+          Add a prefix to all generated files.
+
+     --suffix <string>
+          Add a suffix to all generated files.
+
+
+USAGE EXAMPLES
+          ./BBRL-export \
+               --agent RandomAgent \
+                    --agent_file "data/agents/random_agent.dat" \
+               --experiment \
+                    --experiment_file "data/results/GC-1000-random_agent.dat.zz" \
+               --agent EGreedyAgent \
+                    --agent_file "data/agents/egreedy_agent(0.1).dat" \
+               --experiment \
+                    --experiment_file "data/results/GC-1000-egreedy_agent(0.1).dat.zz" \
+               --agent EGreedyAgent \
+                    --agent_file "data/agents/egreedy_agent(0.25).dat" \
+               --experiment \
+                    --experiment_file "data/results/GC-1000-egreedy_agent(0.25).dat.zz" \
+               --agent EGreedyAgent \
+                    --agent_file "data/agents/egreedy_agent(0.5).dat" \
+               --experiment \
+                    --experiment_file "data/results/GC-1000-egreedy_agent(0.5).dat.zz"
+               --suffix "test"
+          
+          ./BBRL-export \
+               --agent_files "agent_files_list.txt" \
+               --experiment_files "experiment_files_list.txt" \
+               --suffix "test"

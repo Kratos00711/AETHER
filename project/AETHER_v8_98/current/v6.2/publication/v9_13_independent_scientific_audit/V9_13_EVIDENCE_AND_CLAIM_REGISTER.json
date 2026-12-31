@@ -1,0 +1,110 @@
+{
+  "classification": "corrected_internal_replication_claim_to_evidence_register",
+  "project_branch": "current/v6.2",
+  "track": "Track B v4",
+  "claims": [
+    {
+      "claim_id": "G1",
+      "claim": "A full-horizon Bellman policy using only the observed screen improves expected terminal accuracy over B1 and depth-2 in the complementary-parity synthetic environment.",
+      "evidence": ["results/G1_raw.json", "results/independent_replication_summary.json", "results/V9_13_STATISTICAL_AND_ESTIMAND_AUDIT.json"],
+      "implementation": "run_independent_replication.py:g1 and exact_bellman_after_screen",
+      "n": 64,
+      "estimate": 0.21995,
+      "bootstrap_ci95": [0.16595, 0.27395],
+      "exact_binomial_sensitivity_ci95": [0.1659854735, 0.2758502318],
+      "scope": "synthetic parity chain only",
+      "status": "supported_by_corrected_internal_replication",
+      "qualification": "Original v4 G1 evaluator used latent quality and is invalid for public-observation policy inference."
+    },
+    {
+      "claim_id": "G2",
+      "claim": "Monte Carlo estimators recover the exact small-instance V_BA, EVPI, R_comp and R_total targets within the registered RMSE tolerance.",
+      "evidence": ["results/G2_raw.json", "results/independent_replication_summary.json", "results/V9_13_STATISTICAL_AND_ESTIMAND_AUDIT.json"],
+      "implementation": "run_independent_replication.py:g2",
+      "replications": 100,
+      "episodes_per_replication": 2048,
+      "max_rmse_bootstrap_upper95": 0.014281408,
+      "max_abs_decomposition_closure": 0.0,
+      "scope": "exact small instance only",
+      "status": "supported_by_corrected_internal_replication"
+    },
+    {
+      "claim_id": "G3",
+      "claim": "A privileged latent-quality oracle has headroom over the registered equal-split policy in the synthetic four-project allocation environment.",
+      "evidence": ["results/G3_raw.json", "results/independent_replication_summary.json"],
+      "implementation": "run_independent_replication.py:g3",
+      "n": 64,
+      "estimate": 0.1082691964,
+      "bootstrap_ci95": [0.0900546112, 0.1270189732],
+      "scope": "oracle diagnostic, not deployable policy",
+      "status": "supported_by_corrected_internal_replication"
+    },
+    {
+      "claim_id": "H2",
+      "claim": "Posterior-adaptive stopping is non-inferior to the ex-ante best fixed budget and uses fewer queries in the synthetic screen/diagnostic task.",
+      "evidence": ["results/H2_raw.json", "results/independent_replication_summary.json", "results/V9_13_STATISTICAL_AND_ESTIMAND_AUDIT.json"],
+      "implementation": "run_independent_replication.py:h2 and adaptive",
+      "n": 64,
+      "estimate": 0.020696875,
+      "bootstrap_ci95": [0.016221875, 0.025171875],
+      "exact_binomial_sensitivity_ci95": [0.0160440788, 0.0250821671],
+      "mean_observed_queries": 1.84375,
+      "fixed_budget": 3,
+      "scope": "query cost 0.03; fixed-three is best ex ante",
+      "status": "supported_by_corrected_internal_replication",
+      "qualification": "Original v4 H2 evaluator used latent quality and is invalid for public-observation policy inference."
+    },
+    {
+      "claim_id": "H3",
+      "claim": "Posterior-conditioned dynamic allocation improves normalized return over the preregistered equal-split policy at equal query budget.",
+      "evidence": ["results/H3_H4_raw.json", "results/independent_replication_summary.json"],
+      "implementation": "run_independent_replication.py:allocation_choices and g3",
+      "n": 64,
+      "estimate": 0.0923753720,
+      "bootstrap_ci95": [0.0755897266, 0.1091610119],
+      "scope": "four-project synthetic allocation; equal-split comparator",
+      "status": "supported_by_corrected_internal_replication"
+    },
+    {
+      "claim_id": "H3_secondary_fixed_prior",
+      "claim": "Dynamic allocation improves over the fixed-prior comparator in the corrected H3/H4 roots.",
+      "evidence": ["results/H3_H4_raw.json", "results/secondary_fixed_prior_comparator.json"],
+      "n": 64,
+      "estimate": 0.0301753720,
+      "bootstrap_ci95": [0.0189261886, 0.0417821466],
+      "scope": "secondary exploratory; not part of primary family",
+      "status": "exploratory_support_only"
+    },
+    {
+      "claim_id": "H4",
+      "claim": "Both dynamic and equal-split complete end-to-end implementations meet the 10 ms p95 cap in the local synthetic timing harness.",
+      "evidence": ["results/independent_replication_summary.json", "results/H3_H4_raw.json"],
+      "timing_pairs": 5000,
+      "dynamic_p95_ms": 0.133881,
+      "equal_p95_ms": 0.139188,
+      "episodes_over_cap": 0,
+      "scope": "local Python timing harness only; same reward estimand as H3",
+      "status": "supported_by_corrected_internal_replication",
+      "qualification": "Not an independent reward replication or production latency claim."
+    },
+    {
+      "claim_id": "G4",
+      "claim": "The restricted comparator implementations pass corrected fidelity/tuning checks with disjoint tuning and held-out roots.",
+      "evidence": ["results/corrected_G4_results.json", "G4_CORRECTED_SEED_MANIFEST.json"],
+      "n_tune": 16,
+      "n_heldout": 16,
+      "selected_depth": 3,
+      "selected_signal_weight": 0.5,
+      "scope": "development-only restricted comparator set",
+      "status": "supported_by_corrected_development_audit",
+      "qualification": "Original depth-3 G4 evaluator used latent quality; original G4 depth results are invalid."
+    },
+    {
+      "claim_id": "external_generalization",
+      "claim": "AETHER generalizes to real-world domains or outperforms established metareasoning algorithms.",
+      "evidence": [],
+      "scope": "not evaluated",
+      "status": "unsupported_do_not_claim"
+    }
+  ]
+}

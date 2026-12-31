@@ -1,0 +1,90 @@
+{
+  "admission": "ANALYSIS_READY_NOT_GATE_PASS",
+  "alpha": 0.05,
+  "bootstrap_ci": {
+    "confidence": 0.95,
+    "estimate": 1.0,
+    "interval": [
+      1.0,
+      1.0
+    ],
+    "method": "paired_mdp_percentile_bootstrap",
+    "n_pairs": 3,
+    "n_resamples": 10000,
+    "seed": 20261205,
+    "warning": "Percentile bootstrap is not universally calibrated; inspect skew, tails and small-sample limitations."
+  },
+  "decision_rule": "Report estimate, interval, raw p-value, multiplicity-adjusted p-value where applicable, effect size and assumptions; no automatic research-gate promotion.",
+  "effect_size": {
+    "cohens_dz": null,
+    "definition": "mean paired difference / sample SD of paired differences",
+    "effect_size_status": "undefined_zero_variance",
+    "mean_difference": 1.0,
+    "n_pairs": 3,
+    "sample_sd_of_differences": 0.0
+  },
+  "hierarchy": {
+    "admission": "PASS",
+    "declared_inferential_unit": "mdp",
+    "interpretation": "Repeated trajectories are nested within MDPs; use MDP-clustered summaries or a declared hierarchical model.",
+    "methods": {
+      "A": {
+        "repeated_mdp_ids": [],
+        "rows": 3,
+        "unique_mdp_trajectory_pairs": 3,
+        "unique_mdps": 3
+      },
+      "B": {
+        "repeated_mdp_ids": [],
+        "rows": 3,
+        "unique_mdp_trajectory_pairs": 3,
+        "unique_mdps": 3
+      }
+    },
+    "schema": "aether.bbrl.statistical_guardrails.v829_v850",
+    "violations": []
+  },
+  "missingness": {
+    "admission": "PASS",
+    "duplicate_records": [],
+    "per_algorithm": {
+      "A": {
+        "missing_mdp_ids": [],
+        "null_return_mdp_ids": [],
+        "observed": 3
+      },
+      "B": {
+        "missing_mdp_ids": [],
+        "null_return_mdp_ids": [],
+        "observed": 3
+      }
+    },
+    "policy": "No silent complete-case deletion or imputation; discrepancies require documented adjudication.",
+    "unexpected_records": []
+  },
+  "paired": {
+    "differences": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "direction": "a_minus_b",
+    "mdp_ids": [
+      "synthetic-001",
+      "synthetic-002",
+      "synthetic-003"
+    ],
+    "n_pairs": 3
+  },
+  "schema": "aether.bbrl.statistical_guardrails.v829_v850",
+  "sign_flip_test": {
+    "alternative": "greater",
+    "assumption": "Under the null, paired differences are sign-exchangeable; this is not automatically justified by pairing alone.",
+    "mode": "exact_sign_flip",
+    "n_pairs": 3,
+    "n_randomizations": 8,
+    "observed_mean_difference": 1.0,
+    "p_value": 0.125,
+    "seed": null
+  }
+}

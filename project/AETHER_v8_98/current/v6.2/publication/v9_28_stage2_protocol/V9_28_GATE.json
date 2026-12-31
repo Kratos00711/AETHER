@@ -1,0 +1,13 @@
+{
+  "version": "v9.28",
+  "stage": 2,
+  "status": "STAGE_2_PROTOCOL_SPECIFIED_BUT_NOT_FROZEN_FOR_CONFIRMATORY_EXECUTION",
+  "active_branch": "current/v6.2",
+  "confirmatory_seed_generation_authorized": false,
+  "confirmatory_runs_authorized": false,
+  "panels": ["BMPS-native Beta-Bernoulli", "Track B v4 pair-aware allocation"],
+  "protocol_shells_only": ["Dynamic VOC", "BBRL"],
+  "blocking_gates": ["BMPS source-semantic review", "Track B pair-aware baseline audit", "BMPS blinded variance/power validation", "Track B sample-size/power determination", "archive-wide seed inventory and disjointness", "resource parity", "analysis/environment hashes", "independent reviews", "explicit user authorization"],
+  "no_confirmatory_seeds_generated": true,
+  "no_confirmatory_results_generated": true
+}

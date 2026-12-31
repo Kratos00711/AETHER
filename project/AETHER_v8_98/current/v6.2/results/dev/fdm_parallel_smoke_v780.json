@@ -1,0 +1,1301 @@
+{
+  "schema": "aether.fdm.v780.smoke_matrix",
+  "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+  "runs": 18,
+  "task_count": 3,
+  "prior_cases": [
+    "accurate",
+    "inaccurate"
+  ],
+  "agents": [
+    "beb_kn",
+    "sboss",
+    "bfs3"
+  ],
+  "protocol": {
+    "n_mdps": 2,
+    "horizon": 8,
+    "gamma": 0.95,
+    "mdp_seed_base": 88000,
+    "trajectory_seed_base": 99000
+  },
+  "results": [
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "beb_kn",
+      "agent_parameters": {
+        "beta": 0.5
+      },
+      "prior_distribution": "GENERALIZED_CHAIN",
+      "test_distribution": "GENERALIZED_CHAIN",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 6.094200011830253e-05,
+      "mean_discounted_return": 5.779091374218749,
+      "sample_sd_discounted_return": 1.085644774531904,
+      "mean_online_decision_seconds": 0.003720471812542314,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 6.546758156249998,
+          "undiscounted_return": 8.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.003985694999983025,
+            0.003806625000152053,
+            0.0036823170000843675,
+            0.0038267150000592665,
+            0.0036754669999936596,
+            0.003765022000152385,
+            0.0037265139999362873,
+            0.0036860730001535558
+          ],
+          "online_decision_seconds_total": 0.0301544280005146,
+          "posterior_reset_seconds": 4.60190001376759e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 5.011424592187499,
+          "undiscounted_return": 6.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0036112300001605036,
+            0.0037041809998754616,
+            0.0036156969999865396,
+            0.003781327000069723,
+            0.0037192429999777232,
+            0.0036747359999935725,
+            0.0035880150001048605,
+            0.0036786919999940437
+          ],
+          "online_decision_seconds_total": 0.029373121000162428,
+          "posterior_reset_seconds": 6.307500007096678e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "sboss",
+      "agent_parameters": {
+        "epsilon": 0.5,
+        "delta": 0.1,
+        "max_samples_per_row": 100
+      },
+      "prior_distribution": "GENERALIZED_CHAIN",
+      "test_distribution": "GENERALIZED_CHAIN",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 6.726099991283263e-05,
+      "mean_discounted_return": 9.6788099203125,
+      "sample_sd_discounted_return": 6.983913829589152,
+      "mean_online_decision_seconds": 0.003986463312500632,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 14.617182748437498,
+          "undiscounted_return": 18.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.003946576000089408,
+            0.004053578000139169,
+            0.0038850930000080552,
+            0.003962459999911516,
+            0.003969801000039297,
+            0.004114809999919089,
+            0.004205396999850564,
+            0.003957923000143637
+          ],
+          "online_decision_seconds_total": 0.032095638000100735,
+          "posterior_reset_seconds": 3.304000006210117e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 4.7404370921874985,
+          "undiscounted_return": 6.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.004001629999947909,
+            0.0039830210000673105,
+            0.003989610999951765,
+            0.00399936600001638,
+            0.003919235000012122,
+            0.003823000000011234,
+            0.003866885999968872,
+            0.004105025999933787
+          ],
+          "online_decision_seconds_total": 0.03168777499990938,
+          "posterior_reset_seconds": 6.0050999991290155e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "bfs3",
+      "agent_parameters": {
+        "K": 2,
+        "C": 2,
+        "depth": 3,
+        "max_fsss_nodes": 500
+      },
+      "prior_distribution": "GENERALIZED_CHAIN",
+      "test_distribution": "GENERALIZED_CHAIN",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 7.131699999263219e-05,
+      "mean_discounted_return": 7.251209607812498,
+      "sample_sd_discounted_return": 0.978951353660373,
+      "mean_online_decision_seconds": 0.0003049909374794879,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 7.943432748437498,
+          "undiscounted_return": 10.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.00039747999994688143,
+            0.00030586199977733486,
+            0.00028063299987479695,
+            0.0002896670000609447,
+            0.0002945250000720989,
+            0.00028252699985387153,
+            0.00030602200013163383,
+            0.00028395799995450943
+          ],
+          "online_decision_seconds_total": 0.0024406739996720717,
+          "posterior_reset_seconds": 3.3560000019861036e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 6.5589864671874984,
+          "undiscounted_return": 8.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0002722109998103406,
+            0.000275836000128038,
+            0.0004917119999845454,
+            0.0003884760001255927,
+            0.0002546440000514849,
+            0.000257919999967271,
+            0.00024550099988118745,
+            0.0002528810000512749
+          ],
+          "online_decision_seconds_total": 0.002439180999999735,
+          "posterior_reset_seconds": 5.2118999974481994e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "beb_kn",
+      "agent_parameters": {
+        "beta": 0.5
+      },
+      "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GENERALIZED_CHAIN",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 3.360000005159236e-05,
+      "mean_discounted_return": 5.779091374218749,
+      "sample_sd_discounted_return": 1.085644774531904,
+      "mean_online_decision_seconds": 0.004010706562482369,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 6.546758156249998,
+          "undiscounted_return": 8.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.003982790000009118,
+            0.004040989000031914,
+            0.004063523000013447,
+            0.004035550000025978,
+            0.004139496999869152,
+            0.003940757000009398,
+            0.004151915999955236,
+            0.0040820399999574875
+          ],
+          "online_decision_seconds_total": 0.03243706199987173,
+          "posterior_reset_seconds": 2.9084000061629922e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 5.011424592187499,
+          "undiscounted_return": 6.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.003887036000151056,
+            0.0038613379999787867,
+            0.003998284999852331,
+            0.0038320930000281805,
+            0.004118586000004143,
+            0.004016981999939162,
+            0.0040138370000022405,
+            0.004006085999890274
+          ],
+          "online_decision_seconds_total": 0.031734242999846174,
+          "posterior_reset_seconds": 4.6148999899742194e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "sboss",
+      "agent_parameters": {
+        "epsilon": 0.5,
+        "delta": 0.1,
+        "max_samples_per_row": 100
+      },
+      "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GENERALIZED_CHAIN",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 4.494799986787257e-05,
+      "mean_discounted_return": 7.341934920312498,
+      "sample_sd_discounted_return": 0.8506463862723357,
+      "mean_online_decision_seconds": 0.004489494750004042,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 7.943432748437498,
+          "undiscounted_return": 10.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.004256943999962459,
+            0.004401642999937394,
+            0.004131935000032172,
+            0.004570547999946939,
+            0.004576866999968843,
+            0.004322343000012552,
+            0.004564429000083692,
+            0.005003761999887502
+          ],
+          "online_decision_seconds_total": 0.03582847099983155,
+          "posterior_reset_seconds": 3.1067000008988543e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 6.7404370921874985,
+          "undiscounted_return": 8.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0046174990000054095,
+            0.0048449519999849144,
+            0.004658821000020907,
+            0.004547894000097585,
+            0.004358928000101514,
+            0.004305508000015834,
+            0.004445778999979666,
+            0.004224064000027283
+          ],
+          "online_decision_seconds_total": 0.036003445000233114,
+          "posterior_reset_seconds": 4.679099993154523e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "bfs3",
+      "agent_parameters": {
+        "K": 2,
+        "C": 2,
+        "depth": 3,
+        "max_fsss_nodes": 500
+      },
+      "prior_distribution": "GENERALIZED_CHAIN_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GENERALIZED_CHAIN",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 4.346599985183275e-05,
+      "mean_discounted_return": 6.643366061718748,
+      "sample_sd_discounted_return": 2.574746069347109,
+      "mean_online_decision_seconds": 0.00036273749998372296,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 4.822745656249999,
+          "undiscounted_return": 6.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0003616359999796259,
+            0.0004674849999446451,
+            0.0005324329999893962,
+            0.00036205700007485575,
+            0.00033494500007691386,
+            0.00037428499990710407,
+            0.00034978799999407784,
+            0.00039564799999425304
+          ],
+          "online_decision_seconds_total": 0.0031782769999608718,
+          "posterior_reset_seconds": 3.251899988754303e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 8.463986467187498,
+          "undiscounted_return": 10.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0005728349999571947,
+            0.00028444899999158224,
+            0.00030691300003127253,
+            0.00028377800003909215,
+            0.00026761399999486457,
+            0.00030137499993543315,
+            0.00032776499983810936,
+            0.00028079399999114685
+          ],
+          "online_decision_seconds_total": 0.0026255229997786955,
+          "posterior_reset_seconds": 3.677500012599921e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "beb_kn",
+      "agent_parameters": {
+        "beta": 0.5
+      },
+      "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "test_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 6.163299985928461e-05,
+      "mean_discounted_return": 0.7350918906249998,
+      "sample_sd_discounted_return": 1.0395769213123545,
+      "mean_online_decision_seconds": 0.0057828075000259105,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 1.4701837812499996,
+          "undiscounted_return": 2.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.005935446999956184,
+            0.005916489000128422,
+            0.005933385000162161,
+            0.005683858000111286,
+            0.005821766000053685,
+            0.0056877750000694505,
+            0.005835077000028832,
+            0.006050470999980462
+          ],
+          "online_decision_seconds_total": 0.04686426800049048,
+          "posterior_reset_seconds": 5.694600008609996e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.005764530000078594,
+            0.005485419000024194,
+            0.005875356999922587,
+            0.005679982999936328,
+            0.005820423999921331,
+            0.005607893000160402,
+            0.005815436999910162,
+            0.0056116089999704855
+          ],
+          "online_decision_seconds_total": 0.045660651999924085,
+          "posterior_reset_seconds": 0.00010261499983243993
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "sboss",
+      "agent_parameters": {
+        "epsilon": 0.5,
+        "delta": 0.1,
+        "max_samples_per_row": 100
+      },
+      "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "test_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 7.33500000933418e-05,
+      "mean_discounted_return": 0.40725312499999994,
+      "sample_sd_discounted_return": 0.5759428926938253,
+      "mean_online_decision_seconds": 0.004430633437522147,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.005822477000037907,
+            0.005674423000073148,
+            0.006424456000104328,
+            0.005885592000140605,
+            0.005907616000058624,
+            0.005854615999851376,
+            0.0055473919999258214,
+            0.005809257000009893
+          ],
+          "online_decision_seconds_total": 0.0469258290002017,
+          "posterior_reset_seconds": 6.183300001794123e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.8145062499999999,
+          "undiscounted_return": 1.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0055947840000953875,
+            0.0061417290000918,
+            9.385099997416546e-05,
+            8.855400005813863e-05,
+            8.718199978829944e-05,
+            8.556900002076873e-05,
+            0.006045272000164914,
+            0.0058273649999591726
+          ],
+          "online_decision_seconds_total": 0.023964306000152646,
+          "posterior_reset_seconds": 6.642999983341724e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "bfs3",
+      "agent_parameters": {
+        "K": 2,
+        "C": 2,
+        "depth": 3,
+        "max_fsss_nodes": 500
+      },
+      "prior_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "test_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 5.8738999996421626e-05,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.00022198699998909888,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.00021569499995166552,
+            0.0001879339999959484,
+            0.00022323700000015378,
+            0.00022983700000622775,
+            0.00021390300003076845,
+            0.00020240599997123354,
+            0.0002899479998177412,
+            0.00021053800014669832
+          ],
+          "online_decision_seconds_total": 0.001773497999920437,
+          "posterior_reset_seconds": 4.6961000180090195e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0003700079998907313,
+            0.00021445399988806457,
+            0.00019734800002879638,
+            0.0001938030000019353,
+            0.00019368299990674132,
+            0.0002002720000291447,
+            0.00019853900016642,
+            0.00021018699999331147
+          ],
+          "online_decision_seconds_total": 0.001778293999905145,
+          "posterior_reset_seconds": 5.043700002715923e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "beb_kn",
+      "agent_parameters": {
+        "beta": 0.5
+      },
+      "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 4.985600003237778e-05,
+      "mean_discounted_return": 0.7350918906249998,
+      "sample_sd_discounted_return": 1.0395769213123545,
+      "mean_online_decision_seconds": 0.005541875125004481,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 1.4701837812499996,
+          "undiscounted_return": 2.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.00583447500002876,
+            0.005516044999922087,
+            0.005268811999940226,
+            0.0055273729999498755,
+            0.005805350999935399,
+            0.005436835999944378,
+            0.0054466700000830315,
+            0.005522024000129022
+          ],
+          "online_decision_seconds_total": 0.04435758599993278,
+          "posterior_reset_seconds": 5.662600005962304e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.005813443000079133,
+            0.00554276499997286,
+            0.005392078000113543,
+            0.005431407000060062,
+            0.0055379580001044815,
+            0.005339137999953891,
+            0.00546659999986332,
+            0.00578902699999162
+          ],
+          "online_decision_seconds_total": 0.04431241600013891,
+          "posterior_reset_seconds": 6.297499999163847e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "sboss",
+      "agent_parameters": {
+        "epsilon": 0.5,
+        "delta": 0.1,
+        "max_samples_per_row": 100
+      },
+      "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 6.0151000070618466e-05,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.006168818249975061,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0060912230001122225,
+            0.00585163100004138,
+            0.006782004999877245,
+            0.006358015999921918,
+            0.0063025419999576116,
+            0.006284864999997808,
+            0.006026044999998703,
+            0.006178154000053837
+          ],
+          "online_decision_seconds_total": 0.049874480999960724,
+          "posterior_reset_seconds": 9.220900005857402e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.006667673000038121,
+            0.0062765729999227915,
+            0.0060447230000590935,
+            0.005613120999896637,
+            0.006015859999934037,
+            0.005677138000010018,
+            0.006491065999853163,
+            0.006040456999926391
+          ],
+          "online_decision_seconds_total": 0.04882661099964025,
+          "posterior_reset_seconds": 6.96049999078241e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "bfs3",
+      "agent_parameters": {
+        "K": 2,
+        "C": 2,
+        "depth": 3,
+        "max_fsss_nodes": 500
+      },
+      "prior_distribution": "GENERALIZED_DOUBLE_LOOP_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GENERALIZED_DOUBLE_LOOP",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 5.976000011287397e-05,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.0003044151250151117,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0003574499999103864,
+            0.0002723910001805052,
+            0.0002907590001086646,
+            0.00032024400002228504,
+            0.000324188999911712,
+            0.0002735329999268288,
+            0.0005558689999816124,
+            0.0002382690001923038
+          ],
+          "online_decision_seconds_total": 0.0026327040002342983,
+          "posterior_reset_seconds": 4.582900010063895e-05
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0002483449998180731,
+            0.0002596209999410348,
+            0.0003060320000258798,
+            0.00031399399995279964,
+            0.00024936600016189914,
+            0.00033136000001832144,
+            0.00026391899996269785,
+            0.00026530100012678304
+          ],
+          "online_decision_seconds_total": 0.002237938000007489,
+          "posterior_reset_seconds": 4.9024000190911465e-05
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "beb_kn",
+      "agent_parameters": {
+        "beta": 0.5
+      },
+      "prior_distribution": "GRID_5X5",
+      "test_distribution": "GRID_5X5",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 0.0005416870001226926,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.05763062124995599,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.060601128000143945,
+            0.060512093999932404,
+            0.05850239099981991,
+            0.05771654499994838,
+            0.0580841999999393,
+            0.05836708699985138,
+            0.05747582200001489,
+            0.05853285699981825
+          ],
+          "online_decision_seconds_total": 0.46979212399946846,
+          "posterior_reset_seconds": 0.002077624999856198
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.05569688700006736,
+            0.05700815699992745,
+            0.05644011899994439,
+            0.056952573000216944,
+            0.05614026599982935,
+            0.05678403799993248,
+            0.05688757500001884,
+            0.056388200999890614
+          ],
+          "online_decision_seconds_total": 0.45229781599982744,
+          "posterior_reset_seconds": 0.0005265550000785879
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "sboss",
+      "agent_parameters": {
+        "epsilon": 0.5,
+        "delta": 0.1,
+        "max_samples_per_row": 100
+      },
+      "prior_distribution": "GRID_5X5",
+      "test_distribution": "GRID_5X5",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 0.00044688399998449313,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.058173291374998826,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.05710128599980635,
+            0.05664561899993714,
+            0.0587503149999975,
+            0.05759068600013961,
+            0.057843196000021635,
+            0.059517322999909084,
+            0.05955422900001395,
+            0.05898455900000954
+          ],
+          "online_decision_seconds_total": 0.4659872129998348,
+          "posterior_reset_seconds": 0.0004366690000097151
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0587883299999703,
+            0.05813921100002517,
+            0.0582282650000252,
+            0.05784257300001627,
+            0.05959219200008192,
+            0.05683220799983246,
+            0.05819588700001077,
+            0.057166783000184296
+          ],
+          "online_decision_seconds_total": 0.4647854490001464,
+          "posterior_reset_seconds": 0.0006793359998482629
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "bfs3",
+      "agent_parameters": {
+        "K": 2,
+        "C": 2,
+        "depth": 3,
+        "max_fsss_nodes": 500
+      },
+      "prior_distribution": "GRID_5X5",
+      "test_distribution": "GRID_5X5",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 0.0004534350000540144,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.003695599124981186,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0014089459998558596,
+            0.0012217040000450652,
+            0.0383661599998959,
+            0.00126969600000848,
+            0.0012270119998447626,
+            0.0013076730001557735,
+            0.001255635000006805,
+            0.001369286999988617
+          ],
+          "online_decision_seconds_total": 0.04742611299980126,
+          "posterior_reset_seconds": 0.00043546799997784547
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.00124333700000534,
+            0.001227232000019285,
+            0.0011825349999980972,
+            0.0011563749999368156,
+            0.001333843000111301,
+            0.0018130559999463003,
+            0.0015412059999562189,
+            0.0022058889999243547
+          ],
+          "online_decision_seconds_total": 0.011703472999897713,
+          "posterior_reset_seconds": 0.000679275000038615
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "beb_kn",
+      "agent_parameters": {
+        "beta": 0.5
+      },
+      "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GRID_5X5",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 0.0004851419998885831,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.049787065874994596,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.052286848999983704,
+            0.05106800899989139,
+            0.05169678800007205,
+            0.05099215399991408,
+            0.050834887000064555,
+            0.049492862000079185,
+            0.04907048399991254,
+            0.049515315999997256
+          ],
+          "online_decision_seconds_total": 0.40495734899991476,
+          "posterior_reset_seconds": 0.0004479459998947277
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.04862877799996568,
+            0.04931553400001576,
+            0.04855529600013142,
+            0.048247783000078925,
+            0.049184625999942,
+            0.04933054799994352,
+            0.04932633099997474,
+            0.049046808999946734
+          ],
+          "online_decision_seconds_total": 0.3916357049999988,
+          "posterior_reset_seconds": 0.0004829790000258072
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "sboss",
+      "agent_parameters": {
+        "epsilon": 0.5,
+        "delta": 0.1,
+        "max_samples_per_row": 100
+      },
+      "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GRID_5X5",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 0.0004435299999840936,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.061258744187540515,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.058730963000016345,
+            0.05962392100013858,
+            0.06167465699991226,
+            0.06224122100002205,
+            0.06291557000008652,
+            0.05920695200006776,
+            0.06372099400005027,
+            0.06270158600000286
+          ],
+          "online_decision_seconds_total": 0.49081586400029664,
+          "posterior_reset_seconds": 0.00044729500018547697
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.06218058900003598,
+            0.06113172700020186,
+            0.05984115900014331,
+            0.06073874399999113,
+            0.06296166900006028,
+            0.06258582099985688,
+            0.06010628900003212,
+            0.05977804500003003
+          ],
+          "online_decision_seconds_total": 0.4893240430003516,
+          "posterior_reset_seconds": 0.0005202249999456399
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    },
+    {
+      "schema": "aether.fdm.development_run.v780",
+      "status": "DEVELOPMENT_ONLY_NOT_CONFIRMATORY",
+      "agent": "bfs3",
+      "agent_parameters": {
+        "K": 2,
+        "C": 2,
+        "depth": 3,
+        "max_fsss_nodes": 500
+      },
+      "prior_distribution": "GRID_5X5_UNIFORM_INACCURATE_PRIOR",
+      "test_distribution": "GRID_5X5",
+      "protocol": {
+        "n_mdps": 2,
+        "horizon": 8,
+        "gamma": 0.95,
+        "mdp_seed_base": 88000,
+        "trajectory_seed_base": 99000
+      },
+      "offline_initialization_seconds": 0.000456469000027937,
+      "mean_discounted_return": 0.0,
+      "sample_sd_discounted_return": 0.0,
+      "mean_online_decision_seconds": 0.0019165285624609396,
+      "episodes": [
+        {
+          "mdp_index": 0,
+          "mdp_seed": 88000,
+          "trajectory_seed": 99000,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0017793560000427533,
+            0.0018656849999842962,
+            0.0020371739999518468,
+            0.0017655550000199582,
+            0.0017494199998964177,
+            0.0017903019997902447,
+            0.001990033000083713,
+            0.0017833609999797773
+          ],
+          "online_decision_seconds_total": 0.014760885999749007,
+          "posterior_reset_seconds": 0.0004159879999861005
+        },
+        {
+          "mdp_index": 1,
+          "mdp_seed": 88001,
+          "trajectory_seed": 99001,
+          "discounted_return": 0.0,
+          "undiscounted_return": 0.0,
+          "trajectory_length": 8,
+          "online_decision_seconds": [
+            0.0019038640000417217,
+            0.0023281429998860403,
+            0.0017611379998925258,
+            0.001835439999922528,
+            0.002181221999990157,
+            0.002297286999919379,
+            0.0017662249999830237,
+            0.0018302519999906508
+          ],
+          "online_decision_seconds_total": 0.015903570999626027,
+          "posterior_reset_seconds": 0.00046024400012356637
+        }
+      ],
+      "limitations": [
+        "independent Python reference algorithms; no BBRL C++ binary parity",
+        "offline timing is initialization proxy, not author binary offline-training measurement",
+        "posterior reset time reported separately from online planning time",
+        "small-N development run only; not confirmatory evidence"
+      ]
+    }
+  ],
+  "claims": {
+    "author_binary_parity": false,
+    "confirmatory": false,
+    "tuning": false
+  }
+}

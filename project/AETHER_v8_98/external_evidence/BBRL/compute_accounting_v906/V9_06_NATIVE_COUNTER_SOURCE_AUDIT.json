@@ -1,0 +1,157 @@
+{
+  "findings": [
+    {
+      "finding": "BFS3Agent maps K,C,D into planner N,C,D; N=max(1,int(K/C)).",
+      "id": "FIND-01",
+      "status": "source_verified"
+    },
+    {
+      "finding": "BFS3 SelectAction loops over actions and C transition samples; FSSS performs N rollouts; each FSSSRollout recursion stops at depth D.",
+      "id": "FIND-02",
+      "status": "source_verified"
+    },
+    {
+      "finding": "BFS3 bellmanBackup is called during expansion and after recursive rollout steps; no exported aggregate counter was located in the audited planner/agent source.",
+      "id": "FIND-03",
+      "status": "no_native_aggregate_counter_found"
+    },
+    {
+      "finding": "BEB SelectAction calls valueIteration; the implementation iterates until squared value-vector change is at most epsilon squared, without exporting an iteration/backup counter.",
+      "id": "FIND-04",
+      "status": "source_verified_no_exported_counter_found"
+    },
+    {
+      "finding": "Wall time, sampled process-tree CPU, and sampled process-tree RSS can be reported as external resource measures with explicit methods, but are not a common algorithm-independent work unit.",
+      "id": "FIND-05",
+      "status": "measurement_contract"
+    },
+    {
+      "finding": "Compute-normalized BEB-versus-BFS3 comparison is rejected unless both provide a counter with identical name and scope.",
+      "id": "FIND-06",
+      "status": "fail_closed_contract"
+    }
+  ],
+  "schema": "aether.bbrl_native_counter_source_audit.v906",
+  "source_files": {
+    "BEBAgent.cpp": {
+      "path": "external_evidence/BBRL/BBRL-master/src/DDS/src/Agent/BEBAgent.cpp",
+      "relevant_lines": [],
+      "sha256": "7b473e249c9fe294592ec22fd3cc7bf5d99308bf9f535bd1a4682113ea54eab8"
+    },
+    "BFS3Agent.cpp": {
+      "path": "external_evidence/BBRL/BBRL-master/src/DDS/src/Agent/BFS3Agent.cpp",
+      "relevant_lines": [],
+      "sha256": "08f309ddf717ccaf6e5518d38eb828821dcfcfef51135edfb35adcaabd5505de"
+    },
+    "MDPutils.cpp": {
+      "path": "external_evidence/BBRL/BBRL-master/src/DDS/src/Agent/Guez/planners/MDPutils.cpp",
+      "relevant_lines": [
+        {
+          "line": 53,
+          "text": "while(guez_utils::sqnorm_2(V0,V1,S) > sqeps);"
+        },
+        {
+          "line": 61,
+          "text": "void valueIteration(uint S,"
+        },
+        {
+          "line": 123,
+          "text": "while(guez_utils::sqnorm_2(V0,V1,S) > sqeps);"
+        },
+        {
+          "line": 203,
+          "text": "while(guez_utils::sqnorm_2(V0,V1,S) > sqeps);"
+        },
+        {
+          "line": 282,
+          "text": "while(guez_utils::sqnorm_2(V0,V1,S) > sqeps);"
+        }
+      ],
+      "sha256": "84cdb2f33f627fc8d9c08d36b6887457cd1427ed8ea37fb05f338939f04c1314"
+    },
+    "beb.cpp": {
+      "path": "external_evidence/BBRL/BBRL-master/src/DDS/src/Agent/Guez/planners/beb/beb.cpp",
+      "relevant_lines": [
+        {
+          "line": 78,
+          "text": "R[ss*SA+aa*S+sp] += Params.b/(1+postCountsSum[ss*A+aa]);"
+        },
+        {
+          "line": 81,
+          "text": "R[ss*A+aa] += Params.b/(1+postCountsSum[ss*A+aa]);"
+        },
+        {
+          "line": 115,
+          "text": "R[ss*SA+aa*S+sp] += Params.b/(1+postCountsSum[ss*A+aa]);"
+        },
+        {
+          "line": 119,
+          "text": "R[ss*A+aa] += Params.b/(1+postCountsSum[ss*A+aa]);"
+        },
+        {
+          "line": 129,
+          "text": "MDPutils::valueIteration(S,"
+        }
+      ],
+      "sha256": "ca0bda89fc3d06c1d4eef79507d99fa983044e6745fad821353302c3a7c62d56"
+    },
+    "bfs3.cpp": {
+      "path": "external_evidence/BBRL/BBRL-master/src/DDS/src/Agent/Guez/planners/mcp/bfs3/bfs3.cpp",
+      "relevant_lines": [
+        {
+          "line": 44,
+          "text": "for(uint c=0;c<SAS;++c){"
+        },
+        {
+          "line": 107,
+          "text": "for(uint c=0; c < Params.C; ++c){"
+        },
+        {
+          "line": 124,
+          "text": "+ Params.gamma*totalReward)/Params.C;"
+        },
+        {
+          "line": 151,
+          "text": "for(uint n=0;n<Params.N;++n){"
+        },
+        {
+          "line": 155,
+          "text": "FSSSRollout(Root,state,0);"
+        },
+        {
+          "line": 162,
+          "text": "void BFS3::FSSSRollout(VNODE3*& vnode, uint state, uint depth){"
+        },
+        {
+          "line": 163,
+          "text": "if(depth == Params.D)"
+        },
+        {
+          "line": 167,
+          "text": "bellmanBackup(vnode, -1, state);"
+        },
+        {
+          "line": 181,
+          "text": "FSSSRollout(nextVNode->second.v,nextVNode->first,depth+1);"
+        },
+        {
+          "line": 182,
+          "text": "bellmanBackup(vnode, a, state);"
+        },
+        {
+          "line": 204,
+          "text": "//void BFS3::bellmanBackup(VNODE3* vnode, int action, uint s){"
+        },
+        {
+          "line": 205,
+          "text": "void BFS3::bellmanBackup(VNODE3* vnode, int, uint s){"
+        },
+        {
+          "line": 258,
+          "text": "for(uint c=0; c < Params.C; ++c){"
+        }
+      ],
+      "sha256": "d86b704860816872bec82dd2d6fd0fb2393f08a47916a369be522fd712f5c010"
+    }
+  }
+}

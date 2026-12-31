@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "failed": 0,
+    "passed": 1,
+    "timeout": 0
+  },
+  "interpretation": "Diagnostic partition results; not a single full-suite run.",
+  "results": [
+    {
+      "elapsed_seconds": 6.942,
+      "file": "tests/test_baseline_instrumentation_v668.py",
+      "returncode": 0,
+      "status": "passed",
+      "stderr_tail": "",
+      "stdout_tail": "...............                                                          [100%]\n15 passed in 3.09s\n"
+    }
+  ],
+  "runner": "one-file-per-subprocess",
+  "schema": "aether.test-diagnostics.v722",
+  "test_file_count": 1,
+  "timeout_seconds": 20.0
+}

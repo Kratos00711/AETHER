@@ -1,0 +1,37 @@
+{
+  "version": "v9.19",
+  "base_archive": "AETHER_MASTER_COMPLETE_ALL_HISTORY_v9_11_PLUS_v9_13_PLUS_v9_14_PLUS_v9_15_PLUS_v9_16_PLUS_v9_17_PLUS_v9_18_BMPS_ADAPTER_AUDIT.zip",
+  "active_branch": "current/v6.2",
+  "classification": "candidate one-step EVPI-reduction adapter; not semantically approved",
+  "new_files": [
+    {
+      "path": "src/aether_v6/aether_bmps_adapter_v919.py",
+      "sha256": "7a0d6d812c9261d06eb31c40c816db0d45c924b16e2dade65989df8715b8f0b7"
+    },
+    {
+      "path": "tests/test_aether_bmps_adapter_v919.py",
+      "sha256": "a15cad7787ed06d1c8a8ecf95ae52038144b78db7152ac0bcdf90a5416b025ed"
+    },
+    {
+      "path": "publication/v9_19_bmps_candidate_adapter/AETHER_v9_19_BMPS_CANDIDATE_ADAPTER_REPORT.md",
+      "sha256": "c1d30ce5fddbbdb410e1fe509abe02c65cbe2548a70294f0aa40dce7d008ad52"
+    },
+    {
+      "path": "results/dev/aether_bmps_adapter_smoke_v919.json",
+      "sha256": "3ff891660ebc6aabd7670559b19e6ac1751706adfa54c4b525728309e0d158c9"
+    }
+  ],
+  "tests": {
+    "passed": 118,
+    "failed": 0,
+    "warnings": 1,
+    "runtime_seconds": 6.88
+  },
+  "compile": {
+    "adapter": true,
+    "test": true
+  },
+  "confirmatory_seeds_generated": false,
+  "head_to_head_experiment_executed": false,
+  "gate": "NO-GO pending independent semantic review and shared-runner integration"
+}

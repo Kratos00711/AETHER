@@ -1,0 +1,20 @@
+{
+  "batch": "v7.98-v8.00",
+  "source_acquired": false,
+  "native_build_performed": false,
+  "native_execution_performed": false,
+  "parity_established": false,
+  "gate_promotion": false,
+  "components": {
+    "v7.98": "digest-pinned opt-in JSON subprocess adapter",
+    "v7.99": "method-specific semantic record contract",
+    "v8.00": "canonical case-set and reproducibility manifest"
+  },
+  "evidence_class": "local_fixture_validation_only",
+  "validation": {
+    "focused_bbrl_tests": "86 passed",
+    "new_python_ast_files": "8 passed",
+    "new_json_files": "1 passed",
+    "full_repository_suite": "not run"
+  }
+}

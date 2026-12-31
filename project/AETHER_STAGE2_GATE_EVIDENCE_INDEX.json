@@ -1,0 +1,2046 @@
+{
+  "schema": "aether.stage2.gate.evidence-index.v1",
+  "active_branch": "current/v6.2",
+  "latest_authoritative_project_gate": "v9.44",
+  "overall_stage2_status": "OPEN_NOT_FROZEN",
+  "stage3_authorized": false,
+  "confirmatory_seed_generation_authorized": false,
+  "p0_track_a": "Preserved from source archive and historical checkpoints; no new claims or gate changes in this continuation.",
+  "gates": [
+    {
+      "gate": "P1",
+      "status": "OWNER_DELEGATED_LOCAL_VARIANT_RECORDED_SOURCE_AMBIGUITY_RETAINED",
+      "finding": "Under the ownerÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s instruction to complete comparison prerequisites, the local replication choice is seven log-spaced Figure 3 costs, 5,000 selection episodes per candidate as primary operational mode, and pooled-total 5,000 across five candidates as sensitivity. The paper states the cost range and shortlist total but not the exact vector/allocation; these choices are explicitly local and do not claim exact author intent.",
+      "owner_action": "Keep the local-choice/source distinction in all reports and preserve the P10 owner waiver; make no exact-source-fidelity claim. If the local choice changes, update before any confirmatory root generation.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_29_bmps_fidelity_audit/V9_29_GATE.json",
+          "exists": true,
+          "bytes": 967,
+          "sha256": "bfd281d36ca12cc914525de41dc4a1d7149c2d188778b17a77435483734b580a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_31_bmps_source_closure/V9_31_GATE.json",
+          "exists": true,
+          "bytes": 805,
+          "sha256": "db7eedda82061ef3b014e5ce934bfac193786fc8803daa6f89875368ab299eb4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_31_bmps_source_closure/V9_31_PROTOCOL_CLARIFICATIONS.json",
+          "exists": true,
+          "bytes": 1441,
+          "sha256": "7a1c4290267c8ff016723efdbef1fc8bd7de8b7efcbf1d1e783b0ef0d65339f6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_32_bmps_shortlist_variants/V9_32_GATE.json",
+          "exists": true,
+          "bytes": 866,
+          "sha256": "a292ec5e885ff2bf2124a1952b9359450349c27eb68309a3371b1dc9f06d180d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/docs/BMPS_SOURCE_PROTOCOL_RECONCILIATION_v944.md",
+          "exists": true,
+          "bytes": 3516,
+          "sha256": "20ab8a73d888f0190f57266be1fa591467699f5a58c29906171d802d744fe4e2"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_dual_terminal_metrics_v930.py",
+          "exists": true,
+          "bytes": 1085,
+          "sha256": "17b855543f96399e794082473655a334b61a77d79e9b6010a2b1726868ccd5fe"
+        },
+        {
+          "path": "AETHER_COMPARISON_PREREQUISITE_DECISION_20261207.md",
+          "exists": true,
+          "bytes": 4025,
+          "sha256": "2826fd5f6ec552349d256d1f2ad6c712f270b69fd34674a320a61e40ff150991"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_COMPARISON_PREREQUISITE_DECISION_20261207.md",
+          "exists": true,
+          "bytes": 4025,
+          "sha256": "2826fd5f6ec552349d256d1f2ad6c712f270b69fd34674a320a61e40ff150991"
+        }
+      ]
+    },
+    {
+      "gate": "P2",
+      "status": "CLOSED_FOR_SCOPED_DEPTH2_CANDIDATE_IMPLEMENTATION",
+      "finding": "The comparison candidate is now fixed as the bounded Bellman lookahead with depth 2 and posterior-best-arm truncation. Development verification includes: v9.27 75/75 action matches on its 2/3-arm finite grid; v9.44 two-arm lattice, 1,588/1,640 within exact tie-optimal set with max regret 0.00166667; v9.51 k=4/5 fixed-state grid, 168/168 matches with zero regret; and focused regression passes. This closes candidate implementation/specification for the scoped comparison only. It does not claim oracle equivalence, general optimality, h=25 exhaustive validation, or independent oracle review.",
+      "owner_action": "Use the frozen depth-2 candidate and posterior-best-mean truncation for this panel. Preserve the finite-grid boundary and disclose positive-regret states; do not call it the exact optimizer or complete THINKÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œPROBEÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œACT.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/results/dev/bmps_depth2_exact_oracle_development_v944.json",
+          "exists": true,
+          "bytes": 1559693,
+          "sha256": "f9fa939af837ccf16ee27534165daabbb84f9d1db73abdd8a2c26f8b4e094eea"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_oracle_development_v944.py",
+          "exists": true,
+          "bytes": 7006,
+          "sha256": "3bccc21de97bd9176dfffc41e349285d0c1e24204ef038896b91dcefcf20f873"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_depth2_exact_oracle_development_v944.py",
+          "exists": true,
+          "bytes": 765,
+          "sha256": "1f1abcbbcf1e8b19387e9ebe764168a3b8b6f45650caebf7bc8909182ee20af4"
+        },
+        {
+          "path": "AETHER_BMPS_DEPTH2_DEVELOPMENT_ORACLE_REVIEW.md",
+          "exists": true,
+          "bytes": 2499,
+          "sha256": "56d22b205316f05b584f59b1bcce4a8bcc182a01c9e28d3a5ea82f56f3974665"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_depth2_paired_development_v947.py",
+          "exists": true,
+          "bytes": 6307,
+          "sha256": "b6d55c5b2b1eb1590b43805d003fd49c407cb65f586c8cb39a085f435899c0c7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+          "exists": true,
+          "bytes": 13928,
+          "sha256": "6744f88c54372da921424eb60d950f8dcf9e085f68c7f08f2641f86d0d069d29"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 7482,
+          "sha256": "a9ff0d1b1ce4b3a0f23884f4ebd89458d2af91709132e66eb67850dc0cf47c04"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_trackb_v4_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 5621,
+          "sha256": "98c891a7b9abb6f1c078e080dba37a8b60235311c57b0a20e3d5e9081a31fedd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "00748250bf009b7f294b4d5f33e51ae46536b4ae63f918d6b333f13e63630eef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3069571,
+          "sha256": "c77bbdf28fdaa58be77cf22b31621d47ab86bc1a8e05afd9478c16a69439c417"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_ANALYSIS.json",
+          "exists": true,
+          "bytes": 7235,
+          "sha256": "65a88db2f5c86e5389d366a5b4b6e794bb29bf4b41c484cab4e82822aa7113af"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 8255,
+          "sha256": "4d6969b523ba98670978fafcab1d96e284d808ed608261e7029fc652db5f15c9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 127380,
+          "sha256": "604cef6783d125885ec27243a7f39deff603310ce86463222f315c7c5c955e43"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "430e574fa43997be188b0ebbffa3992e9a55879f3ef9241a2eb01accc6e49a3f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+          "exists": true,
+          "bytes": 14454,
+          "sha256": "b7026116fc1c43786ed44961e0ff7bb88f48e2984346dc770004db1dfb1a490d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_oracle_checks/v951_depth2_k4_k5_short_horizon/EXACT_ORACLE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 109874,
+          "sha256": "efa41d373d8954609610f025e626dc68328efbb1aeef19a2904e8a1cc41ddaf6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_exact_oracle_grid_v951.py",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "4e5f6a94281f45d494073449a3f0fd47693f9bc3e988eeceb90d0c8f84e7209c"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_depth2_exact_oracle_grid_v951.py",
+          "exists": true,
+          "bytes": 564,
+          "sha256": "bff9ca16599f8fda8472abbdef249ac48dade0c8e1260e00ba1f02e351495320"
+        }
+      ]
+    },
+    {
+      "gate": "P3",
+      "status": "CLOSED_FOR_PAPER_ALIGNED_LOCAL_BMPS_COMPARATOR_SCOPE",
+      "finding": "The local comparatorÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â‚¬Å¾Ã‚Â¢s independent Beta-Bernoulli task, posterior-predictive update, VOI1/VPI/VPI-sub feature formulas, linear estimated VOC, simplex/cost constraints, positive-VOC-else-STOP rule, direct policy search, and reward/cost conventions were mapped to Callaway et al. Sections 4.2.1ÃƒÆ’Ã‚Â¢ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¬ÃƒÂ¢Ã¢â€šÂ¬Ã…â€œ4.2.2 and pass the internal source-to-code semantic audit and focused tests. Comparator scope is explicitly a paper-aligned local BMPS implementation with code-pinned local GP/BO/MC settings, cost reconstruction and shortlist variants. This closes P3 for this bounded local comparison only; exact author-code/canonical reproduction is not established, and no independent reviewer has signed off (P10 owner waiver remains a deviation).",
+      "owner_action": "Use the code-pinned local configuration documented in publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md. Report every local choice and the author-source ambiguity; keep claims scoped to this implementation.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_29_bmps_fidelity_audit/V9_29_GATE.json",
+          "exists": true,
+          "bytes": 967,
+          "sha256": "bfd281d36ca12cc914525de41dc4a1d7149c2d188778b17a77435483734b580a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_31_bmps_source_closure/V9_31_GATE.json",
+          "exists": true,
+          "bytes": 805,
+          "sha256": "db7eedda82061ef3b014e5ce934bfac193786fc8803daa6f89875368ab299eb4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+          "exists": true,
+          "bytes": 14454,
+          "sha256": "b7026116fc1c43786ed44961e0ff7bb88f48e2984346dc770004db1dfb1a490d"
+        }
+      ]
+    },
+    {
+      "gate": "P4",
+      "status": "OPEN_PARTIAL_INTERNAL_BASELINE_SEMANTICS_VERIFIED",
+      "finding": "The frozen Track B v4 pair-aware fixed-prior baseline is internally verified at the formula level. The v9.14 crosswalk and expanded synthetic regression cover 288 public-state/budget combinations; choices allocate complete two-query pairs by known stake with stable ID ties and do not inspect latent quality. P4 remains open because the v9.14 best-fixed-budget stopping estimand differs from registered H2 fixed-three-query stopping; F914 root lineage is unresolved under P7. The owner waived independent review (P10); no independent review is claimed.",
+      "owner_action": "Decide whether the frozen H2 panel is part of the target comparison. If so, align stopping/estimand to registered H2 and resolve F914 under P7 before execution. Keep the source and owner-waiver limits explicit.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_30_dual_metric_and_trackb_baseline_audit/V9_30_GATE.json",
+          "exists": true,
+          "bytes": 840,
+          "sha256": "0a5fbe015a6eaf2f53086f8b00299d65a6c773abb2ea5cfa4969ad49ed3444e7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_28_stage2_protocol/V9_28_GATE.json",
+          "exists": true,
+          "bytes": 797,
+          "sha256": "62aaf73dbd21e492e561a54b51f4b9f8ac80ef011d67fbc8d1cd5be518c36b14"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/run_independent_replication.py",
+          "exists": true,
+          "bytes": 13564,
+          "sha256": "81a58386ffd9807d4a98aac9c717580296765f2c35d6097c41df26f983dd451f"
+        },
+        {
+          "path": "AETHER_v8_98/historical/TrackB_release_v4/frozen_source/AETHER_TrackB_Redesign_v4/src/aether_v4/model.py",
+          "exists": true,
+          "bytes": 6767,
+          "sha256": "fbdafaf7b56868a5d49a58dabe69da558270d14145de7acf537fb750a9e98f9a"
+        },
+        {
+          "path": "AETHER_v8_98/historical/TrackB_release_v4/frozen_source/AETHER_TrackB_Redesign_v4/src/aether_v4/allocator.py",
+          "exists": true,
+          "bytes": 7176,
+          "sha256": "3efdf73ad8e42f01d51d7303463331220a89d8b6b4c1aedd33d193a6cd3d6bcc"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v914_trackb_formula_reconciliation.py",
+          "exists": true,
+          "bytes": 4425,
+          "sha256": "5261a039e331ef61d8930da16392b83d65839c357e436228c2dd79e76316fc79"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_TRACKB_FORMULA_RECONCILIATION.json",
+          "exists": true,
+          "bytes": 3460,
+          "sha256": "688fad76e2a9a588e72cf67fe7435b5f6435729a638b46d5e27a39139bf4e450"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_TRACKB_FORMULA_RECONCILIATION.md",
+          "exists": true,
+          "bytes": 5600,
+          "sha256": "641b5b56f922e0ccd1467dd09657c58208fedfc4014d6173448ce949ba1b3a44"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/workspace_patch/AETHER_v914_workspace_patch/publication/v9_14_release_hardening/analytic_trackb.py",
+          "exists": true,
+          "bytes": 4646,
+          "sha256": "1e63ea65775fb3cd0eb2a4f83b7b27775ee63073bf718701b9ca10babc098510"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/workspace_patch/AETHER_v914_workspace_patch/publication/v9_14_release_hardening/run_s1_s2.py",
+          "exists": true,
+          "bytes": 7991,
+          "sha256": "3ca5520531c945f93a67ae73c6823c4f1e5b7383d23d33f4d36b256c6bb61fee"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/workspace_patch/AETHER_v914_workspace_patch/publication/v9_14_release_hardening/V9_14_PROTOCOL.md",
+          "exists": true,
+          "bytes": 3042,
+          "sha256": "cc22770b3a9064ad3d445315422a65813cba2e06edabbeb8bc8fdee1ed75b400"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P4_P7_P8_P9_PROGRESS_20261207.md",
+          "exists": true,
+          "bytes": 5050,
+          "sha256": "ae2b34270ebaa77844773d48eb7915d231edc9b2aa99ff4000bfc7571207d47f"
+        }
+      ]
+    },
+    {
+      "gate": "P5",
+      "status": "CLOSED_FOR_BMPS_LOCAL_DEVELOPMENT_POWER_PLAN_ONLY",
+      "finding": "Local BMPS plan specifies delta_min=0.01 absolute net-reward units (one percentage point on the 0-1 terminal reward scale; a project choice, not paper-derived), primary equal-weight seven-cost paired aggregate per arm count, Holm over four arm counts, 80% target power and conservative per-test alpha 0.0125. The 32-pair/cell v949 variance-only pilot gives a simultaneous upper-bound plan requiring at most 821/cell; selected target is 2,000/cell (56,000 total). Power calculation preceded inspection of pilot means; means have now been inspected in a separate post-hoc report. Bind final analysis/environment in P9; no confirmatory outcomes exist. The planning prerequisite is now closed at the local-design level: 0.01 utility MDE is explicitly owner-delegated with scale rationale; 2,000/cell planning target is supported by the pre-outcome variance-only calculation. This is not a guarantee of achieved confirmatory power, and P9 must bind the final implementation. No confirmatory data used.",
+      "owner_action": "Preserve the local threshold, estimand, alpha/multiplicity and N in the locked P9 bundle. Recalculate before any confirmatory seeds if these change.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_34_resource_power_gate/V9_34_GATE.json",
+          "exists": true,
+          "bytes": 1018,
+          "sha256": "554e9be305fa8c5f725201a6213c662f3a984573d5e67520ef3ee33049db7816"
+        },
+        {
+          "path": "AETHER_DEVELOPMENT_POWER_SENSITIVITY.md",
+          "exists": true,
+          "bytes": 1024,
+          "sha256": "acfa9cd01fc7b8ecc12dfd569011bbafe19376cdf2d1bd38115a72b2a9885967"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_depth2_paired_development_v947.py",
+          "exists": true,
+          "bytes": 6307,
+          "sha256": "b6d55c5b2b1eb1590b43805d003fd49c407cb65f586c8cb39a085f435899c0c7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+          "exists": true,
+          "bytes": 13928,
+          "sha256": "6744f88c54372da921424eb60d950f8dcf9e085f68c7f08f2641f86d0d069d29"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 7482,
+          "sha256": "a9ff0d1b1ce4b3a0f23884f4ebd89458d2af91709132e66eb67850dc0cf47c04"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_trackb_v4_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 5621,
+          "sha256": "98c891a7b9abb6f1c078e080dba37a8b60235311c57b0a20e3d5e9081a31fedd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "00748250bf009b7f294b4d5f33e51ae46536b4ae63f918d6b333f13e63630eef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3069571,
+          "sha256": "c77bbdf28fdaa58be77cf22b31621d47ab86bc1a8e05afd9478c16a69439c417"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_ANALYSIS.json",
+          "exists": true,
+          "bytes": 7235,
+          "sha256": "65a88db2f5c86e5389d366a5b4b6e794bb29bf4b41c484cab4e82822aa7113af"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 8255,
+          "sha256": "4d6969b523ba98670978fafcab1d96e284d808ed608261e7029fc652db5f15c9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 127380,
+          "sha256": "604cef6783d125885ec27243a7f39deff603310ce86463222f315c7c5c955e43"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "430e574fa43997be188b0ebbffa3992e9a55879f3ef9241a2eb01accc6e49a3f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v948.py",
+          "exists": true,
+          "bytes": 7966,
+          "sha256": "265f7702aa1d8d91e0b55be0814cb5e63ab0ff4e07e5bef7d810222b9ec97d77"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v948_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "a688b7521334597b8439217cd7a3634c3e47e30d049d33d3744eed9227c01895"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v948_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3261738,
+          "sha256": "f026f14b1837e59e54d726dd2dce1b3a2f369292659fdc173fb0c75e43923fff"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v949.py",
+          "exists": true,
+          "bytes": 8412,
+          "sha256": "684afddf6714e511c90ed80b9d99d502ce13975c09eca8ae299b18fbec6f0346"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v949_bmps_fullgrid_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 314125,
+          "sha256": "71d74d0824a0185165aafaa23e2e12602a76845a1cadbeed164920fa1690e392"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v949_bmps_fullgrid_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 23161467,
+          "sha256": "3477168a1bc57b37d78368d84304046c83f3a7f06aae0dd8439f1ee6016de919"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v949_bmps_fullgrid_variance/POWER_SENSITIVITY.json",
+          "exists": true,
+          "bytes": 8737,
+          "sha256": "4b9c8873166b1b8d8b1c3b439d8f7f3511afa1720ee321cbb36bc66a792c48ae"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v949_bmps_fullgrid_variance/POWER_SENSITIVITY.md",
+          "exists": true,
+          "bytes": 3090,
+          "sha256": "60db47642d4ebeb046ad0fd5aba2a4da7f9d163815cc9bf62ddea414264696c3"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_power_plans/BMPS_AGGREGATE_POWER_PLAN_20261207.json",
+          "exists": true,
+          "bytes": 3266,
+          "sha256": "f7ea273860dd18b307e5129c19355a47e4d4f42b6b177c528e4f79d860ed2ed4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_power_plans/BMPS_AGGREGATE_POWER_PLAN_20261207.md",
+          "exists": true,
+          "bytes": 3069,
+          "sha256": "cc09fda9d110a2fca51fef8e1479055c876057eab5a23dbf3315110bf944e5e7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_COMPARISON_PREREQUISITE_DECISION_20261207.md",
+          "exists": true,
+          "bytes": 4025,
+          "sha256": "2826fd5f6ec552349d256d1f2ad6c712f270b69fd34674a320a61e40ff150991"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/calculate_bmps_aggregate_power_sensitivity_v950.py",
+          "exists": true,
+          "bytes": 5438,
+          "sha256": "8b2f0017a6d8243a78caf6e8cc0329b49bb0e52c903f6da8611eb21861e8d05b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+          "exists": true,
+          "bytes": 14454,
+          "sha256": "b7026116fc1c43786ed44961e0ff7bb88f48e2984346dc770004db1dfb1a490d"
+        }
+      ]
+    },
+    {
+      "gate": "P6",
+      "status": "CLOSED_FOR_V9_17_TRACKB_PAIR_AWARE_INTERNAL_COMPARISON",
+      "finding": "CLOSED only for the frozen v9.17 Track B H2 adaptive-vs-pair-aware-fixed-prior panel: its blinded n=100 pilot, delta=.01, alpha=.05, 80% target, N=206 plan and saved authorized internal 206-root result are source-hash crosswalked. Do not rerun/reuse those roots. This does not close BMPS power, materially changed Track B estimands or resource-adjusted designs; the v947 corrected-G4 pilot and outcome-seen sensitivity are exploratory and not H2 evidence. Archived seed-disjointness scope remains limited to documented JSON integers and pilot roots, and internal recomputation is not independent review.",
+      "owner_action": "Do not rerun or reuse v9.17 roots. Reopen P6 only if the Track B estimand, comparator, or resource-constrained primary analysis materially changes.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_34_resource_power_gate/V9_34_GATE.json",
+          "exists": true,
+          "bytes": 1018,
+          "sha256": "554e9be305fa8c5f725201a6213c662f3a984573d5e67520ef3ee33049db7816"
+        },
+        {
+          "path": "AETHER_DEVELOPMENT_POWER_SENSITIVITY.md",
+          "exists": true,
+          "bytes": 1024,
+          "sha256": "acfa9cd01fc7b8ecc12dfd569011bbafe19376cdf2d1bd38115a72b2a9885967"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_TRACKB_POWER_SENSITIVITY_20261207.md",
+          "exists": true,
+          "bytes": 1836,
+          "sha256": "66d9b25c868658c5a6e0826d021ff8ff259a17ae94b16bee82fbc59f1890e778"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_TRACKB_POWER_SENSITIVITY_20261207.json",
+          "exists": true,
+          "bytes": 2974,
+          "sha256": "2c2a14fbcc72d72ba1d27918d74dc6175d2cf2e0efadeab082dbc8f9d703f51d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_depth2_paired_development_v947.py",
+          "exists": true,
+          "bytes": 6307,
+          "sha256": "b6d55c5b2b1eb1590b43805d003fd49c407cb65f586c8cb39a085f435899c0c7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+          "exists": true,
+          "bytes": 13928,
+          "sha256": "6744f88c54372da921424eb60d950f8dcf9e085f68c7f08f2641f86d0d069d29"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 7482,
+          "sha256": "a9ff0d1b1ce4b3a0f23884f4ebd89458d2af91709132e66eb67850dc0cf47c04"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_trackb_v4_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 5621,
+          "sha256": "98c891a7b9abb6f1c078e080dba37a8b60235311c57b0a20e3d5e9081a31fedd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "00748250bf009b7f294b4d5f33e51ae46536b4ae63f918d6b333f13e63630eef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3069571,
+          "sha256": "c77bbdf28fdaa58be77cf22b31621d47ab86bc1a8e05afd9478c16a69439c417"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_ANALYSIS.json",
+          "exists": true,
+          "bytes": 7235,
+          "sha256": "65a88db2f5c86e5389d366a5b4b6e794bb29bf4b41c484cab4e82822aa7113af"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 8255,
+          "sha256": "4d6969b523ba98670978fafcab1d96e284d808ed608261e7029fc652db5f15c9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 127380,
+          "sha256": "604cef6783d125885ec27243a7f39deff603310ce86463222f315c7c5c955e43"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "430e574fa43997be188b0ebbffa3992e9a55879f3ef9241a2eb01accc6e49a3f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_TRACKB_V917_TO_P6_CROSSWALK_20261207.md",
+          "exists": true,
+          "bytes": 3449,
+          "sha256": "3432f896fc22233339ce2de0b84a7e9ac5a24958254fa148c34a80ccdd7976fb"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/PROTOCOL.md",
+          "exists": true,
+          "bytes": 3281,
+          "sha256": "964ac3e236fc7414d1c7c63f956b2dfac21df37e5f6a502c81ab683621551278"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/BLINDED_PILOT.json",
+          "exists": true,
+          "bytes": 3370,
+          "sha256": "fab17962202f02935e582056a43f4767cd675a7815fc05ac993604893b593ac8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/CONFIRMATORY_SEED_MANIFEST.json",
+          "exists": true,
+          "bytes": 5684,
+          "sha256": "def6c4a531f787127756c4436e221cb48f7bd00621d6cec9383480ff355aee59"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/CONFIRMATORY_RAW_AND_ANALYSIS.json",
+          "exists": true,
+          "bytes": 85061,
+          "sha256": "d9286a59811013dc051eb0f0199207ef49f77cd76e5fce7dde7c7e17ff6d4de0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/INDEPENDENT_VERIFICATION.json",
+          "exists": true,
+          "bytes": 490,
+          "sha256": "a063cffb98e1a1be881a4522b94974f32c2f75ef8c14ba4172f1aca80b1d55ec"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/REPORT.md",
+          "exists": true,
+          "bytes": 2614,
+          "sha256": "25078e554caa87cd10c7d3adedb2a48ea2ebf48dad2033ab7c8bc6d28a8e2dbe"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/v9_17_trackb_pair_aware_confirmatory/SHA256SUMS.json",
+          "exists": true,
+          "bytes": 845,
+          "sha256": "1595bd049133a9c7ff39aa0fb9c35409543ca600f888ce4deb78dae5d63a3737"
+        }
+      ]
+    },
+    {
+      "gate": "P7",
+      "status": "OPEN_PARTIAL_RNG_MIGRATION",
+      "finding": "The v9.50 active-source AST census scans 314 Python files and finds 76 transform expressions in 47 files; the refreshed launcher audit scans 319 Python files (38 experiment files), flags 35 seed-bearing main-guard candidates without manifest/preflight signals, reports 17 experiment files with RNG generator APIs and zero parse errors. Static non-Python census covers 145 shell/config files (10 launch-like lines, all pytest or an unexecuted reproduction script); no PowerShell, batch, CMD, or notebook files found. Static candidates do not prove runtime reachability. Historical/transformed ownership, full emitted-stream lineage/disjointness, dynamic/runtime launch paths, and deployed cross-host uniqueness remain unproved; F914 quarantined. The selected one-laptop scope now has a canonical Windows local-volume SQLite registry path helper, rejecting UNC/network locations; targeted local-registry/manifest tests pass 18 with one skipped. Cross-host service is deferred future scope. This helper is not integrated into every legacy launcher and does not close historical/transformed lineage or derived-disjointness gaps. New source tracing found and corrected an unregistered BMPS feature-Monte-Carlo uint32 child seed: the manifest-bound protocol now registers each child under its training/selection/test parent before use. Custom adapters must attest complete lineage; registry audit refreshes after all phases. Targeted regression: 20 passed. P7 remains open because the actual confirmatory panel launcher is not yet fully integrated/validated and historical/transformed seed disjointness is not proved. Latest single-laptop development check: manifest-bound derived feature-MC child seeds register before use; custom manifest adapters attest lineage. Test receipts: 21 passed, plus local registry/paired episode suite 3 passed with one skipped. The status remains open; no confirmatory launcher or global historical/transformed disjointness is established.",
+      "owner_action": "For the planned single-host study, defer cross-host deployment to future work. Validate the local-disk SQLite registry and complete the historical/transformed seed ownership, emitted-stream disjointness and relevant runtime launcher audit before confirmatory allocation.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_35_seed_inventory/V9_35_GATE.json",
+          "exists": true,
+          "bytes": 1282,
+          "sha256": "ddeae83d1d468323438a7a3b4981ff22b5819608fe6940862e0d18aef931ef01"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_36_nested_archive_rng_reconciliation/V9_36_GATE.json",
+          "exists": true,
+          "bytes": 418,
+          "sha256": "842255c87790ea30428a8fe168ce57d0becaef931b5b1bfb3a36ec6389e4a161"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_38_independent_seed_reconciliation/V9_38_GATE.json",
+          "exists": true,
+          "bytes": 1381,
+          "sha256": "6521837342b2a1c5c7cb34db11119dd92200ed446965dbf06b2b2ddb8222b2c8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_40_rng_domain_audit/V9_40_GATE.json",
+          "exists": true,
+          "bytes": 7055,
+          "sha256": "e3a32be749a9a6cd9d221e2b7c0e624693f252ea1e4eab52a4f555f9ef901ee9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/current_rng_launcher_inventory.json",
+          "bytes": 359847,
+          "sha256": "8e5dd380e89b0b09d02d8cdffe5bf71618b620ccb406d5102cd7f1559820475d",
+          "exists": true
+        },
+        {
+          "path": "AETHER_COMPLETE_SEED_CANDIDATE_INVENTORY.json",
+          "exists": true,
+          "bytes": 149593103,
+          "sha256": "c8dd4812d13c26fdb46ed45d2483f6fd3808acc661c9092790b1e51b553aa3f4"
+        },
+        {
+          "path": "AETHER_RUNTIME_RNG_FULL_SUITE_REACHABILITY.json",
+          "exists": true,
+          "bytes": 18930,
+          "sha256": "739dae08dc541a608516724838235a151d8b512d0ebb51857a6536ed6bc47ecd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/docs/RNG_CROSS_HOST_REGISTRY_CONTRACT_v944.md",
+          "exists": true,
+          "bytes": 6826,
+          "sha256": "0f45a0fb214fde0f802aa4ce711ad61ab172f0a1deef134f971746d03eec16ba"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_handoff_registry_v944.py",
+          "exists": true,
+          "bytes": 8317,
+          "sha256": "9fcaf639c97bda7cba1105e80c7a1d3c1723d749b77dc717d05aa70e4b154653"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_manifest_bindings_v944.py",
+          "exists": true,
+          "bytes": 5916,
+          "sha256": "d5ee6fb15e97dfad15bfab55090f1cc8a93f2ace1be1eac2b8226a521935d76b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_protocol.py",
+          "exists": true,
+          "bytes": 18387,
+          "sha256": "2ba1b65fc3cda3505e6560abd26d69b17f52ec5fbda55dd2b5771e739b3404b5"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_rng_handoff_registry.py",
+          "exists": true,
+          "bytes": 4686,
+          "sha256": "406712204c2d7d203af66d9494d3e2ca087691a7df7d0b78c1ac5c0bd86d4b2a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_protocol_v616.py",
+          "exists": true,
+          "bytes": 8755,
+          "sha256": "80103c9e99559a1a23ae2fbb7268e915769652c1fba0bfbe5d8cc0fb0aa6d0e6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/audit_experiment_launchers_v728.py",
+          "bytes": 9917,
+          "sha256": "5c7f900ba86d57b18f7dcaebda8c4c32b8b1ff95512f23a7ec907bb6f3a131e9",
+          "exists": true
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_launcher_seed_audit_v728.py",
+          "bytes": 3087,
+          "sha256": "c8c83ad7c7d325d19efe6731b6495a71825cf12c2ef19e71b1f9d3c03bc7f2ba",
+          "exists": true
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/V9_14_PROTOCOL.md",
+          "exists": true,
+          "bytes": 3042,
+          "sha256": "cc22770b3a9064ad3d445315422a65813cba2e06edabbeb8bc8fdee1ed75b400"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/run_s1_s2.py",
+          "exists": true,
+          "bytes": 7957,
+          "sha256": "0184aeeb1807f543efc3a7977f6b540c78dfeeaf2efd4775a6291de455542baf"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/results/s1_s2_results.json",
+          "exists": true,
+          "bytes": 3254,
+          "sha256": "d056f52217a2b3df071166f0d963ac8e391115ba120f560abda45a00e270002b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/results/seed_disjointness_v914.txt",
+          "exists": true,
+          "bytes": 607,
+          "sha256": "cfeeb181d19ea5ec196915d986d9abbfd3d8a41ba2fca4f5f27baf573b279364"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/expanded/slim_release/AETHER_v914_slim_release/v9_14/rng_review_v914.json",
+          "exists": true,
+          "bytes": 4667,
+          "sha256": "a1943777d12215fab305b3f7ac678b01e8acfa1aa61c875b76763e42fee0de49"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_F914_SEED_QUARANTINE.md",
+          "exists": true,
+          "bytes": 3560,
+          "sha256": "0147c6a49d557d92f19243d0db97f063a0024b476ba76672ed7d5d5921e0282d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_F914_SEED_OWNERSHIP.json",
+          "exists": true,
+          "bytes": 4233,
+          "sha256": "ce7cc2ba1c796b9e7c97520af7f18f5b04983e3eb53edc2ef20df5c80c28fc02"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_35_seed_inventory/V9_35_SEED_RNG_INVENTORY.json",
+          "exists": true,
+          "bytes": 31690319,
+          "sha256": "c63ef059fac1993ebe70786c488bca1e4633cce3ab7820a94656221b3c58a6eb"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_35_seed_inventory/AETHER_v9_35_REPORT.md",
+          "exists": true,
+          "bytes": 3940,
+          "sha256": "59bbe05060373ba7ed58eaa3da6baada0a0612a542e3f4b0986c1d9acea3131e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_RNG_REVIEW_CROSSWALK.md",
+          "exists": true,
+          "bytes": 2657,
+          "sha256": "ca6959cccf8b4d6fb016a882626774a748903a098cfebb98f0a7bd80a6d312cc"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_v9_14_RNG_REVIEW_CROSSWALK.json",
+          "exists": true,
+          "bytes": 16029,
+          "sha256": "b02776afde67a9cce659faa42ff282f091afc018d132010269aa8f4e5358421f"
+        },
+        {
+          "path": "AETHER_RNG_LAUNCHER_REVIEW.md",
+          "exists": true,
+          "bytes": 10325,
+          "sha256": "3a65f0ef341acd7b3ec7c12d95effa7add84618681b1328bf6256c8ee67e1687"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/development_rng_manifest_v945.py",
+          "exists": true,
+          "bytes": 8041,
+          "sha256": "7afa7910db6c48eca5256a176ff6f47a0bb5b45665275401029782a2cbb6bf26"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_execution_preflight_v666.py",
+          "exists": true,
+          "bytes": 8350,
+          "sha256": "70cd2f1925cedff5e171e4c3cdf5b722c0a142782fba6f8959209c90af43880d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_development_rng_manifest_v945.py",
+          "exists": true,
+          "bytes": 3395,
+          "sha256": "967b87d05a2a758bc7c5622770d25a2cfa6196d1bf755aa1aa4a9c107a8f7de7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_development_manifest_rng_v945.py",
+          "exists": true,
+          "bytes": 3116,
+          "sha256": "6e360b1395894d89f37e09415c286e2a517079a420a875089b45daf95e23c425"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_execution_preflight_v666.py",
+          "exists": true,
+          "bytes": 3870,
+          "sha256": "3e668c6d0d9e9e44fa798b6444fcf66a43bcdeded8db4b21aef30e973be29357"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_BMPS_OPTIMIZER_MANIFEST_MIGRATION.md",
+          "exists": true,
+          "bytes": 3402,
+          "sha256": "ab44abe558abb558ddbb3f58dc2b57e7f1ef40e7d10da7e225eaff8eae43702e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_BMPS_OPTIMIZER_MANIFEST_MIGRATION.json",
+          "exists": true,
+          "bytes": 4095,
+          "sha256": "4ad85704444f04a4bcb5f18515c8f40a73a2426dcd4318d40591d3cdca62f21d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_pipeline_v691.py",
+          "exists": true,
+          "bytes": 3818,
+          "sha256": "b5d04b474d0b4e01a87a2062df04ea990f2bb7900d7e25a47425d20cf8ee0be0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_shortlist_budget_variants_v932.py",
+          "exists": true,
+          "bytes": 2186,
+          "sha256": "8ade9221604f972d29c53e691cf3c215411735c6f32a71707f73c209921d3c59"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+          "exists": true,
+          "bytes": 14114,
+          "sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+          "exists": true,
+          "bytes": 8377,
+          "sha256": "b690564846bb599552b21de59dbdb9bed486da295641a5f5514e32fdeda857ba"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+          "exists": true,
+          "bytes": 12560,
+          "sha256": "863a92c7d9cae155a0df94699f91fcd317356f7ebd5208755baa80ba4b6de5a0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_full_pipeline_bootstrap_v659.py",
+          "exists": true,
+          "bytes": 8921,
+          "sha256": "64f7e2f70179260569949be7d7fa10b3e4d7e2c5c2258b344a4fe35a4628aa66"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_decision_stability_v924.py",
+          "exists": true,
+          "bytes": 3582,
+          "sha256": "b18ff2ac4803addfcfd95bed782c5bd6f4c908af382c79e5290554861633fb61"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_mc_stability_v933.py",
+          "exists": true,
+          "bytes": 1046,
+          "sha256": "9c28e4371c2bbd730b5230de1922e3ab99f7ee3f3cd31072466d82a9d34ba091"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_exact_rcomp_diagnostic_v923.py",
+          "exists": true,
+          "bytes": 3766,
+          "sha256": "1e0b904dc0175a219ee4a2598a4230c518ce805dd0c59085b72d3cccea1f394f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_RNG_RESAMPLING_DIAGNOSTIC_FAIL_CLOSED.md",
+          "exists": true,
+          "bytes": 2813,
+          "sha256": "3265f6505b5d70842c41aaf9afa405b78dc187a295397aea262fde2d26e2fcb9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_RNG_RESAMPLING_DIAGNOSTIC_FAIL_CLOSED.json",
+          "exists": true,
+          "bytes": 4802,
+          "sha256": "dac52ceaf4d47a217718bb85ff10efa18f10a2461ca7f6c701e764c1c4e701e2"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/launcher_seed_audit_v728_after_rng_guards_20261207.json",
+          "exists": true,
+          "bytes": 360321,
+          "sha256": "efd2f0ec165c9e320db7e7e763b2789da84935c84e2a69e801026c6c25d2165e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/audit_seed_transform_lineage_v946.py",
+          "exists": true,
+          "bytes": 7623,
+          "sha256": "8ac2199f7ea27dc59c54213ba1600da80ee4a0dff93de7037479325e72e760a8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_seed_transform_lineage_audit_v946.py",
+          "exists": true,
+          "bytes": 1869,
+          "sha256": "c77831423f83aa0dc9842fb879f07ff1bc74bdd54f8e66cba4bee771bb268365"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/current_seed_transform_inventory_v946.json",
+          "exists": true,
+          "bytes": 112351,
+          "sha256": "e918cf86c40e73ff18bbc363de288c5534f85d6b556490062d7fc33d21e48f52"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_SEED_TRANSFORM_LINEAGE_RECONCILIATION_v946.md",
+          "exists": true,
+          "bytes": 3258,
+          "sha256": "6fd123ff492426d0e2705c327da7ddedc036042f246f1112e237a3007dfc7026"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_SEED_TRANSFORM_LINEAGE_RECONCILIATION_v946.json",
+          "exists": true,
+          "bytes": 72903,
+          "sha256": "0802aa10eecbc033d95cdbc06f9bc63512d69b09056201a008c591f94ca75c71"
+        },
+        {
+          "path": "AETHER_STAGE2_GATE_CLOSURE_DOSSIER.md",
+          "exists": true,
+          "bytes": 17585,
+          "sha256": "c5f2a0ff4b6209594b5b5b38aed476c78e1e2df2f47679f921a18e251d95e9ef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_ACTIVE_SEED_ROOT_OWNERSHIP_CROSSWALK_v946.md",
+          "exists": true,
+          "bytes": 3388,
+          "sha256": "ea7fa07063b16f15e2f024cb12ec213b7dda511e7003282cc9e5a9b674398950"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_ACTIVE_SEED_ROOT_OWNERSHIP_CROSSWALK_v946.json",
+          "exists": true,
+          "bytes": 22579,
+          "sha256": "f184b06449141c88f31f16c5e9546480dad9e7a0c9cb8709677975c44d8e0174"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bandit_experiment.py",
+          "exists": true,
+          "bytes": 1128,
+          "sha256": "673e64ed0ed92377227c0ea93694c0a73dd34bc71f2c4b22cf6271a64653da82"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bandit_pipeline_v681_v682.py",
+          "exists": true,
+          "bytes": 9892,
+          "sha256": "d7151dd94b9530a552f74e9f3a6c6bffb62337393ec5f065c3fa231671c42452"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bandit_baselines.py",
+          "exists": true,
+          "bytes": 7522,
+          "sha256": "71ebe3e616f6d843f2b53ebae2664685654fec0e6ff94affb51fdef6495ae71f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_BANDIT_RNG_LINEAGE_REVIEW_v947.md",
+          "exists": true,
+          "bytes": 3372,
+          "sha256": "1c9bd3e219c3864c463a16e23e4a73c5672936ff982c6937da30990a5baecc6c"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_pipeline_v691.py",
+          "exists": true,
+          "bytes": 6738,
+          "sha256": "7da14b7d82ab2a35556e908d2e439636b4d96aebb0d529f66995e65ba886d7dc"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_depth2_paired_development_v947.py",
+          "exists": true,
+          "bytes": 6307,
+          "sha256": "b6d55c5b2b1eb1590b43805d003fd49c407cb65f586c8cb39a085f435899c0c7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+          "exists": true,
+          "bytes": 15646,
+          "sha256": "1d0fa2f7f2494d12c6fd489dd437eb5140e59e482f732262889f54f4325d6f20"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 7482,
+          "sha256": "a9ff0d1b1ce4b3a0f23884f4ebd89458d2af91709132e66eb67850dc0cf47c04"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_trackb_v4_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 5621,
+          "sha256": "98c891a7b9abb6f1c078e080dba37a8b60235311c57b0a20e3d5e9081a31fedd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "00748250bf009b7f294b4d5f33e51ae46536b4ae63f918d6b333f13e63630eef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3069571,
+          "sha256": "c77bbdf28fdaa58be77cf22b31621d47ab86bc1a8e05afd9478c16a69439c417"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_ANALYSIS.json",
+          "exists": true,
+          "bytes": 7235,
+          "sha256": "65a88db2f5c86e5389d366a5b4b6e794bb29bf4b41c484cab4e82822aa7113af"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 8255,
+          "sha256": "4d6969b523ba98670978fafcab1d96e284d808ed608261e7029fc652db5f15c9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 127380,
+          "sha256": "604cef6783d125885ec27243a7f39deff603310ce86463222f315c7c5c955e43"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "430e574fa43997be188b0ebbffa3992e9a55879f3ef9241a2eb01accc6e49a3f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/current_seed_transform_inventory_v950.json",
+          "exists": true,
+          "bytes": 115089,
+          "sha256": "fc5a537e5896e4f12fd9c2d4b69d2ddd249e42bb4e4f040221279a83fb9be5f7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_RNG_TRANSFORM_CENSUS_UPDATE_v950.md",
+          "exists": true,
+          "bytes": 1449,
+          "sha256": "c7f7d10b9e46af034f07a453973b30bf9fdf9f6668337427588fbc37547209b3"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/launcher_seed_audit_v952_after_full_lifecycle_probe.json",
+          "exists": true,
+          "bytes": 370078,
+          "sha256": "4901137f8b0de22fae5014a9ab561f5649ae620f720830a47f551d519f8bfa5b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P4_P7_P8_P9_PROGRESS_20261207.md",
+          "exists": true,
+          "bytes": 5050,
+          "sha256": "ae2b34270ebaa77844773d48eb7915d231edc9b2aa99ff4000bfc7571207d47f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/nonpython_launcher_census_v952.json",
+          "exists": true,
+          "bytes": 54120,
+          "sha256": "ae435488d244f2c226b19b6185e5d85f77aa965e857703b933f0d0631bb2702e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_SINGLE_LAPTOP_COMPARISON_SCOPE_20261207.md",
+          "exists": true,
+          "bytes": 2008,
+          "sha256": "418bc195b9f45c99730f714377f825032bb111c7a8f31d9bdb0cd377a5ccf6c2"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/single_host_rng_registry_v952.py",
+          "exists": true,
+          "bytes": 2459,
+          "sha256": "f127bd12e48bd020fb0243fe8587673b132d855f0c5a2b927969d05a708430b9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_single_host_rng_registry_v952.py",
+          "exists": true,
+          "bytes": 1000,
+          "sha256": "42bcf481cce9fb9792785e80f65a71444c7cdc321d8eba754e6c5ad275340076"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/P7_P8_P9_SINGLE_LAPTOP_CLOSEOUT_20261207.md",
+          "exists": true,
+          "bytes": 5148,
+          "sha256": "839d5535e035ceee00d49d3c2788797db454dee4c7beff52aa48ec5625c0d0a6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/P9_DEVELOPMENT_READINESS_BUNDLE.json",
+          "exists": true,
+          "bytes": 12658,
+          "sha256": "4fb950262725a49188853c93dc955a037feb81ab0b6d524e60a0709b39ba7960"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/P9_DEVELOPMENT_READINESS_BUNDLE.md",
+          "exists": true,
+          "bytes": 1196,
+          "sha256": "d7f3b2f57714de66eb4e2ac83e158dba5c63b1875a973b0498410f2d12a601c0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps.py",
+          "exists": true,
+          "bytes": 22720,
+          "sha256": "b39b0f15a35ecd5e887f7bc6aa97ed75fa275b9b8a3d164c68835396737c58cb"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/P7_P8_P9_SINGLE_LAPTOP_CLOSEOUT_20261207.md",
+          "exists": true,
+          "bytes": 5148,
+          "sha256": "839d5535e035ceee00d49d3c2788797db454dee4c7beff52aa48ec5625c0d0a6"
+        }
+      ]
+    },
+    {
+      "gate": "P8",
+      "status": "OPEN",
+      "finding": "Expanded outcome-free development resource measurement covers all 28 arm-count/cost cells: 8 paired worlds/cell (224 pairs), balanced order 4/4 per cell, 448 isolated jobs, 3,435 registered BMPS uint32 handoffs, and zero exact-literal overlap. All jobs completed with no failures/timeouts. Depth-2 had lower median end-to-end wall time in all 28 cells; overall medians were 2.184 s vs BMPS 2.490 s; CPU medians 2.141 s BMPS vs 2.078 s depth-2; RSS medians 151.9 MiB BMPS vs 150.9 MiB depth-2. No rewards were saved. Fixed local BMPS weights omit BO training/shortlist lifecycle; one machine, eight reps/cell, and smoke ceilings do not establish canonical full-lifecycle resource parity or approved study caps. A second v951 resource-only profile covers all 28 cells at eight pairs/cell and adds exact paired handoff audit; it remains fixed-weight inference-only and does not meet full-lifecycle parity or approved-cap requirements. Added an 8-job isolated reduced-budget BMPS full-lifecycle resource probe over four corner cells Ãƒâ€” two repeats: training/BO, shortlist validation and test phases recorded; median internal phase times .0375/.0268/.0139/.0250 s and median outer wall 2.0422 s. One initial GP uint32-range failure is preserved. Four convergence warnings reached a lower kernel length-scale bound. This small one-platform profile uses reduced budgets, has no depth-2 tuning counterpart and no approved caps; it cannot be scaled to canonical budgets or demonstrate matched quality-resource parity. A reduced-budget, isolated full BMPS lifecycle probe completed 8 jobs across four corner cells/two repeats. It measured BO/training, shortlist validation, test and orchestration separately; median wall 2.0422 s (spawn included), CPU 1.9219 s, RSS 150.9 MiB. Four kernel convergence warnings and one preserved failed attempt (out-of-range legacy GP random_state) are disclosed. This is not canonical budget/full-grid parity and depth-2 has no analogous training lifecycle. v9.53 canonical-budget BMPS resource-only full-lifecycle grid completed 28/28 cells (arms 2–5 × seven costs), one observation/cell, no failures/timeouts, no rewards saved. End-to-end wall median 333.55 s (38.97–1,294.17); process-tree CPU median 326.94 s; peak RSS median 153.8 MiB. This is not parity: no repeats/cap uncertainty, no matched depth-2 training/shortlist lifecycle, no resource-quality analysis, and no approved caps. Gate stays OPEN.",
+      "owner_action": "Set and validate prospective resource caps on the designated laptop using the canonical workload; include BMPS training, BO, shortlist and test phases, record failures/timeouts, and preserve the single-host software/hardware fingerprint.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_34_resource_power_gate/V9_34_GATE.json",
+          "exists": true,
+          "bytes": 1018,
+          "sha256": "554e9be305fa8c5f725201a6213c662f3a984573d5e67520ef3ee33049db7816"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_resource_accounting_v664.py",
+          "exists": true,
+          "bytes": 16404,
+          "sha256": "5b62883b0165e35697ab3054104f2b2f9c744fdb8378284961e18a1ac2c40a76"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_paired_resource_runner_v921.py",
+          "exists": true,
+          "bytes": 1646,
+          "sha256": "0cf59b5bb347017263f6bf8d4d15b359729cedceb31d0daba4dd862f549547c4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/resource_parity_panel_v945.py",
+          "exists": true,
+          "bytes": 6026,
+          "sha256": "50770ddbfaa23040f4464ad7a4226bc2d4facc7aef3596c6b2dc35e4f90015f2"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_resource_parity_panel_v945.py",
+          "exists": true,
+          "bytes": 3515,
+          "sha256": "a99a40f427a11c79839f60d3bb8bc9940abe1ac9d87041f0def1887dfe6082ee"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_depth2_paired_development_v947.py",
+          "exists": true,
+          "bytes": 6307,
+          "sha256": "b6d55c5b2b1eb1590b43805d003fd49c407cb65f586c8cb39a085f435899c0c7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+          "exists": true,
+          "bytes": 15646,
+          "sha256": "1d0fa2f7f2494d12c6fd489dd437eb5140e59e482f732262889f54f4325d6f20"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 7482,
+          "sha256": "a9ff0d1b1ce4b3a0f23884f4ebd89458d2af91709132e66eb67850dc0cf47c04"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_trackb_v4_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 5621,
+          "sha256": "98c891a7b9abb6f1c078e080dba37a8b60235311c57b0a20e3d5e9081a31fedd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "00748250bf009b7f294b4d5f33e51ae46536b4ae63f918d6b333f13e63630eef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3069571,
+          "sha256": "c77bbdf28fdaa58be77cf22b31621d47ab86bc1a8e05afd9478c16a69439c417"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_ANALYSIS.json",
+          "exists": true,
+          "bytes": 7235,
+          "sha256": "65a88db2f5c86e5389d366a5b4b6e794bb29bf4b41c484cab4e82822aa7113af"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 8255,
+          "sha256": "4d6969b523ba98670978fafcab1d96e284d808ed608261e7029fc652db5f15c9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 127380,
+          "sha256": "604cef6783d125885ec27243a7f39deff603310ce86463222f315c7c5c955e43"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "430e574fa43997be188b0ebbffa3992e9a55879f3ef9241a2eb01accc6e49a3f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_resource_parity_pilot_v950.py",
+          "exists": true,
+          "bytes": 12494,
+          "sha256": "8af78e3d8d54cf5f52eff2268dc0b9483c67e2029cf424c4b7dedecd5ce94c6b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 1860,
+          "sha256": "93c5224dfdc6a995f02877fba9a183fa3ebd39551193d6a385ce1a36dce8b2aa"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/RESOURCE_ONLY_RESULT.json",
+          "exists": true,
+          "bytes": 51743,
+          "sha256": "83ca382c96fe72e95ec06dce1c104e2a3b51ebaf25f34a641095dec5ba50caf8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/RESOURCE_ONLY_ANALYSIS.md",
+          "exists": true,
+          "bytes": 2892,
+          "sha256": "10953933def35479513c23a0138af9ae212234b0293b7ea9dcdcfb65c8d6cf95"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/DEVELOPMENT_ONLY_MANIFEST_PRECHECK.json",
+          "exists": true,
+          "bytes": 1852,
+          "sha256": "f4e4ae93b32828ffe8f61dcb341f7de83a19d07c8da33f5d729f730631e1a52b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/RESOURCE_ONLY_RESULT_AUDIT_REJECTED.json",
+          "exists": true,
+          "bytes": 32527,
+          "sha256": "6c263b03210c5608723824c97d30908a1def1d460c25cee066cdbc523cf0d5ac"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/uint32_handoffs.sqlite",
+          "exists": true,
+          "bytes": 73728,
+          "sha256": "6168aafb1122707f1217ffea88dfac574da64a31ab7e75f4ebf2917595f19d90"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/FOCUSED_VALIDATION.md",
+          "exists": true,
+          "bytes": 565,
+          "sha256": "a0d107d09c914c2e40a4af6e5a88ccf3c6a0dd31964f5a2275842148bba986b6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/uint32_handoffs_precheck.sqlite",
+          "exists": true,
+          "bytes": 57344,
+          "sha256": "b295b2722c9eaca7807e9b438f474a9a46eb56219d53e013588fa1041ee18eb7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only_32rep/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 11317,
+          "sha256": "ab1f0e63ea9c7685552a634e064648cbd2cebb9b30eb0d5df0a6dd443bf2bba7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only_32rep/RESOURCE_ONLY_RESULT.json",
+          "exists": true,
+          "bytes": 405845,
+          "sha256": "18ac0d95395967e7dea5fd04e4500ad89bd433b3b357f2feae1f363a0fd57ff8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only_32rep/RESOURCE_ONLY_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "d8c9fec8af0f126c20ef5d44b7a8153fc12988fd67da7be3a1b562ee525ba52e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_COMPARISON_PREREQUISITE_DECISION_20261207.md",
+          "exists": true,
+          "bytes": 4025,
+          "sha256": "2826fd5f6ec552349d256d1f2ad6c712f270b69fd34674a320a61e40ff150991"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only_32rep/FOCUSED_VALIDATION.md",
+          "exists": true,
+          "bytes": 570,
+          "sha256": "609f0f2a2cfeee69954a4bea1bcbb0428e30592d3dea83d10165f0e66dbad6e8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/calculate_bmps_aggregate_power_sensitivity_v950.py",
+          "exists": true,
+          "bytes": 5438,
+          "sha256": "8b2f0017a6d8243a78caf6e8cc0329b49bb0e52c903f6da8611eb21861e8d05b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+          "exists": true,
+          "bytes": 14454,
+          "sha256": "b7026116fc1c43786ed44961e0ff7bb88f48e2984346dc770004db1dfb1a490d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 2841472,
+          "sha256": "83ee2c01d0639bd6add9927fe6f7c8491e1197ae49d24235dc90e8024f919c33"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_ANALYSIS.md",
+          "exists": true,
+          "bytes": 6210,
+          "sha256": "47030e549ad18ccea2e83c13222947a2f6086b426a8055068a59f691458b72b3"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_REPRODUCIBILITY_SNAPSHOT.json",
+          "exists": true,
+          "bytes": 3216,
+          "sha256": "1f894591920908ae348504c2efda1824fb8fccd716fa28452439983718100a5f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 74883,
+          "sha256": "fd2040fb99828aba2ff2eddafd911616664e77a22f36b5cd38693e991f83a41a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_resource_grid_pilot_v951.py",
+          "exists": true,
+          "bytes": 6845,
+          "sha256": "f92a7757ad81a51b20dab0eaa1d679b82aacd328f68de1d8998edfdc877eb96b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/uint32_handoffs.sqlite",
+          "exists": true,
+          "bytes": 1523712,
+          "sha256": "f2c9237b60925ed9b9387afbb2a54087f3a10b7351c8c7d33b94d07732ab1378"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_lifecycle_resource_probe.py",
+          "exists": true,
+          "bytes": 5617,
+          "sha256": "5c9ac459fd21a8d59ead05c68dd514bd81192bce86398aab7b1af7655488ed22"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_full_lifecycle_resource_probe_20261207/FULL_LIFECYCLE_RESOURCE_PROBE.json",
+          "exists": true,
+          "bytes": 27500,
+          "sha256": "56b1eba0ff22f2b57bef8503fbfcaf0ffc4a757ed4d45782024d2a135c3d69ec"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_full_lifecycle_resource_probe_20261207/RESOURCE_PROBE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 2186,
+          "sha256": "1cfea85e114559d13f909ef857852584789ce5c020d9be42c067a5b1028537f0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_full_lifecycle_resource_probe_20261207/FAILED_ATTEMPT_01.json",
+          "exists": true,
+          "bytes": 914,
+          "sha256": "1bd328eba935b0776c67dddae44a728164dea984789644bcbd27ba76588e4180"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P4_P7_P8_P9_PROGRESS_20261207.md",
+          "exists": true,
+          "bytes": 5050,
+          "sha256": "ae2b34270ebaa77844773d48eb7915d231edc9b2aa99ff4000bfc7571207d47f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_SINGLE_LAPTOP_COMPARISON_SCOPE_20261207.md",
+          "exists": true,
+          "bytes": 2008,
+          "sha256": "418bc195b9f45c99730f714377f825032bb111c7a8f31d9bdb0cd377a5ccf6c2"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/P7_P8_P9_SINGLE_LAPTOP_CLOSEOUT_20261207.md",
+          "exists": true,
+          "bytes": 5148,
+          "sha256": "839d5535e035ceee00d49d3c2788797db454dee4c7beff52aa48ec5625c0d0a6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/single_host_rng_registry_v952.py",
+          "exists": true,
+          "bytes": 2459,
+          "sha256": "f127bd12e48bd020fb0243fe8587673b132d855f0c5a2b927969d05a708430b9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_single_host_rng_registry_v952.py",
+          "exists": true,
+          "bytes": 1000,
+          "sha256": "42bcf481cce9fb9792785e80f65a71444c7cdc321d8eba754e6c5ad275340076"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_development_manifest_rng_v945.py",
+          "exists": true,
+          "bytes": 3116,
+          "sha256": "6e360b1395894d89f37e09415c286e2a517079a420a875089b45daf95e23c425"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/P9_DEVELOPMENT_READINESS_BUNDLE.json",
+          "exists": true,
+          "bytes": 12658,
+          "sha256": "4fb950262725a49188853c93dc955a037feb81ab0b6d524e60a0709b39ba7960"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/P9_DEVELOPMENT_READINESS_BUNDLE.md",
+          "exists": true,
+          "bytes": 1196,
+          "sha256": "d7f3b2f57714de66eb4e2ac83e158dba5c63b1875a973b0498410f2d12a601c0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_canonical_resource_grid_v953.py",
+          "exists": true,
+          "bytes": 7729,
+          "sha256": "3145a1e481c999d9ce9128f3da0729a77af09b2f09b671fffb2bf776108a1dd0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_canonical_resource_grid_v953/DEVELOPMENT_ONLY_SCHEDULE.json",
+          "exists": true,
+          "bytes": 4001,
+          "sha256": "0f67436562c7353ce66ed4085cd5643a9d4b6e15f25c1a1bf5bf90435eb65e28"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_canonical_resource_grid_v953/CANONICAL_RESOURCE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 87008,
+          "sha256": "817e1e83d5d813c9b0695a7a90d1fe9c381e59903165f257762a0e8288741ce4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_canonical_resource_grid_v953/RESOURCE_PROFILE_SUMMARY.md",
+          "exists": true,
+          "bytes": 2118,
+          "sha256": "9af68ae3d33326f1c25414e7f03f8237c774efd000bc52c9c9ee7643b9119bf6"
+        }
+      ]
+    },
+    {
+      "gate": "P9",
+      "status": "OPEN_PARTIAL_HASHES",
+      "finding": "Individual artifacts and a local environment snapshot are hashed; there is no single gate-linked immutable analysis/input/dependency/environment bundle with reproducible run manifests. A development-only P9 snapshot now source-hashes 21 protocol, code, test, manifest, and historical result artifacts and records the current Windows/Python environment. Historical Track B was run under Linux/Python 3.13.5; no final comparison run manifest or locked environment exists, so P9 remains open. A 2026-12-07 additive source/environment delta re-hashes the updated RNG APIs, tests, refreshed launcher inventory and v9.28 protocol; current pip-freeze fingerprint matches the 2026-12-06 snapshot. This remains a development snapshot, not an analysis lock or preregistration; no protocol freeze or independent reproduction. New paired runner and pilot manifests/results/analysis are source-hashed in the gate index. Final preregistered panel inputs, full analysis bundle, resource settings, and confirmatory manifest are not frozen. A v950 resource-only development artifact adds four alternating-order paired-world resource records and a source hash for the runner/output; it still is not a complete locked analysis/input/dependency/runtime bundle or canonical resource preregistration. An additive P9 development delta now hashes the delegated local protocol/power decisions, v950 32-world resource pilot, current 76-expression RNG census, power analysis script, focused 47-test receipt, and sorted local package fingerprint. This is not a dependency lock, final input bundle, confirmatory manifest, or complete run manifest. Added a v9.51 development-only resource reproducibility snapshot with hashes for the full-grid resource runner, source methods, isolated harness, manifest, output and analysis. This is not the final confirmatory run/analysis/environment lock; BMPS training/selection implementation, P8 caps, final statistical analysis and P7 lineage clearance are not bound. Added v9.51 development resource-only reproducibility snapshot across 28 cells; this does not lock BMPS training/selection, confirmatory analysis implementation, approved caps, or the complete seed lineage. A fail-closed offline analysis CLI and synthetic regression tests are now source-hashed. The CLI cross-checks manifest hash/bootstrap root and refuses to analyze until the gate index records P7/P8/P9 closed and P11 effective; the current gate index correctly rejects execution. A unified 25-source development readiness bundle now binds current protocol/analysis code, P4/P7/P8 evidence, outputs and a local 165-line pip-freeze inventory (bundle content SHA-256 2c739b84768197556c378c158cfeda5911711734cec4181a683969eb87443cbe). It is not a dependency lock, confirmatory manifest, complete run receipt, clean-environment reproduction, or final preregistration; P9 stays open. The unified development readiness bundle now covers 29 hashed sources/results and a local 165-line pip-freeze inventory; its content digest is 3522b3be800cf13a76f63d50eda451ae2d050fcc4c0a05d8b3c5e621ba1281d8. It still lacks locked dependencies/OS, a clean reproduction, approved final protocol/input/seed manifest, and a complete run receipt; no confirmatory bundle exists. Refreshed the single-laptop P9 development bundle to 37 source/result records including the derived-feature RNG migration; bundle digest 3fce7cfe24e038404ac7b41616dc187efe1d1d6bc55651b1699bb07f73413da9. This development bundle is not a clean reproduction or final comparison run bundle. The refreshed 46-file development readiness bundle binds the v9.53 28-cell resource grid, summary, runner, current RNG changes/tests and gate records (content digest 55ebed01aeea892e0247eff8518570213c59a8be7bb208d6415be046f5b1d0d1). It remains development-only: pip freeze is not an OS/native lock; no clean-environment reproduction or immutable confirmatory input/run bundle exists. P9 remains open.",
+      "owner_action": "Lock the complete protocol/input/analysis/dependency/runtime bundle for the designated laptop and reproduce it from a clean environment; then bind the run manifest and resource rules.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_34_resource_power_gate/V9_34_MANIFEST.json",
+          "exists": true,
+          "bytes": 266,
+          "sha256": "5153394470eb03ea0a92914aa7f8e4f759c5c972b386f8272ec3021cf76df4d6"
+        },
+        {
+          "path": "AETHER_DEVELOPMENT_ENVIRONMENT_SNAPSHOT.json",
+          "exists": true,
+          "bytes": 6355,
+          "sha256": "dfcd524e2703ad36420fe9c0af3469353f9cc61c1b52b1d85b47a61aecc3ad77"
+        },
+        {
+          "path": "AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_SNAPSHOT.json",
+          "bytes": 11609,
+          "sha256": "850e8795ed6c47ca717f510979ce29efa7ca9ae1b5415a9861fda1d98e857527",
+          "exists": true
+        },
+        {
+          "path": "AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_SNAPSHOT.md",
+          "bytes": 1489,
+          "sha256": "61b88d163afe14853b1d84a776086360e1e0def45106c7d4f855a103433b408a",
+          "exists": true
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_DELTA_20261207.json",
+          "exists": true,
+          "bytes": 4625,
+          "sha256": "1164347f05957f8af7449548d25e8cbd7bd92a07eaf5af9c641be3d216005e5c"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_DELTA_20261207.md",
+          "exists": true,
+          "bytes": 1392,
+          "sha256": "7f1d371d8a44e738d20c8698af9136cf6716979b569b6586dc9c906af54594b4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/full_pipeline_bootstrap_v659.py",
+          "exists": true,
+          "bytes": 14114,
+          "sha256": "0e8def80f97a4f0980f3f13520f8ab2b4cf481a246fd7ca7ce1cb50e2afd96e9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_decision_stability_v924.py",
+          "exists": true,
+          "bytes": 8377,
+          "sha256": "b690564846bb599552b21de59dbdb9bed486da295641a5f5514e32fdeda857ba"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_rcomp_diagnostic_v923.py",
+          "exists": true,
+          "bytes": 12560,
+          "sha256": "863a92c7d9cae155a0df94699f91fcd317356f7ebd5208755baa80ba4b6de5a0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_manifest_bindings_v944.py",
+          "exists": true,
+          "bytes": 5916,
+          "sha256": "d5ee6fb15e97dfad15bfab55090f1cc8a93f2ace1be1eac2b8226a521935d76b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/rng_handoff_registry_v944.py",
+          "exists": true,
+          "bytes": 8317,
+          "sha256": "9fcaf639c97bda7cba1105e80c7a1d3c1723d749b77dc717d05aa70e4b154653"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_full_pipeline_bootstrap_v659.py",
+          "exists": true,
+          "bytes": 8921,
+          "sha256": "64f7e2f70179260569949be7d7fa10b3e4d7e2c5c2258b344a4fe35a4628aa66"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_decision_stability_v924.py",
+          "exists": true,
+          "bytes": 3582,
+          "sha256": "b18ff2ac4803addfcfd95bed782c5bd6f4c908af382c79e5290554861633fb61"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_mc_stability_v933.py",
+          "exists": true,
+          "bytes": 1046,
+          "sha256": "9c28e4371c2bbd730b5230de1922e3ab99f7ee3f3cd31072466d82a9d34ba091"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_exact_rcomp_diagnostic_v923.py",
+          "exists": true,
+          "bytes": 3766,
+          "sha256": "1e0b904dc0175a219ee4a2598a4230c518ce805dd0c59085b72d3cccea1f394f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/launcher_seed_audit_v728_after_rng_guards_20261207.json",
+          "exists": true,
+          "bytes": 360321,
+          "sha256": "efd2f0ec165c9e320db7e7e763b2789da84935c84e2a69e801026c6c25d2165e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_28_stage2_protocol/AETHER_v9_28_STAGE2_COMPARISON_PROTOCOL.md",
+          "exists": true,
+          "bytes": 12069,
+          "sha256": "4cb7d025d06d8d5c4fb9527c42d0957cdd2ab88c949ba80c90ce1aed8d6fb39c"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/bmps_depth2_paired_development_v947.py",
+          "exists": true,
+          "bytes": 6307,
+          "sha256": "b6d55c5b2b1eb1590b43805d003fd49c407cb65f586c8cb39a085f435899c0c7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v944_manifest_rng_bindings.py",
+          "exists": true,
+          "bytes": 15646,
+          "sha256": "1d0fa2f7f2494d12c6fd489dd437eb5140e59e482f732262889f54f4325d6f20"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 7482,
+          "sha256": "a9ff0d1b1ce4b3a0f23884f4ebd89458d2af91709132e66eb67850dc0cf47c04"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_trackb_v4_variance_pilot_v947.py",
+          "exists": true,
+          "bytes": 5621,
+          "sha256": "98c891a7b9abb6f1c078e080dba37a8b60235311c57b0a20e3d5e9081a31fedd"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 44164,
+          "sha256": "00748250bf009b7f294b4d5f33e51ae46536b4ae63f918d6b333f13e63630eef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 3069571,
+          "sha256": "c77bbdf28fdaa58be77cf22b31621d47ab86bc1a8e05afd9478c16a69439c417"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_bmps_depth2_variance/DEVELOPMENT_VARIANCE_ANALYSIS.json",
+          "exists": true,
+          "bytes": 7235,
+          "sha256": "65a88db2f5c86e5389d366a5b4b6e794bb29bf4b41c484cab4e82822aa7113af"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 8255,
+          "sha256": "4d6969b523ba98670978fafcab1d96e284d808ed608261e7029fc652db5f15c9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_RESULT.json",
+          "exists": true,
+          "bytes": 127380,
+          "sha256": "604cef6783d125885ec27243a7f39deff603310ce86463222f315c7c5c955e43"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v947_trackb_variance/DEVELOPMENT_VARIANCE_ANALYSIS.md",
+          "exists": true,
+          "bytes": 1648,
+          "sha256": "430e574fa43997be188b0ebbffa3992e9a55879f3ef9241a2eb01accc6e49a3f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_resource_parity_pilot_v950.py",
+          "exists": true,
+          "bytes": 12494,
+          "sha256": "8af78e3d8d54cf5f52eff2268dc0b9483c67e2029cf424c4b7dedecd5ce94c6b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 1860,
+          "sha256": "93c5224dfdc6a995f02877fba9a183fa3ebd39551193d6a385ce1a36dce8b2aa"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/RESOURCE_ONLY_RESULT.json",
+          "exists": true,
+          "bytes": 51743,
+          "sha256": "83ca382c96fe72e95ec06dce1c104e2a3b51ebaf25f34a641095dec5ba50caf8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/RESOURCE_ONLY_ANALYSIS.md",
+          "exists": true,
+          "bytes": 2892,
+          "sha256": "10953933def35479513c23a0138af9ae212234b0293b7ea9dcdcfb65c8d6cf95"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/uint32_handoffs.sqlite",
+          "exists": true,
+          "bytes": 73728,
+          "sha256": "6168aafb1122707f1217ffea88dfac574da64a31ab7e75f4ebf2917595f19d90"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only/FOCUSED_VALIDATION.md",
+          "exists": true,
+          "bytes": 565,
+          "sha256": "a0d107d09c914c2e40a4af6e5a88ccf3c6a0dd31964f5a2275842148bba986b6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_power_plans/BMPS_AGGREGATE_POWER_PLAN_20261207.json",
+          "exists": true,
+          "bytes": 3266,
+          "sha256": "f7ea273860dd18b307e5129c19355a47e4d4f42b6b177c528e4f79d860ed2ed4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_power_plans/BMPS_AGGREGATE_POWER_PLAN_20261207.md",
+          "exists": true,
+          "bytes": 3069,
+          "sha256": "cc09fda9d110a2fca51fef8e1479055c876057eab5a23dbf3315110bf944e5e7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v950_bmps_depth2_resource_only_32rep/RESOURCE_ONLY_RESULT.json",
+          "exists": true,
+          "bytes": 405845,
+          "sha256": "18ac0d95395967e7dea5fd04e4500ad89bd433b3b357f2feae1f363a0fd57ff8"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_COMPARISON_PREREQUISITE_DECISION_20261207.md",
+          "exists": true,
+          "bytes": 4025,
+          "sha256": "2826fd5f6ec552349d256d1f2ad6c712f270b69fd34674a320a61e40ff150991"
+        },
+        {
+          "path": "AETHER_P9_DEVELOPMENT_DELTA_SIX_PREREQUISITES_20261207.json",
+          "exists": true,
+          "bytes": 3586,
+          "sha256": "79923af91eaf6b872f8c50113ed8017cfca5cfb3b330aa4cd2eb833b0d640871"
+        },
+        {
+          "path": "AETHER_P9_DEVELOPMENT_DELTA_SIX_PREREQUISITES_20261207.md",
+          "exists": true,
+          "bytes": 2566,
+          "sha256": "0061de8ba157458129e03c615555e404a45e4953b805f8b8205a0683ace767cb"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P9_DEVELOPMENT_DELTA_SIX_PREREQUISITES_20261207.json",
+          "exists": true,
+          "bytes": 3586,
+          "sha256": "79923af91eaf6b872f8c50113ed8017cfca5cfb3b330aa4cd2eb833b0d640871"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P9_DEVELOPMENT_DELTA_SIX_PREREQUISITES_20261207.md",
+          "exists": true,
+          "bytes": 2566,
+          "sha256": "0061de8ba157458129e03c615555e404a45e4953b805f8b8205a0683ace767cb"
+        },
+        {
+          "path": "AETHER_STAGE2_GATE_CLOSURE_DOSSIER.md",
+          "exists": true,
+          "bytes": 17585,
+          "sha256": "c5f2a0ff4b6209594b5b5b38aed476c78e1e2df2f47679f921a18e251d95e9ef"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_ANALYSIS.md",
+          "exists": true,
+          "bytes": 6210,
+          "sha256": "47030e549ad18ccea2e83c13222947a2f6086b426a8055068a59f691458b72b3"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_REPRODUCIBILITY_SNAPSHOT.json",
+          "exists": true,
+          "bytes": 3216,
+          "sha256": "1f894591920908ae348504c2efda1824fb8fccd716fa28452439983718100a5f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 2841472,
+          "sha256": "83ee2c01d0639bd6add9927fe6f7c8491e1197ae49d24235dc90e8024f919c33"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 74883,
+          "sha256": "fd2040fb99828aba2ff2eddafd911616664e77a22f36b5cd38693e991f83a41a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/uint32_handoffs.sqlite",
+          "exists": true,
+          "bytes": 1523712,
+          "sha256": "f2c9237b60925ed9b9387afbb2a54087f3a10b7351c8c7d33b94d07732ab1378"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_resource_grid_pilot_v951.py",
+          "exists": true,
+          "bytes": 6845,
+          "sha256": "f92a7757ad81a51b20dab0eaa1d679b82aacd328f68de1d8998edfdc877eb96b"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_oracle_checks/v951_depth2_k4_k5_short_horizon/EXACT_ORACLE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 109874,
+          "sha256": "efa41d373d8954609610f025e626dc68328efbb1aeef19a2904e8a1cc41ddaf6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_depth2_exact_oracle_grid_v951.py",
+          "exists": true,
+          "bytes": 3590,
+          "sha256": "4e5f6a94281f45d494073449a3f0fd47693f9bc3e988eeceb90d0c8f84e7209c"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_depth2_exact_oracle_grid_v951.py",
+          "exists": true,
+          "bytes": 564,
+          "sha256": "bff9ca16599f8fda8472abbdef249ac48dade0c8e1260e00ba1f02e351495320"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/analyze_bmps_confirmatory_panel_v951.py",
+          "exists": true,
+          "bytes": 11803,
+          "sha256": "a406630d11ec4815ab0d8b2c886ed09e5a6dd9e1234776a6d643cb07ea2ca9c6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_confirmatory_analysis_v951.py",
+          "exists": true,
+          "bytes": 2421,
+          "sha256": "63c4f9771c43ad52b6df12c24f06063995a09e0865a9bb5251211ead3aa988aa"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+          "exists": true,
+          "bytes": 14454,
+          "sha256": "b7026116fc1c43786ed44961e0ff7bb88f48e2984346dc770004db1dfb1a490d"
+        },
+        {
+          "path": "AETHER_FINAL_BLOCKERS_NEXT_ACTIONS.md",
+          "exists": true,
+          "bytes": 30300,
+          "sha256": "949ae652b3c8399b4cafb6e7bdec291fd874539f29d5946c8fc6720561c01167"
+        },
+        {
+          "path": "AETHER_FINAL_CHANGELOG.md",
+          "exists": true,
+          "bytes": 22587,
+          "sha256": "aa39daa6c54cfb1ead9453bef93fab81d1745b129817292c62c700c3b5495287"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/P9_DEVELOPMENT_READINESS_BUNDLE.json",
+          "exists": true,
+          "bytes": 12921,
+          "sha256": "a9488f5a7af76f5531c3cf2f0433b10525d67e2b245c8142462781f854cb9831"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/P9_DEVELOPMENT_READINESS_BUNDLE.md",
+          "exists": true,
+          "bytes": 1228,
+          "sha256": "07d35e98622aa06250ecb7b175d47c47a3789afb03b9a28aef406e6f4cd8ead6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/PIP_FREEZE_DEVELOPMENT.txt",
+          "exists": true,
+          "bytes": 3110,
+          "sha256": "ecaa7c641a6e0975813d77e4022fa9a7d17b168bef186f82166cece193a6ae6f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_P4_P7_P8_P9_PROGRESS_20261207.md",
+          "exists": true,
+          "bytes": 5050,
+          "sha256": "ae2b34270ebaa77844773d48eb7915d231edc9b2aa99ff4000bfc7571207d47f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/diagnostics/nonpython_launcher_census_v952.json",
+          "exists": true,
+          "bytes": 54120,
+          "sha256": "ae435488d244f2c226b19b6185e5d85f77aa965e857703b933f0d0631bb2702e"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_SINGLE_LAPTOP_COMPARISON_SCOPE_20261207.md",
+          "exists": true,
+          "bytes": 2008,
+          "sha256": "418bc195b9f45c99730f714377f825032bb111c7a8f31d9bdb0cd377a5ccf6c2"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/P7_P8_P9_SINGLE_LAPTOP_CLOSEOUT_20261207.md",
+          "exists": true,
+          "bytes": 5148,
+          "sha256": "839d5535e035ceee00d49d3c2788797db454dee4c7beff52aa48ec5625c0d0a6"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/src/aether_v6/single_host_rng_registry_v952.py",
+          "exists": true,
+          "bytes": 2459,
+          "sha256": "f127bd12e48bd020fb0243fe8587673b132d855f0c5a2b927969d05a708430b9"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_single_host_rng_registry_v952.py",
+          "exists": true,
+          "bytes": 1000,
+          "sha256": "42bcf481cce9fb9792785e80f65a71444c7cdc321d8eba754e6c5ad275340076"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_development_manifest_rng_v945.py",
+          "exists": true,
+          "bytes": 3116,
+          "sha256": "6e360b1395894d89f37e09415c286e2a517079a420a875089b45daf95e23c425"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/bmps_canonical_resource_grid_v953/CANONICAL_RESOURCE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 87008,
+          "sha256": "817e1e83d5d813c9b0695a7a90d1fe9c381e59903165f257762a0e8288741ce4"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_bundles/p9_development_readiness_20261207/VALIDATION_RECEIPT_20261207.txt",
+          "exists": true,
+          "bytes": 1208,
+          "sha256": "274f0b23d74dde4892c6db89b6ee6bf4e1760423429a6d28c5007f6fab8eaced"
+        }
+      ]
+    },
+    {
+      "gate": "P10",
+      "status": "OWNER_WAIVED_REVIEW_NOT_COMPLETED",
+      "finding": "Controlling records explicitly mark independent review incomplete/pending. Internal code inspection and synthetic tests do not count as independent review. Project owner directs that reviewer availability should not block preparation and reports that faculty will review the paper directly. Recorded as an owner waiver/deviation only; no independent statistical/domain/source/RNG review has occurred.",
+      "owner_action": "Retain the owner-approved waiver as a disclosed limitation; do not represent P10 as independently reviewed or passed. Faculty paper-review scope may be documented separately when actually received.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_29_bmps_fidelity_audit/V9_29_GATE.json",
+          "exists": true,
+          "bytes": 967,
+          "sha256": "bfd281d36ca12cc914525de41dc4a1d7149c2d188778b17a77435483734b580a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_30_dual_metric_and_trackb_baseline_audit/V9_30_GATE.json",
+          "exists": true,
+          "bytes": 840,
+          "sha256": "0a5fbe015a6eaf2f53086f8b00299d65a6c773abb2ea5cfa4969ad49ed3444e7"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_44_process_shared_rng_collision_registry/V9_44_GATE.json",
+          "exists": true,
+          "bytes": 863,
+          "sha256": "9dff7fa87159bfee231078d3e89096fa659e8817f8c3c621ec5ff4ef9132e3ec"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_OWNER_DECISION_AND_EXTERNAL_PANEL_READINESS_20261207.md",
+          "exists": true,
+          "bytes": 2816,
+          "sha256": "39076d3907a4bac4f5a791b3b2df23bcc811d5c2f1310ef33918adaeccf67e6d"
+        }
+      ]
+    },
+    {
+      "gate": "P11",
+      "status": "CONDITIONAL_OWNER_AUTHORIZATION_RECORDED_GATES_OPEN",
+      "finding": "The owner explicitly authorizes completion and intends confirmatory BMPS execution once applicable prerequisites close. The authorization is conditional, not effective while P7/P8/P9 remain open. The Track B P4 estimand/lineage gap also remains open if that panel is included. No seeds or runs may bypass the gates; Stage 2 is open/unfrozen and Stage 3 unauthorized. Owner has now scoped planned comparisons to a single laptop; cross-host registry deployment is deferred future scope, while P7 local lineage, P8 laptop parity and P9 reproducibility remain open.",
+      "owner_action": "After applicable BMPS gates are evidenced and reconciled, record effective execution scope/date before generating panel-specific confirmatory manifests. Do not ask the owner to repeat the conditional authorization already given.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_28_stage2_protocol/V9_28_GATE.json",
+          "exists": true,
+          "bytes": 797,
+          "sha256": "62aaf73dbd21e492e561a54b51f4b9f8ac80ef011d67fbc8d1cd5be518c36b14"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_44_process_shared_rng_collision_registry/V9_44_GATE.json",
+          "exists": true,
+          "bytes": 863,
+          "sha256": "9dff7fa87159bfee231078d3e89096fa659e8817f8c3c621ec5ff4ef9132e3ec"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_46_roadmap_execution_audit/V9_46_GATE.json",
+          "exists": true,
+          "bytes": 590,
+          "sha256": "e2be058ac03a8a52b022270ac118c43f7df131efff2111c2a30dfde96b11bd7a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_OWNER_DECISION_AND_EXTERNAL_PANEL_READINESS_20261207.md",
+          "exists": true,
+          "bytes": 2816,
+          "sha256": "39076d3907a4bac4f5a791b3b2df23bcc811d5c2f1310ef33918adaeccf67e6d"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_OWNER_AUTHORIZATION_BMPS_20261207.md",
+          "exists": true,
+          "bytes": 1007,
+          "sha256": "793f39d57abd3e044280aa6f1fbf0b093627c85e4f8658b6c60073d0e6a75ff0"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/AETHER_SINGLE_LAPTOP_COMPARISON_SCOPE_20261207.md",
+          "exists": true,
+          "bytes": 2008,
+          "sha256": "418bc195b9f45c99730f714377f825032bb111c7a8f31d9bdb0cd377a5ccf6c2"
+        }
+      ]
+    }
+  ],
+  "publication_readiness": "NOT_READY_FOR_CONFIRMATORY_PUBLICATION; implementation and development evidence are not scientific acceptance.",
+  "latest_project_checkpoint": "v9.46",
+  "controlling_project_gate": "v9.44, with v9.46 audit corroborating open/unfrozen status",
+  "confirmatory_scope": {
+    "current_v944_stage2_continuation_new_seeds_or_runs": false,
+    "preserved_historical_trackb_v4_run_reported": true,
+    "historical_evidence_reference": "AETHER_v8_98/current/v6.2/publication/faculty_draft_2026-12-04/AETHER_v7_15_Publication_Path_Decision.md",
+    "note": "Historical Track B v4 evidence is preserved and distinct from the open v9.44 Stage 2 protocol and any newly authorized comparison."
+  },
+  "supplemental_candidate_evidence": [
+    {
+      "artifact": "files.zip / v9.14 implementation report and reviewer package",
+      "source_path": "D:\\Research Paper\\AETHER\\Versions\\files.zip",
+      "source_bytes": 3412696,
+      "source_sha256": "91903aa4416d18b2d408d27247a7883c05800dbbeb4c501df2c21c07912bfb41",
+      "archive_crc_status": "outer and both inner ZIPs passed; 200 slim and 23 patch listed hashes verified",
+      "classification": "candidate supplemental historical/development evidence; not adopted as current gate closure",
+      "useful_for": [
+        "Track B exact synthetic allocation/stopping regime map",
+        "pair-aware fixed baseline cross-check",
+        "RNG scanner reconciliation",
+        "information-boundary audit follow-up"
+      ],
+      "limits": [
+        "protocol not blind/independent according to included report",
+        "no faithful BMPS or dynamic-VOC head-to-head",
+        "F914 seed ownership/disjointness unresolved against current full inventory",
+        "reported test run was Linux/Python 3.12.3 with 13 torch skips"
+      ],
+      "execution_policy": "bundled scripts and existing-seed simulations were not rerun",
+      "F914_static_search": {
+        "current_branch_text_files_scanned": 4473,
+        "current_branch_family_literals_found": 0,
+        "inner_archive_distinct_family_literals_found": 2,
+        "family_size_reported": 4096,
+        "interpretation": "No literal manifest found; not proof of runtime consumption or stream disjointness."
+      },
+      "preserved_package_path": "AETHER_v8_98/current/v6.2/publication/supplemental_v914_candidate_evidence/supplied_files.zip",
+      "preserved_sha256": "91903aa4416d18b2d408d27247a7883c05800dbbeb4c501df2c21c07912bfb41"
+    }
+  ],
+  "supplemental_development_checks": [
+    {
+      "name": "Corrected Track B G4 public-information boundary regression",
+      "classification": "internal development test only; no seed generation or experiment run",
+      "result": "3 passed with current Track B claim-audit tests",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/v9_13_independent_scientific_audit/run_corrected_g4.py",
+          "bytes": 3676,
+          "sha256": "d7fb0cff1cf9f6e7e9ec0e6cfa2789495aba80cb0fed5415ae526fa9a58319eb",
+          "exists": true
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_v914_corrected_g4_information_boundary.py",
+          "bytes": 1492,
+          "sha256": "780ed09eb086797fa6500c67bc78e9e9e11080a2d31da94ed129ce83499b61ee",
+          "exists": true
+        }
+      ],
+      "gate_effect": "none; independent review and current Stage 2 gates remain open"
+    },
+    {
+      "name": "P9 source/environment snapshot",
+      "classification": "development metadata only; no analysis run, protocol freeze, or authorization",
+      "result": "21 source artifact hashes and prior environment snapshot hash verified",
+      "sources": [
+        {
+          "path": "AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_SNAPSHOT.json",
+          "bytes": 11609,
+          "sha256": "850e8795ed6c47ca717f510979ce29efa7ca9ae1b5415a9861fda1d98e857527",
+          "exists": true
+        },
+        {
+          "path": "AETHER_P9_DEVELOPMENT_REPRODUCIBILITY_SNAPSHOT.md",
+          "bytes": 1489,
+          "sha256": "61b88d163afe14853b1d84a776086360e1e0def45106c7d4f855a103433b408a",
+          "exists": true
+        }
+      ],
+      "gate_effect": "partial P9 evidence only; P9 remains OPEN_PARTIAL_HASHES"
+    },
+    {
+      "name": "BMPS prerequisite resolution and focused validation",
+      "classification": "deterministic/development validation only; no confirmatory seeds or runs",
+      "result": "28 passed in 10.03 seconds; exact oracle grids, dual metrics, shortlist accounting, fidelity checks, resource panel and isolated lifecycle covered; one existing AnyIO/pytest deprecation warning",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/BMPS_PREREQUISITE_RESOLUTION_20261207.md",
+          "exists": true,
+          "bytes": 13557,
+          "sha256": "e1d33e94b1b3bd0a5311d630e224c8db647f7ccc814b33199581770674196951"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tests/test_bmps_depth2_exact_oracle_development_v944.py",
+          "exists": true,
+          "bytes": 765,
+          "sha256": "1f1abcbbcf1e8b19387e9ebe764168a3b8b6f45650caebf7bc8909182ee20af4"
+        }
+      ],
+      "gate_effect": "none; P2/P3/P8 and overall Stage 2 remain open; local P5 threshold/power plan documented, not execution authorization"
+    },
+    {
+      "name": "BMPS full-grid inference resource profile v9.51",
+      "classification": "resource-only synthetic development pilot; no outcomes saved or compared; no confirmatory authorization",
+      "result": "224 paired worlds across 28 cells (8/cell); 448 isolated jobs completed with no failures/timeouts; balanced method order; 3,435 registered BMPS handoffs; all 28 depth-2 median end-to-end wall times below BMPS medians. Full lifecycle/resource parity is not established.",
+      "sources": [
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_RESULT.json",
+          "exists": true,
+          "bytes": 2841472,
+          "sha256": "83ee2c01d0639bd6add9927fe6f7c8491e1197ae49d24235dc90e8024f919c33"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_ANALYSIS.md",
+          "exists": true,
+          "bytes": 6210,
+          "sha256": "47030e549ad18ccea2e83c13222947a2f6086b426a8055068a59f691458b72b3"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/RESOURCE_GRID_REPRODUCIBILITY_SNAPSHOT.json",
+          "exists": true,
+          "bytes": 3216,
+          "sha256": "1f894591920908ae348504c2efda1824fb8fccd716fa28452439983718100a5f"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/publication/development_pilots/v951_bmps_depth2_resource_grid_r8/DEVELOPMENT_ONLY_MANIFEST.json",
+          "exists": true,
+          "bytes": 74883,
+          "sha256": "fd2040fb99828aba2ff2eddafd911616664e77a22f36b5cd38693e991f83a41a"
+        },
+        {
+          "path": "AETHER_v8_98/current/v6.2/tools/run_bmps_resource_grid_pilot_v951.py",
+          "exists": true,
+          "bytes": 6845,
+          "sha256": "f92a7757ad81a51b20dab0eaa1d679b82aacd328f68de1d8998edfdc877eb96b"
+        }
+      ],
+      "gate_effect": "partial P8 and P9 evidence only; P8/P9 remain open, P7 remains open, Stage 2 open, P11 conditional"
+    }
+  ]
+}

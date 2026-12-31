@@ -1,0 +1,3 @@
+# AETHER Continuation State — v7.94
+
+Start from the full v7.94 workspace ZIP. Keep `current/v6.2` active and preserve all historical/frozen evidence. Next: retry the real GitHub source acquisition when network is available; resolve a full commit SHA; acquire by SHA; verify archive and extracted-tree hashes; run v7.88/v7.89/v7.90 against the same source; complete manual review; validate the six-report bundle with v7.93; only then consider v7.94 execution with both explicit acknowledgements. A build pass is not algorithm parity. Do not run confirmatory experiments or change G0–G6 without explicit authorization.
