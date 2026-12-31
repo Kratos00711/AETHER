@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" role="img" aria-labelledby="title desc">
+  <title id="title">AETHER branch workflow</title>
+  <desc id="desc">Feature branches merge by pull request into develop, then main. Documentation changes target main. The original archive release branch remains fixed.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10" fill="none" stroke="#6fb5c8" stroke-width="1.5"/></marker></defs>
+  <rect width="1200" height="410" rx="24" fill="#0b202c"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="40" y="45" fill="#8fb7c4" font-size="13" letter-spacing="3">REVIEWED CHANGES · PRESERVED RESEARCH</text>
+    <text x="40" y="81" fill="#f1f8fc" font-size="25" font-weight="700">A clear path from work in progress to the public project.</text>
+    <g stroke="#6fb5c8" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M315 172 H440"/><path d="M700 172 H825"/><path d="M960 280 V219"/>
+    </g>
+    <g stroke-width="1.4">
+      <rect x="40" y="125" width="275" height="94" rx="14" fill="#173e4c" stroke="#4d8595"/>
+      <rect x="440" y="125" width="260" height="94" rx="14" fill="#153e43" stroke="#38bfa9"/>
+      <rect x="825" y="125" width="330" height="94" rx="14" fill="#23384c" stroke="#8896c4"/>
+      <rect x="825" y="280" width="330" height="75" rx="14" fill="#173e4c" stroke="#4d8595"/>
+    </g>
+    <g text-anchor="middle" fill="#f1f8fc" font-size="22" font-weight="700">
+      <text x="177" y="162">feature/* · fix/*</text><text x="570" y="162">develop</text><text x="990" y="162">main</text><text x="990" y="310" font-size="19">docs/research-guide</text>
+    </g>
+    <g text-anchor="middle" fill="#b1cbd5" font-size="15">
+      <text x="177" y="192">Focused implementation work</text><text x="570" y="192">Integration + integrity checks</text><text x="990" y="192">Stable public project</text><text x="990" y="337">Documentation and visuals</text>
+      <text x="376" y="151">PR</text><text x="761" y="151">PR</text>
+    </g>
+    <rect x="40" y="278" width="660" height="78" rx="14" fill="#172c3f" stroke="#667597"/>
+    <text x="62" y="309" fill="#e1e7fa" font-size="19" font-weight="700">release/archive-2026-12-07</text>
+    <text x="62" y="337" fill="#b1cbd5" font-size="15">Preserved original release commit · fixed branch + archive tag</text>
+    <text x="40" y="389" fill="#8fb7c4" font-size="14">Publication checks preserve archive bytes. Scientific evidence and study authorization remain separate.</text>
+  </g>
+</svg>

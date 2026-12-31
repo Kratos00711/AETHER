@@ -1,0 +1,29 @@
+name: Bug or reproducibility issue
+description: Report a concrete tooling, documentation or reproduction problem.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+      description: Include the branch, commit or archive version and relevant file path.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and environment
+      description: Include commands, OS, Python version and relevant dependencies. Remove credentials and private data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant output or evidence
+      description: Link the exact logs or archived evidence. Historical scientific test failures are not necessarily publication-tool regressions.
