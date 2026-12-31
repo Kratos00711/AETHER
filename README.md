@@ -28,7 +28,12 @@ An agent can make a poor decision because it **does not know enough about its wo
 
 ## Architecture
 
-```mermaid
+![Architecture](assets/architecture.svg)
+
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart LR
     W[World / opponent] -->|observable history| B[Bayesian belief]
     B --> E[Decision-value estimates]
@@ -49,6 +54,8 @@ flowchart LR
     class W,C,I,A,S,L neutral
 ```
 
+</details>
+
 The mathematical accounting uses three values for the **same** decision problem:
 
 $$\mathrm{EVPI}=V_{\mathrm{PI}}-V_{\mathrm{BA}},\qquad R_{\mathrm{comp}}=V_{\mathrm{BA}}-V_{\mathrm{candidate}}$$
@@ -61,7 +68,12 @@ Here the perfect-information, Bayes-adaptive and implemented-policy values must 
 
 The archive contains **separate evidence streams**, with different tasks and estimands.
 
-```mermaid
+![Research evidence map](assets/evidence-map.svg)
+
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart TB
     P[AETHER research programme] --> TA[Track A: registered multi-agent study]
     P --> TB[Track B: complementary-diagnostic benchmark]
@@ -73,6 +85,8 @@ flowchart TB
     DV --> BR[VOC / Bayesian RL implementations and native pilots]
     DV --> RP[Resources, seed lineage and execution controls]
 ```
+
+</details>
 
 | Stream | Main record | Interpretation |
 |---|---|---|
@@ -180,7 +194,12 @@ Historical test runs belong to their own snapshots and environments. The final a
 
 ## Research history
 
-```mermaid
+![Project history](assets/history.svg)
+
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart LR
     U[Adaptive boss AI / Unity] --> T[TRIAGE: Python research pivot]
     T --> A[AETHER P0–P11 / Track A]
@@ -189,6 +208,8 @@ flowchart LR
     V --> F[December 7 complete archive]
     F --> G[Public research repository]
 ```
+
+</details>
 
 [Detailed development timeline →](docs/history.md)
 

@@ -1,5 +1,7 @@
 # Architecture and implementation map
 
+![Architecture](../assets/architecture.svg)
+
 ## The decision problem
 
 AETHER separates uncertainty about a latent world from the decision loss of a finite-computation planner. Its prototypes investigate internal computation, external information actions, stopping and allocation across multiple tasks.
@@ -33,7 +35,10 @@ All filenames above are under [active source](../project/AETHER_v8_98/current/v6
 
 ## Evaluation and information boundaries
 
-```mermaid
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart TB
     M[Declared manifest] --> W[Latent-world stream]
     M --> O[Shared potential outcomes]
@@ -50,11 +55,16 @@ flowchart TB
     EV --> D[Paired per-world outcomes]
 ```
 
+</details>
+
 Policies receive declared public observations. Latent truth can be used by a separate evaluator, not as undeclared decision information. The history contains material corrections to this boundary; preserve those audits when interpreting old results.
 
 ## Resource lifecycle
 
-```mermaid
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart LR
     S[Setup] --> T[Training / tuning]
     T --> V[Selection / validation]
@@ -62,5 +72,7 @@ flowchart LR
     E --> C[Scoring]
     C --> L[Logging / checkpoint I/O]
 ```
+
+</details>
 
 Not every adapter covers this entire lifecycle: some measure a search call or solver call only. Native units remain distinct; CPU/RSS/GPU measurements must retain their methods and scope.
