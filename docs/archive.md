@@ -43,6 +43,8 @@ Embedded Git metadata is omitted by default. Add `--include-git-history` if you 
 
 Each `AETHER_COMPLETE_ARCHIVE_PART_XX.zip` is a valid ZIP containing one numbered segment of the original ZIP plus a short note. Download **all** parts and `RELEASE_PARTS.json` from the release. A single part cannot restore the full project.
 
+The optional helper `python tools/download_archive_parts.py --output-dir downloaded-archive` fetches all parts from the fixed public release and checks their hashes. It skips already verified files and refuses to overwrite conflicting files.
+
 ```bash
 python tools/restore_complete_archive.py --parts-dir /path/to/downloads --output-dir /path/to/new/output
 ```

@@ -3,7 +3,7 @@
 <p align="center"><b>A research workspace for understanding where a decision loses value — and where limited resources might help.</b></p>
 
 <p align="center">
-<a href="#the-idea">The idea</a> · <a href="#architecture">Architecture</a> · <a href="#research-evidence">Evidence</a> · <a href="#explore-the-project">Code</a> · <a href="#get-the-complete-project">Complete archive</a> · <a href="docs/history.md">History</a>
+<a href="paper/AETHER_author_manuscript.pdf">Paper</a> · <a href="#the-idea">The idea</a> · <a href="#architecture">Architecture</a> · <a href="#research-evidence">Evidence</a> · <a href="#explore-the-project">Code</a> · <a href="#get-the-complete-project">Complete archive</a> · <a href="docs/history.md">History</a>
 </p>
 
 ---
@@ -20,6 +20,11 @@ An agent can make a poor decision because it **does not know enough about its wo
 | Can more reasoning reduce decision loss? | Would better information change the decision? | Is the expected gain worth the remaining cost? |
 
 > **Scope:** THINK–PROBE–ACT is the conceptual framework. Implemented prototypes and bounded candidates have different capabilities; the repository does not present them as one universally validated controller.
+
+**[Read the author-provided final manuscript (PDF) →](paper/AETHER_author_manuscript.pdf)**  
+*Allocating Computation and Information in Bayesian Decision Systems: Evidence from AETHER's Multi-Agent, Synthetic-Benchmark, and BMPS Studies.* This is the provided author copy; a proceedings publication or DOI is not asserted.
+
+**Presentation:** [10-minute oral deck](presentations/AETHER_10_Minute_Oral_Presentation.pdf) · [Extended deck with technical backup slides](presentations/AETHER_Extended_Oral_Presentation.pdf)
 
 ## Architecture
 
@@ -88,6 +93,8 @@ The archive is published as a **browseable folder tree**, not only as a ZIP down
 aether-research/
 ├── README.md                        # Research overview
 ├── assets/                          # Original repository visuals
+├── paper/                           # Author-provided final manuscript copy
+├── presentations/                   # Main and extended oral-presentation PDFs
 ├── docs/                            # Architecture, evidence, history and usage
 ├── tools/                           # Read-only verification and restoration helpers
 ├── archive/
@@ -140,11 +147,19 @@ This is a large archival repository: the snapshot intentionally retains earlier 
 
 Download all `AETHER_COMPLETE_ARCHIVE_PART_*.zip` assets and `RELEASE_PARTS.json` into one directory. Each part is an independently openable ZIP containing a segment of the **original** archive. The parts must be combined; they are not individual project releases.
 
+Or download and verify all parts automatically:
+
+```bash
+python tools/download_archive_parts.py --output-dir downloaded-archive
+```
+
 ```bash
 python tools/restore_complete_archive.py --parts-dir /path/to/downloads --output-dir /path/to/restored
 ```
 
 The helper verifies each asset and segment, reconstructs the byte-exact original ZIP, and checks its SHA-256. Optional `--extract` restores the full original folder tree after verification. **Use a new empty destination.**
+
+The publication helpers require **Python 3.11 or newer** and use only its standard library.
 
 | Archive identity | Value |
 |---|---|
