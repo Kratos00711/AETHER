@@ -12,7 +12,12 @@ All 11,270 members are represented in `archive/FILE_MAP.json`. The source ZIP re
 
 ## Two useful representations
 
-```mermaid
+![Archive preservation and restoration](../assets/archive-restoration.svg)
+
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart LR
     O[Original complete ZIP] --> B[Browseable project/ tree]
     O --> P[Release ZIP parts]
@@ -23,6 +28,8 @@ flowchart LR
     Z --> H[Verify original SHA-256]
     H --> E[Optional full extraction]
 ```
+
+</details>
 
 ### Browseable tree
 
@@ -61,7 +68,7 @@ git clone --config core.longpaths=true https://github.com/Kratos00711/aether-res
 
 For an existing clone, run `git config core.longpaths true` inside that clone. This changes only that repository, not the global Git configuration. Without the setting, Git may report `Filename too long` or show deep files as deleted even when another long-path-aware tool can read them. Enable the setting before diagnosing missing files. If a previous checkout actually failed, preserve any local work and use a fresh clone with the command above.
 
-Prefer a short checkout/output path on Windows. The provided Python restoration helpers are preferable to an archive viewer that cannot handle the preserved deep paths. See the official [Git clone configuration option](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt--cltkeygtltvaluegt).
+Prefer a short checkout/output path on Windows. The provided Python restoration helpers are preferable to an archive viewer that cannot handle the preserved deep paths. See the official [Git clone configuration option](https://git-scm.com/docs/git-clone).
 
 ## Why large assets are split
 
