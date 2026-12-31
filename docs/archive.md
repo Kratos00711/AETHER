@@ -51,6 +51,18 @@ python tools/restore_complete_archive.py --parts-dir /path/to/downloads --output
 
 Add `--extract` to extract after byte-exact verification. The script refuses an existing output file and rejects unsafe archive member paths. Use a new empty destination, and allow enough disk space for the complete archive plus expanded historical contents.
 
+## Windows checkout
+
+The original nested evidence trees contain paths longer than Windows Git's default handling permits. Clone with a repository-local setting that takes effect before checkout:
+
+```sh
+git clone --config core.longpaths=true https://github.com/Kratos00711/aether-research.git
+```
+
+For an existing clone, run `git config core.longpaths true` inside that clone. This changes only that repository, not the global Git configuration. Without the setting, Git may report `Filename too long` or show deep files as deleted even when another long-path-aware tool can read them. Enable the setting before diagnosing missing files. If a previous checkout actually failed, preserve any local work and use a fresh clone with the command above.
+
+Prefer a short checkout/output path on Windows. The provided Python restoration helpers are preferable to an archive viewer that cannot handle the preserved deep paths. See the official [Git clone configuration option](https://git-scm.com/docs/git-clone#Documentation/git-clone.txt--cltkeygtltvaluegt).
+
 ## Why large assets are split
 
 GitHub blocks ordinary Git files above its size limit. Smaller tracked chunks preserve all oversized snapshot objects, while release assets provide convenient complete-archive downloads. This avoids requiring a paid Git LFS storage configuration. See [GitHub's large-file documentation](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github).

@@ -4,6 +4,7 @@ This log describes the public repository packaging. Scientific development histo
 
 ## 2026-12-31 — repository workflow
 
+- Documented persistent, repository-local Windows long-path support after a fresh-clone audit.
 - Added documented stable, integration, documentation and preserved-release branches.
 - Added contribution instructions, issue forms and a pull-request template.
 - Added publication integrity CI for original archive bytes, restoration helpers, links and SVG structure.

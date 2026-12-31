@@ -148,12 +148,14 @@ Embedded historical `.git` directories appear as `_git_history` so they can be s
 ### Browse or clone
 
 ```bash
-git clone https://github.com/Kratos00711/aether-research.git
+git clone --config core.longpaths=true https://github.com/Kratos00711/aether-research.git
 cd aether-research
 python tools/verify_snapshot.py
 ```
 
 This is a large archival repository: the snapshot intentionally retains earlier archives, native binaries and historical evidence. Verification checks every mapped original member, including chunked files, without running research code.
+
+On Windows, use the clone command above: `--config core.longpaths=true` persists long-path support for this repository before checkout. The preserved nested archives contain deep paths. For an existing clone, run `git config core.longpaths true` inside it before checking status or restoring files. Prefer a short destination such as `C:/research/aether-research`. See [Windows checkout details](docs/archive.md#windows-checkout).
 
 ### Download all archive parts
 
