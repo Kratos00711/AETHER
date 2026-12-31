@@ -12,7 +12,12 @@ All 11,270 members are represented in `archive/FILE_MAP.json`. The source ZIP re
 
 ## Two useful representations
 
-```mermaid
+![Archive preservation and restoration](../assets/archive-restoration.svg)
+
+<details>
+<summary>Editable Mermaid diagram source</summary>
+
+```text
 flowchart LR
     O[Original complete ZIP] --> B[Browseable project/ tree]
     O --> P[Release ZIP parts]
@@ -23,6 +28,8 @@ flowchart LR
     Z --> H[Verify original SHA-256]
     H --> E[Optional full extraction]
 ```
+
+</details>
 
 ### Browseable tree
 
@@ -50,6 +57,18 @@ python tools/restore_complete_archive.py --parts-dir /path/to/downloads --output
 ```
 
 Add `--extract` to extract after byte-exact verification. The script refuses an existing output file and rejects unsafe archive member paths. Use a new empty destination, and allow enough disk space for the complete archive plus expanded historical contents.
+
+## Windows checkout
+
+The original nested evidence trees contain paths longer than Windows Git's default handling permits. Clone with a repository-local setting that takes effect before checkout:
+
+```sh
+git clone --config core.longpaths=true https://github.com/Kratos00711/aether-research.git
+```
+
+For an existing clone, run `git config core.longpaths true` inside that clone. This changes only that repository, not the global Git configuration. Without the setting, Git may report `Filename too long` or show deep files as deleted even when another long-path-aware tool can read them. Enable the setting before diagnosing missing files. If a previous checkout actually failed, preserve any local work and use a fresh clone with the command above.
+
+Prefer a short checkout/output path on Windows. The provided Python restoration helpers are preferable to an archive viewer that cannot handle the preserved deep paths. See the official [Git clone configuration option](https://git-scm.com/docs/git-clone).
 
 ## Why large assets are split
 
