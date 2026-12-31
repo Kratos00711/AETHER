@@ -1,0 +1,22 @@
+name: Research or documentation question
+description: Ask about an implementation, study, evidence boundary or documentation improvement.
+title: "[Question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question or proposed improvement
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Relevant study, version and file path
+      description: Distinguish original results, corrected analyses and exploratory pilots where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Intended outcome
+      description: A proposal does not change archived research gates or authorize a new study.

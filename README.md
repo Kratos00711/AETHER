@@ -213,6 +213,14 @@ flowchart LR
 
 [Detailed development timeline →](docs/history.md)
 
+## Development workflow
+
+The stable public project is on `main`; `develop` integrates implementation work, `docs/research-guide` supports documentation updates, and `release/archive-2026-12-07` preserves the original archive release. Changes use pull requests and archive-integrity checks. These branches do not change the archived scientific gates.
+
+![Branch workflow](assets/branch-workflow.svg)
+
+[Branch guide](docs/workflow.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md) · [CI runs](https://github.com/Kratos00711/aether-research/actions)
+
 ## Author, citation and rights
 
 **Anmol Sharma** · School of Computer Science and Engineering, VIT-AP University.
